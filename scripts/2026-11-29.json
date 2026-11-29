@@ -1,0 +1,367 @@
+{
+ "date": "2026-11-29",
+ "title": "AIP Morning Brief — 29 Nov — Thames buys time, US returns get trimmed",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Sunday 29 November 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** Thames Water won High Court permission on Friday to put a debt-extension plan to creditors on 17 December, while Ofwat signalled that its decision on the creditors' wider £10bn rescue is still months away. England's largest water company can probably keep funding AMP8 delivery into 2027, but its long-term ownership and investment envelope stay unresolved, and that makes it a slow, cautious buyer of anything discretionary.\n\n*A quiet weekend for primary regulatory and competitor news, so today goes deeper on fewer stories and pulls in the most important items from the past week.*\n\n## Stories\n\n**1. Thames Water: court opens the door to a creditor vote; Ofwat says the rescue decision is months away** · HIGH (R4 S3 T4 I3 = 3.5) · Metrics: pipeline timing, deal size, churn risk (sector-level)\nAt a convening hearing on Friday 27 Nov, the High Court allowed Thames Water's holding company to put two linked restructuring plans to creditors. The plans push senior secured debt due in 2027 out to March 2028, with interest still paid; creditors holding more than £12bn of secured debt had signed a support agreement by 9 Nov. Creditors vote on 17 Dec, with a sanction hearing on 13 Jan 2027 and effect around the week of 1 Feb. The company's counsel told the court that special administration was the most likely outcome if the plans fail. The same day, Bloomberg reported Ofwat warning it is still months away from deciding whether to approve the separate £10bn recapitalisation proposed by London & Valley Water, a group of more than 100 creditors holding about £17bn of Thames debt. Background: a KKR-led deal collapsed in 2025; the government said in June the creditor plan did not go far enough for customers or the environment; the Environment Committee urged in September that it be dropped. Lenders have lifted the super senior facility ceiling from £3bn to £5.4bn, and the company expects liquidity into autumn 2027. Total debt exceeds £20bn.\n*Why it matters (opinion):* this buys time, not a resolution. A water company in a debt standstill keeps doing statutory and regulator-tracked capital work, but every non-essential programme, including systems and planning tools, gets scrutinised by lenders and by Ofwat. The wider read-across is that UK water is now two-speed: stronger operators such as United Utilities raised FY27 capex guidance to above £2bn in November and expect a final Ofwat decision on about £950m (real) of 2026 re-opener spending in December, while distressed names sit in holding patterns. Expect Ofwat to keep its powers in reserve until it sees revised L&VW proposals, due before year-end.\n- **Base:** vote passes, the special administration risk is pushed into 2027, and UK water procurement stays healthy overall but slow for financially stretched operators.\n- **Best:** a credible recapitalisation lands in 2027 with a reset investment plan, releasing deferred technology and planning spend.\n- **Worst:** the vote fails, special administration follows, and sector-wide procurement pauses while regulators and lenders reassess risk (illustrative: one to two quarters of slippage on affected UK water opportunities).\n**What to watch:** consent-fee deadline 11 Dec; creditor vote 17 Dec; Ofwat re-opener final decisions (December); sanction hearing 13 Jan 2027; revised L&VW proposal to Ofwat by year-end.\nSources: [Padlock Report](https://padlockreport.com/story/thames-water-creditors-vote-special-administration/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-27/ofwat-warns-thames-water-rescue-decision-remains-months-away) · [Smart Water Magazine](https://smartwatermagazine.com/news/newsroom/thames-water-plans-would-push-2027-senior-debt-maturities-to-march-2028) · [London Loves Business](https://londonlovesbusiness.com/thames-water-pushes-back-12bn-of-debt-as-rescue-battle-enters-critical-phase/) · [Investing.com on United Utilities H1](https://www.investing.com/news/company-news/united-utilities-h1-fy27-slides-capex-guidance-raised-95-asset-growth-93CH-5020796)\n\n**2. US utilities: bigger capital plans, thinner allowed returns after an affordability election** · HIGH (R4 S4 T3 I4 = 3.75) · Metrics: pipeline timing, deal size, win rate, pricing power\nIn the fortnight after the 3 Nov elections, regulators approved rate rises but trimmed returns. North Carolina (16 Nov) gave Duke Energy Carolinas and Duke Energy Progress a 9.80% allowed return on equity on a 53% equity ratio, against Duke's ask of 10.95% (later 10.48%), with two-year revenue increases of $496m and $338m. Arizona's commission voted 4–1 (17 Nov) for roughly a 10% net revenue rise at Tucson Electric Power from 1 Dec, with a reported 9.40% ROE amendment against a 10.50% ask (reported, not yet verified against the written order). Meanwhile capital plans keep rising: FirstEnergy lifted its 2026–2030 plan by $2bn to $38bn on 20 Nov, raised its equity need to $2.8bn, and flagged transmission spend could rise at least 25% from $19bn when the plan rolls forward. Utility Dive's Q3 roundup (25 Nov) notes executives shifting from data-centre hype to affordability and good relations with incoming officials, with plans such as Duke at $103bn and Southern at about $100bn.\n*Why it matters (opinion):* the spread between allowed equity returns (around 9.4–9.8%) and a 10-year Treasury near 4.94% has narrowed, just as utilities must raise more equity. That pushes boards toward ruthless prioritisation and toward proving to regulators that every dollar is needed. That is the core AIP value case, but buying decisions get more procurement-led and price-sensitive. Expect regulators to demand more evidence of optimisation in rate filings, and rivals to pitch \"affordability\" messaging hard.\n- **Base:** US pipeline holds up in volume, cycles lengthen modestly, and value cases tie to bill impact rather than capex volume.\n- **Best:** regulator demand for prioritisation evidence turns AIP from nice-to-have into filing infrastructure, lifting win rates and deal size.\n- **Worst:** squeezed returns and equity dilution prompt opex cuts that hit software budgets first, pushing deals into later 2027 (illustrative).\n**What to watch:** written TEP order and final Duke compliance filings; Fed decision 8–9 Dec; Q4 earnings in February, when plans roll to 2027–2031.\nSources: [Energy News Beat](https://energynewsbeat.co/electrical-generation/three-states-approved-higher-power-bills-after-an-election-fought-over-costs/) · [ACC on TEP](https://azcc.gov/news/home/2026/11/18/acc-votes-on-tep-rate-case) · [Business News Today on FirstEnergy](https://business-news-today.com/firstenergy-raises-investment-plan-to-38bn-but-can-stronger-growth-offset-dilution-and-financing-risks/) · [Utility Dive](https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/) · [Stateline](https://stateline.org/2026/11/02/voters-make-governors-utility-regulators-answer-for-high-power-bills/)\n\n**3. Octave (Hexagon's spun-off software arm, home of the former Infor EAM): growth reset and a balance sheet to defend** · MEDIUM (R4 S3 T2 I3 = 3.0) · Metrics: win rate, pricing power\nOctave, which Hexagon spun off on 22 May 2026 (Nasdaq and Stockholm: OCTV), reported Q3 on 12 Nov: revenue $415m (+6% organic), ARR $1,171m (+7%), SaaS revenue +18% (down from 21% in Q2), adjusted operating margin 28%. Full-year organic growth guidance is 0.5–2% (against 3–4% given in March), ARR guidance $1,185–1,205m, and Q4 implies roughly flat organic revenue as perpetual licences fall. It booked a $1.67bn goodwill write-off in Q2, paid Hexagon $625m funded by term loans, launched a $200m buyback, and is a preliminary Russell 1000 addition effective after 11 Dec. Its EAM product is now branded Attune EAM; it also launched Attune Facilities (cloud, with AI tools) and agreed to buy industrial-AI firm Cerebre.\n*Why it matters (opinion, caveated):* a low-growth, cash-generative competitor with new leverage and public-market scrutiny tends to protect margin and push cloud migration of its installed base. That can mean aggressive bundling into existing EAM accounts rather than deep discounting on standalone AIP deals. Caveat: Octave does not break out EAM revenue, so the read on its asset-management business is indirect.\n- **Base:** steady competitive pressure via bundling in EAM-led deals; little change in head-to-head AIP pricing.\n- **Best:** management focus on margin and migration leaves room in planning-led deals.\n- **Worst:** Octave uses AI and bundled pricing to defend accounts, adding modest discount pressure where it is the incumbent EAM (illustrative).\n**What to watch:** Russell inclusion 11 Dec; early-2027 agentic AI platform launch; Q4 results and 2027 guidance.\nSources: [Octave Q3 release (SEC)](https://www.sec.gov/Archives/edgar/data/0002083632/000162828026073094/exhibit991q3fy26.htm) · [Earnings Whispers via Finviz](https://finviz.com/news/421899/octave-intelligence-beats-its-own-q3-bar-but-a-flat-q4-revenue-guide-and-slowing-saas-keep-the-recovery-story-unproven) · [Every Spin-Off](https://everyspinofff.substack.com/p/every-spin-off-11-octave-intelligence) · [Hexagon](https://hexagon.com/company/newsroom/press-releases/2026/hexagon-announces-update-on-planned-spin-off-of-octave)\n\n**4. One to watch: US East Coast storm recovery, and more rain due Monday** · LOW (R4 S2 T3 I2 = 2.75 avg, low impact) · Metrics: none directly\nThanksgiving storm outages peaked above 900,000 customers on 26 Nov (PowerOutage.us) and were just under 200,000 by Saturday midday, with damage around New York City, Baltimore and Virginia's Hampton Roads and a record 3.04 inches of rain at BWI. Coastal flood warnings ran from New Jersey to Virginia, with more rain due early Monday. A second storm in a week would sharpen storm-hardening questions in upcoming rate cases. Colorado also had a weekend storm with outages in the Denver area; figures are unclear.\nSources: [CBS News/AP](https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/) · [Denver Gazette](https://www.denvergazette.com/2026/11/28/winter-storm-brings-snow-strong-winds-and-power-outages-to-denver/)\n\n## Macro & SaaS pulse\n- US stocks had their best week since 2022 in a thin holiday session: S&P 500 +5.6% to 7,297, Nasdaq +6.7%; VIX 23.8. The 10-year Treasury rose to 4.94%. ([Investopedia via Yahoo](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html))\n- Fed decision 8–9 Dec, priced as a near-certain hike; BoE 17 Dec. Bank of Canada decides 9 Dec from 2.5% after October's hike; economists are split between a hike to 2.75% and a pause. ([CTC News](https://ctcnews.ca/2026/11/25/bank-of-canada-december-rate-hike-outlook-2026/))\n- Public software multiples remain compressed: segment medians around 2.0x NTM EV/revenue for horizontal SaaS and 2.1x for vertical SaaS, at about 10–11% growth. ([Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples))\n- Bentley Systems (reported 5 Nov): ARR $1.58bn, +13% constant currency, recurring revenue retention 110%, guidance raised; sold its Maximo services unit Cohesive to Naviam. ([MyChesCo](https://www.mychesco.com/a/news/business/finance/bentley-raises-revenue-growth-outlook-as-ai-demand-accelerates/))\n- IFS listing still pencilled for 2027–28; advisers have floated a pre-IPO carve-out of its Ultimo EAM unit (speculative, October). ([ION Analytics](https://ionanalytics.com/insights/mergermarket/pre-ipo-carve-out-of-ifss-eam-unit-ultimo-could-support-clearer-equity-story/))\n\n## 3 things to raise with the CFO\n1. **Add a financial-health filter to UK water pipeline.** Thames Water's 17 Dec vote and Ofwat's months-long timeline show the sector is two-speed. *Ask:* weight probability and timing for regulated buyers by financial resilience, not just regulatory cycle, and run a one-to-two-quarter slippage sensitivity for stretched operators.\n2. **Reframe US value cases around affordability.** Allowed ROEs of about 9.4–9.8% against 4.94% Treasuries and rising equity needs mean capex is approved but scrutinised. *Ask:* have deal desk and marketing lead with bill-impact and regulatory-evidence ROI, and track US rate-case outcomes alongside the pipeline.\n3. **Refresh competitive pricing guardrails for EAM-incumbent deals.** Octave's growth reset, new debt and AI push make bundling into its installed base likely. *Ask:* review recent discount levels where an EAM incumbent bundles planning, and pre-agree walk-away thresholds before Q4 close.\n\n## Sources\n- [Padlock Report — Thames Water creditor vote](https://padlockreport.com/story/thames-water-creditors-vote-special-administration/)\n- [Bloomberg — Ofwat warns Thames Water rescue decision months away](https://www.bloomberg.com/news/articles/2026-11-27/ofwat-warns-thames-water-rescue-decision-remains-months-away)\n- [Smart Water Magazine — Thames 2027 maturities](https://smartwatermagazine.com/news/newsroom/thames-water-plans-would-push-2027-senior-debt-maturities-to-march-2028)\n- [London Loves Business — £12bn debt deferral](https://londonlovesbusiness.com/thames-water-pushes-back-12bn-of-debt-as-rescue-battle-enters-critical-phase/)\n- [Investing.com — United Utilities H1 FY27](https://www.investing.com/news/company-news/united-utilities-h1-fy27-slides-capex-guidance-raised-95-asset-growth-93CH-5020796)\n- [Energy News Beat — Three states approved higher bills](https://energynewsbeat.co/electrical-generation/three-states-approved-higher-power-bills-after-an-election-fought-over-costs/)\n- [Arizona Corporation Commission — TEP vote](https://azcc.gov/news/home/2026/11/18/acc-votes-on-tep-rate-case)\n- [Business News Today — FirstEnergy $38bn](https://business-news-today.com/firstenergy-raises-investment-plan-to-38bn-but-can-stronger-growth-offset-dilution-and-financing-risks/)\n- [Utility Dive — Q3 earnings roundup](https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/)\n- [Octave Q3 2026 release (SEC)](https://www.sec.gov/Archives/edgar/data/0002083632/000162828026073094/exhibit991q3fy26.htm)\n- [Earnings Whispers — Octave Q3 analysis](https://finviz.com/news/421899/octave-intelligence-beats-its-own-q3-bar-but-a-flat-q4-revenue-guide-and-slowing-saas-keep-the-recovery-story-unproven)\n- [Every Spin-Off — Octave](https://everyspinofff.substack.com/p/every-spin-off-11-octave-intelligence)\n- [CBS News — Thanksgiving storm](https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/)\n- [Investopedia via Yahoo — markets 27 Nov](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html)\n- [CTC News — Bank of Canada](https://ctcnews.ca/2026/11/25/bank-of-canada-december-rate-hike-outlook-2026/)\n- [Multiples.vc — software multiples](https://multiples.vc/insights/software-saas-valuation-multiples)\n- [MyChesCo — Bentley Q3](https://www.mychesco.com/a/news/business/finance/bentley-raises-revenue-growth-outlook-as-ai-demand-accelerates/)\n- [ION Analytics — IFS/Ultimo](https://ionanalytics.com/insights/mergermarket/pre-ipo-carve-out-of-ifss-eam-unit-ultimo-could-support-clearer-equity-story/)\n\n*Hosts and guests are AI-generated characters.*",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Morning, and welcome to the AIP Morning Brief for Sunday the twenty-ninth of November. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Coffee in hand, and a slightly quieter weekend than usual."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quieter, but not empty. Britain's largest water company, Thames Water, got the green light in the High Court on Friday to put a debt deal to its creditors. And on the same day the regulator said a decision on the bigger rescue is still months away."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the can is being kicked, quite deliberately, and that matters for how water companies spend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us later are Priya, our regulation specialist, and Marcus, our capital markets specialist. We've also got American utilities spending more while earning less, and a competitor that's had a rough first six months as a listed company."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A cheerful start to Advent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's begin with Thames Water. Jordan, quick recap before we bring Priya in. On Friday a High Court judge allowed Thames Water's holding company to put two linked restructuring plans to a creditor vote on the seventeenth of December."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. The plans push senior secured debt that was due in twenty twenty-seven out to March twenty twenty-eight. Interest keeps being paid. Creditors holding more than twelve billion pounds of that debt had already signed up by the ninth of November."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And separately, Bloomberg reported Ofwat, the water regulator for England and Wales, warning that it's still months away from deciding on the creditors' wider rescue plan. That's the ten billion pound recapitalisation from a group called London and Valley Water."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two different things, which people tend to blur. One is a short-term extension to keep the lights on. The other is who actually owns and funds the company for the next decade."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's get the expert view. Joining us is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Happy to be here on a Sunday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Start with how we got here. Why is this still dragging on?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thames carries more than twenty billion pounds of debt, and it's been in a slow-motion crisis since twenty twenty-five. A deal led by KKR fell apart that year. The creditor group, more than a hundred lenders holding about seventeen billion pounds of the debt, then put forward its own ten billion pound plan. In June the government said that plan didn't go far enough for customers or the environment, and in September the parliamentary Environment Committee went further and said it should be dropped."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the lenders went back to the drawing board..."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...and revised proposals are expected at Ofwat before the end of the year. That's why the regulator is saying months, not weeks. It can't approve something it hasn't seen yet."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Friday's court hearing, what did it actually decide?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Only that the plans can go to a vote. The judge was clear that the hearing wasn't about whether the plans are any good. If creditors approve on the seventeenth, there's a sanction hearing on the thirteenth of January and the extension takes effect around the start of February. The company's barrister told the court that if the plans fail, special administration is the most likely outcome."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Special administration being..."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A form of insolvency designed for essential utilities. The government appoints an administrator, the taps stay on, but shareholders and lenders lose control. It's the regime nobody wants to use, because nobody quite knows what it costs."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why that matters commercially. A company in a debt standstill doesn't stop investing. It's legally obliged to keep doing a lot of its capital programme, and the lenders actually want the regulated asset base to keep growing. But anything that looks discretionary gets a second and third look."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back slightly there, Jordan. The lenders have lifted the super senior funding ceiling from three billion to five point four billion pounds, and the company expects cash to last into autumn twenty twenty-seven. Thames has said explicitly that the deal supports delivery of its five-year investment programme, what the sector calls AMP8. So the core capex is funded."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, the core is funded. My worry is the layer on top. Planning tools, data, systems. That's exactly what gets deferred when your lenders and your regulator are both reading every line."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's fair. Though I'd argue a company under that much scrutiny also has the strongest need to prove to Ofwat it's spending well. Evidence of prioritisation becomes a survival tool."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it cuts both ways. Priya, is this a Thames story or a sector story?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Increasingly it's a two-speed sector. Look at United Utilities, which reported in November. It raised its capital spending guidance for this financial year to above two billion pounds, its asset base grew nine and a half percent, and it's waiting on a final Ofwat decision in December on roughly nine hundred and fifty million pounds, in real terms, of extra spending through what's called a re-opener. That's a company being given more money to spend, not less."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is the point. You can't model UK water as one cycle any more. The regulatory calendar tells you when money becomes available. Financial health tells you whether it gets spent on time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, confidence and scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence on the facts, moderate on the impact. Base case, the vote passes, special administration gets pushed into twenty twenty-seven, and UK water spending stays healthy overall but slow for the stretched operators. Best case, a credible recapitalisation lands next year with a reset investment plan, and deferred technology spend comes back with it. Worst case, the vote fails, Thames goes into special administration, and procurement across the sector pauses while everyone reassesses. Illustratively, one to two quarters of slippage on affected opportunities."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what are you watching?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The eleventh of December, which is the deadline for creditors to join and get the consent fee. Then the vote on the seventeenth, the re-opener decisions in December, and whatever London and Valley Water hands Ofwat by year-end."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you. Stay with us, because Marcus is joining for the next one."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Across the Atlantic now. In the fortnight after the US elections on the third of November, state regulators approved rate rises but trimmed what utilities are allowed to earn. Jordan, give us the numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "North Carolina, on the sixteenth, gave Duke Energy's two main utilities an allowed return on equity of nine point eight percent. Duke had originally asked for ten point nine five. The two-year revenue increases are four hundred and ninety-six million and three hundred and thirty-eight million dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Arizona?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Arizona Corporation Commission voted four to one for roughly a ten percent net revenue rise at Tucson Electric Power, effective the first of December. Local reporting says the allowed return was cut to nine point four percent against a ten and a half percent ask, though we haven't seen that in the written order yet, so treat it as reported."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So bills go up, but the return gets shaved. And at the same time, the spending plans keep getting bigger."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "FirstEnergy lifted its five-year plan by two billion to thirty-eight billion dollars on the twentieth, and said transmission spending alone could rise at least a quarter from nineteen billion when it rolls the plan forward. Duke's plan is around a hundred and three billion. Southern's about a hundred billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us is Marcus, our capital markets specialist. Marcus, why does the gap between those returns and market rates matter so much?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because it's the whole economics of a regulated utility. The ten-year Treasury closed Friday at about four point nine four percent. An allowed equity return of nine point four to nine point eight percent sounds fine, but the premium over risk-free rates is the narrowest it's been in a long while. And these companies need to raise equity. FirstEnergy just lifted its equity need from two billion to two point eight billion dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So they're asking shareholders for more money, at a lower premium, to fund a bigger plan."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Exactly. Which means every dollar of capex has to justify itself twice. Once to the regulator, who's under political pressure on bills, and once to investors, who want to know the equity won't be diluted for nothing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is there a political angle here we should be careful about?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Only the commercial one. Affordability was a big theme in the elections, and utility executives noticed. Utility Dive's earnings roundup this week found them shifting their language from data-centre growth to affordability and to good relations with incoming officials. Regulators are going to want more evidence in rate filings that spending is optimised."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's the core asset investment planning case, written by the regulators themselves. If you have to prove to a commission that your programme is the best value per dollar of bill impact, you need a defensible prioritisation process."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'll disagree a little, Jordan. That's the theory. In practice, when returns are squeezed, companies often cut operating costs first, and software subscriptions sit in operating costs. The capex gets approved, the opex gets trimmed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Hang on, that's not the whole story. If the software is what gets your rate case approved, it's the last thing you cut."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Only if it's clearly seen that way internally. Which is a go-to-market question as much as a finance one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, scenarios. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. Base case, the US pipeline holds up in volume, cycles lengthen a little, and value cases have to be tied to bill impact rather than to how much capex there is. Best case, regulators' demand for evidence turns planning software into filing infrastructure, and that lifts win rates and deal sizes. Worst case, squeezed returns trigger opex cuts that hit software budgets first, pushing deals into later twenty twenty-seven. That last one's illustrative."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And I'd add cost of capital as the swing factor. The Federal Reserve meets on the eighth and ninth of December, and markets price a hike as near-certain. If long yields keep climbing, that premium squeezes further."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should people watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Fed on the ninth, the written Arizona order, and fourth-quarter earnings in February, when most utilities roll their plans forward to twenty thirty-one. That's when we'll see whether the plans grow or get trimmed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, Priya, thank you both."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "On to competitors. Octave is the software business Hexagon spun off in May. It now trades in New York and Stockholm, and it's home to what used to be Infor's enterprise asset management product, now branded Attune EAM. Its third-quarter numbers came out on the twelfth, and there's been a fair bit of analysis since."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Third-quarter revenue of four hundred and fifteen million dollars, up six percent organically. Annual recurring revenue of one point one seven billion, up seven percent. Software-as-a-service revenue grew eighteen percent, down from twenty-one in the second quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That doesn't sound terrible."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The quarter wasn't. The year is the issue. Full-year organic growth guidance is now half a percent to two percent, against three to four percent given back in March, and the fourth-quarter guide implies roughly flat revenue as old perpetual licence sales fall away. It wrote off one point six seven billion dollars of goodwill in the second quarter. And it borrowed to pay Hexagon six hundred and twenty-five million dollars as part of the separation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So low growth, new debt, and now the public markets watching every quarter."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Plus a two hundred million dollar buyback, and it's a preliminary addition to the Russell one thousand index after the eleventh of December. Here's why that matters. A slow-growing, cash-generative competitor with debt tends to protect its margins and push its installed base onto the cloud. It launched a cloud facilities product with AI tools this month, and it's buying an industrial AI firm called Cerebre."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does that mean in a competitive deal?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "My view, and I'd only put this at medium confidence, is bundling rather than deep discounting. Where they're the incumbent maintenance system, expect them to wrap planning capabilities into a migration deal. Where it's a standalone planning decision, I don't expect much change."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why only medium?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because they don't break out the asset management business separately. We're reading the whole company and inferring. Base case, steady bundling pressure in deals led by the maintenance system. Best case, management's focus on margins leaves room in planning-led deals. Worst case, they use AI features and bundled pricing to defend accounts, and you see a little more discount pressure where they're the incumbent. Watch the index inclusion on the eleventh, their agentic AI platform early next year, and the twenty twenty-seven guidance."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quickly, one to watch. The Thanksgiving storm on the US East Coast knocked out power to more than nine hundred thousand customers at the peak on Thursday. By Saturday lunchtime it was down to just under two hundred thousand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Baltimore had a record three inches of rain in a day. And there's more rain forecast for early Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Does it matter for us?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Low confidence on any direct impact. But a second storm in a week would sharpen questions about storm hardening in the next round of rate cases, and those questions usually end in bigger resilience programmes. It's one to note, not to act on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now the macro and software pulse. Jordan, markets had quite a week."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Best week for the Dow since twenty twenty-two. The S and P five hundred rose five point six percent to about seven thousand three hundred, the Nasdaq nearly seven percent, in a thin holiday session on Friday. But the ten-year yield went up, not down, to four point nine four percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Stocks up, yields up. That's an odd pairing."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a market that's relieved but not relaxed. The Fed meets on the eighth and ninth, the Bank of England on the seventeenth, and the Bank of Canada on the ninth. Canada's at two and a half percent after October's hike, and economists are split between another quarter point and a pause."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And software valuations?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Still compressed. Segment medians are around two times forward revenue for both horizontal and vertical software, on growth of ten to eleven percent. Bentley Systems is the outlier in our space, with recurring revenue up thirteen percent and retention at a hundred and ten percent. It also sold its Maximo services business earlier this autumn."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And IFS?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nothing new. A listing is still pencilled in for twenty twenty-seven or twenty-eight, and some advisers have floated carving out its Ultimo maintenance software unit beforehand. That's speculation for now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Three things to raise with the CFO. Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One. Add a financial-health filter to UK water forecasts. Thames shows the sector is two-speed. The ask is to weight probability and timing by how financially resilient the buyer is, not just where they are in the regulatory cycle, and to run a one-to-two-quarter slippage sensitivity on the stretched names."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the regulatory calendar tells you when, and the balance sheet tells you whether."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nicely put. Two. Reframe US value cases around affordability. Allowed returns of nine point four to nine point eight percent against Treasuries near five percent means capex gets approved, but scrutinised. The ask is for deal desk and marketing to lead with bill impact and regulatory evidence, and to track rate-case outcomes alongside the pipeline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And three?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Refresh pricing guardrails where an incumbent maintenance vendor bundles planning in. Octave's growth reset makes that more likely. The ask is to review recent discounting in those deals and agree walk-away thresholds before the quarter closes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sharp and practical. I'd add, for the second one, ask whether the numbers you'd show a regulator are the same ones you'd show a buyer."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They should be. That's the whole point."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for Sunday. Thanks to Priya and Marcus, and thanks for listening. Enjoy the rest of your weekend."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "See you tomorrow."
+  }
+ ]
+}
