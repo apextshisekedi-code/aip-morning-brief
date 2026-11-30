@@ -1,0 +1,387 @@
+{
+ "date": "2026-11-30",
+ "title": "AIP Morning Brief — 30 Nov — Use the grid you have",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Monday 30 November 2026\n\nGuests: Priya (regulation specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** Washington State's utility regulator has signalled it wants utilities to \"use the grid we have\" before customers fund more of it, with decisions on Avista (15 Dec) and Puget Sound Energy (27 Jan) requests worth roughly 27–30% in cumulative increases. Affordability is now shaping how US commissions approve capex, so value cases built on optimisation and deferral will travel further than ones built on more spend.\n\n*A quiet weekend for primary news. Today goes deeper on fewer stories and sets up a heavy week: Eurozone inflation Tuesday, Salesforce results Wednesday, US payrolls Friday, and central bank decisions from 9 December.*\n\n## Stories\n\n**1. Washington State: the regulator wants to \"use the grid we have\" before approving more of it** · HIGH (R4 S3 T4 I3 = 3.5) · Metrics: pipeline timing, win rate, deal size\nIn a TVW / Washington State Standard interview published 28 Nov, Utilities and Transportation Commission (UTC) chair Brian Rybarik set out how the commission will approach two big requests. Puget Sound Energy (PSE) wants a 2027–29 rate plan worth more than $1.5bn in total, with electric increases of 15.2%, 3.7% and 8.7% and gas increases of 14.2%, 3.2% and 3.6%, to fund more than $3.2bn of grid and gas investment plus more than $3.6bn of new generation. Avista wants nearly 27% over four years. The decisions are due on 15 Dec (Avista) and 27 Jan (PSE). Rybarik said \"Let's really make sure we've done everything we can to utilize the grid we have\", said he prefers making data centres pay for the growth they cause over a moratorium (a draft policy would make large-load customers pay extra infrastructure costs), and warned that legislated caps on utility returns could compromise regulatory independence. The state Attorney General's Public Counsel unit argued that PSE's electric request is about $188m too high over three years (as reported by GCN). Background: Colorado set the tone in August, approving $157m of Xcel's $356m ask (about 44 cents on the dollar), with Commissioner Eric Blank warning that capex growing well ahead of inflation could make electricity \"simply unaffordable\".\n*Why it matters (opinion):* this is the US version of the affordability squeeze UK buyers already face. Commissions are not refusing capex; they are asking utilities to prove that each dollar is necessary and well-sequenced. That favours tools that defend portfolio choices in front of a regulator: risk-based prioritisation, deferral value and scenario evidence. Second-order effects: large-load tariffs shift growth capex onto data-centre customers, which protects programmes but adds a new allocation question to every plan. Legislated return caps, if any state moves first, would squeeze utility margins and make software ROI cases harder to approve.\n- **Base:** decisions land below the asks, as in Colorado; Pacific Northwest buyers keep core programmes but delay discretionary IT by one to two quarters.\n- **Best:** the \"use the grid we have\" framing makes optimisation a regulatory expectation, lifting win rates for planning tools that show deferral value (illustrative: a few points of win rate in affected states).\n- **Worst:** deep cuts plus legislated return limits spread to other states, pushing US utility software deals into 2027–28 and adding procurement price pressure.\n*What to watch:* Avista order 15 Dec; PSE order 27 Jan; the UTC's final large-load cost policy; any return-cap bills when state legislatures meet in January.\nSources: [Gorge News Center / TVW](https://gorgenewscenter.com/2026/11/29/washington-utility-regulator-weighs-rising-rates-clean-energy-mandates-and-grid-reliability/) · [PSE filing release](https://www.pse.com/press-release/details/PSE-files-three-year-electric-and-natural-gas-rate-plan) · [GCN on PSE plan](https://gcn.com/washington-utility-three-year-rate-plan/21849/) · [GCN on Colorado](https://gcn.com/?p=21721)\n\n**2. Salesforce reports Wednesday: a live test of per-seat software pricing after the November sell-off** · MEDIUM (R3 S4 T4 I3 = 3.5; reliability capped by secondary market data) · Metrics: pricing power, NRR, valuation/cost of capital\nSalesforce reports fiscal Q3 2027 results after the US close on Wednesday 2 Dec. It arrives after a sharp tech sell-off: by 20 Nov the Nasdaq Composite was about 18% below its 6 Oct peak and the IGV software ETF was down about 15% from its 9 Oct high, with AI-agent disruption of per-seat SaaS pricing among the stated causes (newsletter tally). Stocks then rebounded strongly in the holiday week. Public multiples remain compressed: medians of about 2.0x next-twelve-months EV/revenue for horizontal SaaS and 2.1x for vertical SaaS, with industrial software at 2.8x and design and engineering software at 3.7x. Private equity is buying: TPG and Corpay agreed a roughly $6bn take-private of BILL on 19 Nov, and PitchBook expects more take-privates of cash-generative, cheap software names.\n*Why it matters (opinion):* the market is asking whether software priced per user survives when AI agents do more of the work. Asset investment planning is less exposed than CRM because value is tied to assets and capital programmes, not seats, but buyers will borrow the argument in procurement (\"why pay more as we use fewer people?\"). Second-order effects: vendors with asset- or outcome-linked pricing gain a narrative edge; rivals still on user licences may discount to defend renewals; and lower public comps set the price for private software deals, including sponsor-backed vendors planning exits.\n- **Base:** Salesforce shows steady growth with mixed agent monetisation; comps hold around current levels and procurement pressure on per-user pricing rises modestly.\n- **Best:** clear agent revenue proves AI is additive, lifting software multiples and supporting price increases tied to AI features.\n- **Worst:** weak seat growth or guidance reignites the sell-off; buyers push harder for consumption or outcome pricing and NRR expansion slows across enterprise software.\n*What to watch:* Salesforce on 2 Dec (seat trends, agent pricing, guidance); IGV versus the Nasdaq; further take-private announcements.\nSources: [Salesforce IR](https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx) · [BullOrBear on the November sell-off](https://bullorbear.beehiiv.com/p/the-november-2026-ai-sell-off) · [Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples) · [Fortune / PitchBook](https://fortune.com/2026/11/17/software-companies-most-likely-go-private-2027-beyond-pitchbook/) · [SaaSRise weekly](https://www.saasrise.com/blog/this-week-in-saas-ai-november-17---23-2026)\n\n**3. A hiking December: Fed, ECB and Bank of England all in play** · HIGH (R4 S4 T4 I3 = 3.75) · Metrics: cost of capital, FX, deal timing\nThe Fed (3.75–4.00%) meets 8–9 Dec with a hike priced at about 95% (CME FedWatch, 18 Nov); US core PCE was 3.3% in October and Q3 GDP was revised to 4.3%. The ECB (deposit rate 2.50%) decides on 17 Dec, with all 71 economists in a Reuters poll expecting a rise to 2.75%. The Bank of England raised Bank Rate to 4.00% on 5 Nov by 8–1 (the dissenter wanted 50 basis points) and projects CPI of about 5% by Q2 2027; it decides on 17 Dec, with market pricing and economist polls disagreeing on whether it moves again. The Bank of Canada (2.50%) decides on 9 Dec. EUR/USD hit 1.0881, its lowest since April 2025, before closing the week near 1.095. This week: Eurozone flash inflation (Tue 1 Dec) and US payrolls (Fri 4 Dec).\n*Why it matters (opinion):* higher rates raise utilities' financing costs faster than allowed returns adjust, especially in US jurisdictions where rate cases lag, so they tighten discretionary budgets. In the UK, inflation-indexed asset bases soften the blow for networks but raise customer bills, adding to the affordability politics in story 1. For SaaS, higher discount rates keep public multiples under pressure, and a firmer dollar changes reported growth for companies selling in pounds, euros and Canadian and Australian dollars.\n- **Base:** Fed and ECB hike 25 basis points, BoE close call; utility capital plans hold but software approvals face more scrutiny into Q1.\n- **Best:** soft data this week cools pricing, yields ease, and both utility financing and software multiples get relief.\n- **Worst:** a hot payrolls print and 50-basis-point talk push yields higher; utilities defer non-mandatory spend and FX swings widen the gap between reported and constant-currency ARR.\n*What to watch:* Eurozone HICP 1 Dec; US payrolls 4 Dec; BoC and Fed 9 Dec; US CPI 10 Dec; BoE and ECB 17 Dec.\nSources: [Admirals central bank calendar](https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times) · [FXStreet weekly](https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-eurozone-inflation-and-us-jobs-to-set-tone-ahead-of-december-rate-meetings-202611271449) · [Bank of England MPR Nov 2026](https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026)\n\n**4. Winter as an investment trigger: FERC flags shortfall risk, and the IEA warns on European gas** · MEDIUM (R4 S3 T3 I2 = 3.0) · Metrics: pipeline timing (event-driven demand)\nFERC's winter assessment (reported 28 Nov) flags elevated shortfall risk in the US Southeast, New England, the Midwest and the Plains, with winter peak demand forecast up 2.6% and 15 of 16 coal plants due to retire this year still running. New England distillate stocks are 46% below the five-year average. In the UK, on Sunday 29 Nov, the IEA's Fatih Birol warned on the BBC that bills could rise further in 2027 if Europe has a cold winter and disruption in the Strait of Hormuz continues; Europe's gas storage is at its lowest in more than a decade. This follows Ofgem's 26% price cap rise to £2,166 from 1 Jan.\n*Why it matters (opinion):* winter stress events are where reliability and resilience spending gets justified, and post-event inquiries often demand better asset-risk evidence. But the cost-of-living backdrop means regulators will want that spending targeted, not broad.\n- **Base:** a normal winter with localised events; resilience remains a theme in 2027 plans without changing deal timing.\n- **Best:** a stress event prompts regulator-mandated reviews that accelerate risk-based planning purchases.\n- **Worst:** a severe event diverts utility budgets and management attention to emergency operations for a quarter.\n*What to watch:* first major cold snap; NERC and Ofgem winter updates; any regulator inquiry after an outage.\nSources: [Times Leader / Center Square](https://www.timesleaderonline.com/news/local-news/2026/11/federal-regulator-warns-electric-grid-at-risk-in-winter-cold/) · [The British Eye on Birol](https://thebritisheye.com/2026/11/29/uk-energy-bills-rise-26-harsh-winter/) · [No2NuclearPower / Carbon Brief price cap breakdown](https://www.no2nuclearpower.org.uk/news/energy-costs-27-11-26/)\n\n**5. One to watch: California Water Service becomes Watermark Utilities today** · LOW · Metrics: none directly\nThe third-largest US listed water utility (2.2 million people served) starts trading as Watermark Utilities today, keeping the CWT ticker, and plans to expand into Nevada and Oregon before year-end. Water consolidation in the western US creates bigger, multi-state capital programmes that need consistent planning. [Quiver / GlobeNewswire](https://www.quiverquant.com/news/California+Water+Service+Group+to+Rebrand+as+Watermark+Utilities+on+Nov.+30,+2026)\n\n## Macro & SaaS pulse\n- Nasdaq fell about 18% from its 6 Oct peak to 20 Nov and the software ETF IGV about 15% from its October high, before last week's holiday rebound. ([BullOrBear](https://bullorbear.beehiiv.com/p/the-november-2026-ai-sell-off))\n- SaaS medians: about 2.0x NTM EV/revenue horizontal, 2.1x vertical, 2.8x industrial software, 3.7x design and engineering. ([Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples))\n- National Grid (4 Nov): record £6.7bn first-half investment, about £13.5bn this year within a £70bn five-year UK and US plan; EPS guidance raised. ([Yahoo Finance / Proactive](https://uk.finance.yahoo.com/news/national-grid-lifts-earnings-outlook-072300888.html))\n- EU grids package: provisional deal (18 Nov) caps grid-connection deadlines at three months (six with justification) and treats grids as overriding public interest; formal approval pending, then 18 months to transpose. ([Electrive](https://electrive.com/2026/11/18/eu-accelerates-approvals-for-power-grids-and-charging-stations))\n- Central bank dates: BoC and Fed 9 Dec; BoE and ECB 17 Dec. ([Admirals](https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times))\n\n## 3 things to raise with the CFO\n1. **Lead US value cases with \"use the grid we have\".** Washington's chair has said it out loud, and Colorado approved 44 cents on the dollar. *Ask:* reframe US proposals around deferral and optimisation value, and flag pipeline that depends on rate-case outcomes due between 15 Dec and end of January, with a one-to-two-quarter slippage sensitivity.\n2. **Refresh rate and FX assumptions before 9 and 17 December.** Three hikes are possible in eight days and UK CPI is forecast near 5% next year. *Ask:* update FX and discount-rate assumptions in the FY27 plan, and check that renewal price escalators are not capped below where inflation is heading.\n3. **Prepare a pricing-model view ahead of the Salesforce read.** Buyers will borrow the \"fewer seats\" argument. *Ask:* a short board-ready note on how exposed revenue is to user-based metrics versus asset- or outcome-based ones, and what an AI-feature price uplift could look like (illustrative scenarios only).\n\n## Sources\n- https://gorgenewscenter.com/2026/11/29/washington-utility-regulator-weighs-rising-rates-clean-energy-mandates-and-grid-reliability/\n- https://www.pse.com/press-release/details/PSE-files-three-year-electric-and-natural-gas-rate-plan\n- https://gcn.com/washington-utility-three-year-rate-plan/21849/\n- https://gcn.com/?p=21721\n- https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx\n- https://bullorbear.beehiiv.com/p/the-november-2026-ai-sell-off\n- https://multiples.vc/insights/software-saas-valuation-multiples\n- https://fortune.com/2026/11/17/software-companies-most-likely-go-private-2027-beyond-pitchbook/\n- https://www.saasrise.com/blog/this-week-in-saas-ai-november-17---23-2026\n- https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times\n- https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-eurozone-inflation-and-us-jobs-to-set-tone-ahead-of-december-rate-meetings-202611271449\n- https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026\n- https://www.timesleaderonline.com/news/local-news/2026/11/federal-regulator-warns-electric-grid-at-risk-in-winter-cold/\n- https://thebritisheye.com/2026/11/29/uk-energy-bills-rise-26-harsh-winter/\n- https://www.no2nuclearpower.org.uk/news/energy-costs-27-11-26/\n- https://www.quiverquant.com/news/California+Water+Service+Group+to+Rebrand+as+Watermark+Utilities+on+Nov.+30,+2026\n- https://uk.finance.yahoo.com/news/national-grid-lifts-earnings-outlook-072300888.html\n- https://electrive.com/2026/11/18/eu-accelerates-approvals-for-power-grids-and-charging-stations\n\n*Hosts and guests are AI-generated characters.*",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Morning, and welcome to the AIP Morning Brief. It's Monday the thirtieth of November. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Morning, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our top story: Washington State's utility regulator says it wants utilities to use the grid they already have before customers pay for more of it. Two big rate decisions are due in the next eight weeks, and the message is spreading well beyond the Pacific Northwest."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's affordability turning into a capex filter. Quietly, one of the more important signals of the month."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Later, Salesforce reports on Wednesday, and that's a test of whether per-seat software pricing survives the age of AI agents. Joining us today are Priya, our regulation specialist, and Sofia, our enterprise software and AI analyst. Plus a very busy December for central banks."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Weekend was quiet. The week ahead is anything but."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in Washington State. Over the weekend, the chair of the Utilities and Transportation Commission, Brian Rybarik, gave a long interview to the state's public affairs network, TVW. He was talking about two rate requests on his desk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And they're big ones."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "They are. Puget Sound Energy, the state's largest utility, wants a three-year plan for twenty twenty-seven to twenty twenty-nine worth more than one point five billion dollars in total. Electric rates would go up fifteen point two percent in the first year, then three point seven, then eight point seven. Avista wants nearly twenty-seven percent over four years. The Avista decision is due on the fifteenth of December, and Puget Sound's on the twenty-seventh of January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the line everyone's quoting is his: let's really make sure we've done everything we can to utilise the grid we have."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us to unpack it is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Good to be here."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Priya, how did we get here? Why is a regulator saying this now?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the bills have caught up with the capital plans. Puget Sound's filing funds more than three point two billion dollars of grid and gas investment, plus more than three point six billion of new generation. Local reporting says its electric rates nearly doubled between twenty twenty and twenty twenty-five. Commissioners are now hearing that directly from customers at public hearings."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And Washington isn't alone."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "No. Colorado set the tone in August. Xcel asked for three hundred and fifty-six million dollars. A settlement got it to two hundred and twenty-five, and then the commission cut that to one hundred and fifty-seven million. That's about forty-four cents on the dollar of the original ask."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one of the Colorado commissioners said something quite striking at the time."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "He did. Eric Blank said that if capital spending and rates keep growing much faster than inflation, electricity may simply become unaffordable for many customers. That's a regulator saying the quiet part out loud."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what are the mechanics here? How does a comment like use the grid we have turn into actual decisions?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Three ways. First, the revenue awarded. The state's Attorney General's consumer unit has argued Puget Sound's electric request is about one hundred and eighty-eight million dollars too high over three years, so expect a cut. Second, the burden of proof. Utilities will have to show that each project is needed, and in the right order, rather than just adding up a capital plan. Third, who pays. The commission has a draft policy that would make large-load customers, meaning data centres mostly, pay extra for the infrastructure they trigger."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That second one is the bit that matters for anyone in asset investment planning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "If the regulator's question changes from how much do you need, to have you squeezed the existing network first, then the evidence a utility needs changes too. Risk-based prioritisation, the value of deferring a project, scenario comparisons. That's the language of planning software. The pitch stops being spend more wisely and becomes prove you can't spend less."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd be a bit careful there. Regulators asking for optimisation doesn't mean they'll fund the tools to do it. In a tight rate case, software and systems spend is often the first thing a consumer advocate goes after, because it's discretionary and hard to explain on a bill."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. But I'd argue the opposite risk is bigger. If the utility can't show the commission it's optimised, it loses far more than the cost of the software in disallowed capex."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's true for the big programmes. I just think the sales cycle gets longer before it gets better. Utilities will wait for the order to see what was allowed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a useful disagreement. Priya, what about the data centre piece? Rybarik said he'd rather make them pay than impose a moratorium."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Right, and that's increasingly the consensus position across US commissions. Large-load tariffs protect ordinary customers, but they also create a new allocation problem. Every substation upgrade now needs a view on how much is driven by growth from big customers and how much is general reliability. That's a planning and evidence question, and it's going to show up in every rate case."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is a second-order win for anyone who can model that split credibly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the other thing he warned about: legislated caps on returns?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Yes. Some state legislators want to cap what utilities can earn by law. Rybarik warned that would compromise the commission's independence. If a state did it, utility margins get squeezed and every non-essential cost, including software, gets harder to approve. I'd treat it as a low-probability, high-impact risk for now. Watch the legislative sessions that start in January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, confidence and scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence on the direction, even if the exact numbers in each order are uncertain. Base case: both decisions land below the asks, like Colorado, and Pacific Northwest utilities keep their core programmes but push discretionary IT back by a quarter or two. Best case: use the grid we have becomes a regulatory expectation, and planning tools that can prove deferral value win more often. I'd call that a few points of win rate in affected states, and that's illustrative. Worst case: deep cuts plus legislated return caps spread across states, and US utility software deals slide into twenty twenty-seven and twenty twenty-eight with more price pressure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are we watching?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The Avista order on the fifteenth of December is the first test. Then Puget Sound on the twenty-seventh of January. And the final version of that large-load cost policy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you. Really helpful."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Thanks, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Next, software markets, and a results day that matters more than usual. Salesforce reports on Wednesday, after the US close. It comes after a rough November for tech."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Rough is polite."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "By the twentieth of November, the Nasdaq was about eighteen percent below its October peak, and the main software exchange-traded fund was down about fifteen percent from its high. Then stocks bounced hard in the holiday week. One of the reasons cited for the sell-off was fear that AI agents undermine software that's priced per user."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Joining us for this one is Sofia, our enterprise software and AI analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning. Happy Monday, if that's allowed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Just about. Sofia, explain the per-seat worry in plain terms."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Most business software has been sold by the user. Ten thousand sales reps, ten thousand licences. If an AI agent does part of what those people did, the customer either needs fewer licences, or they argue they should pay less. So investors are asking whether the core pricing model of the last twenty years shrinks as agents get better."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And Salesforce is the purest test case because it's the archetypal per-seat company that's also selling agents."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. On Wednesday I'll be listening for three things. Are seat counts still growing? Is agent revenue showing up in a way that adds to the bill rather than replacing seats? And does guidance hold up?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Where are valuations right now?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Compressed. Median horizontal software companies trade at about two times next year's revenue, vertical software at about two point one. Industrial software is around two point eight, and design and engineering software about three point seven, the highest of the groups, because its growth looks more durable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And private equity has noticed."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It has. TPG and Corpay agreed a take-private of the payments software company BILL for about six billion dollars on the nineteenth of November, and PitchBook expects more of that. Cheap, cash-generative software is attractive to buyers when public markets are nervous."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, what does this mean for asset investment planning, where nobody's really selling seats to sales reps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why it matters. Planning software is mostly tied to assets and capital programmes, not to how many people log in. That's structurally less exposed. But procurement teams read the same headlines. Expect the question: if AI makes our planners more productive, why does our bill go up?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And I'd add that the vendors who win the argument are the ones who price on something the customer recognises as value. Number of assets, size of capital portfolio, outcomes. If you're still licensing by named user, your renewal becomes a negotiation about headcount."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd push back a little, Sofia. Outcome pricing sounds great in a slide deck, but utilities are regulated buyers. They often need predictable, fixed costs they can put in a rate case. Pure consumption pricing can be harder for them to budget, not easier."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's fair. I'd say the sweet spot is asset- or portfolio-based pricing with predictable tiers. Not per click, not per head."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what about the competitive picture?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Rivals still on user-based licences may discount to protect renewals, which pressures pricing across the category. And lower public comparables set the reference price for private software deals, including sponsor-backed vendors thinking about exits. That's a general point about the market, not about any one company."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, the confidence call."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium confidence. The market data comes partly from secondary tallies, and one earnings report won't settle a structural question. Base case: Salesforce shows steady growth with mixed agent monetisation, multiples stay roughly where they are, and procurement pressure on per-user pricing rises modestly. Best case: clear agent revenue proves AI is additive, multiples recover, and AI features support price increases. Worst case: weak seats or guidance reignite the sell-off, buyers push harder for consumption pricing, and net revenue retention expansion slows across enterprise software."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, what's your one thing to watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Watch how Salesforce describes agent pricing on the call. If it's moving towards per-action or per-outcome, other vendors will follow within a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to rates, and it's a busy fortnight. The Fed meets on the eighth and ninth of December, with a hike priced at about ninety-five percent. The European Central Bank decides on the seventeenth, with every economist in one Reuters poll expecting a rise to two point seven five percent. And the Bank of England, which raised to four percent in early November, also decides on the seventeenth."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three of the big four central banks could all be hiking within eight days. That's not the backdrop anyone planned for a year ago."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the Bank of Canada decides on the ninth. Why is this happening?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Inflation's re-accelerated. US core personal consumption expenditures inflation was three point three percent in October, and growth was revised up to four point three percent for the third quarter. The Bank of England is projecting UK inflation of around five percent by the middle of next year, partly on energy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How does that flow through to utilities?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two ways. In the US, utilities borrow at market rates but their allowed returns only reset at the next rate case, so higher rates squeeze them in between. That makes them tighter on discretionary spending. In the UK, the regulated asset base is inflation-linked, which protects network companies, but it pushes bills up, and that feeds straight back into the affordability politics we just heard about."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for software companies?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Higher discount rates keep valuations under pressure. And currency matters. The euro hit about one point oh eight eight against the dollar, its lowest since April last year. If you sell in pounds, euros, Canadian and Australian dollars and report in another currency, reported growth and constant-currency growth can diverge sharply."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High on the direction. Base case: the Fed and ECB hike a quarter point, the Bank of England is a close call, and utility capital plans hold while software approvals face more scrutiny into the first quarter. Best case: soft data this week cools things and yields ease. Worst case: a hot jobs number, talk of half-point hikes, and utilities deferring anything non-mandatory."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the data this week: Eurozone inflation tomorrow, US payrolls on Friday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Payrolls is the one. That probably decides the size of the Fed move."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Briefly, winter. The US Federal Energy Regulatory Commission's winter assessment flags higher shortfall risk in the Southeast, New England, the Midwest and the Plains. Peak demand is forecast up two point six percent, and fifteen of sixteen coal plants due to retire this year are still running."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in the UK yesterday, the head of the International Energy Agency, Fatih Birol, warned on the BBC that bills could rise further next year if Europe has a cold winter and disruption in the Strait of Hormuz continues. Europe's gas storage is the lowest in more than a decade."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That comes on top of the twenty-six percent price cap rise from January. Why does winter matter to planning software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Stress events are where resilience spending gets justified. After a big outage, regulators tend to ask for better evidence on asset risk. But with bills where they are, they'll want that spending targeted. Medium confidence. Base case: a normal winter with local events, no change to deal timing. Best case: an event triggers mandated reviews that speed up risk-based planning purchases. Worst case: a severe event diverts budgets and management attention to emergency operations for a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one to watch. California Water Service starts trading as Watermark Utilities today, same ticker, and it plans to expand into Nevada and Oregon before year-end."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No strong view. But western water consolidation means bigger, multi-state capital programmes, and those need consistent planning across very different service areas."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. Software multiples: around two times revenue for the median company. National Grid's first half showed record investment of six point seven billion pounds, with about thirteen and a half billion this year inside a seventy billion pound five-year plan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And Europe's grids package: a provisional deal on the eighteenth of November caps grid connection deadlines at three months, six with justification, and treats grids as overriding public interest. Formal approval is still to come, then eighteen months to put it into national law."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, Jordan. Three things to raise with the CFO."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One. Lead US value cases with use the grid we have. A regulator has said it out loud, and Colorado approved forty-four cents on the dollar. The ask: reframe proposals around deferral and optimisation value, and flag any pipeline that depends on rate case outcomes due between mid-December and the end of January, with a one-to-two-quarter slippage sensitivity."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd sharpen that. Make the slippage sensitivity specific to deals where the buyer has a live rate case, not every US deal."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. Two. Refresh rate and currency assumptions before the ninth and seventeenth of December. Three hikes are possible in eight days, and UK inflation is forecast near five percent next year. The ask: update foreign exchange and discount rate assumptions in the plan, and check that renewal price escalators aren't capped below where inflation is heading."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That second part's the one with real money in it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It usually is. Three. Prepare a view on pricing models ahead of the Salesforce read. Buyers will borrow the fewer seats argument. The ask: a short, board-ready note on how much revenue is tied to user-based metrics versus asset or outcome-based ones, and what an AI-feature price uplift could look like, as illustrative scenarios."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And that note will be easier to write on Thursday, once we've seen how the market reacts."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Write it Thursday, present it next week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for Monday. Thanks to Priya and Sofia for joining us, and thanks, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks, Maya. Have a good week, everyone."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Show notes and sources are in the episode description. Hosts and guests on this show are AI-generated characters. See you tomorrow."
+  }
+ ]
+}
