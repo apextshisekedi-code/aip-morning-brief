@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-01",
+ "title": "AIP Morning Brief — 1 Dec — Dearer money, cheaper software",
+ "guests": [
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Tuesday 1 December 2026\n\nGuests: Marcus (capital markets specialist)\n\n**Top line:** Money is getting dearer for utilities and cheaper-looking for software at the same time. A US rate rise on 9 December is priced as near-certain, the ECB (about 92%) and Bank of England are likely to follow on 17 December, and the US 10-year yield is close to 5%. Meanwhile a second Anthropic-linked sell-off took nearly $12bn off six US software stocks on Monday, ahead of Salesforce results tomorrow. Capex value cases now have to clear a higher hurdle rate, and seat-based software pricing is under a public stress test.\n\n*A fairly quiet 36 hours for primary utility and competitor news. Today goes deeper on rates and SaaS pricing, and flags a busy run of dates: Eurozone inflation today, the SDG&E vote and UK Energy Independence Bill on Thursday, US payrolls Friday, and central bank decisions from 9 December.*\n\n## Stories\n\n**1. The cost of capital turns again: Fed, ECB and BoE all leaning to hikes in December** · HIGH (R4 S5 T4 I4 = 4.25) · Metrics: pipeline timing, deal size, cost (FX)\nMarkets treat a quarter-point Fed rise on 9 Dec (from 3.75–4.00%) as a near-certainty, with about 8% odds of a half-point move. October core CPI rose 0.3% m/m for a third month and core PCE was 3.3% y/y. The US 10-year yield hit about 4.97% on 1 Dec and the dollar index sits just under a 20-month high after rising 2.4% in November. In Europe, October inflation was 4.0% (energy +21%, core 2.6%). The ECB deposit rate is 2.50% after hikes in June and September, and markets priced about 92% odds of another rise on 17 Dec. Lagarde told MEPs on 30 Nov a \"measured approach\" remains right. The BoE raised Bank Rate to 4% on 5 Nov (8–1, one vote for 4.25%). Markets priced about 80% odds of a December rise in mid-November, but most economists polled expect a hold until February.\n*Opinion:* utilities' allowed returns reset slowly, but their borrowing costs reset now. So the gap squeezes cash flow and pushes boards to re-sequence capex towards must-do, high-value work. That helps prioritisation tools in the argument, but approvals for discretionary software may slow. A strong dollar also changes the sums on USD-priced deals in GBP, CAD, EUR and AUD markets.\n- **Base:** one more quarter-point from each bank. Utility capex plans hold, but approval committees ask more questions, so cycles run a few weeks longer (illustrative).\n- **Best:** inflation peaks in Q1. Regulators lift allowed returns at their next resets. Value-at-risk optimisation becomes a standard part of rate filings.\n- **Worst:** rates keep rising into 2027 and utilities cut or defer discretionary programmes (as PG&E has already done with $2bn). New-logo deals slip and buyers push harder on price.\n*What to watch:* Eurozone flash CPI today (10:00 UK, consensus 3.9%); US payrolls Fri 4 Dec; FOMC 9 Dec; US CPI 10 Dec; UK CPI 16 Dec; ECB and BoE 17 Dec.\nSources: [Investing.com – Fed December preview](https://www.investing.com/analysis/fed-rate-hike-december-2026-what-it-means-for-stocks-ai-and-bitcoin-into-2027-200692511) · [PiQ – yields and dollar, 1 Dec](https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high) · [Admirals – Eurozone flash preview](https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview) · [Lagarde at ECON, 30 Nov](https://tafs.uz/en/2026/12/01/lagarde-ecb-will-keep-a-measured-approach-to-rates-amid-high-energy-driven-inflation) · [BoE raises to 4%](https://www.tradingandinvestmentnews.co.uk/bank-of-england-raises-rates-to-4-and-warns-more-may-follow-5-things-before-17-december/)\n\n**2. Software sells off again on an AI \"build, don't buy\" signal** · MEDIUM (R3 S4 T5 I3 = 3.75; reliability capped by secondary sources) · Metrics: pricing power, win rate, churn risk\nOn Mon 30 Nov Anthropic published an essay by CEO Dario Amodei describing the company replacing third-party software dependencies with tools built in-house using Claude. Six large US software names (Salesforce, Adobe, Workday, ServiceNow, HubSpot, DocuSign) lost nearly $12bn in market value that day, more than $6bn of it in Salesforce and Adobe. This is the second Anthropic-linked drop this month: on 17 Nov, around Anthropic's Nasdaq debut, Salesforce fell 9.4% and ServiceNow 6.5%. Salesforce reports Q3 FY27 after the close on Wed 2 Dec. Guidance is $11.42–11.50bn revenue (about 7–8% organic) and cRPO growth around 14%, and the stock traded at about 11.7x forward earnings in mid-November.\n*Opinion:* the market's fear is about seat-based, horizontal software that a capable AI team can rebuild. Niche, regulated, data-heavy decision systems with audit trails are harder to rebuild in-house, and regulators have to trust their outputs. But the \"build it yourself\" story will reach procurement teams, and buyers will use it as a price lever. Pricing tied to assets or outcomes defends better than pricing tied to seats.\n- **Base:** more buyers ask about AI and challenge price in renewals. Little real churn, with some pressure on add-on expansion (illustrative).\n- **Best:** buyers favour specialist platforms that ship governed AI. That supports pricing based on value, assets or consumption.\n- **Worst:** a large utility pilots an internal build for a slice of planning, which lengthens a few competitive cycles. Lower public multiples also feed into private-equity marks and pressure owners to cut cost.\n*What to watch:* Salesforce on 2 Dec, especially organic growth, seat trends and Agentforce ARR (nearly $3.9bn including Data 360 at Q2). Also watch whether other vendors move to consumption pricing.\nSources: [Wisevoter – software stocks slide, 30 Nov](https://wisevoter.com/world/us/2026/11/30/software-stocks-fall-anthropic-in-house-software) · [Investing.com – Salesforce valuation/preview](https://www.investing.com/analysis/salesforces-117x-earnings-valuation-tests-whether-ai-agents-are-a-threat-or-oppo-200691867)\n\n**3. California: rate rises approved, a rate freeze promised, and capex caught in between** · HIGH (R4 S3 T4 I3 = 3.5) · Metrics: pipeline timing, deal size, win rate\nThe CPUC approved two PG&E increases on 19 Nov, allowing about $2.2bn of billing, including a $456m \"interim\" 2027 increase that can be clawed back if unspent. PG&E says bundled bills should stay within ±1.5% on 1 Jan because other charges expire. PG&E is also deferring about $2bn of capital work and may delay new housing connections, citing the failure of wildfire-liability legislation. Gov.-elect Xavier Becerra, who takes office in January, has promised a freeze on utility bills, though his team says details are \"still being formulated\". Analysts quoted say it would almost certainly need CPUC sign-off, and two commissioners' terms end in January. CPUC data show rates up 45% since 2021, and TURN counts 39 more increase requests pending. Next up: an SDG&E 3.7% increase vote on Thu 3 Dec (largely drone pole inspections), and a possible December vote shielding PG&E from most Kincade/Dixie fire costs. New undergrounding rules cut PG&E's remaining buildable miles sharply, to roughly 1,100 from a 5,000-mile goal.\n*Opinion:* politicians want to freeze bills, wildfire liability is still unresolved and borrowing costs are rising. Together that makes California's capex \"prioritise or defer\" rather than \"grow\". Spend shifts to the risk reduction per dollar that regulators now demand (the undergrounding rules already prioritise wildfire risk reduction, reliability and cost-effectiveness).\n- **Base:** total capex flattens, prioritisation work increases, and software buying keeps going but is framed as affordability.\n- **Best:** freeze politics make utilities prove value per dollar in public. That favours portfolio optimisation and evidence-based filings.\n- **Worst:** a legal freeze or a stand-off over liability freezes discretionary spend, including technology, for two or more quarters.\n*What to watch:* CPUC 3 Dec (SDG&E); Kincade/Dixie decision in December; Becerra inauguration and first CPUC appointments in January.\nSources: [LA Times via Yahoo – CPUC votes](https://www.yahoo.com/news/politics/articles/newsoms-utilities-commission-moves-pass-110000209.html) · [Sacramento Bee via Yahoo – Becerra freeze](https://www.yahoo.com/news/politics/articles/gov-elect-becerra-rate-freeze-012600599.html) · [CBS Sacramento – PG&E 1 Jan](https://www.cbsnews.com/sacramento/news/pge-electricity-rates-to-rise-january-2027/) · [NBC Bay Area – interim hike](https://www.nbcbayarea.com/news/local/cpuc-approves-pg-rate-hike-2027/4179166/) · [Patch – freeze puts Becerra to the test](https://patch.com/california/healdsburg/promise-freeze-utility-bills-home-insurance-premiums-puts-becerra-test)\n\n**4. UK: Energy Independence Bill second reading Thursday; water reform slips to next year** · MEDIUM (R4 S3 T3 I3 = 3.25) · Metrics: pipeline timing (UK)\nThe 186-clause Energy Independence Bill gets its Commons second reading on Thu 3 Dec. It strengthens Ofgem's powers and reforms grid connections. Debate will focus on Clause 158, which ends new North Sea licensing. On water, Louise Haigh told the House on 25 Nov that the government's Water Bill will come \"next year\". It follows January's White Paper, which proposed a single regulator replacing Ofwat and earlier planning for special administration. On Wed 2 Dec Tim Farron seeks leave for a ten-minute rule bill for a \"Clean Water Authority\". This is unlikely to pass, but it keeps pressure on. Thames Water's creditor restructuring is still in play. We could not verify weekend headlines about the court process, so treat them as unconfirmed.\n*Opinion:* the connections reform and a stronger Ofgem matter more for network capex timing than the North Sea row that will dominate coverage. On water, a regulator change that slips to 2027 means uncertainty runs into AMP8's middle years. Companies will keep planning conservatively, with heavy scrutiny of delivery.\n- **Base:** the energy bill progresses and water reform waits. UK utilities keep investing under the existing price controls.\n- **Best:** connections reform unlocks a backlog of network reinforcement and faster investment decisions.\n- **Worst:** the parliamentary fight over North Sea licensing delays the bill, and water-sector distress (Thames) tightens financing for the whole sector.\n*What to watch:* second reading vote on 3 Dec; Water Bill timing; Thames Water creditor and court milestones.\nSources: [Hansard Society – week ahead, 30 Nov–4 Dec](https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026) · [The Intelligent – Farron bill](https://theintelligent.co.uk/environment/2026/tim-farron-present-bill-abolishing-ofwat-and-establishing-clean-water-authority)\n\n**5. Bentley: secondary share sale hits the stock; the Maximo services market consolidates** · MEDIUM (R3 S2 T3 I3 = 2.75) · Metrics: win rate, partner landscape\nBentley Systems (BSY) fell about 3.5% to $41.88 on 30 Nov after a secondary offering of Class B shares by selling stockholders. The size was not disclosed in our source. The fundamentals are solid: Q3 ARR $1.58bn (+13% cc), NRR 110%, operating margin 29.1%, and 2026 ARR growth guidance raised to 12.5–13.5%. In October Bentley moved its Cohesive IBM Maximo services arm to Naviam in exchange for equity and warrants. Naviam (backed by Norwest) calls itself the largest independent Maximo provider, and Naviam will resell and implement Bentley platforms. Bentley plans links between its Infrastructure Cloud, Naviam and Maximo.\n*Opinion:* the share sale is a supply event, not a judgement on the business. The more important move is the Bentley–Maximo–Naviam alignment: a combined engineering-twin plus EAM ecosystem with a large systems integrator (SI) behind it. Expect it in utility evaluations as an \"integrated stack\" story.\n- **Base:** small near-term impact. Partner ecosystems matter more in shortlists.\n- **Best:** buyers who want independent, vendor-neutral planning on top of mixed EAM estates prefer specialist AIP.\n- **Worst:** a bundled Bentley + Maximo + SI offer wins some mid-size deals on convenience and price.\n*What to watch:* Naviam partner announcements; Bentley Q4 and 2027 outlook in February.\nSources: [Finexus – BSY offering, 30 Nov](https://api.finexus.net/api/news/earnings/130665/html) · [MyChesCo – Bentley Q3](https://www.mychesco.com/a/news/business/finance/bentley-raises-revenue-growth-outlook-as-ai-demand-accelerates/) · [BIP – Naviam/Cohesive](https://best-international-project.com/news/naviam-cohesive-acquisition-maximo-expansion/)\n\n## Macro & SaaS pulse\n- Eurozone November flash CPI out at 10:00 UK today; consensus 3.9% after October's 4.0%. France and Spain undershot on fuel. [Admirals](https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview)\n- Dollar index ~104.4, near a 20-month high; US 10-year ~4.97%, 2-year ~4.77%. A strong USD flatters USD-priced revenue reported in GBP but weighs on non-US buyers paying in dollars. [PiQ](https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high)\n- Bank of Canada raised its policy rate to 2.5% on 28 Oct; next decision 9 Dec. [Bank of Canada](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/)\n- Salesforce at ~11.7x forward EPS (mid-Nov) is near five-year lows. Seat-based models are being de-rated. [Investing.com](https://www.investing.com/analysis/salesforces-117x-earnings-valuation-tests-whether-ai-agents-are-a-threat-or-oppo-200691867)\n- Benchmark context: Bentley NRR 110% and ARR +13%. IFS reported ARR over €1.3bn, +24%, and recurring revenue 85% at Q3 (22 Oct). [IFS](https://www.ifs.com/en/insights/news/ifs-industrial-ai-bookings-triple-as-arr-passes-13-billion)\n\n## 3 things to raise with the CFO\n1. **Re-run FX and discount-rate sensitivities before the December rate decisions.** Ask: do the FY27 plan and board pack show ARR and bookings at current spot rates (strong USD), with a ±5% FX band? Is any customer-facing ROI model still using last year's cost-of-capital assumptions?\n2. **Get ahead of \"AI build vs buy\" in renewals.** Prepare a one-page value and price-defence narrative (governance, auditability, regulator acceptance, asset-based pricing), and track how often AI-driven discount requests come up at deal desk from this month.\n3. **Treat California and other affordability-squeezed jurisdictions as timing risk, not demand risk.** Ask sales finance to flag pipeline in jurisdictions with freezes, deferrals or disallowances, and to model a one-to-two-quarter slip scenario for those opportunities (illustrative).\n\n## Sources\n- https://www.investing.com/analysis/fed-rate-hike-december-2026-what-it-means-for-stocks-ai-and-bitcoin-into-2027-200692511\n- https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high\n- https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview\n- https://tafs.uz/en/2026/12/01/lagarde-ecb-will-keep-a-measured-approach-to-rates-amid-high-energy-driven-inflation\n- https://www.tradingandinvestmentnews.co.uk/bank-of-england-raises-rates-to-4-and-warns-more-may-follow-5-things-before-17-december/\n- https://wisevoter.com/world/us/2026/11/30/software-stocks-fall-anthropic-in-house-software\n- https://www.investing.com/analysis/salesforces-117x-earnings-valuation-tests-whether-ai-agents-are-a-threat-or-oppo-200691867\n- https://www.yahoo.com/news/politics/articles/newsoms-utilities-commission-moves-pass-110000209.html\n- https://www.yahoo.com/news/politics/articles/gov-elect-becerra-rate-freeze-012600599.html\n- https://www.cbsnews.com/sacramento/news/pge-electricity-rates-to-rise-january-2027/\n- https://www.nbcbayarea.com/news/local/cpuc-approves-pg-rate-hike-2027/4179166/\n- https://patch.com/california/healdsburg/promise-freeze-utility-bills-home-insurance-premiums-puts-becerra-test\n- https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026\n- https://theintelligent.co.uk/environment/2026/tim-farron-present-bill-abolishing-ofwat-and-establishing-clean-water-authority\n- https://api.finexus.net/api/news/earnings/130665/html\n- https://www.mychesco.com/a/news/business/finance/bentley-raises-revenue-growth-outlook-as-ai-demand-accelerates/\n- https://best-international-project.com/news/naviam-cohesive-acquisition-maximo-expansion/\n- https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/\n- https://www.ifs.com/en/insights/news/ifs-industrial-ai-bookings-triple-as-arr-passes-13-billion\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Morning, and welcome to the AIP Morning Brief for Tuesday the first of December. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Today's top line: money is getting more expensive for utilities just as software is starting to look cheap. All three big central banks are leaning towards rate rises this month, and on Monday a second sell-off took nearly twelve billion dollars off six big US software companies."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So it's a hurdle-rate story and a pricing story in one morning. Cheerful stuff for December."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our capital markets specialist Marcus joins us for both. Later, California's rate freeze politics, a big week in Westminster, and a share sale at Bentley Systems."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with rates. Jordan, set the scene."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Markets now treat a quarter-point rise from the Federal Reserve on the ninth of December as close to certain. That would take the target range from three point seven five to four percent up to four to four and a quarter. There's even an outside chance, around eight percent, of a half point."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Europe?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Eurozone inflation hit four percent in October, the highest in three years, with energy up twenty-one percent. The European Central Bank has already raised rates twice this year, in June and September, and markets priced roughly a ninety-two percent chance of another rise on the seventeenth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And here in the UK the Bank of England went first, raising Bank Rate to four percent on the fifth of November. So let's bring in Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both. Good to be here, even if the news is mostly about things getting dearer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in the US. How confident is the market really about the ninth?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Very. Traders are calling it close to certain. The reason is that inflation hasn't cooled the way the Fed hoped. Core consumer prices rose point three percent in October for the third month running, and the Fed's preferred measure, core personal consumption expenditures inflation, is running at three point three percent a year. Payrolls also beat expectations by a wide margin, so there's no labour-market excuse to wait."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the bond market has moved with it. The ten-year Treasury yield was close to five percent overnight, about four point nine seven."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "That's the number to watch. A ten-year near five percent is what utility bond investors price off. And the dollar index is sitting just under a twenty-month high after rising two point four percent in November, its best month in well over a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's do Europe. The ECB looks set to hike while Christine Lagarde is preparing to step down. What did she say yesterday?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "She told the European Parliament's economics committee on Monday that a measured approach to rates is still appropriate, and that the energy shock hasn't yet triggered a big wage response. I'd read that as: we'll probably move in December, but don't assume a long run of hikes. The November flash inflation figure comes out at ten this morning UK time. Consensus is three point nine percent, slightly down from October, and France and Spain both came in under forecast on lower fuel prices."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the Bank of England. Is December a done deal there?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Less so. The November rise was an eight-to-one vote, and one member wanted to go further, to four and a quarter. Some policymakers called it an insurance move rather than the start of a cycle. Markets priced about an eighty percent chance of another rise in December back in mid-November, but most economists in a recent poll expected a hold until February. UK inflation was three point six percent in October, a touch below forecast. So it's genuinely open."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's the question for anyone in asset investment planning. Why does a central bank decision change what a utility builds?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It's about timing. A regulated utility's allowed return is usually fixed for a rate case period or a price control, so three, four or five years. But its actual borrowing cost resets whenever it issues debt. When yields jump, the gap between what it's allowed to earn and what it pays to borrow narrows, or even goes negative on new money. That squeezes cash flow and credit metrics, and treasury teams start asking the capital committee to slow down."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...and that's when the portfolio gets re-sequenced. The must-do safety and compliance work stays. Growth projects and anything that looks discretionary get pushed to the right."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is software discretionary in that picture?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It can look that way at first, and that's the risk. But the logic works the other way too. If every pound or dollar of capital costs more, the value of choosing the right projects goes up. A one percent better portfolio on a multi-billion capex plan is worth a lot more when the hurdle rate is higher."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd push back slightly there, Jordan. That's true in theory, but in practice procurement committees in a tightening cycle tend to freeze anything new first and think about value second. In past tightening cycles we saw approval processes simply get slower, with more sign-offs, rather than projects being cancelled."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. So it's probably a timing effect more than a demand effect. I'd put this at high confidence: one more quarter point from each bank. Base case, utility capex plans hold, but approval committees ask harder questions, and cycles run a few weeks longer. That's illustrative, not a forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Inflation peaks early next year, regulators lift allowed returns at their next resets, and showing your value at risk becomes standard in rate filings. Worst case, rates keep climbing into twenty twenty-seven and utilities defer discretionary programmes outright. We've already seen PG&E defer about two billion dollars of capital work, for different reasons, so it isn't hypothetical."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And don't forget currency. With the dollar this strong, a contract priced in dollars costs a Canadian, Australian or British buyer noticeably more than it did in the summer. That shows up in price negotiations."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what are we watching, Marcus?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Eurozone inflation this morning, US payrolls on Friday, the Fed on the ninth alongside the Bank of Canada, US inflation on the tenth, UK inflation on the sixteenth, then the ECB and the Bank of England on the seventeenth. A busy fortnight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Stay with us, Marcus, because the next story is your territory too. Software stocks had another bad day on Monday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Anthropic, the AI company that listed on Nasdaq last month, published an essay from its chief executive describing how it's replacing third-party software with tools it builds in-house using its own AI. Six big US software names, including Salesforce, Adobe, Workday, ServiceNow, HubSpot and DocuSign, lost nearly twelve billion dollars of market value that day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this isn't the first time this month."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No. Around Anthropic's listing on the seventeenth of November, Salesforce fell more than nine percent in a day and ServiceNow about six and a half. So the market is now reacting to a pattern, not one headline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, what exactly is the market afraid of?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two things. First, seats. A lot of enterprise software is priced per user per month. If AI agents do work that people used to do, a customer needs fewer seats, so revenue shrinks even if the customer stays. Second is the one this essay touched: build versus buy. If a capable team with AI tools can rebuild a piece of software cheaply, the vendor's pricing power weakens. Salesforce was trading at around eleven point seven times forward earnings in mid-November, which is close to its five-year low."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. A company of AI engineers rebuilding its own tools isn't the same as a water utility rebuilding its planning system."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly, and that's the nuance the market sometimes skips. The easiest software to rebuild is horizontal and workflow-heavy, like forms, signatures and basic CRM. Asset investment planning sits at the other end. It's regulated, the data is messy, and the outputs go in front of a regulator who has to trust the method. An audit trail and a defensible methodology are hard to vibe-code, if I can use that phrase this early."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd agree on the product, but not entirely on the commercial effect. Even if nobody actually rebuilds it, every procurement team has now read these headlines. Expect buyers to say 'we could build this ourselves' as a negotiating line, whether or not it's true. And lower public multiples feed into private market valuations too, which matters for privately owned software companies and their owners."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's fair. So confidence here is medium, mostly because the sources so far are secondary, and nobody has quantified how much in-house building replaces outside vendors. Base case, more AI questions and more price challenges in renewals, little real churn, maybe some pressure on add-on expansion. Again, illustrative."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best and worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Best case, buyers favour specialist platforms that ship governed, explainable AI, which supports pricing based on value or assets rather than seats. Worst case, a large utility pilots its own build for one slice of planning, and a few competitive cycles get longer."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The tell will be Salesforce tomorrow night. Its guidance is roughly eleven and a half billion dollars of revenue for the quarter, about seven to eight percent organic growth, and around fourteen percent growth in its contracted backlog. Investors will look at seat trends and at how fast its AI agent product is growing. That's the pricing-model debate playing out in public."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thanks for joining us this morning."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "My pleasure. Enjoy the payroll numbers on Friday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to California, where rate rises and a rate freeze promise are on a collision course."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick background. On the nineteenth of November the California Public Utilities Commission approved two PG&E increases worth about two point two billion dollars of billing, including a four hundred and fifty-six million dollar interim increase for twenty twenty-seven that can be clawed back if it isn't spent. PG&E says most residential bills should stay roughly flat on the first of January, because other charges expire."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And at the same time, PG&E is deferring around two billion dollars of capital work, and says it may delay connecting new housing, because wildfire liability legislation didn't pass."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then there's the new governor. Governor-elect Xavier Becerra takes office in January and has promised to freeze utility bills. His team says the details are still being worked out, and analysts say any freeze would almost certainly need the commission's sign-off. Two commissioners' terms end in January, so he'll get to make appointments quickly."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why that matters. Electricity rates in the state are up forty-five percent since twenty twenty-one, according to the commission itself, and consumer advocates count thirty-nine more increase requests pending across the big three utilities. So there's a lot of pressure on affordability."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So is this bad news for capital spending?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's bad news for growth in capital spending, and good news for prioritisation. Look at the new undergrounding rules. They rank projects by wildfire risk reduction, reliability and cost-effectiveness, and that cut the miles PG&E says it can still bury to about eleven hundred, against a goal of five thousand. That's a regulator saying, show us the risk reduction per dollar."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds like the planning problem in a nutshell."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. I'd put this at high confidence. Base case, total capex in California flattens, but the work of choosing what to fund grows, and software buying continues if it's framed as affordability. Best case, freeze politics force utilities to prove value per dollar in public, which suits portfolio optimisation. Worst case, an actual legal freeze, or a stand-off over liability, freezes discretionary spending, technology included, for two quarters or more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And next?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The commission votes on a three point seven percent increase for San Diego Gas and Electric on Thursday. A big share of that is drone inspections of poles. Then a possible December vote that would shield PG&E from most costs of two past wildfires, and Becerra's first appointments in January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "To Westminster now, where Thursday matters for networks."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Energy Independence Bill gets its second reading in the Commons on Thursday. It's a hundred and eighty-six clauses long. It strengthens Ofgem's powers and reforms how projects connect to the grid. Most of the coverage will focus on one clause, the end of new North Sea oil and gas licences, which a sizeable group of MPs on several sides are unhappy about."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And water?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The government's Water Bill has slipped to next year. Ministers confirmed that last week. It follows January's White Paper, which proposed a single regulator replacing Ofwat and earlier planning for special administration. Tomorrow, the Liberal Democrat MP Tim Farron seeks leave for a ten-minute rule bill to create a Clean Water Authority. Those bills rarely become law, but it keeps the pressure on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the connections reform matter more than the North Sea row?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because grid connection queues hold back network reinforcement. If the reform speeds that up, investment decisions come sooner. On water, the downside is that regulatory uncertainty now runs into the middle of the current five-year price control. Companies will plan conservatively and face heavy scrutiny on delivery. And Thames Water's creditor restructuring is still unresolved. There were weekend headlines about the court process that we couldn't verify, so treat those as unconfirmed for now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. Base case, the energy bill progresses and water reform waits. Best case, connections reform unlocks a backlog of reinforcement work. Worst case, the North Sea fight delays the bill, and distress at Thames tightens financing across the sector."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Last story. Bentley Systems shares fell about three and a half percent on Monday, to just under forty-two dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That was a secondary offering, existing shareholders selling Class B stock, so it's a supply event. The underlying business is in decent shape. Annual recurring revenue was one point five eight billion dollars at the end of September, up thirteen percent in constant currency. Net revenue retention was a hundred and ten percent, and they raised their growth outlook for the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the share sale isn't really the story?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Not for us. The more interesting move happened in October. Bentley handed its IBM Maximo services business, Cohesive, to a company called Naviam in exchange for equity and warrants. Naviam, backed by the growth investor Norwest, calls itself the largest independent Maximo provider, and it'll now resell and implement Bentley's platforms. Bentley also plans to link its infrastructure cloud with Naviam and Maximo."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So an engineering software firm, an asset management system and a big integrator all pointing the same way."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. Expect to hear an 'integrated stack' pitch in utility evaluations. Confidence medium. Base case, small near-term effect, but partner ecosystems matter more on shortlists. Best case, buyers with mixed asset management estates prefer independent, vendor-neutral planning on top. Worst case, a bundled offer wins a few mid-size deals on convenience and price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick macro and SaaS pulse. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Eurozone flash inflation lands at ten this morning, consensus three point nine percent. The US ten-year is near five percent and the two-year about four point seven seven. The dollar index is around a hundred and four, close to a twenty-month high, which helps dollar-priced revenue reported in sterling but makes non-US buyers wince."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Canada?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Bank of Canada raised its rate to two and a half percent in late October and decides again on the ninth. On software, Salesforce at under twelve times forward earnings tells you how hard seat-based models are being marked down. For benchmarks, Bentley's net retention is a hundred and ten percent, and IFS reported annual recurring revenue above one point three billion euros, up twenty-four percent, at its third quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Three things to raise with the CFO. Jordan, number one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Re-run currency and discount-rate sensitivities before the December decisions. Check that the plan and board materials show recurring revenue and bookings at today's exchange rates, with a five percent band either way."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd sharpen that. Also check that any customer-facing value model isn't still using last year's cost of capital. If utilities' hurdle rates have moved, the value models should move too."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good addition. Number two, get ahead of the build-versus-buy question in renewals. Prepare a one-page value and price defence covering governance, auditability, regulator acceptance and pricing based on assets rather than seats. And start tracking how often AI-driven discount requests come up at deal desk from this month."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So you have data, not anecdotes, when it comes up at the next board meeting."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Number three, treat California and other affordability-squeezed jurisdictions as a timing risk, not a demand risk. Ask sales finance to flag pipeline in places with freezes, deferrals or disallowances, and model a one-to-two-quarter slip for those deals. Illustrative, but worth having ready."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Clear and practical. That's the brief for Tuesday. Thanks to Marcus, and thanks to you, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks, Maya. Watch the inflation print at ten."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The full written brief with sources is in the show notes. We'll be back tomorrow morning with Salesforce in the rear-view mirror. Have a good day."
+  }
+ ]
+}
