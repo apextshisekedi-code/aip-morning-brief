@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-02",
+ "title": "AIP Morning Brief — 2 Dec — Big plans, who pays?",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Wednesday 2 December 2026\n\nGuests: Priya (regulation specialist) and Sofia (enterprise software and AI analyst)\n\n**Top line:** PJM, the biggest US grid operator, has received more than $66bn of transmission proposals for one near-term reliability window, and the fight over who pays is now the gating factor on when that capex gets approved. Everywhere you look this week (PJM, Indiana, Massachusetts, Thames Water), regulators are demanding proof that each pound or dollar of investment earns its place. That's the AIP pitch, but it also means slower, more contested approvals.\n\n## Stories\n\n**1. PJM gets $66bn of transmission proposals, and a cost-allocation fight** · Confidence: HIGH (R4 / S4 / T3 / I4) · Metrics touched: pipeline timing, deal size, win rate\n\n*What happened:* PJM Interconnection, which runs the grid across 13 Mid-Atlantic and Midwest states, says it got more than $66bn of proposals in Window 1 of its 2026 Regional Transmission Expansion Plan (RTEP). That window covers near-term reliability needs only. The window opened on 20 July. Needs centre on 345kV and 138kV overloads in ComEd (northern Illinois), the Columbus area in AEP, and local constraints in the Mid-Atlantic. PJM's board is due to approve projects in Q1 2027. Separately, PJM has to file a cost-allocation method with FERC (the US federal energy regulator) by around June 2027, following FERC's 2024 transmission order. The two camps are far apart. Transmission owners want costs spread across the whole PJM footprint. States want \"cost causers pay\": a state pays for projects driven by its own policies or large local load growth. Also, on 27 November, consumer advocates from Maryland, Ohio, Pennsylvania, Delaware and Illinois asked FERC to delay PJM's December capacity auction until data-centre demand forecasts are redone. PJM's own July update had already cut ComEd's 2034 load forecast by about 3.3GW.\n\n*Why it matters (opinion):* The $66bn is the headline, but the story is the gap between proposals and approvals. If states win \"cost causer pays\", every utility and transmission developer will need project-level evidence of who benefits and why. That is the job AIP tools do: value-based prioritisation, scenario comparison, and an audit trail. Second-order: forecast scepticism (the auction complaint, the ComEd revisions) means regulators will challenge load-driven capex harder. Expect some proposals to be resized or phased, which favours portfolio optimisation over \"build everything\". Rival EAM/GIS vendors will chase the same buyers with grid-analytics messaging.\n\n- **Base:** Board approves a reduced slate in Q1 2027. Utility planning-tool budgets for 2027 hold, and US transmission deals keep their current cycle length.\n- **Best:** Cost-causer rules push PJM utilities to buy or expand portfolio-optimisation tools in H1 2027 to support state-level justification. Illustrative: modest uplift in US deal size where transmission planning is in scope.\n- **Worst:** Cost allocation stalls past mid-2027 and approvals slip. Customers hold off on planning-tool expansions until the rules settle, pushing some US pipeline out by a quarter or two (illustrative).\n\n*What to watch:* PJM Transmission Expansion Advisory Committee (TEAC) reviews (Nov 2026–Jan 2027); FERC's response on the capacity auction delay request this month; the board vote in Q1 2027; the cost-allocation filing around June 2027.\n\nSources: [Energy Central](https://www.energycentral.com/energy-management/post/news-who-should-pay-for-regional-transmission-projects-in-pjm-it-FKO77hH04u5iu6t) · [Wisevoter](https://wisevoter.com/world/us/2026/12/01/pjm-66-billion-transmission-cost-proposals) · [Zero Emission Grid (TEAC Aug)](https://www.zeroemissiongrid.com/iso-rto/pjm-teac-aug-rtep-window-1/) · [Capacity auction delay ask](https://wisevoter.com/world/us/2026/12/01/consumer-advocates-seek-delay-pjm-capacity-auction) · [RTO Insider](https://www.rtoinsider.com/152242-pjm-transmission-owners-states-propose-cost-allocation-approaches-to-ferc/)\n\n**2. Thames Water creditors raise their offer: £21.1bn AMP8 plan, 40% debt write-off** · Confidence: HIGH (R4 / S4 / T4 / I4) · Metrics touched: pipeline timing (UK water), deal size, churn risk across the sector\n\n*What happened:* On 1 December, the London & Valley Water (L&VW) creditor consortium sent Ofwat an improved rescue plan for Thames Water, the UK's largest water company. Proposed AMP8 totex (the 2025–30 period) rises to £21.1bn from £20.4bn, and AMP9 to £26.6bn from £25.1bn. That includes roughly £2.1bn of extra capex, about £660m of it in AMP8. Class A creditors would write off 40% of their debt (£6.4bn, up from 30%). Class B debt and £3.5bn of shareholder loans would be written off in full, and existing shareholders lose everything. Other terms: £3.5bn of committed equity and more than £10bn of new capital in AMP8. Gearing would be about 52%, and investors would contribute £1.47bn ring-fenced (up from £859m), including £328m of redress. No dividends during the turnaround. For a time-limited AMP8 period, outcome delivery incentives would be swapped for tougher price control deliverables (PCDs) and KPIs. Bills stay in line with the PR24 final determination, adjusted for the CMA's March 2026 cost-of-capital redetermination. Thames's board backs the plan. Ofwat says it is reviewing it and that it must improve performance and financial resilience. The government is still weighing temporary public control (special administration), having rejected the earlier 30% offer.\n\n*Why it matters (opinion):* Either way, Thames ends up with a bigger, more scrutinised capital programme. The open question is who runs it, and when. Swapping incentives for hard PCDs and KPIs is the important detail. It means delivery is measured project by project, which raises the value of investment tracking and assurance across the sector, not just at Thames. Second-order: if this structure becomes the template for distressed UK water, other stressed companies' capex plans will be rebuilt around similar deliverables. In the near term, procurement decisions at any company in restructuring will freeze until ownership is settled.\n\n- **Base:** Ofwat consults in early 2027 and a court-sanctioned restructuring follows. UK water capital programmes grow, but buying decisions in distressed names wait 6–12 months.\n- **Best:** A quick deal sets a PCD-heavy template, and UK water companies invest in planning and delivery-assurance tools to meet it.\n- **Worst:** The government opts for special administration, and Thames-related decisions freeze for longer. Sector-wide uncertainty slows UK water discretionary spend.\n\n*What to watch:* An Ofwat public consultation (no date yet); a government decision on special administration; the Part 26A court process.\n\nSources: [L&VW release (GlobeNewswire)](https://www.globenewswire.com/news-release/2026/12/01/3412607/0/en/london-valley-water-submits-improved-plan-for-thames-water-s-transformation.html) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown) · [JournalArta (Ofwat/government reaction)](https://journalarta.com/en/2026/12/01/thames-water-creditors-offer-10bn-rescue-and-6-4bn-debt-write-off) · [New Civil Engineer](https://www.newcivilengineer.com/latest/london-valley-water-submits-improved-21-1bn-thames-water-turnaround-plan-01-12-2026/)\n\n**3. The US affordability squeeze: Duke Indiana's $431m ask meets a \"tone deaf\" verdict; Mass Gas gets a 9.2% ROE** · Confidence: HIGH (R5 / S3 / T3 / I3) · Metrics touched: deal size, sales cycle length, pricing power\n\n*What happened:* Duke Energy Indiana has filed for a $431.3m (about 11%) base-rate increase in four steps through April 2030. It's the first three-year plan under Indiana's new law HEA 1002. Residential bills would rise about 13% in total. The filing includes about $730m to extend the life of coal units (Gibson, Cayuga, Edwardsport). It extends Duke's six-year grid plan by a year while cutting $100m from its $2bn total. Governor Mike Braun called it \"tone deaf\", and the Citizens Action Coalition called it insulting. Intervenors file by 9 March, and Duke wants an order in September 2027. CenterPoint, NIPSCO and AES Indiana file next. Separately, Massachusetts regulators gave National Grid's Mass Gas business a roughly $28m increase at a 9.2% return on equity (ROE). The award is a one-time reset on a historic test year, with no multi-year step-ups, and National Grid expects to file again in 2027.\n\n*Why it matters (opinion):* There are two signals here. First, grid modernisation budgets are being squeezed to fund keeping old generation running and to keep headline increases down. Duke's $100m trim is small, but the direction matters. Second, regulators are shortening the leash: single-year resets, mid-9% ROEs, and governors weighing in. Utilities respond by prioritising harder and filing more often. That supports demand for planning tools but lengthens approval cycles and puts pressure on discretionary software budgets.\n\n- **Base:** US utility planning-software budgets hold, but procurement scrutiny rises and cycles stretch modestly.\n- **Best:** More frequent filings and tougher scrutiny turn defensible prioritisation into a board-level need, which lifts AIP attach rates.\n- **Worst:** Affordability politics spreads and utilities cut \"non-essential\" opex, including software expansions, to hold rate requests down (illustrative risk for 2027 upsells).\n\n*What to watch:* Filings from CenterPoint, NIPSCO and AES Indiana; the Indiana consumer counselor's (OUCC) testimony by 9 March; National Grid's half-year commentary.\n\nSources: [WFYI](https://www.wfyi.org/statewide/2026-12-01/duke-files-for-3-year-431m-electricity-rate-increase-on-indiana-customers) · [Daily Journal](https://dailyjournal.net/2026/12/01/gov-braun-blasts-duke-energys-rate-hike-proposal/) · [National Grid Mass Gas order](https://6ix.com/news/massachusetts-gas-2026-rate-case-order)\n\n**4. One line in an Anthropic essay knocks ~$12bn off US software stocks; Salesforce reports tonight** · Confidence: MEDIUM (R4 / S3 / T3 / I3) · Metrics touched: valuation comps, pricing model, NRR narrative\n\n*What happened:* On Monday, 30 November, Anthropic CEO Dario Amodei published an essay on AI safety. In a list of security measures, it said the company is \"working to replace as many third-party dependencies as we can with internally built software.\" Software stocks fell while the Nasdaq rose: Workday about -4.9%, DocuSign and HubSpot about -3.6%, Adobe about -3.3%, ServiceNow about -2.9%, Salesforce about -1.9% (intraday). Across six names, about $12bn of value was lost. Engineers usually read \"dependencies\" as code libraries and infrastructure, not business applications, and the essay names no vendors. This follows Salesforce's 9.4% fall on 17 November. Salesforce reports Q3 results after the US close today, 2 December. *(Disclosure: this brief is written with Claude, an Anthropic model.)*\n\n*Why it matters (opinion):* The market reacted to the theme, not the facts in the essay: if AI makes software cheap to build, generic seat-based SaaS loses pricing power. For vertical, regulated, data-heavy software like AIP, the case is the opposite. The value is in the domain models, the regulatory workflow and the customer's years of asset data, not in code that could be rewritten. But valuation multiples move as a group, so private-market comps and buyer procurement teams will repeat the \"can't we build this?\" question.\n\n- **Base:** The derating stays concentrated in horizontal seat-based SaaS, and vertical software multiples hold roughly flat.\n- **Best:** Salesforce shows stable subscription growth, the panic fades, and vertical software benefits as investors move to proprietary-data businesses.\n- **Worst:** Weak seat commentary tonight extends the selloff, compresses comps across all software, and gives procurement teams a new lever for price pushback.\n\n*What to watch:* Salesforce Q3 results tonight (seat vs consumption commentary); any clarification from Anthropic; software ETF moves this week.\n\nSources: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/us-software-stocks-lose-12-185200511.html) · [OfficeChai](https://officechai.com/ai/software-stocks-fall-after-anthropic-says-its-trying-to-replace-as-much-3rd-party-dependencies-as-possible-with-internal-versions/) · [120hertz](https://120hertz.com/software-stocks-slip-anthropic-amodei-essay-third-party-dependencies-salesforce-workday/)\n\n## Macro & SaaS pulse\n- **Fed:** A hike at the 9 December meeting is largely priced in. October PCE inflation was 3.8%, and November CPI lands on 10 December, after the meeting. [Forbes](https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/)\n- **Eurozone:** Flash November inflation eased to 3.7% from 4.0%. The ECB decides on 17 December, with a hike still on the table. [Wisevoter](https://wisevoter.com/world/2026/12/01/euro-area-inflation-eases-november-2026)\n- **UK:** Bank Rate is 4.00%. Swaps price an 80–89% chance of a hike on 17 December. October CPI was 3.6%, the 10-year gilt is about 5.3%, and GBP/USD is about 1.31, close to its weakest since April 2025. [TradingNews](https://www.tradingnews.com/news/gbp-usd-price-forecast-sterling-defends-13109-as-boe-hike-bets-build-13300-usd-target-in-sight)\n- **Canada:** The Bank of Canada also decides on 9 December, and economists expect a hike. [RBC via FXStreet](https://www.fxstreet.com/news/bank-of-canada-december-hike-risk-stays-rbc-202611161615)\n- **SaaS:** Software is falling on AI-substitution fears while chips rally. Salesforce tonight is the bellwether for seat-based pricing. [Kalkine](https://kalkine.com/news/general-news/why-software-stocks-fell-while-chip-stocks-soared)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Two weeks of central bank decisions are coming: Fed and Bank of Canada on 9 December, BoE and ECB on 17 December. Utility borrowing costs are rising, and sterling is near its weakest since April 2025. *Ask:* refresh the FX sensitivity on GBP-reported, USD/CAD-denominated ARR before the board pack. Add a scenario where utility clients slow discretionary opex (including software expansions) in H1 2027.\n2. **[Sales]** PJM has $66bn of proposals on the table and a live \"who pays\" fight. *Talking point for sellers:* \"Whichever cost-allocation rule wins, every transmission project will need project-level evidence of need and benefit. We make that defensible.\" Use it with US transmission planners now, ahead of the Q1 2027 board vote.\n3. **[Marketing]** The theme this week is affordability, from Indiana's governor to Massachusetts's single-year reset to Thames's price control deliverables. *Campaign angle:* \"Every dollar defended\": short content on how value-based prioritisation stands up to regulators and intervenors. Time it for the Indiana intervenor deadline (9 March) and the UK water consultations.\n4. **[Pricing/Deal desk]** AI-substitution worries are hitting seat-based SaaS. *Check:* after tonight's Salesforce call, review whether any of our quotes rely on per-user metrics that buyers could challenge. Have the value-based, asset-scale pricing rationale ready for procurement teams who ask \"can't we build this?\"\n5. **[Customer Success]** UK water ownership uncertainty (Thames) can freeze decisions at affected or similarly stressed companies. *Action:* watch adoption and executive sponsorship at water accounts under financial stress. Focus on delivery-tracking value now that price control deliverables are tightening.\n\n## Sources\n- Energy Central — PJM cost allocation, $66bn proposals: https://www.energycentral.com/energy-management/post/news-who-should-pay-for-regional-transmission-projects-in-pjm-it-FKO77hH04u5iu6t\n- Wisevoter — PJM proposals: https://wisevoter.com/world/us/2026/12/01/pjm-66-billion-transmission-cost-proposals\n- Wisevoter — PJM capacity auction delay ask: https://wisevoter.com/world/us/2026/12/01/consumer-advocates-seek-delay-pjm-capacity-auction\n- Zero Emission Grid — PJM TEAC RTEP Window 1: https://www.zeroemissiongrid.com/iso-rto/pjm-teac-aug-rtep-window-1/\n- RTO Insider — PJM cost allocation: https://www.rtoinsider.com/152242-pjm-transmission-owners-states-propose-cost-allocation-approaches-to-ferc/\n- GlobeNewswire — L&VW improved plan: https://www.globenewswire.com/news-release/2026/12/01/3412607/0/en/london-valley-water-submits-improved-plan-for-thames-water-s-transformation.html\n- Bloomberg — Thames creditors sweeten bid: https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown\n- JournalArta — Ofwat/government reaction: https://journalarta.com/en/2026/12/01/thames-water-creditors-offer-10bn-rescue-and-6-4bn-debt-write-off\n- WFYI — Duke Energy Indiana filing: https://www.wfyi.org/statewide/2026-12-01/duke-files-for-3-year-431m-electricity-rate-increase-on-indiana-customers\n- Daily Journal — Gov. Braun reaction: https://dailyjournal.net/2026/12/01/gov-braun-blasts-duke-energys-rate-hike-proposal/\n- 6ix — National Grid Mass Gas order: https://6ix.com/news/massachusetts-gas-2026-rate-case-order\n- Yahoo Finance — software stocks and Anthropic essay: https://finance.yahoo.com/markets/stocks/articles/us-software-stocks-lose-12-185200511.html\n- OfficeChai — \"third-party dependencies\": https://officechai.com/ai/software-stocks-fall-after-anthropic-says-its-trying-to-replace-as-much-3rd-party-dependencies-as-possible-with-internal-versions/\n- Forbes — Fed 9 December: https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/\n- Wisevoter — euro area inflation: https://wisevoter.com/world/2026/12/01/euro-area-inflation-eases-november-2026\n- TradingNews — GBP/USD and BoE odds: https://www.tradingnews.com/news/gbp-usd-price-forecast-sterling-defends-13109-as-boe-hike-bets-build-13300-usd-target-in-sight\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Sixty-six billion dollars. That's how much in transmission proposals one American grid operator has just received, and that's only for its near-term reliability fixes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And nobody has agreed who pays for any of it. Which, Jordan, is rather the point of today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. Big plans everywhere, and a regulator asking for the receipt."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Good morning. This is the AIP Morning Brief for Wednesday the second of December. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up: that sixty-six billion dollar pile at P J M, the giant US grid operator. Then Thames Water's creditors come back with a sweeter rescue offer, and our regulation specialist Priya joins us for that. Later, Sofia, our enterprise software analyst, helps us make sense of a single sentence that knocked twelve billion dollars off software stocks."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Plus a quick tour of rate cases in Indiana and Massachusetts, and the central bank calendar, which is starting to look crowded."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in America. P J M Interconnection runs the high-voltage grid across thirteen Mid-Atlantic and Midwest states. Every year it runs a Regional Transmission Expansion Plan, and the first window of this year's plan has drawn more than sixty-six billion dollars of project proposals."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that window is just near-term reliability. Lines overloading, constraints getting worse. It's not the long-range stuff."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So where are the problems?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Mostly in ComEd's territory in northern Illinois, overloads on the three hundred and forty-five and one hundred and thirty-eight kilovolt networks. Then the Columbus area in A E P, and pockets around Philadelphia and New Jersey. The window opened in July, and P J M's board is due to approve a slate of projects in the first quarter of next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the fight over who pays?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the real story. In twenty twenty-four the Federal Energy Regulatory Commission, FERC, told grid operators to come up with a proper method for splitting regional transmission costs. P J M has to file one by around June. The transmission owners want costs spread across the whole footprint. The states want what they call 'cost causers pay'."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Meaning if your state's policy or your state's data centres drive the need, your customers foot the bill."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. And a former FERC chairman has publicly sided with the states' principle. So that's not a fringe view."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There's also a second fight, isn't there? Over the capacity auction."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. On Friday, consumer advocates from Maryland, Ohio, Pennsylvania, Delaware and Illinois asked FERC to delay P J M's December capacity auction. They say the data centre demand forecasts are stale. And P J M's own update in July already cut its 2034 load forecast for ComEd by about three point three gigawatts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, put it together for me. Why does this matter to anyone in asset investment planning?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the sixty-six billion is the headline, but approvals are what actually happen. If 'cost causer pays' wins, every project needs evidence. Who benefits, by how much, and why this project over the next one. That's portfolio optimisation and an audit trail. That's what these tools are for."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. If the rules aren't settled until the middle of next year, doesn't everyone just sit on their hands?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, and that's my worst case. If cost allocation stalls, some utilities will hold off on expanding their planning tools until they know the rules. That could push some US pipeline out a quarter or two, and that's illustrative, not a forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the base case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The board approves a trimmed slate in the first quarter, budgets hold, and deal cycles look roughly as they do now. Best case, the cost-causer principle makes project-level justification mandatory, and utilities bring forward their planning-tool investment to defend projects in front of state commissions. I'd put the overall story at high confidence. The direction is clear even if the timing isn't."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the second-order effect?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Forecast scepticism. When advocates are attacking the load forecasts and the grid operator is revising them down, any capex justified by load growth gets a harder look. Some of those proposals will be resized or phased. That rewards optimising the portfolio over building everything."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "FERC's response to the auction delay request this month, the advisory committee reviews running into January, the board vote in the first quarter, and the cost allocation filing around June."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "From Pennsylvania pylons to the River Thames. Thames Water's creditor group, which calls itself London and Valley Water, sent Ofwat an improved rescue plan on Monday. Joining us is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Good timing, because this one moved a lot overnight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give us the numbers first."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The headline is a bigger investment plan. Total expenditure for this regulatory period, which runs to twenty thirty, goes up to twenty-one point one billion pounds, from twenty point four. The next period goes to twenty-six point six billion. Inside that, there's about two point one billion pounds of extra capital spending, roughly six hundred and sixty million of it in this period."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the creditors take a bigger hit."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "They do. Senior creditors would now write off forty per cent of their debt, that's six point four billion pounds, up from thirty per cent. Junior debt and three and a half billion of shareholder loans are written off entirely. Existing shareholders lose everything."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what goes back in?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Three and a half billion pounds of committed equity, more than ten billion of new capital in total this period, gearing of about fifty-two per cent, and a one point four seven billion pound ring-fenced investor contribution, up from eight hundred and fifty-nine million. No dividends during the turnaround."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Remind us how we got here."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thames has been in financial distress for a couple of years. Huge debts, poor environmental performance, big fines. The government rejected the creditors' earlier offer, the one with a thirty per cent write-off. And it's still weighing a special administration, which is temporary public control. So this is the creditors saying, here's a better deal, please don't nationalise it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Ofwat's reaction?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Measured. It says it's reviewing the plan, and that any plan would need to improve Thames's performance and financial resilience. Thames's own board backs it. Any deal still needs a public consultation by Ofwat and a court-sanctioned restructuring."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Priya, the bit that jumped out at me wasn't the haircut. It was the change to the incentive regime."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Yes, that's the detail I'd underline. For a time-limited period, the usual outcome delivery incentives, the penalties and rewards on performance, get replaced by tougher price control deliverables and key performance indicators. In plain English, the regulator stops saying 'hit these outcomes and we'll adjust your revenue' and starts saying 'deliver these specific projects, or the money comes back'."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does that matter beyond Thames?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because it's project-by-project accountability. You have to show what you said you'd build, when, for how much, and what it achieved. If this becomes the template for other stressed water companies, and there are a few, then capital plans across the sector get rebuilt around hard deliverables."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is the investment planning and delivery-tracking story. I'd call that a structural tailwind."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd be a bit more cautious, Jordan. Near term, any company in restructuring freezes its discretionary decisions. Nobody signs a multi-year software contract while they don't know who owns them next spring."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's fair on timing. I'm talking about the shape of demand over three years. You're talking about the next six months."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And both are true. Which is a very regulatory answer, I realise."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, then. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: Ofwat consults early next year, the court process follows, UK water capital programmes grow, but buying decisions at distressed companies wait six to twelve months. Best case: a quick deal sets a template heavy on deliverables, and water companies invest in planning and assurance to meet it. Worst case: the government goes for special administration, Thames-related decisions freeze for longer, and uncertainty slows discretionary spend across the sector. High confidence on the direction."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, one thing to watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The date of Ofwat's consultation. That's the signal the regulator thinks the deal is viable. And any statement from the government on special administration. Either one sets the clock."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, stay with us for one more, because it's your patch. Over to Indiana."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Happily."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Duke Energy Indiana has filed for a four hundred and thirty-one million dollar base rate increase, about eleven per cent, phased in over four steps to April twenty thirty. It's the first three-year plan under a new Indiana law. Residential bills would go up around thirteen per cent in total."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And the reception was frosty. The governor called it tone deaf. A consumer group called it insulting. Intervenors have until the ninth of March, and Duke wants a decision in September twenty twenty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "What's in it is the interesting part. About seven hundred and thirty million dollars to keep ageing coal units running longer. Meanwhile Duke extends its six-year grid modernisation plan by a year and trims a hundred million dollars from a two billion dollar total."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So keeping old plants alive is squeezing grid upgrades."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "At the margin, yes. And in Massachusetts the same day, regulators gave National Grid's gas business about twenty-eight million dollars at a nine point two per cent return on equity. A one-time reset on a historic test year, no multi-year step-ups. National Grid expects to come back in twenty twenty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So shorter leashes. Single-year resets, returns in the low nines, and governors weighing in. Utilities respond by filing more often and prioritising harder. That's good for the need for planning tools, but it lengthens approvals and puts discretionary software spend under the microscope."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High on the facts, modest on the impact. Base case: budgets hold, scrutiny rises, cycles stretch a little. Best case: tougher scrutiny makes defensible prioritisation a board-level need. Worst case: affordability politics spreads, and utilities cut what they see as non-essential spending, which can include software expansions. Watch CenterPoint, NIPSCO and A E S Indiana, who file next."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you, that was really helpful."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the rest of the show."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to markets, and a story that's partly about one sentence. Joining us is Sofia, our enterprise software and AI analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning. One sentence, twelve billion dollars. Not bad for a Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Set it up for us."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "On Monday, Anthropic's chief executive published an essay on AI safety. Buried in a list of security measures was a line saying the company is working to replace as many third-party dependencies as it can with internally built software. Software stocks fell while the Nasdaq rose. Workday was down about five per cent at one point, DocuSign and HubSpot about three and a half, Adobe and ServiceNow around three, and Salesforce about two. Roughly twelve billion dollars across six names."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And worth saying, the essay didn't name a single vendor."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "No. And in engineering, 'dependencies' normally means code libraries and infrastructure, not your customer relationship or HR system. It sat next to a note about fixing security issues. So the plain reading is software supply-chain security."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then why did the market react like that?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because it fitted a story investors already believed. Salesforce fell more than nine per cent on the seventeenth of November. The fear is simple: if AI makes software cheap to build, companies stop renting generic tools, and seat-based subscriptions lose pricing power. And if AI agents do the work, there are fewer seats to sell."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's where I'll push back on the panic, though. Not all software is the same. Vertical, regulated software, like asset investment planning, isn't valuable because the code is hard to write. It's valuable because of the domain models, the regulatory workflow, and years of the customer's own asset and risk data."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I agree with the principle, Jordan, but I'd be careful. Multiples move as a herd. Even if vertical software is fundamentally safer, the comps used in private valuations drift down with everyone else. And procurement teams read the same headlines."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the risk isn't substitution, it's the argument."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. 'Couldn't we build this ourselves with AI?' becomes a negotiating line, even when the honest answer is no. Utilities have to defend every number to a regulator, so they want a system of record that's auditable. A weekend project in a chatbot won't pass a rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And pricing models? Is this the end of per-seat?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It's an acceleration of a shift that was already happening. The vendors holding up best tie price to value or to scale, the number of assets, the size of the capital programme, rather than to logins. Tonight is the test. Salesforce reports after the US close, and everyone will be listening for what it says about seats versus consumption."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, Jordan. And confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium confidence. The market reaction is real, but how much it matters for vertical software is uncertain. Base case: the derating stays in horizontal, seat-based software, and vertical multiples hold roughly flat. Best case: Salesforce shows stable subscription growth, the panic fades, and investors move towards businesses with proprietary data. Worst case: weak seat commentary tonight extends the selloff across all software and hands buyers a fresh lever for pushing back on price."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd add one thing to watch: whether any big buyer, not an AI lab, actually says it's replacing a business application. So far it's been a theme, not a trend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks for having me. I'll be up late for Salesforce."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick macro and software pulse, Jordan. It's a busy fortnight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It really is. The Federal Reserve meets on the ninth, and a rate hike is largely priced in. October's personal consumption inflation measure was three point eight per cent. The Bank of Canada decides the same day, and economists expect it to hike too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this side of the Atlantic?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Bank of England and the European Central Bank both decide on the seventeenth. Eurozone inflation eased to three point seven per cent in November from four, the first slowdown in five months, but the E C B still has a hike on the table. In the UK, Bank Rate is four per cent, and markets put the odds of a December hike at roughly eighty to ninety per cent. The ten-year gilt is around five point three per cent, and the pound is about a dollar thirty-one, close to its weakest since April last year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which matters for utilities because..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...their cost of capital keeps rising while regulators hold allowed returns in the low nines. That squeeze is exactly why prioritisation matters, and why discretionary budgets get scrutinised. And on software, it's chips up, software down, with Salesforce tonight as the bellwether."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan, by team please."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "First, for finance and the CFO. We've got four central bank decisions in eight days, the Fed and the Bank of Canada on the ninth, the Bank of England and the E C B on the seventeenth. With sterling near its weakest since last April, refresh the currency sensitivity on dollar and Canadian dollar revenue before the board pack. And add a scenario where utility customers slow discretionary spending in the first half of next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's a forecast check, not a panic. Second?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales. P J M has sixty-six billion dollars of proposals and a live fight over who pays. The talking point for sellers is: whichever cost allocation rule wins, every transmission project will need project-level evidence of need and benefit, and we make that defensible. Use it with US transmission planners now, before the board vote in the first quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add, lead with the regulator's question, not the product. Third?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing. Affordability is the theme of the week: Indiana's governor, the single-year reset in Massachusetts, the deliverables regime at Thames. Campaign angle: 'every dollar defended'. Short content on how value-based prioritisation stands up to intervenors and regulators, timed for the Indiana intervenor deadline in March and the UK water consultations."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Fourth?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For pricing and the deal desk. After tonight's Salesforce call, check whether any quotes lean on per-user metrics that a buyer could challenge, and have the value-based, asset-scale rationale ready for procurement teams who ask 'couldn't we just build this?'"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Sofia's point applies there: the answer is auditability. And a fifth, for customer success?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. UK water ownership uncertainty can freeze decisions at stressed companies. Keep an eye on adoption and executive sponsorship at water accounts under financial pressure, and focus on delivery-tracking value now that the deliverables are getting tighter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for today. Thanks to Priya and Sofia, and to you, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Always a pleasure. Watch the late Salesforce numbers if you're up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if you're not, we'll cover them tomorrow. Have a good Wednesday, everyone."
+  }
+ ]
+}
