@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-03",
+ "title": "AIP Morning Brief — 3 Dec — Seats, meters and the 5% squeeze",
+ "guests": [
+  "GUEST_TECH",
+  "GUEST_REG"
+ ],
+ "show_notes": "# AIP Morning Brief — Thursday 3 December 2026\n\nGuests: Sofia (enterprise software and AI analyst) and Priya (regulation specialist)\n\n**Top line:** Overnight, investors marked Salesforce down about 11% on soft guidance and a slowing contracted backlog, while usage-priced Snowflake accelerated to 45% growth with 129% net retention. The market is paying for meters, not seats. At the same time, the US 10-year yield is above 5% and politicians from Washington DC to Massachusetts are going after utilities' allowed returns. Every capex dollar now has to be defended, and every software price has to be explained.\n\n## Stories\n\n**1. Seats vs meters: Salesforce slides, Snowflake accelerates** · Confidence: HIGH (R5 / S4 / T4 / I4 = 4.25) · Metrics touched: pricing power, NRR, ARR definitions, deal size\n\n*What happened:* Salesforce's fiscal Q3 (reported 2 Dec) beat on the quarter: revenue $11.63bn (+13%), adjusted EPS $4.14 vs $3.44 expected (about $0.47 of that came from investment gains). The guidance disappointed. Q4 revenue is guided at $12.14–12.29bn (+8–10%) vs about $12.34bn expected, and current RPO (contracted revenue due in the next 12 months) at roughly 9–10% growth vs about 11% consensus. Shares fell about 11% after hours to around $171, down 27% YTD. Underneath: AI product bookings +180%, Flex Credit (consumption) usage up nearly 150% quarter on quarter, and management said consumption products don't count in cRPO. Salesforce is also weighing usage fees for third-party AI agents. The same evening, Snowflake posted product revenue of $1.68bn (+45%, a fourth straight quarter of acceleration), NRR of 129% (up from 126%), and lifted FY product revenue guidance by more than $570m to $6.23bn. Its largest deal was a three-year, $100m-a-year capacity contract. Its shares rose after hours. Background: on its 13 Nov call, Octave (the Hexagon spin-off that owns the former Infor EAM, now Attune EAM) said it is testing consumption pricing for AI agents through a \"governed gateway\" that charges when agents access its system of record. Octave's ARR is $1.17bn, up 7% organically.\n\n*Why it matters (opinion):* The public market is pricing per-user software as structurally capped once AI agents do the work. The accounting point matters to FP&A: as revenue moves to credits, classic forward indicators (cRPO, seat-based ARR) understate growth, and investors punish what they can't see. For AIP, the risk isn't seats (pricing is rarely pure per-user). It's that buyers and procurement adopt the narrative. Expect RFP questions on how AI usage is charged, and expect EAM rivals such as Octave to monetise agent access to the asset register. Utilities still want predictable, rate-case-friendly costs, so the likely end state is committed-usage hybrids (platform subscription plus prepaid AI capacity), not open meters.\n\n- **Base:** Subscription stays core in AIP. AI usage-tier questions appear in 2027 tenders, with no near-term ARR effect.\n- **Best:** Hybrid pricing (platform plus committed AI usage) adds an expansion lever. Illustrative: +1–2 pts NRR over time.\n- **Worst:** Procurement uses the \"seats are dying\" story to push renewal discounts, and lower public SaaS multiples weigh on private valuations and investment appetite.\n\n*What to watch:* Salesforce's decision on agent usage fees; Octave's pricing with its unified platform (GA early 2027); whether Snowflake holds NRR above 125% under a new CFO.\n\nSources: [SiliconANGLE](https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/) · [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262332473-salesforce-tumbles-11-post-earnings-crm-eyes-150-near-6-month-low-tradingkey) · [Salesforce 8-K exhibit](https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm) · [BigGo – Salesforce call](https://finance.biggo.com/news/US_CRM_2026-12-02) · [Snowflake results (SEC)](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm) · [BigGo – Snowflake call](https://finance.biggo.com/news/US_SNOW_2026-12-02) · [Octave Q3 call (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/11/13/octave-octv-q3-2026-earnings-call-transcript/)\n\n**2. 5% Treasuries meet the ROE squeeze: DC passes the GRID Act** · Confidence: HIGH (R4 / S4 / T4 / I4 = 4.0) · Metrics touched: pipeline timing, deal size, win rate\n\n*What happened:* The US 10-year yield traded around 5.06% on 2 Dec (intraday high 5.076%), with a 9 Dec Fed hike fully priced. On 1 Dec the DC Council unanimously passed the GRID Act, its biggest utility reform in about 25 years, covering Pepco and Washington Gas. It limits near-term rate increases, legalises plug-in solar, creates a virtual power plant framework and tightens rules on third-party suppliers. The author claims savings of more than $52m a year. An earlier draft capped return on equity (ROE) at the 10-year Treasury plus 2 points (about 7% today, vs typical US awards of about 9–10.5%). The final text gives the PSC six months to study ways to cut allowed ROE, then implement them, with alternatives to a hard cap allowed. Mayor Bowser has said she won't sign with the ROE provision as written, warning it \"could discourage investment in system reliability and resilience.\" Councilmembers cited downgrades in Connecticut and Arizona and Moody's action on PECO. Context: Massachusetts gave National Grid's gas business a 9.2% ROE this week, and a widely read September commentary argued utilities earn 2–3 points above a 7–8% cost of equity.\n\n*Why it matters (opinion):* With Treasuries at 5%, a 10% regulated return looks generous to politicians, so affordability fights are moving from \"how much capex\" to \"what return on it\". Jordan's view: lower returns mean cautious boards, weaker credit and slower capex in the next 12 months. Priya's view: they force project-by-project justification, which raises the value of prioritisation. Both are right, on different timescales. Note the irony: a Treasury-indexed cap rises as yields rise.\n\n- **Base:** ROE pressure becomes a standard rate-case theme and mid-9% awards become the norm. US planning budgets hold, with slightly longer buying cycles.\n- **Best:** Utilities buy tools that evidence value per dollar to protect returns, supporting win rate and deal size.\n- **Worst:** Formula caps spread, a few utilities are downgraded, and capex and technology spend is trimmed for 2–3 quarters.\n\n*What to watch:* Bowser's veto or return of the bill; the PSC's six-month study clock if enacted; US payrolls (Fri 4 Dec); the Fed (9 Dec).\n\nSources: [Utility Dive](https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/) · [CCAN Action Fund](https://ccanactionfund.org/d-c-council-unanimously-passes-grid-act-the-capitals-biggest-utility-reform-in-25-years-to-tackle-utility-affordability-crisis/) · [GSM Global News – yields](https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html) · [Boston Globe – Mass gas](https://www.bostonglobe.com/2026/12/01/business/massachusetts-gas-bills/) · [Yahoo/Oilprice – utility returns](https://finance.yahoo.com/energy/articles/why-utility-profits-could-next-150000825.html)\n\n**3. Fitch turns \"deteriorating\" on UK water for 2027; electricity stays neutral** · Confidence: HIGH (R4 / S3 / T4 / I3 = 3.5) · Metrics touched: pipeline timing (UK water), deal size, churn risk\n\n*What happened:* In its UK Utilities Outlook 2027 (30 Nov, widely reported 2 Dec), Fitch cut UK water from \"improving\" to \"deteriorating\". It kept electricity and gas networks at \"neutral\". Its drivers: (1) regulatory uncertainty as Ofwat is replaced; (2) outcome delivery incentive (ODI) penalties, with net penalties of £136m in FY26 vs £72m forecast and £227m expected in FY27 (hitting cash in FY29 because of a two-year lag; Thames excluded); (3) reopeners, where the sector asked for about £4bn and Ofwat's draft approved about £3bn, mostly recovered in AMP9 (FY31–35) via RCV additions rather than near-term cash. Ofwat's final reopener decision is due by 15 Dec. By contrast, electricity transmission (ET3, FY27–31) has about £70bn of allowed totex vs £23.4bn in ET2, though Fitch warns that \"the queue overstates likely demand.\" Ofwat is separately still reviewing the latest Thames Water rescue plan.\n\n*Why it matters (opinion):* UK capex is splitting. Electricity is growing and predictable. Water is large but cash-constrained and in regulatory limbo. Penalty exposure strengthens the case for tools that target spend at the assets driving performance failures, but cash pressure makes procurement slower and more contested. Water companies will favour spend with a short, provable payback in penalty avoidance.\n\n- **Base:** UK water buying continues, with longer cycles and tighter budgets through 2027.\n- **Best:** Rising ODI penalties drive demand for planning that links spend to performance outcomes.\n- **Worst:** The regulatory transition plus Thames uncertainty freezes discretionary spend sector-wide for around a year.\n\n*What to watch:* Ofwat's reopener final decision (by 15 Dec); the government's Strategic Policy Statement and transition plan for the new regulator; Ofwat's response on Thames.\n\nSources: [WaterBriefing](https://www.waterbriefing.org/home/finance-and-risk/item/26431-fitch-ratings-revises-uk-water-sector-outlook-for-2027-from-improving-to-deteriorating) · [Water Magazine](https://www.watermagazine.co.uk/2026/12/02/fitch-downgrades-uk-water-sector-outlook-to-deteriorating-for-2027/) · [Ofwat on Thames proposal](https://www.ofwat.gov.uk/ofwat-response-to-latest-thames-water-recapitalisation-proposal/)\n\n**4. Two votes today: SDG&E wildfire spend at the CPUC; Energy Independence Bill in the Commons** · Confidence: MEDIUM (R3 / S3 / T5 / I2 = 3.25) · Metrics touched: pipeline timing (California, UK networks)\n\n*What happened:* The CPUC votes today on settlement-based proposed decisions for SDG&E's wildfire and pipeline safety spend. The wildfire request is cut 19% to an authorised revenue requirement of $620.6m, and pipeline capital is trimmed by $11.7m. Average electric bills would rise about $6.76 a month for three years from January 2027. SDG&E residential rates are up 97% per kWh over 10 years. Southern California is also recovering from a severe storm with flash flooding and outages this week. In Westminster, the Energy Independence Bill gets its Commons second reading today. It strengthens Ofgem's powers and reforms grid connections, and the debate will centre on ending new North Sea licensing.\n\n*Why it matters (opinion):* It's the same pattern everywhere: approve safety capex, trim it, and demand evidence of targeting. California's governor-elect has floated a bill freeze, which adds political risk to spend timing. In the UK, the connection reforms (not the North Sea debate) are what matter commercially.\n\n- **Base:** SDG&E approved roughly as proposed, and the bill passes to committee. Spend continues under scrutiny.\n- **Best:** Scrutiny rewards utilities that show risk reduction per dollar, and clearer UK connection rules speed 2027 network decisions.\n- **Worst:** Freeze politics in California and amendments to the UK bill delay investment decisions.\n\n*What to watch:* CPUC vote outcome today; the second-reading vote and Committee timetable; the January CPUC appointments.\n\nSources: [Wisevoter – CPUC/SDG&E](https://wisevoter.com/world/us/ca/2026/12/03/cpuc-vote-sdge-rate-increases-december-2026) · [CPUC Sempra rate case](https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-cuts-amount-requested-by-sempra-in-rate-case) · [Fox Weather – SoCal storm](https://www.foxweather.com/live-news/rare-life-threatening-level-4-flood-threat-slams-southern-california-with-evacuations-underway) · [Sacramento Bee via Yahoo – bill freeze](https://www.yahoo.com/news/politics/articles/gov-elect-becerra-rate-freeze-012600599.html) · [Hansard Society – week ahead](https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026) · [Commons Library briefing](https://commonslibrary.parliament.uk/research-briefings/cbp-12321/)\n\n## Macro & SaaS pulse\n\n- **US:** The 10-year is about 5.06%. A 25bp Fed hike on 9 Dec is fully priced (about 12% odds of 50bp), with around 81bp of tightening priced by June. October job openings hit their highest in nearly 2.5 years. Payrolls are due Friday. [GSM Global News](https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html)\n- **UK:** Bank Rate is 4% after November's hike. BoE Deputy Governor Breeden says another rise is \"still in play but not a done deal\". Markets price about 85% for 17 Dec, and the BoE sees inflation peaking at 4.8% in Q2 2027. GBP/USD is drifting towards $1.30. [BigGo](https://finance.biggo.com/news/8e6a6322-c7f1-45d4-a6e5-d51d264de330) · [FinScans](https://finscans.com/news/2026/12/02/gbpusd-slips-toward-13000-as-us-treasury-yields-climb-above)\n- **Eurozone:** November flash inflation was 3.7% (from 4.0%), core 2.4%, energy 18.1%. A 17 Dec ECB hike is priced at about 98%. EUR/USD hit a 20-month low of $1.0851. [Trading & Investment News](https://www.tradingandinvestmentnews.co.uk/euro-zone-inflation-core-services-wages/)\n- **Oil:** Brent is about $96 (+1.1%) on reports of shipping attacks in the Strait of Hormuz. The dollar is near a 21-month high and the yen is past 160. [GSM Global News](https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html)\n- **SaaS:** Salesforce is down 27% YTD, Snowflake's NRR is 129%, and Octave's ARR is growing 7% organically with SaaS +17%. Usage-linked growth is getting the premium. [SiliconANGLE](https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/)\n\n## Takeaways for the business\n\n1. **[CFO/Finance]** Re-run the 2027 plan sensitivities for a 10-year above 5%, a strong USD and a weak EUR: test pipeline close-timing for rate-sensitive US utility deals, and FX translation. Also agree now how any future usage-based revenue would be treated in ARR and backlog metrics. *Ask:* \"Can we add a one-slide view for the CFO of what investors now reward (usage growth and NRR over seat counts) and where we stand on each?\"\n2. **[Sales]** Talking point: \"Allowed returns are under attack, from DC's GRID Act to a 9.2% award in Massachusetts. Every capital dollar now has to be defended in public, and investment planning is how you defend it.\" For UK water accounts, Ofwat's reopener decision (by 15 Dec) is a natural moment to start an \"evidence of need\" conversation. Lead with the regulator's question, not the product.\n3. **[Marketing]** Campaign angle \"Prove every pound / every dollar\": content on the ROE squeeze in the US, and a UK water piece, \"From penalties to proof\", tied to Fitch's £227m ODI penalty forecast. Publish before Ofwat's 15 Dec decision and the year-end budget rounds.\n4. **[Pricing/Deal desk]** Expect procurement to cite the Salesforce \"seats\" headlines in renewals. Prepare a position on hybrid pricing (platform subscription plus committed AI usage capacity) and anchor price on value delivered, not user counts. *Check:* how many 2027 renewals have user-based components that could become discount targets.\n\n## Sources\n\n- [SiliconANGLE – Salesforce](https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/)\n- [TradingKey – Salesforce](https://www.tradingkey.com/analysis/stocks/us-stocks/262332473-salesforce-tumbles-11-post-earnings-crm-eyes-150-near-6-month-low-tradingkey)\n- [Salesforce 8-K exhibit (SEC)](https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm)\n- [BigGo – Salesforce Q3 call](https://finance.biggo.com/news/US_CRM_2026-12-02)\n- [Snowflake Q3 FY27 results (SEC)](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm)\n- [BigGo – Snowflake Q3 call](https://finance.biggo.com/news/US_SNOW_2026-12-02)\n- [Octave Q3 2026 call (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/11/13/octave-octv-q3-2026-earnings-call-transcript/)\n- [Utility Dive – DC GRID Act](https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/)\n- [CCAN Action Fund – GRID Act](https://ccanactionfund.org/d-c-council-unanimously-passes-grid-act-the-capitals-biggest-utility-reform-in-25-years-to-tackle-utility-affordability-crisis/)\n- [Boston Globe – National Grid Mass gas](https://www.bostonglobe.com/2026/12/01/business/massachusetts-gas-bills/)\n- [Yahoo/Oilprice – utility returns](https://finance.yahoo.com/energy/articles/why-utility-profits-could-next-150000825.html)\n- [WaterBriefing – Fitch](https://www.waterbriefing.org/home/finance-and-risk/item/26431-fitch-ratings-revises-uk-water-sector-outlook-for-2027-from-improving-to-deteriorating)\n- [Water Magazine – Fitch](https://www.watermagazine.co.uk/2026/12/02/fitch-downgrades-uk-water-sector-outlook-to-deteriorating-for-2027/)\n- [Ofwat – Thames proposal response](https://www.ofwat.gov.uk/ofwat-response-to-latest-thames-water-recapitalisation-proposal/)\n- [Wisevoter – CPUC SDG&E vote](https://wisevoter.com/world/us/ca/2026/12/03/cpuc-vote-sdge-rate-increases-december-2026)\n- [Fox Weather – SoCal storm](https://www.foxweather.com/live-news/rare-life-threatening-level-4-flood-threat-slams-southern-california-with-evacuations-underway)\n- [Hansard Society – week in Parliament](https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026)\n- [GSM Global News – yields](https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html)\n- [BigGo – BoE Breeden](https://finance.biggo.com/news/8e6a6322-c7f1-45d4-a6e5-d51d264de330)\n- [Trading & Investment News – eurozone CPI](https://www.tradingandinvestmentnews.co.uk/euro-zone-inflation-core-services-wages/)\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "If you had to bet your company's revenue on one word this morning, would it be \"seats\" or \"meters\"?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because last night the stock market gave a pretty blunt answer. Salesforce fell about eleven percent after hours. Snowflake went the other way."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hello, and thanks for joining us. This is the A I P Morning Brief for Thursday the third of December. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Morning, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Morning. In a moment Sofia, our enterprise software analyst, joins us to unpick what that split means for how software gets priced. Later, Priya, our regulation specialist, is here for a story that should interest every utility shareholder. The ten-year US Treasury yield is above five percent, and politicians are coming for allowed returns."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Plus Fitch turning gloomy on UK water, and two votes today, one in San Francisco and one in Westminster."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A busy Thursday. Let's start with software. Salesforce reported its third quarter last night. Revenue was eleven point six three billion dollars, up thirteen percent, and earnings per share came in well ahead of forecasts."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A good quarter, by any normal standard."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But the outlook disappointed. Fourth-quarter revenue guidance was twelve point one four to twelve point two nine billion dollars. That's eight to ten percent growth, below what analysts had pencilled in."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the number that really did the damage was current remaining performance obligations. That's contracted revenue due over the next twelve months. Salesforce guided it to grow around nine to ten percent, against roughly eleven expected. The shares dropped to about a hundred and seventy-one dollars after hours, and they're down twenty-seven percent this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Meanwhile Snowflake, the data platform, reported the same evening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Product revenue of one point six eight billion dollars, up forty-five percent. That's the fourth quarter in a row of faster growth. Net revenue retention, which measures what existing customers spend this year against last, rose to a hundred and twenty-nine percent. And it raised its full-year product revenue outlook by more than five hundred and seventy million dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So one company sells mostly per user, and the other charges for usage..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...and investors paid for the meter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's bring in Sofia, our enterprise software and A I analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, is it really that simple? Seats bad, meters good?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Not quite, and Salesforce would say its seats are fine. Management called demand for employee seats durable, and premium licence upgrades are rising. But look underneath. A I product bookings were up a hundred and eighty percent. Consumption of its Flex Credits, which are pay-as-you-use credits, rose nearly a hundred and fifty percent on the previous quarter. So Salesforce is moving to meters too. It's just doing it inside a seat company."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And there's an accounting wrinkle here that every finance team should notice. Salesforce said its consumption products don't show up in that twelve-month backlog number."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. Usage revenue isn't contracted upfront in the same way. So as more of the business moves to credits, the classic forward indicator understates growth. Investors see the backlog slowing, but they can't see what's replacing it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So part of last night's fall is a measurement problem."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Part of it. But I'd still put the overall signal at high confidence. The market is telling every software company that pure per-user pricing caps your upside in an A I world, because agents do work that used to need a person in a seat."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. Asset investment planning software isn't sold per seat the way sales software is. Why should anyone in our corner care?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Two reasons. First, competitors in asset management are already experimenting. Octave, the Hexagon spin-off that now owns what used to be Infor's enterprise asset management product, told investors last month it's testing consumption pricing for A I agents. The idea is a governed gateway that charges whenever an agent accesses its system of record."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is clever. The asset register becomes a toll road."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Second, buyers read these headlines. Procurement teams at utilities will start asking: if your A I runs a thousand investment scenarios overnight, how exactly am I charged for that?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how does this flow through to the numbers for a vendor in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three ways. Pricing first: a hybrid of a platform subscription plus metered A I could lift expansion revenue, because heavy users pay more. Then forecasting: usage revenue is lumpier, so definitions of annual recurring revenue, and guidance built on them, need real care. And valuation: investors are paying up for evidence of usage growth, not just customer counts."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd push back a little on how fast that arrives in utilities. They budget in multi-year rate cycles, and they like predictable costs that a regulator will accept. An open-ended meter is a hard thing to put in a rate case."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. So the realistic answer might be committed usage, a prepaid pool of credits, rather than a pure taxi meter."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Which is actually how Snowflake works. Customers sign capacity contracts and draw them down. Its biggest deal this quarter was a three-year contract worth a hundred million dollars a year. That's a meter, but with a commitment wrapped around it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the line between subscription and consumption is blurrier than it looks."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Much blurrier. Salesforce is also weighing usage fees for third-party agents, and a monthly usage allowance for employee agents inside existing subscriptions. Everyone is converging on the same hybrid."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, give us the scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: subscription stays at the core of asset software pricing, and questions about A I usage tiers start appearing in tenders during twenty twenty-seven, with no near-term revenue effect. Best case: a hybrid model where expansion comes through metered A I, lifting net retention by a point or two, and that number is illustrative. Worst case: procurement uses the \"seats are dying\" story to push for discounts at renewal, while lower public software valuations weigh on private ones too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what should we watch, Sofia?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Whether Salesforce actually launches those agent usage fees. Octave's pricing details, which should come with its unified platform in early twenty twenty-seven. And whether Snowflake keeps its retention rate this high. It's also changing finance chief, and the new one has said they're building pricing models for durable growth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to the cost of money. On Wednesday the ten-year US Treasury yield traded above five percent, touching five point zero eight at one point. A Federal Reserve rate rise on the ninth of December is now fully priced in."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in the same week, Washington D C passed its biggest utility reform in twenty-five years. Its main target is the return utilities are allowed to earn."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us now is Priya, our regulation and infrastructure policy specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what did Washington actually pass?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The D C Council passed the GRID Act unanimously on Tuesday. It covers the local electric utility, Pepco, and Washington Gas. It limits near-term rate increases, legalises plug-in solar panels and sets up a framework for virtual power plants. Its author says it could save residents more than fifty-two million dollars a year."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The headline, though, is return on equity. That's the profit regulators let a utility earn on its shareholders' money. An earlier draft would have capped it at the ten-year Treasury yield plus two percentage points."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which, at today's yields, is about seven percent. Most US utilities are allowed somewhere between nine and ten and a half."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Right. The final version is softer. The Public Service Commission gets six months to study ways to cut allowed returns and then has to put them in place, and it can consider alternatives to a hard cap. And the mayor has said she won't sign it with the return provision as written. She warned it could discourage investment in reliability and resilience."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it may never become law in this form."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It may not. But the idea is out there now. Massachusetts gave National Grid's gas business a nine point two percent return earlier this week. And during the debate, council members pointed to credit downgrades in Connecticut and Arizona after return cuts there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why is this happening now?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Affordability, mostly. Bills have risen sharply, and higher interest rates make the gap more visible. Some utility analysts argue companies are earning two to three points above their real cost of equity. When a risk-free Treasury pays five percent, a ten percent regulated return starts to look generous to a politician facing voters."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'll be blunt. A squeeze on returns is a squeeze on capital spending. If a utility earns less on each dollar it invests, its board invests fewer dollars. Its credit rating weakens, so borrowing costs more. That adds up to slower capital programmes."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I don't fully agree, Jordan. Lower returns don't make the grid's needs go away. What they do is force utilities to prove every project. Regulators are saying, we'll fund what you can justify. That's a world where prioritisation matters more, not less."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the long run, maybe. Over the next twelve months, I think it makes boards cautious. And cautious boards defer discretionary spending, and some software spending still counts as discretionary."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Unless the software is how you defend the rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I suspect you're both right, just on different timescales."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's very diplomatic, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's my job. Jordan, confidence and scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the direction, medium on the D C specifics. Base case: pressure on returns becomes a standard theme in rate cases, awards in the mid nine percent range become normal, and US utility planning budgets hold, but buying cycles get a little longer. Best case: tighter returns push utilities towards tools that show value per dollar, which helps win rates and deal sizes. Worst case: formula caps catch on, a handful of utilities get downgraded, and capital and technology spending is cut back for two or three quarters."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And there's an irony in the formula. If you peg returns to the Treasury yield, rising yields actually raise the cap. A five percent ten-year gives you a seven percent cap, where a three percent yield would have given you five. The politics and the bond market are pulling in opposite directions."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch, Priya?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Whether the mayor vetoes the bill or sends it back. If it does pass, the six-month study clock starts. And for the rates backdrop, US jobs data on Friday and the Federal Reserve on the ninth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Stay with us, Priya, because our next story is in your area too. Fitch Ratings has moved its twenty twenty-seven outlook for the UK water sector from improving to deteriorating. Electricity and gas networks stay at neutral."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "There are three reasons. First, regulatory uncertainty, as the government plans to replace Ofwat, the water regulator, with a new body. Second, penalties. Third, slow cash recovery of extra costs."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Penalties first."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "These are outcome delivery incentives, the rewards and penalties for performance on things like leaks and pollution. Net penalties last year were a hundred and thirty-six million pounds, nearly double Fitch's forecast of seventy-two million. It expects two hundred and twenty-seven million pounds in the coming year, and because of a two-year lag, the cash hit lands later."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Then there are reopeners. Companies asked for about four billion pounds of extra funding partway through the price period, for things like new environmental requirements. Ofwat's draft decision approved about three billion. And most of that is recovered in the next period, A M P nine, starting in twenty thirty, by adding to the regulated asset base rather than through bills now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A M P being the five-year asset management plan period."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's right. So the companies get permission to spend, but not the cash to spend it today. Ofwat's final decision on those reopeners is due by the fifteenth of December."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And here's the mechanics for software. Companies under cash pressure get very selective. Penalty exposure strengthens the case for tools that target spending at the assets causing the performance failures. But with less cash in the near term, procurement gets slower and more contested."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And electricity looks very different."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Very different. The next price control for electricity transmission allows about seventy billion pounds of total spending, against twenty-three point four billion in the previous one, in real terms. Fitch's main caution is that the connection queue overstates likely demand, partly because of speculative data centre applications."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So UK infrastructure spending is splitting in two. Electricity is growing and predictable. Water is big, but short of cash and politically messy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how confident are you?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. These are Fitch's numbers, and they fit what we've seen from Thames Water all week. Base case: UK water buying continues, but with longer cycles and tighter budgets through twenty twenty-seven. Best case: penalty exposure drives demand for tools that link spending to performance outcomes. Worst case: the regulatory transition, plus uncertainty over Thames, freezes discretionary spending across the sector for a year."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd add one thing. The new regime could be a chance for the sector, if the government's policy statement rewards long-term asset health over short-term penalties. That's what Fitch says could turn the outlook around."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So watch the fifteenth of December decision, and that policy statement. Priya, thank you so much."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure. Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Two votes to watch today. In California, the Public Utilities Commission is due to vote on San Diego Gas and Electric's wildfire and pipeline safety spending."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Under the proposed decisions, the wildfire request is cut by nineteen percent, to an authorised six hundred and twenty point six million dollars. Average electricity bills would rise by about six dollars seventy-six a month for three years from January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For context, that utility's residential rate per kilowatt hour has nearly doubled in ten years. And Southern California has just been hit by a severe storm, with flash flooding and power cuts this week."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the same pattern we see everywhere. Approve the safety work, trim it, and make the utility show it's well targeted. Medium confidence, partly because detailed reporting is thin. Base case: approved roughly as proposed, and California spending carries on, but under heavy scrutiny. Best case: the scrutiny rewards utilities that can show risk reduction per dollar. Worst case: political pressure for bill freezes, which the governor-elect has floated, starts to delay spending decisions."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in Westminster?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Energy Independence Bill gets its second reading in the House of Commons. It strengthens the energy regulator Ofgem's powers and reforms grid connections. Most of the debate will be about ending new North Sea licensing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a political argument, so we'll leave that one there."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For our purposes, the connection reforms are what matter. Base case: the bill moves to committee and connection reform stays on track. Best case: clearer connection rules speed up network investment decisions in twenty twenty-seven. Worst case: amendments slow it down and network companies wait for clarity."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now a quick markets round. Jordan, the US first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The ten-year Treasury is around five point oh six percent. A quarter-point Fed rise on the ninth is fully priced, with about a twelve percent chance of half a point, and markets see around eighty basis points of tightening by June. Job openings hit their highest in nearly two and a half years, and payrolls come out tomorrow."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The Bank of England raised Bank Rate to four percent in November. Deputy Governor Sarah Breeden said this week that another rise is in play but not a done deal. Markets still put about an eighty-five percent chance on a hike on the seventeenth."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Eurozone inflation eased to three point seven percent in November, from four point oh, and core inflation fell to two point four. But markets still almost fully expect the European Central Bank to raise rates on the seventeenth. The euro hit a twenty-month low around one dollar eight five, and sterling is drifting towards one dollar thirty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And oil?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Brent crude is near ninety-six dollars a barrel after reports of attacks on shipping in the Strait of Hormuz. That keeps energy inflation, and central banks, on edge."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, time for takeaways for the business. Jordan, finance and the C F O first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance: re-run next year's plan with a ten-year yield above five percent and a strong dollar. Customers' borrowing costs are rising, so stress-test the timing of deals in the pipeline. And if your company ever reports usage-based revenue, agree now how it will be treated in recurring revenue and backlog metrics, before investors ask."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, that's a single slide for the C F O: what investors are paying for now. Usage growth and retention, not seat counts."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales: a new talking point. Allowed returns are under attack, from D C to Massachusetts, and every capital dollar now has to be defended in public. Planning software is how a utility defends it. For UK water buyers, the reopener decision on the fifteenth of December is a natural moment to start a conversation about evidence of need."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd sharpen that for sellers. Lead with the regulator's question, can you prove it, rather than with the product."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. For marketing: a campaign angle around \"prove every pound and every dollar\". Build content on the squeeze on returns and on rising water penalties. Something like \"from penalties to proof\" would land well in UK water right now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And timing matters. Get it out before Ofwat's decision and the year-end budget rounds."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Last one, for pricing and the deal desk. Expect procurement to quote last night's seat headlines back at you in renewals. Prepare a view on hybrid pricing, a platform subscription plus committed A I usage, and protect price by anchoring on value, not on user counts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So that's finance, sales, marketing and the deal desk. Thanks to Sofia and Priya for joining us today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And thanks for listening. Mind the bond market."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Back tomorrow, with the jobs numbers. Have a good Thursday."
+  }
+ ]
+}
