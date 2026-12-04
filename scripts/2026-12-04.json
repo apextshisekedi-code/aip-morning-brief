@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-04",
+ "title": "AIP Morning Brief — 4 Dec — Show your working: the £47bn grid ask",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Friday 4 December 2026\n\nGuests: Priya (regulation specialist) and Marcus (capital markets specialist)\n\n**Top line:** Britain's five electricity distribution networks have asked Ofgem for £47.3bn for 2028–33, roughly double what they got for the current period. They're asking just as the energy price cap jumps 26% in January. Over the next twelve months every one of those pounds has to be argued line by line, with investment decision packs and cost-benefit templates. That's the clearest demand signal for evidence-based investment planning in the UK this decade.\n\n## Stories\n\n**1. UK distribution networks ask for £47.3bn in ED3, roughly double ED2** · Confidence: HIGH (R5 / S5 / T4 / I5 = 4.75) · Metrics touched: UK pipeline timing, deal size, win rate, expansion\n\n*What happened:* All five GB distribution network operators (DNOs) published their business plans for ED3, the price control running 1 April 2028 to 31 March 2033. Together they total £47.3bn, against an ED2 settlement of £23bn (in 2020-21 prices). By company:\n- National Grid Electricity Distribution: £12bn, +50% on ED2 (2025/26 prices). About half goes on maintaining and renewing existing assets; it asks for a 6.5% real cost of equity at 60% gearing.\n- UK Power Networks: £10.9bn, +69%. Includes a reported £1.2bn for IT and cyber resilience.\n- SP Energy Networks: £10.4bn, +41%.\n- SSEN Distribution: £8.7bn baseline plus about £1.5bn of uncertainty mechanisms. It proposes a \"NPV-neutral\" revenue deferral to keep the distribution part of bills flat in real terms to 2030.\n- Northern Powergrid: £5.3bn, +45%.\n\n*Background:* Ofgem's ED3 business plan guidance (May 2026) requires an Investment Decision Pack, cost-benefit templates, a Digital Justification Paper and a cyber resilience investment document. The drivers are heat pumps, EVs, data centres, connections queues and ageing kit. Ofgem's initial view (draft determinations) is due in summer 2027, the final decision by end-2027.\n\n*Why it matters (opinion):* A plan is not an allowance. Ofgem has historically cut business plans, and this lands in the middle of an affordability crisis. Also, \"doubling\" partly reflects the different price base: ED2 is quoted in 2020-21 money, NGED's figure in 2025/26 money. The real increase is big but smaller than the headline. The money question for AIP is the next twelve months. Each DNO now has to defend asset-replacement volumes, risk reductions and option choices to a sceptical regulator. That is exactly what portfolio optimisation and value-based prioritisation tools produce. Second-order effects:\n- Ofgem will benchmark DNOs against each other, so whoever gives the best-evidenced justification has an advantage.\n- IT and digital lines, such as UKPN's £1.2bn, are themselves under scrutiny, so software has to show it pays back.\n- Water (AMP8) and transmission (RIIO-3) teams will watch how Ofgem treats the evidence.\n\n- **Base:** UK utility opportunities stay active through 2027 as DNOs build evidence for draft determinations, with deal timing tied to the Ofgem calendar.\n- **Best:** Ofgem's scrutiny turns \"show your working\" into explicit demand for optimisation and risk-based justification. That pulls UK deals and expansion modules into H1 2027 (illustrative: shorter UK sales cycles).\n- **Worst:** Affordability politics push Ofgem to deep totex cuts. DNOs freeze discretionary IT spend until final determinations, which pushes decisions into 2028.\n\n*What to watch:* Ofgem's business plan assessment and any early \"minimum requirements\" feedback (Q1 2027); draft determinations (summer 2027); consumer-group and Citizens Advice responses on bill impact.\n\nSources: [pv magazine](http://www.pv-magazine.com/2026/12/02/uk-distribution-networks-publish-gbp-47-3-billion-five-year-plans-ramping-up-grid-investment/) · [IndexBox](https://www.indexbox.io/blog/uk-distribution-operators-propose-gbp-473-billion-five-year-investment-plans/) · [Power Technology – NGED](https://www.power-technology.com/?p=418019) · [Power Technology – SPEN](https://www.power-technology.com/news/sp-energy-networks-grid-investment-plan/) · [SSEN RNS](https://www.investegate.co.uk/announcement/rns/sse--sse/ssen-distribution-publishes-ed3-business-plan-/9886217) · [ITV](https://www.itv.com/news/2026-11-30/national-grid-pledges-12bn-investment-in-fresh-business-plan) · [Ofgem ED3 business plan guidance](https://www.ofgem.gov.uk/guidance/business-plan-guidance-electricity-distribution-price-control-ed3)\n\n**2. The software sell-off broadens as rates head higher** · Confidence: HIGH (R5 / S4 / T5 / I4 = 4.5) · Metrics touched: pricing power, valuation, FX, cost of capital, opex discipline\n\n*What happened:* On Thursday, Salesforce fell about 10.5% to a four-month low on soft Q4 guidance ($12.14–12.29bn vs $12.34bn expected) and slowing contracted revenue. Bernstein warned the result would \"overhang\" other SaaS names. It did:\n- Workday, Autodesk and Intuit each fell more than 5%.\n- Snowflake, the usage-priced winner of Wednesday night, closed about 5% lower. That came despite 45% product revenue growth and raised FY product guidance ($6.23bn), as reports cited AI-workload pressure on margins.\n- Bentley Systems was down about 3.8% after hours. Separately, filings show its executive chair sold $18.3m of stock in late November under a pre-arranged plan, the third Bentley family member to sell in six weeks.\n\nMacro is tightening at the same time:\n- US: the 10-year Treasury is about 5.09%, and a 25bp Fed hike on 9 December is priced at roughly 90%+.\n- UK: Bank Rate is 4.00% after November's hike, with about an 80% chance of 4.25% on 17 December. The 10-year gilt is about 5.22%.\n- Eurozone: an ECB hike on 17 December is fully priced.\n- FX: GBP/USD broke below 1.30 (about 1.296, a 20-month low) with the dollar index near 105.\n- Today: US November payrolls at 13:30 UK.\n\n*Why it matters (opinion):* Two days ago the market split seat-priced from usage-priced software. Yesterday it sold both. When even beat-and-raise names fall, it's a discount-rate and AI-margin story, not a pricing-model story. For an AIP vendor three things follow:\n- Procurement teams read these headlines and will use \"software is getting cheaper\" in renewals.\n- Private software valuations and exit windows stay under pressure. Expect continued opex discipline across PE-backed software.\n- Higher gilt and Treasury yields raise utilities' cost of debt and, with a lag, allowed returns. Supportive for capex in the long run, but it worsens affordability now.\n\nOn FX: for any business with dollar-denominated revenue and sterling costs, a sub-1.30 pound is a translation tailwind. Check planning rates.\n\n- **Base:** Multiples stay compressed into 2027. Buyers push harder on price, but the demand for regulated-capex software holds.\n- **Best:** Infrastructure software is re-rated as \"hard-asset adjacent\" (Bentley still grew ARR 13% in Q3), and FX adds to USD-reported growth (illustrative).\n- **Worst:** A strong payrolls print adds hikes. Utilities defer non-core projects as financing costs rise, and discount pressure plus FX volatility hit bookings and margin.\n\n*What to watch:* US payrolls today (consensus about +75k, 4.1% unemployment); Fed and Bank of Canada on 9 December; BoE and ECB on 17 December.\n\nSources: [Spokesman-Review/Reuters](https://www.spokesman.com/stories/2026/dec/03/salesforce-tumbles-on-gloomy-outlook-drags-down-so/) · [MarketBeat – Snowflake](https://www.marketbeat.com/instant-alerts/price-snowflake-nyse-snow-stock-falls-5-after-earnings-miss-2026-12-03/) · [GuruFocus](https://www.gurufocus.com/news/9237970/snowflake-snow-stock-falls-5-despite-strong-results-and-upbeat-guidance) · [The Inference – Bentley](https://theinference.org/article/bentley-systems-executive-chair-sold-18-3-million-of-stock-the-third-bentley-selling-in-six-weeks) · [TradingNews – GBP/gilts](https://www.tradingnews.com/news/pound-breaks-1-30-to-1-2957-a-20-month-low-as-dxy-hits-105-10-1-3105-usd-target-in-play) · [CapitalStreetFX](https://www.capitalstreetfx.com/market-analysis/daily-forex-report-03-dec-2026/) · [WiseVoter – sterling](https://wisevoter.com/world/2026/12/03/pound-19-month-low-dollar-fed-hikes)\n\n**3. UK affordability: price cap +26% in January; Energy Independence Bill clears the Commons second reading** · Confidence: HIGH (R5 / S4 / T3 / I3 = 3.75) · Metrics touched: UK sales-cycle length, deal scrutiny, messaging\n\n*What happened:* Ofgem's January–March 2027 cap is £2,166 a year for a typical dual-fuel household, up 26% from £1,723. The driver is wholesale gas, which has roughly tripled since the Middle East conflict began. The government is giving about 20 million households £100. On Thursday MPs passed the Energy Independence Bill at second reading, 250 to 84. Among other things, it puts into law the shift of 75% of domestic Renewables Obligation costs from bills to public spending, scraps gas standing charges via an amendment, and widens Ofgem's powers.\n\n*Why it matters (opinion):* Network charges are not what drove this rise. But Ofgem will decide ED3 against the most hostile bill backdrop since 2023. Moving policy costs to the taxpayer creates some bill \"headroom\" that networks will argue should fund investment. Consumer groups will argue it should go back to households. Expect every utility buyer to need a clear affordability story for any investment, software included. That lengthens sign-off chains but strengthens the case for tools that prove value per pound.\n\n- **Base:** Scrutiny intensifies, UK cycles lengthen modestly, and ROI evidence becomes table stakes.\n- **Best:** Policy-cost shifts free headroom and Ofgem protects resilience and connections capex.\n- **Worst:** Political pressure leads to deferral of \"non-urgent\" network spend and procurement freezes.\n\n*What to watch:* Bill committee stage; Ofgem's April 2027 cap announcement (late February).\n\nSources: [Ofgem](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027) · [GOV.UK](https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system) · [Commons division](https://ayesandnoes.co.uk/division/2517/energy-independence-bill-second-reading)\n\n**4. Texas approves a Meta-funded 366MW plant, with other customers ring-fenced** · Confidence: MEDIUM (R4 / S3 / T3 / I3 = 3.25) · Metrics touched: US pipeline mix, deal complexity\n\n*What happened:* On 3 December the Public Utility Commission of Texas approved El Paso Electric's 366MW McCloud gas facility, built next to Meta's data centre. It will run as five-year \"bridge\" power from 2027, off EPE's transmission system. Meta is reported to be paying for the plant and the related infrastructure, and EPE says other customers won't pay to build or run it. Meta's site could reach 1GW by 2029. Context: in November, Wisconsin regulators cut We Energies' and WPS's allowed ROE to 9.5% (from 9.8%) and trimmed rate rises, explicitly citing affordability and data-centre-driven demand.\n\n*Why it matters (opinion, caveated):* \"The large customer pays its own way\" is becoming the political price for data-centre growth. That protects the regulated rate base for wires and replacement, but it makes utility portfolios messier: ring-fenced assets, customer-funded projects, bridge assets with stranding risk. All of that has to be planned alongside rate-base capex. Caveat: behind-the-meter bridge power can also bypass the utility planning process entirely.\n\n- **Base:** Large-load tariffs spread state by state, and utility capex plans gain customer-funded segments.\n- **Best:** More complex funding mixes raise demand for scenario-based portfolio planning (illustrative: larger US scope per deal).\n- **Worst:** More load is served off-grid by self-build, shrinking regulated growth capex.\n\n*What to watch:* EPE's later filing to put plant costs into rates; other PUC large-load tariff decisions.\n\nSources: [KFOX14](https://kfoxtv.com/news/local/texas-regulators-approve-el-paso-electric-to-build-energy-plant-tied-to-meta-data-center) · [Argus](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2810465-meta-funds-el-paso-nat-gas-plant-as-interim-power-fix) · [WPR – Wisconsin](https://www.wpr.org/energy/regulators-rate-hikes-we-energies-wisconsin-public-service)\n\n**5. IFS adds \"Horizon\" to its sustainability suite** · Confidence: MEDIUM (R5 / S2 / T1 / I2 = 2.5) · Metrics touched: product narrative, cross-sell\n\n*What happened:* On 1 December, IFS launched IFS Horizon, a corporate sustainability module that uses agentic AI to produce disclosures aligned to the EU's CSRD and the ISSB standards. It pulls operational, financial and people data from IFS Cloud and emissions data from IFS Zero, the agentic emissions platform launched in May. Dashboards, scenario modelling and climate-risk capabilities are planned for later releases.\n\n*Why it matters (opinion, caveated):* It's a modest launch, but it extends the parent's \"Industrial AI\" story into board-level reporting. Climate-risk scenario modelling is the bit that matters for capital planning, and it's not here yet.\n\n- **Base:** Little near-term commercial effect.\n- **Best:** Climate-risk and emissions data become a recognised input to investment prioritisation conversations.\n- **Worst:** None material.\n\n*What to watch:* Timing of the climate-risk release.\n\nSource: [ESG Today](https://www.esgtoday.com/?p=27210)\n\n## Macro & SaaS pulse\n- **Rates:** Fed hike about 90%+ priced for 9 Dec; BoE about 80% for 4.25% on 17 Dec; ECB hike fully priced for 17 Dec; Bank of Canada also 9 Dec; RBA expected to hold next week. US 10-year about 5.09%, UK 10-year gilt about 5.22%, German Bund about 3.3%. [TradingNews](https://www.tradingnews.com/news/pound-breaks-1-30-to-1-2957-a-20-month-low-as-dxy-hits-105-10-1-3105-usd-target-in-play) · [GazeWire](https://gazewire.com/economy/macroeconomics/eurozone-bond-yields-hold-near-two-week-highs-as-ecb-december-hike-expectations-solidify)\n- **FX (3 Dec):** GBP/USD about 1.296 (20-month low), EUR/USD about 1.082, USD/CAD about 1.426, AUD/USD about 0.663, DXY about 105. [CapitalStreetFX](https://www.capitalstreetfx.com/market-analysis/daily-forex-report-03-dec-2026/)\n- **Data:** UK services PMI 53.3 (nine-month high); US ISM services 55.8. Eurozone inflation eased to 3.7% in November. US payrolls today, 13:30 UK.\n- **SaaS:** Salesforce down about 10.5%, Snowflake down about 5% despite a beat, Workday/Autodesk/Intuit down more than 5%. Snowflake trades at about 18x sales vs a historical median of about 22x. [GuruFocus](https://www.gurufocus.com/news/9237970/snowflake-snow-stock-falls-5-despite-strong-results-and-upbeat-guidance)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Re-phase the UK utility pipeline to the Ofgem ED3 calendar (plans in now, draft determinations summer 2027, final end-2027, start April 2028), and refresh FX planning rates now that GBP/USD is below 1.30. *Ask:* \"Can we see UK pipeline by expected close against the Ofgem milestones, plus an FX sensitivity at 1.25 / 1.30 / 1.35?\"\n2. **[Sales]** Talking point for UK network accounts: \"Ofgem wants an Investment Decision Pack and a cost-benefit case behind every big line, and the price cap is at £2,166. The next nine months are about defending your plan with evidence.\" *Action:* prioritise discovery calls before the regulator's first feedback in Q1 2027.\n3. **[Marketing]** Launch a \"Defend the plan\" content series in Q1: an ED3 explainer (what Ofgem's guidance asks for), a short piece on value-per-pound under affordability pressure, and a webinar timed before draft determinations. Keep it regulator-led, not product-led.\n4. **[Pricing/Deal desk]** Expect procurement to cite this week's software sell-off and \"AI makes software cheaper\" in renewals and new deals. *Action:* prepare value-based justification packs and pre-agreed trade-offs (term length, multi-year price protection, scope) instead of headline discounts.\n\n## Sources\n- pv magazine, ED3 £47.3bn: http://www.pv-magazine.com/2026/12/02/uk-distribution-networks-publish-gbp-47-3-billion-five-year-plans-ramping-up-grid-investment/\n- IndexBox, ED3 by company: https://www.indexbox.io/blog/uk-distribution-operators-propose-gbp-473-billion-five-year-investment-plans/\n- Power Technology, NGED plan: https://www.power-technology.com/?p=418019\n- Power Technology, SPEN plan: https://www.power-technology.com/news/sp-energy-networks-grid-investment-plan/\n- SSEN Distribution RNS: https://www.investegate.co.uk/announcement/rns/sse--sse/ssen-distribution-publishes-ed3-business-plan-/9886217\n- ITV, National Grid £12bn: https://www.itv.com/news/2026-11-30/national-grid-pledges-12bn-investment-in-fresh-business-plan\n- Ofgem, ED3 business plan guidance: https://www.ofgem.gov.uk/guidance/business-plan-guidance-electricity-distribution-price-control-ed3\n- Ofgem, price cap January 2027: https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027\n- GOV.UK, Energy Independence Bill: https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system\n- Commons division, second reading: https://ayesandnoes.co.uk/division/2517/energy-independence-bill-second-reading\n- Spokesman-Review (Reuters), Salesforce: https://www.spokesman.com/stories/2026/dec/03/salesforce-tumbles-on-gloomy-outlook-drags-down-so/\n- MarketBeat, Snowflake: https://www.marketbeat.com/instant-alerts/price-snowflake-nyse-snow-stock-falls-5-after-earnings-miss-2026-12-03/\n- GuruFocus, Snowflake: https://www.gurufocus.com/news/9237970/snowflake-snow-stock-falls-5-despite-strong-results-and-upbeat-guidance\n- The Inference, Bentley insider sales: https://theinference.org/article/bentley-systems-executive-chair-sold-18-3-million-of-stock-the-third-bentley-selling-in-six-weeks\n- TradingNews, GBP/gilts/BoE: https://www.tradingnews.com/news/pound-breaks-1-30-to-1-2957-a-20-month-low-as-dxy-hits-105-10-1-3105-usd-target-in-play\n- CapitalStreetFX, FX and Fed: https://www.capitalstreetfx.com/market-analysis/daily-forex-report-03-dec-2026/\n- GazeWire, ECB: https://gazewire.com/economy/macroeconomics/eurozone-bond-yields-hold-near-two-week-highs-as-ecb-december-hike-expectations-solidify\n- KFOX14, El Paso Electric: https://kfoxtv.com/news/local/texas-regulators-approve-el-paso-electric-to-build-energy-plant-tied-to-meta-data-center\n- Argus, Meta/EPE: https://www.argusmedia.com/en/news-and-insights/latest-market-news/2810465-meta-funds-el-paso-nat-gas-plant-as-interim-power-fix\n- WPR, Wisconsin rate cases: https://www.wpr.org/energy/regulators-rate-hikes-we-energies-wisconsin-public-service\n- ESG Today, IFS Horizon: https://www.esgtoday.com/?p=27210\n\n*FT, Bloomberg and The Economist coverage of today's stories couldn't be reached this morning; figures are cross-checked against primary or wire-based sources.*\n\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Somewhere in the Midlands right now there is very likely a transformer that was installed before decimal currency. And someone at a network company has just asked the regulator for the money to replace it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Along with about forty-seven billion pounds' worth of other things. Hello, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Morning, Maya. It's a big ask, and the timing is awkward."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Friday the fourth of December, this is the A I P Morning Brief, and I'm Maya. Our lead today: Britain's five local electricity networks have put in plans worth forty-seven point three billion pounds for 2028 to 2033, roughly double the current period. And they've landed in the same week household energy bills were told to rise by a quarter."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. We'll also look at a software sell-off that didn't spare anyone yesterday, a Texas power plant paid for by one very large customer, and a small product launch from I F S."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Later, Priya, our regulation specialist, joins us on the network plans, and Marcus, our capital markets specialist, on rates, the pound and software valuations. Let's start with the grid."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, the facts. Great Britain has five distribution network operators, the companies that run the local wires from the big transmission lines down to your street. Every five years Ofgem, the energy regulator, sets what they can spend and earn. The next period is called E D three, short for Electricity Distribution three, and it starts in April 2028. This week all five published their business plans."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the numbers are chunky. National Grid's distribution arm wants twelve billion pounds, up about half on the current period. U K Power Networks, which covers London and the South East, wants ten point nine billion, up sixty-nine percent. S P Energy Networks, ten point four billion. S S E N, eight point seven billion plus around one and a half billion of what they call uncertainty mechanisms. And Northern Powergrid, five point three billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Against a current settlement of about twenty-three billion."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Twenty-three billion in 2020 to 2021 prices, yes. Hang on to that caveat, because it matters. We'll come back to it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's bring in someone who reads these documents for fun. Joining us is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. For fun is generous, but yes, I've been living in them this week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Start with the why. Why has the ask doubled?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Three forces at once. Demand: heat pumps, electric vehicles and, increasingly, data centres all want connections, and the queues are long. Then age: a lot of the network was built in the nineteen fifties and sixties, and it's reaching the end of its life all at once. And resilience, after a run of storms. National Grid says roughly half its twelve billion is simply maintaining and renewing what's already there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's not all shiny new capacity."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Far from it. And that's the bit that matters for anyone who plans asset investment. Replacement spend is exactly where the regulator asks the hardest questions. Why this cable, why this year, what happens if you wait?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which brings me to my caveat. The headline says doubling, but the old settlement is quoted in 2020 to 2021 money and some of the new plans are in 2025 to 2026 money. Five years of quite high inflation sit in between. The real increase is still big, but it's smaller than doubling."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Fair point, and Ofgem will make it too. But I'd push back slightly on how much comfort that gives anyone. Even in real terms, this is the biggest step-up in distribution spending in the life of the R I I O framework."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Remind us what R I I O stands for."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Revenue equals Incentives plus Innovation plus Outputs. In plain English, you get paid for delivering things customers value, not just for building things."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how does Ofgem actually test all this?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "This time the guidance is unusually prescriptive. Every major investment needs an investment decision pack, with a cost-benefit analysis on a standard template. There's a separate digital justification paper for I T spending and a cyber resilience document. So the regulator has said, in effect, don't just tell us the number, show us the working."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's the commercial heart of it. The next nine months are the evidence-building window. Draft determinations, Ofgem's first verdict, are due in summer 2027, and the final decision comes by the end of 2027. If you sell tools that help a utility prioritise its portfolio and prove the value of each pound, this is the moment those tools get used in anger."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, you're making it sound like pure upside."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It isn't. I'd put the story itself at high confidence. The read-across is where the judgement comes in. Base case: U K utility demand for planning tools stays strong through 2027, with buying decisions tied to Ofgem's calendar. Best case: the regulator's scrutiny turns show-your-working into an explicit buying trigger, and deals come forward into the first half of next year. Worst case: Ofgem cuts hard because of bills, the networks freeze discretionary I T until the final decision, and purchases slip into 2028."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And I think the worst case deserves more weight than you're giving it, Jordan. Look at U K Power Networks. Reportedly about one point two billion of its plan is I T and cyber. That's a big, visible line, and regulators love trimming visible lines."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd flip that, though. If I T is going to be challenged, the software that survives is the software that can show it pays for itself in avoided capex or reduced risk. That's a sharper sales message, not a weaker one."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Agreed, as long as the proof is real. Ofgem has got good at spotting optimism dressed up as analysis."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "One detail that caught my eye: S S E N is proposing to keep the distribution part of bills flat in real terms to 2030. How?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "By deferring some revenue. They call it N P V neutral, meaning net present value neutral, so customers pay later but not more in today's money terms. It's essentially smoothing. Expect others to copy the idea if Ofgem warms to it, because it's a way of funding investment without a bill shock."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And there's a finance detail worth noting. National Grid is asking for a cost of equity of six and a half percent in real terms, at sixty percent gearing. That'll be fought over hard, especially with gilt yields where they are. Marcus can pick that up shortly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what are you watching next?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Ofgem's early assessment of the plans in the first quarter of next year, which often signals who's in trouble. Consumer groups' responses on bill impact. And whether the water and transmission sectors start citing how Ofgem treats the evidence, because that sets a precedent across U K regulation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us neatly to the bill side of the ledger. Ofgem's price cap for January to March rises twenty-six percent, to two thousand, one hundred and sixty-six pounds a year for a typical household. That's up from one thousand, seven hundred and twenty-three pounds."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's not the networks' fault. It's wholesale gas, which has roughly tripled since the conflict in the Middle East began. But it's the backdrop against which Ofgem now judges forty-seven billion pounds of network plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Westminster moved too. On Thursday the Energy Independence Bill passed its second reading in the Commons, two hundred and fifty votes to eighty-four. Among other things, it makes permanent the shift of seventy-five percent of domestic Renewables Obligation costs off bills and onto public spending. The government is also scrapping gas standing charges through an amendment."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why that matters commercially. Moving policy costs to the taxpayer creates some headroom on bills. The networks will argue that headroom should fund investment. Consumer groups will argue it should go back to households. I'd call this high confidence on the direction: every utility buyer in Britain will need an affordability story for every investment, software included."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So longer sign-off chains?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Modestly longer, yes. More people in the room asking what this does for customers. Base case, scrutiny goes up and return-on-investment evidence becomes table stakes. Best case, the bill headroom protects resilience spending. Worst case, politicians lean on Ofgem to defer anything that looks non-urgent. The next marker is the April price cap announcement in late February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to markets, and a rough Thursday for software. Joining us is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. Rough is the polite word for it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Set the scene for us."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Salesforce fell about ten and a half percent to a four-month low after guiding below expectations, with contracted revenue slowing. Bernstein said it wouldn't just hang over Salesforce, and it didn't. Workday, Autodesk and Intuit each fell more than five percent. And the interesting one was Snowflake."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The supposed winner."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Exactly. On Wednesday night Snowflake looked like proof that usage pricing was the future. Product revenue up forty-five percent, guidance raised. By Thursday's close it was down about five percent, with reports pointing to the cost of running A I workloads weighing on margins."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So on Wednesday the market was separating seats from meters. On Thursday it sold both. What changed?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I don't think much changed in the software. What's changed is the price of money. The U S ten-year Treasury yield is about five point oh nine percent. A quarter-point Federal Reserve hike next Wednesday is priced at around ninety percent or more. Here in the U K, Bank Rate is four percent after November's hike, and markets put about an eighty percent chance on four and a quarter percent on the seventeenth of December. The European Central Bank is fully priced to hike the same day."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And when the discount rate goes up, long-duration growth assets get hit first. Software is about as long-duration as equities get."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Precisely. Snowflake still trades around eighteen times sales. If you're paying eighteen times sales with ten-year yields above five percent, you need perfection, and higher A I compute costs aren't perfection."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, infrastructure software specifically. Bentley Systems?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Bentley was down nearly four percent after hours. Separately, filings show its executive chair sold about eighteen million dollars of stock in late November, under a plan set up in August. He's the third member of the founding family to sell in six weeks. Planned sales aren't a signal in themselves, but with no insider buying it doesn't help sentiment."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd be careful not to over-read that. Bentley grew annual recurring revenue thirteen percent in constant currency last quarter, and its chief executive is talking about unprecedented infrastructure investment. The fundamentals of infrastructure software look better than the share prices."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I don't disagree on fundamentals. But markets don't pay you for fundamentals when the risk-free rate is five percent. They pay you for certainty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now the pound. That's the one finance teams will feel directly."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Sterling broke below one dollar thirty on Thursday, to about one twenty-nine six, its weakest in around twenty months. The dollar index is near one hundred and five. The U K ten-year gilt is about five point two two percent, actually above Treasuries."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And for any business that earns dollars and spends pounds, a sub-one-thirty pound is a translation tailwind. Worth refreshing planning rates rather than discovering the gap at quarter end."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for the utilities themselves?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two-sided. Higher gilt yields push up the cost of debt, and with a lag, the returns regulators have to allow. That's why National Grid asking for six and a half percent real equity returns isn't as punchy as it might sound. But higher returns mean higher bills, and we've just heard where bills are."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So my scenarios, high confidence on the market moves themselves. Base case: multiples stay compressed into 2027, buyers push harder on price, but demand for software tied to regulated capex holds up. Best case: infrastructure software gets treated as close to hard assets and re-rated, with currency adding to dollar-reported growth. Worst case: a hot jobs number today adds more hikes, utilities defer non-core projects as financing gets dearer, and discount pressure hits bookings."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd add one more risk. Procurement teams read these headlines too. Software is getting cheaper becomes a negotiating line, whether or not it's true for the product in front of them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's the next marker, Marcus?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "U S non-farm payrolls at half past one U K time today. Consensus is about seventy-five thousand jobs and four point one percent unemployment. Then the Fed and the Bank of Canada on the ninth, and the Bank of England and the European Central Bank on the seventeenth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thanks. Keep an eye on half past one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Across the Atlantic, a regulatory decision with a very modern shape. On Thursday the Public Utility Commission of Texas approved El Paso Electric's McCloud plant. It's three hundred and sixty-six megawatts of gas generation next to a Meta data centre, running as five years of bridge power from 2027, kept off the utility's transmission system."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the key clause: Meta is reportedly paying for it, and El Paso Electric says its other customers won't pay to build or run it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is this a one-off?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I don't think so. Medium confidence, but the pattern is clear. The big customer pays its own way is becoming the political price for data centre growth. Look at Wisconsin last month. Regulators cut We Energies' and Wisconsin Public Service's allowed return on equity to nine and a half percent, from nine point eight, and trimmed rate rises, citing affordability and data-centre-driven demand."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does that do to a utility's capital plan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It makes it messier. You now have customer-funded assets, ring-fenced bridge plants with stranding risk, and traditional rate-base investment all on the same map. Base case: these large-load deals spread state by state, and capex plans gain customer-funded segments. Best case: that complexity is exactly what scenario-based portfolio planning is for, so scope per deal grows. Worst case: more load gets served by self-built generation outside the regulated plan altogether, and growth capex shrinks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Watch for?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "El Paso Electric still has to seek approval before putting the plant's costs into rates. That filing will show how firm the ring-fence really is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Finally, briefly, a product note. On Tuesday I F S launched I F S Horizon, a sustainability module that uses agentic A I to draft disclosures under Europe's Corporate Sustainability Reporting Directive and the international I S S B standards. It draws on emissions data from I F S Zero, which launched in May."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Modest, and I'd keep the opinion light. It extends the industrial A I story into board-level reporting. The part that could matter for capital planning, climate-risk scenario modelling, is listed as a future release. So one to note rather than act on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before we wrap. Rates: hikes priced from the Fed, the Bank of England and the European Central Bank this month, with the Reserve Bank of Australia expected to hold next week. Currencies: the euro about one oh eight, the Canadian dollar about one forty-three to the U S dollar, the Aussie about sixty-six U S cents."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Data was firm on both sides of the Atlantic. U K services P M I, the purchasing managers' index, hit a nine-month high of fifty-three point three. The U S equivalent was fifty-five point eight. Eurozone inflation eased to three point seven percent. Strong activity plus sticky inflation is exactly why central banks are still leaning hawkish."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Takeaways for the business. Jordan, you lead."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "First, for finance and the C F O. Re-phase the U K utility pipeline against Ofgem's calendar: plans in now, draft determinations next summer, final decision at the end of 2027, new period from April 2028. And refresh foreign exchange planning rates now the pound's below one thirty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The practical ask there is simple: pipeline by expected close against the Ofgem milestones, with a currency sensitivity at one twenty-five, one thirty and one thirty-five."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Second, for sales. The talking point for U K network accounts: Ofgem wants an investment decision pack and a cost-benefit case behind every big line, and the price cap's at two thousand, one hundred and sixty-six pounds. The next nine months are about defending your plan with evidence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And get the discovery conversations in before the regulator's first feedback in the first quarter, because that's when priorities harden."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Third, for marketing. A defend-the-plan content series in the first quarter: an explainer on what Ofgem's guidance actually asks for, a piece on value per pound under affordability pressure, and a webinar timed before draft determinations."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add: keep it regulator-led rather than product-led. Network planners trust content that teaches them something about Ofgem first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good point. And fourth, for pricing and the deal desk. Expect procurement to quote this week's software sell-off back at you. Prepare value-based justification and pre-agreed trade-offs, like term length, multi-year price protection or scope, rather than reaching for headline discounts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So that's finance, sales, marketing and the deal desk. That's the A I P Morning Brief for this Friday. Thanks to Priya and Marcus, and to Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Have a good weekend, everyone. And maybe check the payrolls before you lock the forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Back on Saturday. Take care."
+  }
+ ]
+}
