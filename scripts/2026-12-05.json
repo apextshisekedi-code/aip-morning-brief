@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-05",
+ "title": "AIP Morning Brief — 5 Dec — Prove it: the Fed hikes, regulators trim",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Saturday 5 December 2026\n\nGuests: Marcus (capital markets specialist) and Sofia (enterprise software and AI analyst)\n\n**Top line:** The US lost 6,000 jobs in November, yet markets still expect the Fed to raise rates on Wednesday, with the 10-year Treasury above 5%. The BoE and ECB could follow on 17 December. Meanwhile US state regulators are approving roughly half of what utilities ask for, and only where the spending is proven prudent. Capex isn't being cancelled; every dollar now has to clear a higher hurdle and come with evidence.\n\n## Stories\n\n**1. Payrolls fall, but the Fed is set to hike anyway** · Confidence: HIGH (R5 / S5 / T5 / I4 = 4.75) · Metrics touched: pipeline timing, deal cycle length, cost of capital, FX in guidance\n\n*What happened:* November payrolls fell by 6,000, against expectations of +85–90k. September was revised down to +3k and October to +144k. Unemployment slipped to 4.0% because participation fell. The 10-year Treasury fell ~10bp but still closed around 5.04%; the 2-year was 4.82%. Markets still price a 25bp hike at the 9 December FOMC (from 3.75–4.00% to 4.00–4.25%) and at least two more over the following year. *Background:* October headline PCE was 3.8% and core 3.3%, and nominal growth has been running around 6%. The Fed began a gradual hiking path in September. The BoE raised Bank Rate to 4% on 5 November (UK CPI 3.6% in October); markets put roughly 80% odds on another rise on 17 December. The ECB meets the same day, with about 24bp priced before November's softer 3.7% flash inflation.\n\n*Why it matters (opinion):* Utility borrowing costs and allowed returns key off long-dated government yields. Regulators raise allowed returns with a lag, so utilities get squeezed in the meantime. Higher rates also push up bills just as affordability politics peak, which makes regulators tougher on everything else (see story 2). Capex doesn't disappear; the hurdle rate per project rises. That favours value-based prioritisation, but treasury teams usually defer before they optimise. A strong dollar is also showing up in software guidance (story 4).\n- **Base:** Utility software deals continue but with heavier procurement scrutiny; some slip one quarter.\n- **Best:** Capital rationing becomes the buying trigger: \"rank projects by value per pound\" resonates with stretched finance directors.\n- **Worst:** Squeezed utilities freeze discretionary spend for 1–2 quarters and lump software in with consultancy cuts.\n\n*What to watch:* FOMC decision and press conference on 9 Dec; Bank of Canada also on 9 Dec; BoE and ECB on 17 Dec; USD strength.\nSources: [Yahoo Finance](https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html) · [RSM](https://realeconomy.rsmus.com/market-minute-a-fed-rate-hike-for-the-holidays/) · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/) · [Wisevoter](https://wisevoter.com/world/us/2026/12/03/fed-expected-raise-rates-december-fomc) · [RoboForex BoE preview](https://roboforex.com/blog/analysis/bank-of-england-rate-hike-december/)\n\n**2. US regulators halve rate asks and demand proof of prudence** · Confidence: HIGH (R5 / S4 / T4 / I4 = 4.25) · Metrics touched: win rate, pipeline timing, deal size, retention\n\n*What happened:* On 3 Dec the Pennsylvania PUC voted 4–1 to give Peoples Natural Gas a 7.17% increase (~$85m a year). The company had asked for nearly 14% (~$164m). The commission cut the allowed ROE, citing affordability; new rates take effect 1 January for ~700,000 customers. In Arizona an ALJ has recommended an 11% increase for APS against the 14.69% requested, and a 9.5% ROE against 10.7%, alongside approval of a formula rate (annual rate adjustments). Commissioners vote on 17 Dec. *Background:* Last month Illinois regulators gave Chicago's Peoples Gas (a different company) less than a third of its request, finding it hadn't shown the spending was \"reasonable and prudent\".\n\n*Why it matters (opinion):* Regulators aren't saying \"don't invest\"; the Arizona ALJ explicitly sized the increase to keep building. They're saying \"prove it\". Where the evidence is thin, the money gets cut. Formula rates turn a once-every-few-years evidence exercise into an annual one. That makes a defensible, always-current investment plan a recurring need, which supports retention. Expect more utilities to seek formula rates if APS gets one.\n- **Base:** Cuts land on programme scope, not planning tools; utilities invest in better evidence for the next filing.\n- **Best:** Upcoming rate filings and formula-rate cycles become explicit buying triggers for AIP.\n- **Worst:** A utility facing a large cut freezes all new spend for two quarters while it re-plans.\n\n*What to watch:* APS vote on 17 Dec and whether the formula rate survives; ROE trends in Q1 2027 decisions.\nSources: [Wisevoter (PA PUC)](https://wisevoter.com/world/us/pa/2026/12/03/pa-approves-peoples-natural-gas-rate-increase) · [KJZZ (APS)](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks) · [WTTW (Illinois)](https://news.wttw.com/2026/11/19/regulators-strike-103m-peoples-gas-rate-hike-request)\n\n**3. National Wealth Fund lends £1.2bn into a £3.2bn National Grid transmission package** · Confidence: HIGH (R5 / S3 / T3 / I3 = 3.5) · Metrics touched: UK pipeline continuity, delivery-phase demand\n\n*What happened:* On 3 Dec National Grid Electricity Transmission secured £3.2bn of long-tenor debt: a £1.2bn NWF loan plus £2bn from commercial lenders. NWF, Bank of America and Lloyds were joint coordinators, with Lloyds as bookrunner. It funds the first wave of Ofgem's Accelerated Strategic Transmission Investment (ASTI) projects, including Yorkshire GREEN, plus other upgrades. National Grid plans £31bn of transmission spend in England and Wales over five years. *Background:* Ofgem's RIIO-3 final determinations (Dec 2025) allowed £10.3bn upfront for electricity transmission and expected total network investment to reach ~£90bn by 2031 as projects come through. NWF has done similar deals with SSEN Transmission and ScottishPower.\n\n*Why it matters (opinion):* This is a financing story, not new demand; the projects were already approved. But cheaper, flexible public debt quietly holds down grid financing costs while gilt yields stay high, and it de-risks delivery. Ofgem and NWF will want evidence of value for public money, so expect more scrutiny of milestones and spend. Contrast with distribution: transmission gets financed, while the DNOs still have to argue for their £47bn ED3 ask.\n- **Base:** Keeps the UK transmission programme on schedule; demand for planning and delivery tooling at network companies stays steady.\n- **Best:** Cheaper money gives transmission owners room to bring forward asset-health work alongside new builds.\n- **Worst:** No visible change for software buyers; it's purely a balance-sheet event.\n\n*What to watch:* Whether NWF backs a distribution network next; further Ofgem ASTI project assessment decisions.\nSources: [National Wealth Fund / National Grid release](https://www.nationalwealthfund.org.uk/news-and-publications/news/national-grid-secures-12bn-from-national-wealth-fund-as-part-of-32bn-package-to-strengthen-uk-energy-security/) · [Infrastructure Now](https://www.infrastructure-now.co.uk/article/509123/national-wealth-fund-invests-1.2bn-in-national-grid-3.2bn-energy-security-package) · [Ofgem RIIO-3 FD](https://www.ofgem.gov.uk/press-release/ofgem-unlocks-ps28-billion-investment-maintain-safe-secure-and-resilient-energy-grid-and-upgrade-and-expand-capacity-meet-growing-demands)\n\n**4. Software's \"beat and fade\" season, plus an AI revenue scare** · Confidence: HIGH (R4 / S4 / T4 / I3 = 3.75) · Metrics touched: valuation benchmarks, pricing power, FX, competitive discounting\n\n*What happened:* UiPath (3 Dec) grew revenue 12% to $461m, with ARR $1.998bn (+12%) and NRR of 108%. Its Q4 revenue guide of $502–507m missed ~$521m consensus; the CFO cited \"meaningful incremental foreign exchange headwinds\". Shares fell ~12% after hours. SentinelOne rose ~13% on 22% growth, a raised outlook and a record margin; GitLab jumped ~30% on 56% net new ARR growth. On 4 Dec the WSJ reported OpenAI's annualised revenue at ~$50bn, flat over two months and ~20% below its internal outlook. The Nasdaq fell ~2% and the S&P 500 fell 1.47% to 7,297, erasing the week's gains. *Background:* This season Salesforce, ServiceNow, Datadog, Okta and Veeva were all punished for soft guidance despite beats.\n\n*Why it matters (opinion):* Investors are paying only for visible acceleration or margin expansion and want proof that AI features earn revenue, not demos. For PE-backed vendors that means more emphasis on efficient growth: retention, price realisation, disciplined hiring. Utility buyers' budgets follow regulatory cycles, not the Nasdaq, so the bigger read-across is vendor behaviour: rivals under pressure discount harder. FX is now a live guidance risk for any multi-currency SaaS business.\n- **Base:** Public SaaS multiples stay under pressure into year-end; private comps and exit marks soften (illustrative).\n- **Best:** Buyers get choosier about AI claims, favouring specialist vendors with proven, measurable outcomes.\n- **Worst:** A broader tech correction tightens funding and makes customers wary of multi-year commitments; competitors discount aggressively.\n\n*What to watch:* More companies flagging the dollar in guidance; follow-up on OpenAI's numbers; competitor pricing behaviour in Q4 deals.\nSources: [UiPath Q3 FY27 release (SEC)](https://www.sec.gov/Archives/edgar/data/0001734722/000173472226000053/path-20261031xex991.htm) · [Longbridge earnings review](https://longbridge.com/en/news/307736527) · [ICYMI 4 Dec](https://zackeiseman.substack.com/p/icymi-on-december-4th-2026) · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/) · [BBN Times](https://bbntimes.com/companies/s-p-500-falls-1-47-to-7-297-07-wiping-out-the-week-s-gains-as-nvidia-filing-delay-and-openai-revenue-miss-overshadow-a-shock-jobs-loss)\n\n**5. IFS launches IFS Horizon sustainability module** · Confidence: MEDIUM (R5 / S2 / T1 / I2 = 2.5) · Metrics touched: product positioning\n\n*What happened:* On 1 Dec IFS launched IFS Horizon, a corporate sustainability module built on IFS Zero. It lets teams define KPIs and targets with approval audit trails, generate CSRD/ISSB-aligned disclosures, and track progress using IFS Cloud operational and financial data, queryable through IFS Intelligence. Scenario modelling and climate risk are planned for later releases. Generation Investment Management is quoted as an IFS investor.\n\n*Why it matters (opinion):* A modest launch, but it fits a theme: regulators and reporting rules increasingly want every number traceable to its source, the same thing utility regulators now ask of investment plans. Planned climate-risk features could move closer to asset-risk territory over time.\n- **Base:** Incremental; strengthens the IFS story with industrial sustainability buyers.\n- **Best:** Gives sellers a joined-up \"capex plus carbon\" narrative for asset-intensive customers.\n- **Worst:** Little commercial impact in utilities in the near term.\n\n*What to watch:* The climate risk and scenario modelling roadmap.\nSource: [IFS](https://www.ifs.com/de/insights/news/ifs-adds-ifs-horizon-to-its-industrial-sustainability-suite)\n\n## Macro & SaaS pulse\n- Eurozone November flash HICP eased to 3.7% (core 2.4%), below forecasts; EUR/USD ~1.09. ECB decides 17 Dec. [Pound Sterling Live](https://www.poundsterlinglive.com/eur/23967-euro-exposed-to-ecb-rate-hike-retreat-as-eurozone-inflation-undershoots)\n- UK: Bank Rate 4% after November's hike; October CPI 3.6%, services 3.7%; GBP/USD ~1.31 in late November; construction PMI weak at 43.0. [RoboForex](https://roboforex.com/blog/analysis/bank-of-england-rate-hike-december/) · [ICYMI](https://zackeiseman.substack.com/p/icymi-on-december-4th-2026)\n- Bank of Canada (policy rate 2.5% after October's hike) decides 9 Dec. [Bank of Canada](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/)\n- RBI surprised with a 50bp hike to 6.00%; Macquarie cut its 2027 Brent forecast to $78. [ICYMI](https://zackeiseman.substack.com/p/icymi-on-december-4th-2026)\n- SaaS: the market is rewarding acceleration and margin (SentinelOne, GitLab) and punishing soft guides (UiPath, Salesforce, Datadog). Expect weaker year-end comps. [Longbridge](https://longbridge.com/en/news/307736527)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Higher-for-longer rates and a strong dollar are now moving software companies' guidance (UiPath blamed FX). Ask for a rates-and-FX sensitivity table on the 2027 plan before it locks, and report constant-currency ARR growth alongside reported growth so currency doesn't blur the demand story.\n2. **[Sales]** Regulators in Pennsylvania, Arizona and Illinois are cutting rate asks where utilities can't show prudence. Talking point: \"We help you prove your capital plan is prudent and affordable.\" Ask the team to flag prospects with 2027 rate filings or formula-rate cycles, and engage at the evidence-building stage, not the decision.\n3. **[Marketing]** Two campaign angles. North America: \"protect what matters when the regulator trims your plan\", built on value-based prioritisation and citing real decisions. UK: \"value for public money\", aimed at transmission owners now using NWF financing and DNOs defending ED3 plans.\n4. **[Pricing/Deal desk]** With rates rising and competitors under valuation pressure, expect customers to push for longer payment terms, escalator caps and steeper discounts. Hold indexation; trade on term length or phased rollout rather than headline price.\n\n## Sources\n- [Yahoo Finance: November jobs and the Fed](https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html)\n- [RSM: A Fed rate hike for the holidays](https://realeconomy.rsmus.com/market-minute-a-fed-rate-hike-for-the-holidays/)\n- [Wisevoter: Fed expected to raise rates](https://wisevoter.com/world/us/2026/12/03/fed-expected-raise-rates-december-fomc)\n- [Eurasia Business News: markets 4 Dec](https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/)\n- [Wisevoter: PA PUC Peoples Natural Gas](https://wisevoter.com/world/us/pa/2026/12/03/pa-approves-peoples-natural-gas-rate-increase)\n- [KJZZ: APS rate case](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks)\n- [WTTW: Illinois Peoples Gas](https://news.wttw.com/2026/11/19/regulators-strike-103m-peoples-gas-rate-hike-request)\n- [National Wealth Fund: £3.2bn National Grid package](https://www.nationalwealthfund.org.uk/news-and-publications/news/national-grid-secures-12bn-from-national-wealth-fund-as-part-of-32bn-package-to-strengthen-uk-energy-security/)\n- [Ofgem: RIIO-3 final determinations](https://www.ofgem.gov.uk/press-release/ofgem-unlocks-ps28-billion-investment-maintain-safe-secure-and-resilient-energy-grid-and-upgrade-and-expand-capacity-meet-growing-demands)\n- [UiPath Q3 FY2027 results](https://www.sec.gov/Archives/edgar/data/0001734722/000173472226000053/path-20261031xex991.htm)\n- [Longbridge: software earnings review](https://longbridge.com/en/news/307736527)\n- [IFS: IFS Horizon](https://www.ifs.com/de/insights/news/ifs-adds-ifs-horizon-to-its-industrial-sustainability-suite)\n- [Pound Sterling Live: eurozone inflation](https://www.poundsterlinglive.com/eur/23967-euro-exposed-to-ecb-rate-hike-retreat-as-eurozone-inflation-undershoots)\n- [RoboForex: BoE preview](https://roboforex.com/blog/analysis/bank-of-england-rate-hike-december/)\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "...which is why I keep saying a bad jobs number is not automatically good news for anyone who borrows money."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, we haven't even said good morning yet."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good morning. But I stand by it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "He does have a point, annoyingly. America lost six thousand jobs in November, and markets still expect the Federal Reserve to raise interest rates on Wednesday. Meanwhile, American regulators are cutting utilities' rate requests roughly in half."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Dearer money and tougher regulators at the same time. That's the squeeze for anyone in asset investment planning this winter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "This is the A I P Morning Brief for Saturday the fifth of December. I'm Maya, and the impatient voice you heard first is Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Guilty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up, Marcus, our capital markets specialist, helps us with the rates puzzle, and Sofia, our enterprise software analyst, joins us for an earnings season where beating your numbers just isn't enough. We'll also look at a three point two billion pound financing for Britain's transmission grid, and a new product from I F S."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with Friday's jobs report. The US economy shed six thousand jobs in November. Economists had expected a gain of something like eighty-five to ninety thousand. The two previous months were revised down too, with September now showing a gain of just three thousand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And yet the unemployment rate actually fell, to four percent, because fewer people were looking for work. So the picture isn't collapse. It's very little hiring and very little firing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The Fed meets on Tuesday and Wednesday. Its target range is three point seven five to four percent, and the expectation is a quarter-point rise to between four and four and a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us to untangle this is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both. Good to be in on a Saturday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Marcus. Jobs are falling and the Fed still wants to hike. Explain that to me."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It's inflation. The Fed's preferred measure, the personal consumption expenditures price index, was running at three point eight percent in October, with the core measure, which strips out food and energy, at three point three. That's well above the two percent target. Nominal growth has been running at around six percent. On that arithmetic, one soft payroll number doesn't change much."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which was my point. The market heard the bad news and yields did fall. The ten-year Treasury yield dropped about ten basis points. But it still finished the day around five point oh four percent."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And that's the number that matters for utilities. Their borrowing costs, and in time the returns regulators allow them, follow long-term government bond yields. Derivatives traders are pricing this week's hike and at least two more over the following year. So nobody's expecting cheap money any time soon."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And it's not just America."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "No. The Bank of England went to four percent in November, and markets were putting roughly an eighty percent chance on another rise on the seventeenth of December. The European Central Bank meets that same day, with about a quarter-point hike priced in. Eurozone inflation did come in a little softer this week, at three point seven percent, which takes the edge off. And the Bank of Canada decides on Wednesday as well."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So how does all this actually reach a utility's investment plan?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Three ways. First, new debt costs more, and utilities borrow a lot because they're building. Second, regulators do eventually raise the allowed return, but with a lag, so in the gap the utility's returns get squeezed. Third, and this is the one people miss, higher financing costs push customer bills up exactly when politicians are worried about affordability. That makes regulators tougher on everything else."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That third channel is where I'd focus. Higher rates don't cancel the capex. The grid still needs rebuilding, data centres still want connecting, old pipes still need replacing. What higher rates do is raise the bar for each project. Every pound or dollar has to clear a higher hurdle and be easier to defend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is that good or bad for planning software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence that it's positive for demand but negative for timing. Base case, deals carry on, but procurement gets slower and more scrutinised, so some slip a quarter. Best case, capital rationing becomes the selling point, because a tool that ranks projects by value per pound is exactly what a stretched finance director wants. Worst case, a squeezed utility freezes discretionary spend and software gets lumped in with the consultants."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd push back a little on your best case. In my experience, when the cost of capital jumps, a utility's treasury team defers first and optimises later. The optimising tends to come in year two."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair. Which is why the message has to be: this helps you defer the right things."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "That's a better line than mine, annoyingly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what should people watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Wednesday's decision, and especially the press conference. Any hint of a pause would move yields a lot. Then the Bank of England and the European Central Bank on the seventeenth. And keep an eye on the dollar. A strong dollar is already showing up in software companies' guidance, which I suspect Sofia will tell you about."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "She will. Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure. Enjoy the weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us neatly to what regulators are actually doing. On Thursday, the Pennsylvania Public Utility Commission approved a rate increase for Peoples Natural Gas of about seven point two percent. The company had asked for nearly fourteen."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So roughly eighty-five million dollars a year instead of a hundred and sixty-four million. The vote was four to one, and the commission also trimmed the allowed return on equity, citing affordability. New rates start on the first of January for about seven hundred thousand customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And it isn't a one-off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No. In Arizona, a judge has recommended that Arizona Public Service gets an eleven percent increase rather than the fourteen point seven it asked for, and a return on equity of nine and a half percent against the ten point seven it wanted. Commissioners vote on the seventeenth of December. And last month, Illinois regulators gave Chicago's Peoples Gas, a different company despite the name, less than a third of its request, saying it hadn't shown the spending was reasonable and prudent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That phrase again. Reasonable and prudent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the whole story. Regulators aren't saying don't invest. The Arizona judge said the increase was enough to keep building. They're saying prove it. Where the evidence is thin, the money gets cut."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There's a twist in Arizona, though."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There is, and I think it's the more interesting part. The judge also recommended a formula rate, which lets the utility adjust rates every year instead of every few years. In return, it accepts a slightly lower return."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does that matter to anyone in asset investment planning?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because annual rate changes mean annual justification. Instead of one big evidence exercise every three or four years, you need a living, defensible investment plan every single year. That's a recurring need, and recurring needs are what make software sticky."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. If regulators cut the revenue, won't the utility cut its budgets too, including software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the short term, possibly, and that's the risk. Base case, the cut lands on programme scope rather than planning tools, and the utility invests in better evidence for its next filing. Best case, the next filing becomes the buying trigger. Worst case, a utility facing a big cut freezes all new spend for a couple of quarters while it re-plans. High confidence on the direction, medium on the timing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what to watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Arizona vote on the seventeenth, and whether the formula rate survives. If it does, expect other utilities to ask for the same thing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "To Britain now. On Thursday, National Grid's electricity transmission business announced a three point two billion pound financing package. One point two billion pounds is a loan from the National Wealth Fund, the government-owned investment bank. The other two billion comes from commercial lenders, with Bank of America and Lloyds helping to coordinate."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it's for what, exactly?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The first wave of big transmission projects under Ofgem's Accelerated Strategic Transmission Investment framework, plus other upgrades. They named Yorkshire GREEN, part of what National Grid calls the Great Grid Upgrade: substations, pylons and overhead lines. National Grid says it plans thirty-one billion pounds of transmission investment in England and Wales over five years."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Bit of background. That accelerated framework was created to fast-track the biggest network projects needed for the energy transition. Ofgem's price control for transmission and gas, known as RIIO three, runs to twenty thirty-one, and when it was set a year ago, Ofgem expected total investment to rise to around ninety billion pounds as projects come through."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why should we care about a loan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it connects to what Marcus was saying. Gilt yields are high. A public lender putting in long-dated, flexible money is the state quietly helping to hold down the cost of building the grid. It's done similar deals with the Scottish transmission companies. It reduces delivery risk."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Your view?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence this is a positive signal on delivery, but let's be clear, it's a financing story, not new demand. The projects were already approved. Base case, it keeps the transmission programme on schedule, so demand for planning and delivery tools at UK network companies stays steady. Best case, cheaper money gives transmission owners room to bring forward asset-health work alongside the big new builds. Worst case, nothing changes for software buyers, because it's purely a balance-sheet event."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the knock-on effects?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Public money brings public scrutiny. Ofgem and the National Wealth Fund will want to show value for money, so expect more reporting on milestones and spend. And remember yesterday's story, the distribution companies asking for forty-seven billion pounds for their next price control. Transmission is getting financed. Distribution still has to argue its case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What to watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Whether the National Wealth Fund backs a distribution company next, and Ofgem's next project decisions under the accelerated framework."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, software. It's been a busy few weeks of results, and there's a pattern that's hard to miss. Companies beat their numbers, guide cautiously, and the shares fall. Here to talk us through it is Sofia, our enterprise software and AI analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning. Yes, it's been a bruising season."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give us the latest example."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "UiPath, the automation software company, reported on Thursday. Revenue up twelve percent to four hundred and sixty-one million dollars. Annual recurring revenue just under two billion dollars, also up twelve percent. Net revenue retention of a hundred and eight percent. Perfectly respectable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the shares?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Down about twelve percent after hours. Its fourth-quarter revenue guidance was five hundred and two to five hundred and seven million dollars, against roughly five hundred and twenty-one million expected. The finance chief pointed to meaningful extra foreign exchange headwinds and a more dynamic economic backdrop."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Foreign exchange. Marcus called it."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "He did. A strong dollar shrinks overseas revenue when you translate it back. It's a reminder that guidance isn't only about demand. It's also about the currency you report in."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Was anyone rewarded?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Yes, and that's instructive. SentinelOne, the security company, rose about thirteen percent after hours, with twenty-two percent revenue growth, a raised outlook and a record operating margin. GitLab jumped nearly thirty percent on strong growth in new recurring revenue. Investors are paying for clean beats with visible acceleration or better margins. Anything that looks like slowing down gets punished, whatever the quarter looked like."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And then there was Friday."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Then there was Friday. The Wall Street Journal reported that OpenAI ended November with about fifty billion dollars in annualised revenue. That's roughly flat on two months earlier and nearly twenty percent below its own internal outlook. The Nasdaq fell about two percent, and the S and P five hundred lost nearly one and a half percent, wiping out its gains for the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does an AI lab's revenue matter to people buying or selling asset planning software?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because the whole market has been asking one question: is AI turning into revenue fast enough to justify the money going in? If the best-known name looks like it's flattening, investors get more sceptical about every company's AI story. That affects valuations, it affects vendors' hiring and pricing, and it changes how buyers judge AI claims."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd add the pricing angle. Earlier this week we talked about seats versus meters. This week's message is slightly different. The market wants proof that AI features are actually being paid for. Not demos. Revenue."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. And for buyers in utilities that's healthy. They're getting a flood of pitches for AI agents. The ones that stick will be tied to a measurable outcome, such as how much investment you can safely defer for the same level of risk, or how much faster a regulatory submission comes together."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, where's your confidence on this one?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High on the pattern, medium on how it reaches our world. Base case, valuations stay under pressure into the year end, so private-equity-backed software companies lean harder on efficient growth: retention, getting price increases to stick, careful hiring. Best case, buyers get choosier, which favours specialists with proven outcomes over generic AI platforms. Worst case, a broader tech correction tightens funding and makes customers wary of any multi-year software commitment."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd disagree a little on the worst case. Infrastructure owners don't buy software according to the Nasdaq's mood. Their budgets follow regulatory cycles. I think the read-across is more about how vendors behave than how buyers behave."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's fair for the buyers. But vendor behaviour matters. When rivals' share prices are under pressure, discounting gets more aggressive in competitive deals."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "True. I'd watch for that over the next quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Anything else to watch, Sofia?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Whether more companies follow UiPath and blame the dollar in their guidance, any follow-up on OpenAI's numbers, and pricing behaviour in fourth-quarter deals, when everyone's chasing year-end targets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, both. Have a good weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "One quick item on I F S. On Tuesday it launched I F S Horizon, a corporate sustainability module that sits on top of I F S Zero, its emissions product. It's aimed at industrial companies."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "What does it actually do?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It lets teams set sustainability targets and metrics with an audit trail of who approved what. It produces disclosures aligned with Europe's Corporate Sustainability Reporting Directive and the International Sustainability Standards Board, and it tracks progress using operational and financial data from I F S Cloud. Scenario modelling and climate risk are promised for later releases."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd call this medium confidence and modest impact, more one to watch than a big story. Base case, it's incremental. Best case, it helps sellers tell a joined-up story about capital plans and carbon. The interesting thread is that reporting rules increasingly want every number traced back to its source. That's exactly what utility regulators are now asking of investment plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Traceability everywhere."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the theme of the week, honestly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse on markets and software. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Eurozone inflation eased to three point seven percent in November, with the core rate at two point four. That's softer than expected, but the European Central Bank is still expected to tighten. UK construction is weak, with the purchasing managers' index at forty-three, well below the fifty line that separates growth from contraction. India's central bank surprised with a half-point hike to six percent. And Macquarie cut its twenty twenty-seven Brent oil forecast to seventy-eight dollars, expecting a supply glut."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And software valuations?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Under pressure. The market is rewarding acceleration and margins and punishing soft guidance. If you benchmark against public software companies, expect the multiples to look worse at year end than they did in the summer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's make it useful. Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: higher-for-longer rates and a strong dollar are now moving software companies' guidance. Ask for a rates and currency sensitivity on next year's plan before it's locked, and show constant-currency growth alongside reported, so exchange rates don't blur the demand story."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The practical version: one table, rates on one axis and currency on the other, in front of the CFO before the budget closes."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales: regulators in Pennsylvania, Arizona and Illinois are cutting rate requests where utilities can't show their spending is prudent. The talking point is simple. We help you prove your capital plan is prudent and affordable. Ask the team which prospects have rate filings or annual formula-rate cycles coming up next year, and get in while they're building the evidence, not when they're deciding."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And sellers should use the regulator's own language. Reasonable, prudent, affordable. It lands better than ours."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, two angles. In North America, a campaign on protecting what matters when the regulator trims your plan, built on value-based prioritisation and citing real decisions. In the UK, a value-for-public-money story, aimed at transmission owners using public financing and distribution companies defending their next price control plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Real decisions, real numbers. Generic claims won't cut through this winter."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And one for the pricing and deal desk team. With rates rising and competitors under valuation pressure, expect customers to push for longer payment terms, caps on price escalators and bigger discounts. Hold the indexation, and trade on contract length or a phased rollout rather than headline price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So that's finance, sales, marketing and the deal desk, each with something to take into Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for this Saturday. Thanks to Marcus and Sofia for joining us."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And thanks for listening. Enjoy the weekend. The Fed can wait until Wednesday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It'll have to. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Back with you tomorrow."
+  }
+ ]
+}
