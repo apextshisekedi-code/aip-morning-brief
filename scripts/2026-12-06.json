@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-06",
+ "title": "AIP Morning Brief — 6 Dec — The causer pays",
+ "guests": [
+  "GUEST_REG"
+ ],
+ "show_notes": "# AIP Morning Brief — Sunday 6 December 2026\n\nGuests: Priya (regulation specialist)\n\n**Top line:** Every major US grid operator has now filed rules for connecting data centres and other large loads, and comments close this week. The common thread is that whoever triggers a grid upgrade pays for it. In the UK, National Grid has closed a £3.2bn financing package for transmission, anchored by £1.2bn from the National Wealth Fund. Grid capex is getting both its cost-allocation rulebook and its funding settled, and both make a defensible, project-by-project investment case more valuable.\n\n## Stories\n\n**1. US grid operators file large-load connection rules; \"the causer pays\" becomes the norm** · Confidence: HIGH (R5 / S4 / T4 / I4 = 4.25) · Metrics touched: pipeline timing (US transmission and distribution), deal size, win rate\n\n*What happened and background:* On 18 June FERC (the Federal Energy Regulatory Commission) issued six show-cause orders, one to each grid operator it regulates (PJM, MISO, SPP, CAISO, NYISO and ISO-NE) and to their transmission owners. It found that their tariffs may be unjust and unreasonable because they lack clear rules for connecting large loads such as data centres. It chose these orders over the full rulemaking the Department of Energy had asked for. All six operators have now filed, and comment deadlines cluster between 4 and 16 December, with several extensions to mid-January requested. The proposals differ in detail but share a principle: the large load that triggers a network upgrade should pay for it. PJM would study generators and large loads together in one 12-month process, with a 50 MW threshold. MISO proposes a $250,000 project-review fee and a cost-recovery agreement that keeps upgrade costs out of base zonal rates. SPP proposes a \"safe harbor\" of $500,000 per MW and a $25m cap on upgrade costs spread across all customers, plus a non-firm, price-responsive load service. CAISO and NYISO offer interim or non-firm service to flexible loads. Comments on NERC's proposed large-load reliability standards are due 17 December. None of this is approved yet.\n\n*Why it matters (opinion):* This moves grid investment from \"spread it across everyone's bill\" to \"attribute every upgrade to whoever caused it\". Utilities will need to show, upgrade by upgrade, which costs belong to which customer, which load-growth scenario justified them, and what happens if the data centre never shows up. That is an investment-planning and evidence problem, not just an engineering one. Second-order effects: utilities with large-load queues get capex that is more bankable, because someone signed up to pay, but also more contingent, because projects get pulled if the load walks away. Expect regulators to ask for scenario-based plans and stranded-asset analysis, and rivals in planning software to pitch \"load growth\" modules hard.\n- **Base:** US transmission owners keep large-load capex plans but demand better scenario and cost-attribution tooling; deal timing broadly unchanged.\n- **Best:** Cost-causation rules become an explicit buying trigger in 2027 as utilities rebuild plans around customer-funded upgrades.\n- **Worst:** Rules stall in litigation, and uncertainty pushes utilities to pause large-load-driven programmes (and related software scope) for one or two quarters.\n\n*What to watch:* Comment deadlines 7–16 Dec (PJM, MISO, SPP, NYISO, CAISO); NERC large-load standards comments 17 Dec; FERC action on the compliance filings in 2027.\nSources: [Foley & Lardner](https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/) · [White & Case](https://www.whitecase.com/insight-alert/ferc-orders-grid-operators-promptly-revise-or-justify-interconnection-rules-data) · [T&D World](https://www.tdworld.com/transmission-reliability/article/55385369/ferc-orders-aggressive-targeted-action-to-speed-power-to-support-data-centers)\n\n**2. National Grid closes a £3.2bn transmission financing with £1.2bn from the National Wealth Fund** · Confidence: HIGH (R5 / S4 / T3 / I4 = 4.0) · Metrics touched: UK pipeline timing, deal size, retention\n\n*What happened and background:* On 3 December National Grid Electricity Transmission (NGET) secured £3.2bn: a £1.2bn loan from the UK's National Wealth Fund (NWF), which helped attract £2bn from commercial banks. Bank of America and Lloyds were joint coordinators, and Lloyds was sole bookrunner and led the syndicate. The money supports the first wave of projects under Ofgem's Accelerated Strategic Transmission Investment (ASTI) framework, along with substations, pylons, overhead lines and Yorkshire GREEN, part of the \"Great Grid Upgrade\". National Grid cites £31bn of transmission investment over five years in England and Wales, within a wider c.£40bn UK network programme. RIIO-3, which runs from April 2026, approved about £28bn for transmission and gas networks last December. NWF has made similar loans to SSEN Transmission and ScottishPower.\n\n*Why it matters (opinion):* The UK grid build-out is now funded as well as approved, and the state is using its balance sheet to pull private debt in. That lowers delivery risk on ASTI projects and keeps the pressure on delivering to schedule. It also raises scrutiny: public lenders and Ofgem will want evidence that the money goes to the highest-value projects and arrives on time. Second-order: the same financing model is likely to extend to distribution networks for ED3, where companies have just asked for £47.3bn.\n- **Base:** UK transmission spending stays on track; buying stays tied to delivery tracking, portfolio reporting and the next control period.\n- **Best:** Public co-financing comes with stronger value-for-money reporting requirements, pulling forward investment-planning upgrades.\n- **Worst:** Supply-chain limits (transformers, cables) slow physical delivery, and network owners divert budget from systems to construction.\n\n*What to watch:* Further NWF grid loans (especially to distribution networks); Ofgem ED3 sector-specific methodology and draft determinations through 2027; ASTI delivery milestones.\nSources: [Lloyds Banking Group](https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/national-grid-national-wealth-fund.html) · [Ofgem RIIO-3 FD](https://www.ofgem.gov.uk/press-release/ofgem-unlocks-ps28-billion-investment-maintain-safe-secure-and-resilient-energy-grid-and-upgrade-and-expand-capacity-meet-growing-demands) · [SSEN Transmission NWF facility](https://www.sse.com/news-and-views/2025/12/ssen-transmission-signs-1bn-bank-facility-backed-by-the-national-wealth-fund/)\n\n**3. Consumers Energy files a $10bn five-year grid roadmap in Michigan** · Confidence: HIGH (R4 / S3 / T3 / I4 = 3.5) · Metrics touched: US pipeline, deal size, expansion\n\n*What happened and background:* On 1 December Consumers Energy filed a long-term reliability roadmap with the Michigan Public Service Commission (MPSC), with more than $10bn of distribution investment over five years. It includes undergrounding more than 3,200 miles of overhead line, a five-year tree-trimming cycle across 51,000+ miles, rebuilding key low-voltage circuits, and more automated restoration (FLISR, fault location, isolation and service restoration). The aim is to keep individual outages in targeted areas to 500 customers or fewer. It follows years of regulatory pressure: an MPSC-ordered audit of Consumers' distribution system in 2025, then approved Reliability Action Plans. No bill impact was given.\n\n*Why it matters (opinion):* This is the template US regulators now push: a multi-year, risk-ranked plan rather than a rate case every few years. Undergrounding at that scale is very expensive per mile, so the regulator will want each segment justified against outage risk and customer impact. That is a prioritisation problem, and the \"prove it\" climate from this week's rate cases (Pennsylvania, Arizona) makes it sharper.\n- **Base:** The MPSC accepts the roadmap's direction but trims or phases pieces; utilities across the Midwest copy the format.\n- **Best:** Multi-year roadmaps become standard and create recurring annual re-planning needs.\n- **Worst:** Affordability concerns lead the MPSC to cut undergrounding hard, and programme budgets shrink.\n\n*What to watch:* MPSC procedural schedule and intervenor responses (Attorney General, consumer groups); CMS Energy's capex update with Q4 results in early 2027.\nSources: [T&D World](https://www.tdworld.com/utility-business/news/55422115/consumers-energy-plans-10-billion-grid-investment-over-five-years-to-improve-reliability) · [Oilprice/Consumers release](https://oilprice.com/Company-News/Consumers-Energy-Unveils-10-Billion-Plan-to-Modernize-Michigans-Power-Grid.html) · [MPSC audit order](https://www.michigan.gov/mpsc/commission/news-releases/2025/06/12/mpsc-orders-reliability-improvements-guided-by-major-audit-of-consumers-energy)\n\n**4. Wood Mackenzie: grids and electrification take more than half of a $147–189 trillion energy capex opportunity** · Confidence: MEDIUM (R4 / S4 / T2 / I3 = 3.25) · Metrics touched: long-term TAM narrative, marketing\n\n*What happened and background:* Wood Mackenzie's Energy Transition Outlook 2026-27 (2 December) says electrification and grid infrastructure make up more than half of a $147–189 trillion investment opportunity to 2060 across five scenarios. Global power demand is on track to double by 2060; data centres drive one-fifth of demand growth to 2030, and data-centre capacity doubles between 2026 and 2030. Transformer and cable wait times have nearly doubled in five years.\n\n*Why it matters (opinion, with caveats):* Long-range scenarios aren't forecasts, and the headline number is a 34-year total. The useful part is near-term: equipment lead times are now a planning constraint. When you can't get transformers for years, deciding which projects get scarce equipment first is an investment-optimisation question.\n- **Base:** Supports the long-term demand narrative; no near-term change to buying.\n- **Best:** Lead-time constraints push utilities to adopt portfolio optimisation sooner.\n- **Worst:** Supply constraints delay physical programmes and the systems spend tied to them.\n\n*What to watch:* Transformer lead-time data in Q4 utility earnings calls; the IEA and BNEF grid outlooks.\nSources: [Wood Mackenzie press release](https://www.woodmac.com/press-releases/as-data-centres-double-electrification-and-grid-resilience-become-a-key-driver-of-energy-security/) · [Gas to Power Journal](https://gastopowerjournal.com/news/market/grid-spending-dominates-energy-transition-capex-woodmac-says/)\n\n**5. Week ahead: Fed hike priced, Adobe tests AI monetisation, tech sells off** · Confidence: HIGH (R4 / S3 / T5 / I3 = 3.75) · Metrics touched: valuation, pricing power, cost of capital\n\n*What happened:* Friday's sell-off took the Nasdaq down 2.37% and the S&P 500 down 1.47%. Broadcom fell 7.8% after a report that OpenAI's revenue is running below target. The 10-year Treasury was 5.08% on 3 December. Markets put 92–97% odds on a 25bp Fed hike to 4.00–4.25% on Wednesday 9 December, with two more priced for 2027. Adobe reports the same evening: guidance is $6.80–6.85bn revenue, and consensus sits at the top of the range. November CPI follows on Thursday; the Cleveland Fed nowcast shows 3.7% headline and 2.9% core.\n\n*Why it matters (opinion):* Adobe is the cleanest public test this week of whether AI features lift revenue per customer or just protect it. With yields above 5%, investors are paying for proven monetisation, not AI roadmaps. That shapes how private software owners value growth versus margin.\n- **Base:** Fed hikes as expected; software multiples stay compressed; buyers keep focusing on payback.\n- **Best:** Adobe shows clear AI-driven upsell, supporting value-based pricing narratives industry-wide.\n- **Worst:** A hawkish dot plot plus weak AI monetisation reprices software again, tightening discount discipline in enterprise deals.\n\n*What to watch:* FOMC 9 Dec (dot plot), Adobe results 9 Dec, CPI 10 Dec, US government funding deadline 11 Dec, BoE and ECB on 17 Dec.\nSources: [Regards of Wall Street week ahead](https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026) · [CMC Markets](https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings) · [Schwab](https://www.schwab.com/learn/story/stock-market-update-open)\n\n## Macro & SaaS pulse\n- **Fed, Wed 9 Dec:** a 25bp hike to 4.00–4.25% is close to fully priced; the dot plot matters more than the move. Bank of Canada also meets on 9 Dec. ([Regards of Wall Street](https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026))\n- **US 10-year at ~5.1%:** utility cost of debt keeps rising faster than allowed returns reset, which squeezes regulated earnings until the next rate case. ([CMC Markets](https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings))\n- **BoE and ECB on 17 Dec:** a further BoE rise is widely expected after November's move to 4%. GBP/USD follows relative rate expectations. ([Forex Fundamentals calendar](https://forexfundamentals.com/economic-calendar/boe/2026-12-17))\n- **AI trade wobble:** Friday's chip sell-off (Broadcom −7.8%, Arm −10%) is a reminder that AI capex sentiment drives software multiples too. ([Regards of Wall Street](https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026))\n- **Competitor context:** Octave (Hexagon's spun-off asset lifecycle and EAM business, listed in May) is now a standalone public comp to track on its reporting dates. ([MarketScreener](https://www.marketscreener.com/news/hexagon-ab-completed-the-spin-off-of-octave-intelligence-plc-ce7f5dddd18ffe25))\n\n## Takeaways for the business\n1. **[CFO/Finance]** Grid capex is now funded (UK) and getting cost-allocation rules (US), but rates are rising. Ask for a sensitivity on US pipeline timing for utilities with large-load queues: what slips if FERC compliance runs into mid-2027? Re-check the FX assumption after the 9 and 17 December central bank meetings.\n2. **[Sales]** Talking point for US transmission accounts: \"When the data centre pays for the upgrade, you have to prove which upgrade it caused, and what happens if it doesn't show up. That's scenario planning plus cost attribution, project by project.\" For Michigan-style multi-year roadmaps: \"Your regulator now wants a ranked plan every year, not every few years.\"\n3. **[Marketing]** Build a short content piece, \"The causer pays: what FERC's large-load rules mean for your capital plan\", timed for January after the comment window closes. Use Wood Mackenzie's lead-time point (transformer waits nearly doubled) as a hook on prioritising scarce equipment.\n4. **[Pricing/Deal desk]** If Adobe or the Fed reprice software this week, expect procurement to push harder on discounts and payback. Have value and payback evidence ready rather than conceding price on deals closing before year end.\n5. **[Product]** Track whether planning tools are adding large-load scenario and cost-attribution features; regulators may soon expect customer-funded versus socialised upgrades to be shown separately in filings.\n\n## Sources\n- [Foley & Lardner — FERC large-load tariffs](https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/)\n- [White & Case — FERC show-cause orders](https://www.whitecase.com/insight-alert/ferc-orders-grid-operators-promptly-revise-or-justify-interconnection-rules-data)\n- [T&D World — FERC targeted action](https://www.tdworld.com/transmission-reliability/article/55385369/ferc-orders-aggressive-targeted-action-to-speed-power-to-support-data-centers)\n- [Lloyds Banking Group — National Grid / NWF £3.2bn](https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/national-grid-national-wealth-fund.html)\n- [Ofgem — RIIO-3 final determinations](https://www.ofgem.gov.uk/press-release/ofgem-unlocks-ps28-billion-investment-maintain-safe-secure-and-resilient-energy-grid-and-upgrade-and-expand-capacity-meet-growing-demands)\n- [T&D World — Consumers Energy $10bn](https://www.tdworld.com/utility-business/news/55422115/consumers-energy-plans-10-billion-grid-investment-over-five-years-to-improve-reliability)\n- [MPSC — Consumers audit order](https://www.michigan.gov/mpsc/commission/news-releases/2025/06/12/mpsc-orders-reliability-improvements-guided-by-major-audit-of-consumers-energy)\n- [Wood Mackenzie — ETO 2026-27](https://www.woodmac.com/press-releases/as-data-centres-double-electrification-and-grid-resilience-become-a-key-driver-of-energy-security/)\n- [Regards of Wall Street — week ahead](https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026)\n- [CMC Markets — week ahead](https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings)\n- [MarketScreener — Octave spin-off](https://www.marketscreener.com/news/hexagon-ab-completed-the-spin-off-of-octave-intelligence-plc-ce7f5dddd18ffe25)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "December is the season for queues. Queues for parcels, queues for parking, queues at the till. But this year the queue that really matters in America is the one to plug into the grid."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And this week we finally find out who pays to make that queue move. Which, it turns out, is the whole game."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Sunday the sixth of December, this is the A I P Morning Brief, I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. Good morning, and yes, we work Sundays. The grid doesn't take weekends off, apparently."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Top story: every major American grid operator has now filed new rules for connecting data centres and other huge electricity users, and the comment windows close this week. The common principle is simple. If you cause the upgrade, you pay for it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And here in Britain, National Grid has locked in three point two billion pounds of financing for transmission, with the state's own National Wealth Fund putting in the first one point two billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Later we've got a five-year, ten billion dollar grid plan in Michigan, a very large number from Wood Mackenzie, and a busy week for markets. And joining us for the two lead stories is Priya, our regulation specialist."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So let's start in the US. Back in June, the Federal Energy Regulatory Commission, FERC, sent six show-cause orders, one to each of the regional grid operators it oversees. PJM, MISO, the Southwest Power Pool, California's operator, New York's and New England's."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A show-cause order being the regulatory version of \"explain yourself\"."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Pretty much. FERC said their tariffs might be unjust and unreasonable because there were no clear rules for connecting very large loads. Data centres, mostly. All six have now filed their answers, and the deadlines for comments land between the fourth and the sixteenth of December. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why did FERC go down this route rather than writing one national rule?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Speed, mainly. The Department of Energy had actually asked FERC for a full rulemaking, which would have taken years. Show-cause orders let FERC push each region to fix its own tariff now, while the data-centre wave is actually arriving. The trade-off is you get six different answers instead of one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the answers are quite different, aren't they?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "In detail, very. PJM wants to study generators and large loads together in a single twelve-month process, with anything over fifty megawatts counting as large. MISO proposes a two hundred and fifty thousand dollar review fee and an agreement that keeps upgrade costs off everyone else's bill. The Southwest Power Pool has the most interesting design: a safe harbour of five hundred thousand dollars per megawatt, and a cap of twenty-five million dollars on upgrade costs that can be spread across all customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So above that, the data centre pays."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. And California and New York are offering interim or non-firm service, so a flexible load can connect sooner if it agrees to be curtailed when the grid is tight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why that matters for anyone in asset investment planning. For decades the default was that grid upgrades get socialised. Everyone pays a bit. What these filings do is make cost causation the rule. Every upgrade has to be attributed to whoever caused it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which sounds tidy. Is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's tidy on paper. In practice, a utility now has to show, upgrade by upgrade, which customer it's for, which load-growth scenario justified it, and what happens to that asset if the data centre never arrives. That's not an engineering question any more. It's an evidence and planning question."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And regulators are going to ask the stranded-asset question very directly. If a hyperscaler signs up, you build a substation, and then they go somewhere else, who's left holding it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the capex becomes more bankable, because somebody signed up to pay..."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...but more contingent, because it can disappear if the customer walks. That's the tension."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how confident are you that this actually changes buying behaviour, rather than just generating paperwork?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence on direction. The base case is that transmission owners keep their large-load capex plans but need better scenario and cost-attribution tools, and deal timing broadly holds. The best case is that these rules become an explicit trigger in twenty twenty-seven, as utilities rebuild plans around customer-funded upgrades."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The rules get stuck in litigation, and that uncertainty makes utilities pause anything driven by large loads for a quarter or two, including the software scope attached to it."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back slightly on how much litigation risk there is. These are compliance filings to FERC's own orders, so the big fights will be about the numbers, the thresholds and the caps, not the principle. And the principle that the causer pays is very hard to argue against when bills are this high."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Though fighting about the numbers can still take a year."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It can. That's FERC."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should people watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Comment deadlines this week: PJM and MISO on the seventh, the Southwest Power Pool around the ninth and tenth, New York on the fourteenth, California on the sixteenth. Then the North American Electric Reliability Corporation's proposed reliability standards for large loads, with comments due on the seventeenth. FERC itself won't rule until next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Stay with us, Priya, because our second story is closer to home. On Thursday, National Grid Electricity Transmission announced a three point two billion pound financing package."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One point two billion from the National Wealth Fund, and two billion from commercial banks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Bank of America and Lloyds coordinated, Lloyds led the syndicate. The money goes to the first wave of projects under Ofgem's accelerated strategic transmission investment framework, plus substations, pylons and overhead lines, including Yorkshire GREEN, which is part of what National Grid calls the Great Grid Upgrade."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the context is big. National Grid talks about thirty-one billion pounds of transmission investment over five years in England and Wales, inside a wider forty billion pound programme."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, remind us how this fits with the price controls."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "So the current transmission price control, RIIO-3, started in April this year. Ofgem's final determinations last December approved roughly twenty-eight billion pounds for transmission and gas networks. The accelerated framework sits alongside that. It was designed so the most urgent projects for connecting new generation didn't have to wait for the normal approval cycle."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the spending was already approved. What does the financing add?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Certainty of delivery. Approval tells you you're allowed to recover the cost. Financing tells you the money's actually there to spend. And having a public lender take the first slice makes it easier and cheaper to bring in private banks. The National Wealth Fund has done similar deals with SSEN Transmission and ScottishPower."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's the interesting bit for me. The state is using its balance sheet to pull private debt in. That lowers delivery risk on these projects, which is good. But it also raises scrutiny."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Because public money comes with questions."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. A public lender, and Ofgem, will want to see that the money goes to the highest-value projects and lands on schedule. Value for money and delivery tracking, project by project."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And remember, on Friday we talked about the distribution networks asking for forty-seven point three billion pounds for the next control period. I'd be surprised if this financing model doesn't get extended to distribution in some form."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd agree with that. It's a template."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence and scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. Base case: UK transmission spending stays on track, and buying stays tied to delivery tracking, portfolio reporting and preparing for the next control period. Best case: public co-financing comes with stronger value-for-money reporting requirements, which pulls forward investment-planning upgrades."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the risk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Supply chain. If transformers and cables can't be delivered fast enough, physical delivery slows, and network owners divert budget from systems to construction to catch up."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Which is a real risk. The financing is the easy part now. Steel, copper and skilled people are the hard part."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What do we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Further National Wealth Fund grid loans, especially any to distribution networks. Ofgem's methodology work for the next distribution price control through twenty twenty-seven. And the delivery milestones on the accelerated projects, because the framework ties incentives to delivering on time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you, that was really helpful."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure. Enjoy the rest of your Sunday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "To Michigan now. On the first of December, Consumers Energy filed a long-term reliability roadmap with the Michigan Public Service Commission. More than ten billion dollars over five years."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's a lot of poles."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And a lot of holes. It includes burying more than three thousand two hundred miles of overhead lines, a five-year tree-trimming cycle across more than fifty-one thousand miles, rebuilding key circuits and more automated restoration, so that in targeted areas no single outage hits more than five hundred customers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the backstory matters. Consumers has been under real regulatory pressure on reliability. The commission ordered improvements in twenty twenty-five after a major audit of the distribution system, and it's since approved yearly reliability action plans. So this roadmap is partly the utility getting ahead of its regulator."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a Michigan filing matter to the rest of us?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's the template regulators are pushing. A multi-year, risk-ranked plan, not a rate case every few years with a big lump of spending attached. And undergrounding is extremely expensive per mile, so the commission is going to want every segment justified against outage risk and customer impact."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings back yesterday's theme. Regulators approving roughly half of what's asked, and only where it's proven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. I'd still call this high confidence, though it's one utility. Base case, the commission accepts the direction but trims or phases parts of it, and other Midwest utilities copy the format. Best case, multi-year roadmaps become standard, which creates an annual re-planning need. Worst case, affordability wins and undergrounding gets cut hard."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. Isn't burying lines the kind of thing that always gets cut first? It's the most expensive thing in the plan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Often, yes. But that's actually the argument for better prioritisation. If you can show which three hundred miles deliver most of the benefit, you protect those. What you can't defend is three thousand miles at an average price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Watch for the commission's procedural schedule, responses from the Attorney General and consumer groups, and CMS Energy's capital update with its fourth-quarter results early next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our fourth story is a very big number. Wood Mackenzie's latest Energy Transition Outlook says electrification and grid infrastructure make up more than half of a one hundred and forty-seven to one hundred and eighty-nine trillion dollar investment opportunity out to twenty sixty."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Trillion with a T. And over thirty-four years, which is worth saying."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "They also say global power demand is on track to double by twenty sixty, data centres drive a fifth of demand growth to twenty thirty, and data-centre capacity doubles between now and twenty thirty."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at medium confidence as a business signal. Long-range scenarios aren't forecasts, and nobody's budget is set by a twenty sixty number. The bit I'd actually use is quieter. Transformer and cable wait times have almost doubled in five years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why is that the interesting part?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because when you can't get a transformer for years, deciding which project gets the scarce equipment first becomes an investment-optimisation problem. Scarcity is the best argument for prioritisation there is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the base case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Supports the long-term demand story, no near-term change. Best case, lead-time constraints push utilities into portfolio optimisation sooner. Worst case, supply limits delay physical programmes, and the systems spend tied to them slips too. Watch for lead-time commentary on utility earnings calls in the new year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, the week ahead, because it's a big one. Friday was rough for tech. The Nasdaq fell about two point four percent, the S and P five hundred about one and a half."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Broadcom fell nearly eight percent after a report that OpenAI's revenue is running below its targets. Arm fell about ten. The AI trade had a wobble."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then on Wednesday, the Fed. Markets put the odds of a quarter-point hike to four to four and a quarter percent at well over ninety percent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the hike itself isn't the news. The dot plot is. Futures now imply two more hikes next year, down from three before the weak jobs report."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Adobe reports the same evening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which I think is the most useful software read of the week. Guidance is six point eight to six point eight five billion dollars of revenue, and analysts are sitting at the top of that range. The question is whether AI features are lifting revenue per customer, or just protecting it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And with the ten-year Treasury above five percent..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...investors are paying for proven monetisation, not AI roadmaps. High confidence on that. Base case, the Fed hikes as expected, software multiples stay compressed, and enterprise buyers keep focusing on payback. Best case, Adobe shows clear AI-driven upsell and that supports value-based pricing across the industry. Worst case, a hawkish dot plot plus weak AI monetisation reprices software again, and procurement teams push harder on discounts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse, then. Beyond the Fed, the Bank of Canada also meets on Wednesday, US inflation for November lands Thursday, and the US government's funding runs out on Friday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Prediction markets put the shutdown odds fairly low, around sixteen percent. Then the Bank of England and the European Central Bank both meet on the seventeenth, with another Bank of England rise widely expected after November's move to four percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for utilities, yields above five percent mean their cost of debt is rising faster than their allowed returns reset."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which squeezes regulated earnings until the next rate case, and makes every regulator a bit tougher on bills. Also worth noting: Octave, the business Hexagon spun off in May, which includes its enterprise asset management software, is now a standalone public comparison to keep an eye on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Takeaways for the business. Jordan, you first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO. Grid capex is now funded in the UK and getting its cost rules in the US, but rates are going up. Ask for a sensitivity on US pipeline timing for utilities with big large-load queues. What slips if FERC's process runs into the middle of next year?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And re-check the currency assumptions after the central bank meetings on the ninth and the seventeenth, because sterling will move on them."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales. A talking point for US transmission accounts: when the data centre pays for the upgrade, you have to prove which upgrade it caused, and what happens if it never shows up. That's scenario planning plus cost attribution, project by project."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for anyone selling to a utility with a Michigan-style roadmap, the line is simpler. Your regulator now wants a ranked plan every year, not every few years."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing. A short piece, something like \"the causer pays: what the new large-load rules mean for your capital plan\", timed for January once the comment window closes. And use the transformer lead-time point as a hook. When equipment is scarce, prioritisation is everything."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a good headline, actually. Anything for pricing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the deal desk. If Adobe or the Fed reprice software this week, expect procurement to push harder on discounts before year-end. Have the value and payback evidence ready rather than conceding on price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for product teams: watch whether planning tools start adding large-load scenarios and cost attribution, because regulators may soon want customer-funded and shared upgrades shown separately in filings."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good one. That's the week, really. The money's there, the rules are arriving, and the proof bar keeps going up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thanks to Priya for joining us, and thanks to you for spending part of your Sunday with us. The written brief, with all the sources, is in the show notes."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Enjoy what's left of the weekend. The Fed will still be there on Wednesday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sadly. See you tomorrow."
+  }
+ ]
+}
