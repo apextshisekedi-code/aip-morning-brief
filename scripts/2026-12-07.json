@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-07",
+ "title": "AIP Morning Brief — 7 Dec — More to spend, less to earn",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Monday 7 December 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** WEC Energy has locked in a $47.5bn five-year capital plan for 2027–31, $10bn bigger than its last one, with 2027 guidance and a funding plan filed on Friday. It comes a month after Wisconsin's regulator cut its allowed return on equity to 9.5% and trimmed its rate rises. US utility capex keeps growing, but each extra dollar costs more to fund and is harder to defend. This week's central-bank run (RBA Tuesday, Fed and Bank of Canada Wednesday, US CPI Thursday) will set what that money costs.\n\n## Stories\n\n**1. WEC Energy adds $10bn to its plan as Wisconsin's regulator squeezes returns** · Confidence: HIGH (R5 / S4 / T3 / I4 = 4.0) · Metrics touched: US pipeline, deal size, win rate, expansion\n\n*What happened.* In an 8-K on 4 December, WEC Energy Group confirmed a $47.5bn capital plan for 2027–2031, up from $37.5bn for 2026–2030. It also gave 2027 EPS guidance of $5.97–$6.07. Generation accounts for almost all of the increase: +$8.4bn, taking it to $21.2bn. Transmission (its ATC stake) adds $1.2bn, electric and gas distribution add about $0.5bn each, and LNG falls by $0.6bn. The plan covers about 4.9GW of new data-centre load through 2031, including 3.2GW for Microsoft in southeast Wisconsin and 1.3GW at the Vantage campus in Port Washington. When the plan was first flagged in late October, about 45% of it was tied to data-centre needs. Funding: $5.1–5.5bn of new common equity, $4–5bn of hybrids and about $19bn of extra debt. *Background:* On 5 November the Wisconsin PSC cut We Energies' and WPS's allowed ROE from 9.8% to 9.5%. It approved rises of 3.9% (2027) and 3.5% (2028) for We Energies and ordered a refund of more than $25m. Typical We Energies residential bills rose 33% between 2022 and 2026, according to the Citizens Utility Board.\n\n*Why it matters (opinion).* This is the US pattern in one state: a large capex step-up, mostly in generation, meeting a regulator that's paring returns and cutting anything it sees as \"no customer benefit\". The mechanics: with a lower allowed ROE, more equity issuance and a 10-year Treasury above 5%, the margin between earned and allowed returns shrinks. Utilities respond by ranking projects harder and documenting prudence for the next filing, and that's exactly what AIP does. Second-order effects: generation-heavy plans can squeeze distribution and asset-renewal budgets inside a capped bill envelope, so the argument for optimising \"what we don't do\" gets stronger. Regulators elsewhere in the Midwest will copy the large-customer tariff approach, ring-fencing data-centre costs. Expect more utilities to split portfolios into \"customer-funded growth\" and \"ratepayer-funded reliability\", each with its own evidence trail.\n- **Base:** US utility demand for portfolio optimisation holds up; deals focus on rate-case defensibility, with timing tied to filing calendars.\n- **Best:** Capex step-ups plus ROE pressure make value-per-dollar ranking a board-level ask, lifting deal size and expansion into new business units (illustrative).\n- **Worst:** Generation projects soak up management attention and budget, and T&D planning upgrades slip a quarter or two.\n- **What to watch:** The PSC's written orders on WEC's rates (due within weeks); WEC's Q4 call in early 2027; other Midwest utilities' 2027–31 plan rollovers.\n- Sources: [WEC 8-K summary](https://www.thefilingfool.com/filing/0000783325-26-000117) · [BizTimes](https://biztimes.com/wec-energy-groups-plan-to-spend-47-5-billion-by-2031-is-a-10-billion-increase/) · [GCN – Wisconsin PSC](https://gcn.com/?p=23668)\n\n**2. EU agrees the second half of its grids package: one planning scenario, shared costs and congestion cash ring-fenced** · Confidence: MEDIUM (R5 / S3 / T2 / I3 = 3.25) · Metrics touched: EU pipeline timing, deal size, product fit\n\n*What happened.* On 2 December the Council and Parliament reached a provisional deal revising the TEN-E regulation, which covers cross-border grids, pipelines and subsea cables. Under the deal, the Commission will publish an EU-wide planning scenario for electricity, hydrogen and gas to 2050 every four years, and that scenario will feed into project selection and the ten-year network plans. There's a new priority category for the security and resilience of *existing* electricity infrastructure, which includes emergency repair of interconnectors and subsea cables. Costs will be shared more evenly among the countries that benefit. Grid operators will also have to put a rising share of congestion income into projects that ease bottlenecks: 10% from 2028, rising to 30% by 2032 (the Commission had proposed 25%). *Background:* This completes the package after the 18 November permitting deal. Congestion cost the EU €5.2bn in 2022 and could reach €26bn by 2030, according to Commission estimates. ENTSO-E welcomed the deal but warned that delivery depends on permitting and supply chains.\n\n*Why it matters (opinion, caveated).* A common scenario plus ring-fenced money forces TSOs to show system-wide value project by project. That's portfolio optimisation under a shared set of assumptions. The resilience category matters too, because it puts money behind the condition of existing assets, not just new builds. The caveats: formal adoption and legal-linguistic revision come first, congestion money only starts flowing in 2028, and TSO procurement moves slowly.\n- **Base:** European TSO interest in scenario-based planning grows through 2027, with deals firming as national regulators apply the rules.\n- **Best:** Resilience funding and the new scenario push TSOs to upgrade planning tools ahead of the next ten-year network development plan cycle.\n- **Worst:** Adoption drags, and TSOs keep planning in spreadsheets until 2028 money is visible.\n- **What to watch:** Formal Council and Parliament endorsement; the Commission's first EU planning scenario; national regulators' treatment of congestion income.\n- Sources: [Brussels Times](https://www.brusselstimes.com/eu-affairs/2433219/new-eu-energy-agreement-targets-grid-bottlenecks-and-resilience-upgrades) · [ENTSO-E](https://www.entsoe.eu/news/2026/12/02/eu-grids-package-entso-e-statement-on-ten-e-provisional-agreement/) · [Factrail](https://factrail.ai/articles/eu-ten-e-grids-package-cross-border-energy-costs-security-december-2026) · [Consilium](https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/)\n\n**3. Central-bank week: the Fed and Bank of Canada expected to hike on Wednesday, the RBA expected to hold** · Confidence: HIGH (R5 / S5 / T5 / I4 = 4.75) · Metrics touched: cost of capital, FX in guidance, deal cycle length\n\n*What happened.* All 93 economists in a poll published last week expect the Fed to raise rates by a quarter point on Wednesday 9 December (7pm UK), from 3.75–4.00% to 4.00–4.25%. A majority expect at least one more hike by March. PCE inflation is running at about 3.5%. Futures imply two more hikes in 2027. The 10-year Treasury hit 5.08% on 3 December. The Bank of Canada decides the same day; aggregator consensus has it going from 2.5% to 2.75% (treat that consensus with care). The RBA decides tomorrow, at 4.85% after a 6–3 vote to hike in November, and CommBank expects a hold. US November CPI follows on Thursday. Markets had priced about 21bp of BoE tightening for 17 December. GBP/USD ended November around 1.30–1.31, its lowest since March 2025.\n\n*Why it matters (opinion).* Higher policy rates feed into utility cost of capital and allowed returns with a lag. In the meantime they raise financing costs and push regulators towards affordability, which is the WEC story. For SaaS, higher discount rates hit long-duration growth multiples, and a strong dollar changes reported numbers for any company with mixed-currency revenue.\n- **Base:** The Fed and BoC hike as expected and markets look past it. Utility software deals proceed, with extra procurement scrutiny.\n- **Best:** Softer CPI on Thursday caps the cycle, yields ease and SaaS multiples stabilise into year-end.\n- **Worst:** A hawkish Fed \"dot plot\" plus hot CPI pushes the 10-year further above 5%, and stretched utilities defer discretionary IT for a quarter.\n- **What to watch:** RBA (Tue 8 Dec), Fed and BoC (Wed 9 Dec), US CPI (Thu 10 Dec), BoE and ECB (17 Dec).\n- Sources: [Political.org – Fed poll](https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/) · [Regards of Wall Street – week ahead](https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026) · [CommBank – RBA](https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html) · [Forex Fundamentals – BoC](https://forexfundamentals.com/economic-calendar/boc/2026-12-09) · [Pound Sterling Live](https://www.poundsterlinglive.com/usd/23966-pound-to-dollar-under-pressure-until-fed-meets)\n\n**4. Thames Water: record investment, rising debt and two creditor deadlines this month** · Confidence: MEDIUM (R5 / S3 / T3 / I2 = 3.25) · Metrics touched: UK water pipeline timing, churn risk (sector-level), pricing power\n\n*What happened.* In the six months to 30 September, Thames invested a record £1.52bn (+21%). Pre-tax profit fell to £156m from £414m, and debt rose to £19.81bn. The creditor consortium's revised rescue is worth about £10bn: £3.5bn of equity, more than £6.5bn of new debt and a 40% (£6.4bn) write-down of creditors' claims. Ofwat is expected to decide early in the new year, and the government can veto. Separately, the restructuring plans that extend Thames's \"stable platform period\" have a deadline of 11 December for creditors to sign up and creditor meetings on or around 17 December. About 90% of creditors by value had already signed.\n\n*Why it matters (opinion, caveated).* Thames shows UK water's split in its most extreme form: investment is at record highs while the balance sheet is fragile. The mechanics: a rescue that writes down debt but needs regulatory leniency will come with tight Ofwat scrutiny of every pound of AMP8 spend. That favours rigorous investment justification, and also puts heavy pressure on anything discretionary. Other stretched water companies face the same pressure in a milder form.\n- **Base:** Plan meetings pass, and Ofwat's decision in early 2027 sets the tone for sector-wide spending discipline. Software buying across UK water stays cautious but continues.\n- **Best:** A clean recapitalisation releases pent-up planning and asset-health programmes across the sector in 2027.\n- **Worst:** Rejection and special administration freeze discretionary spend and add uncertainty for the whole UK water supply chain.\n- **What to watch:** 11 Dec sign-up deadline; ~17 Dec plan meetings; Ofwat's reopener decision (by 15 Dec) and its Thames ruling early in 2027.\n- Sources: [ITV](https://www.itv.com/news/2026-12-03/profits-fall-and-debts-rise-for-thames-water-in-heatwave-hit-first-half) · [Thames Water notice](https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-notice-of-plan-meetings)\n\n**5. Ofgem approves 7.65GW of long-duration storage, the first in about 40 years** · Confidence: MEDIUM (R5 / S2 / T2 / I2 = 2.75) · Metrics touched: UK pipeline (adjacent asset classes)\n\n*What happened.* On 4 December Ofgem approved 16 projects (7,645MW) for its cap-and-floor regime. They include pumped hydro, compressed air, lithium-ion and flow batteries, picked from 77 eligible projects. Consumers top up revenue below the floor and receive revenue above the cap. NESO modelling estimates savings of more than £10bn. *Why it matters (opinion):* this is regulated, multi-decade asset capex on a new asset class, which means new owners will need lifecycle planning. It's adjacent to Copperleaf's core rather than central to it. More application windows are promised but have no date.\n- **Base:** Small, slow-burn pipeline among storage owners and the utilities partnering with them.\n- **Best:** Cap-and-floor milestones need auditable asset plans, which opens a niche.\n- **Worst:** No near-term software demand while projects stay in construction.\n- **What to watch:** Ofgem's call for input on future windows.\n- Sources: [News Anyway](https://newsanyway.com/2026/12/04/ofgem-approves-16-long-duration-storage-projects-adding-7-65gw) · [Ofgem](https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects)\n\n## Macro & SaaS pulse\n- **AI scare hits tech:** Friday's Nasdaq fell 2.37% and Broadcom fell 7.8% after a WSJ report that OpenAI's annualised revenue had stalled at about $50bn, nearly 20% below its Q4 target. The S&P 500 finished the week flat at 7,297. ([The Next Web](https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall) · [Regards of Wall Street](https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026))\n- **Adobe reports Wednesday** (guide $6.80–6.85bn revenue). It's the first print under new CEO Anil Chakravarthy, and it'll be read for how paid AI adoption and retention are holding up. ([JournalArta](https://journalarta.com/en/2026/12/07/broadcom-anthropic-adobe-stocks-to-watch-december-7-11-2026/))\n- **Nasdaq-100 reshuffle:** results are due Friday 11 Dec. Anthropic, which listed in November, joins on 21 Dec, adding another large AI name to the benchmarks SaaS valuations are compared against. ([JournalArta](https://journalarta.com/en/2026/12/07/broadcom-anthropic-adobe-stocks-to-watch-december-7-11-2026/))\n- **Rates:** US 10-year at 5.08% (3 Dec); dollar index near year highs; GBP/USD around 1.30–1.31. ([Pound Sterling Live](https://www.poundsterlinglive.com/usd/23966-pound-to-dollar-under-pressure-until-fed-meets))\n\n## Takeaways for the business\n1. **[CFO/Finance]** This week could move both the discount rate and the dollar. Before the CFO conversation, rerun the FY27 plan's FX and rate sensitivities against a 5%+ US 10-year and GBP/USD near 1.30. Flag which line items move most (USD-denominated revenue and costs, any variable-rate cost of funds). Ask: \"Do we refresh the outlook after Thursday's CPI, or hold until 17 December?\"\n2. **[Sales]** Talking point for US utility sellers: \"WEC just added ten billion dollars to its plan a month after its regulator cut the allowed return. More to spend, less room for error. Every project now needs a defensible rank and an evidence trail for the next rate case.\" Ask sales leaders to list the accounts with a plan rollover or rate decision in the next two quarters and lead with prudence and defensibility, not features.\n3. **[Marketing]** The EU's new planning scenario and resilience category are a ready-made European campaign: \"plan to one scenario, prove system-wide value, protect the assets you already have.\" Ask marketing for a TSO-focused explainer or webinar in Q1, timed before national regulators set congestion-income rules.\n4. **[Customer Success]** UK water's cash squeeze (Thames is the extreme case) means renewals across the sector will face value-for-money questions. Ask CS to prepare outcome evidence (avoided spend, risk reduction, regulatory submissions supported) for water accounts renewing in H1 2027. Keep it at sector level; no assumptions about any individual customer.\n\n## Sources\n- WEC 8-K summary: https://www.thefilingfool.com/filing/0000783325-26-000117\n- BizTimes, WEC plan: https://biztimes.com/wec-energy-groups-plan-to-spend-47-5-billion-by-2031-is-a-10-billion-increase/\n- GCN, Wisconsin PSC: https://gcn.com/?p=23668\n- Brussels Times, TEN-E: https://www.brusselstimes.com/eu-affairs/2433219/new-eu-energy-agreement-targets-grid-bottlenecks-and-resilience-upgrades\n- ENTSO-E statement: https://www.entsoe.eu/news/2026/12/02/eu-grids-package-entso-e-statement-on-ten-e-provisional-agreement/\n- Factrail, TEN-E: https://factrail.ai/articles/eu-ten-e-grids-package-cross-border-energy-costs-security-december-2026\n- Political.org, Fed poll: https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/\n- Regards of Wall Street, week ahead: https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026\n- CommBank, RBA: https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html\n- Forex Fundamentals, BoC: https://forexfundamentals.com/economic-calendar/boc/2026-12-09\n- Pound Sterling Live: https://www.poundsterlinglive.com/usd/23966-pound-to-dollar-under-pressure-until-fed-meets\n- ITV, Thames Water: https://www.itv.com/news/2026-12-03/profits-fall-and-debts-rise-for-thames-water-in-heatwave-hit-first-half\n- Thames Water notice: https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-notice-of-plan-meetings\n- News Anyway, Ofgem LDES: https://newsanyway.com/2026/12/04/ofgem-approves-16-long-duration-storage-projects-adding-7-65gw\n- The Next Web, OpenAI: https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall\n- JournalArta, week ahead: https://journalarta.com/en/2026/12/07/broadcom-anthropic-adobe-stocks-to-watch-december-7-11-2026/\n\n*Today's searches turned up no fresh FT, Bloomberg or Economist pieces on these specific stories. Bloomberg's coverage of the AI sell-off is referenced via [BGov](https://news.bgov.com/esg/openai-revenue-slowdown-report-fuels-global-ai-selloff).*\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Ten billion dollars more to spend. Three-tenths of a percentage point less to earn on it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's Wisconsin, in two sentences. And honestly, Jordan, it might be the whole American utility story for twenty twenty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It might. A utility rips up its plan and makes it much bigger, a month after its regulator told it to tighten its belt."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hello, and good morning. It's Monday the seventh of December, you're listening to the A I P Morning Brief, I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Coffee's strong, which is just as well, because it's a busy week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It is. Later on, Priya, our regulation specialist, joins us for Wisconsin and for Brussels. And Marcus, our capital markets specialist, takes us through a week with three central bank decisions in it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Plus Thames Water's creditor deadlines, and a quick look at energy storage in Britain."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in the Midwest. On Friday, W E C Energy Group, which owns We Energies and Wisconsin Public Service, filed updated investor materials with a capital plan of forty-seven and a half billion dollars for twenty twenty-seven to twenty thirty-one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Up from thirty-seven and a half billion for the previous five years. So ten billion more, about twenty-seven percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "They first flagged the bigger number in late October, but Friday's filing adds the detail: guidance for next year and how they'll pay for it. And joining us to unpack it is Priya. Good morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. And yes, the detail is where it gets interesting. Of that extra ten billion, eight point four billion goes to generation, so generation alone is now twenty-one point two billion. Transmission gets about one point two billion more, and electric and gas distribution about half a billion each."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's mostly power stations, not wires."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Mostly power stations. The driver is data centres, roughly four point nine gigawatts of new load through twenty thirty-one. About three point two gigawatts of that is Microsoft in southeast Wisconsin, and another one point three is a data centre campus at Port Washington. When the plan first came out, the company tied about forty-five percent of the spending to data centre needs."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the regulator part of this?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Back on the fifth of November, the Public Service Commission of Wisconsin cut the allowed return on equity for We Energies and Wisconsin Public Service from nine point eight percent to nine point five. It approved bill rises of three point nine percent for We Energies in twenty twenty-seven and three point five in twenty twenty-eight, well below what was asked, and ordered a refund of more than twenty-five million dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the commission said quite plainly that it was cutting spending that gave customers no benefit."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It did. The context is affordability. The Citizens Utility Board says a typical We Energies household bill went up about thirty-three percent between twenty twenty-two and this year. So you've got a regulator under real pressure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does a utility respond to that by going bigger?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the demand is real and largely contracted. Data centre customers on a special large-customer tariff are, in theory, paying their own way. But here's why that matters for the rest of the plan. The bill envelope for ordinary customers hasn't got any bigger. If anything it's smaller."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...and anything that looks like it serves the general customer base gets examined much harder. Distribution renewal, asset replacement, reliability programmes. All the boring, essential stuff."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. If data centres pay for their own generation, why would it squeeze the rest?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Two reasons. Management bandwidth and the balance sheet. W E C says it'll raise roughly five to five and a half billion dollars of new common equity over the plan, four to five billion of hybrid securities, and about nineteen billion of extra debt. Every pound, sorry, every dollar of that is more expensive with the ten-year Treasury above five percent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the allowed return just went down. So the gap between what you pay for capital and what you're allowed to earn is narrowing. When that happens, utilities do two things. They rank projects much more ruthlessly, and they document everything for the next rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is, to put it mildly, the core job of investment planning software."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. I'd put this at high confidence as a signal. My base case: demand for portfolio optimisation in American utilities holds up, and the selling conversation moves towards defensibility. Can you show the regulator why this project and not that one?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Big capex step-ups combined with return pressure make value-per-dollar ranking a board-level question. That tends to mean bigger deals and expansion into more business units, but treat that as illustrative."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Can I push back slightly on the optimism?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Please."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Generation projects of this size swallow a utility's attention. The people who'd sponsor a planning upgrade in distribution might be told to wait until the gas plants are financed. So I'd say there's a real risk that some transmission and distribution planning work slips a quarter or two."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. That's my worst case, more or less. Not cancelled, just deferred, because the generation programme comes first."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are other regulators likely to do?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Copy the large-customer tariff. We're seeing it across the Midwest: ring-fence data centre costs, protect households, and scrutinise the rest. Utilities will increasingly split their portfolios into customer-funded growth and ratepayer-funded reliability, each with its own evidence trail."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should people watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The commission's written orders on the rate cases, which are due within weeks. Then W E C's fourth-quarter results early next year, and whether other Midwest utilities roll their plans forward with similar step-ups."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, stay with us, because there's a European version of this argument. Last Wednesday, the second of December, E U governments and the European Parliament reached a provisional deal on the second half of the grids package."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is the T E N dash E regulation. Trans-European Networks for Energy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thank you, Jordan. Cross-border grids, pipelines, subsea cables. It follows the permitting deal on the eighteenth of November. Priya, what's actually changed?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Three things. First, the Commission will publish an E U-wide planning scenario every four years, covering electricity, hydrogen and gas out to twenty fifty. That scenario then feeds into which projects get selected and into the ten-year network plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "One set of assumptions for everybody."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Second, there's a new category of priority project for the security and resilience of existing electricity infrastructure. That includes emergency repairs of interconnectors and undersea cables. Third, money. Costs get shared more evenly between the countries that benefit, and grid operators have to put a growing share of their congestion income into projects that relieve bottlenecks. Ten percent from twenty twenty-eight, rising five points a year to thirty percent by twenty thirty-two."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Commission had asked for twenty-five, so governments actually went higher. That's unusual."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And remind me why congestion matters so much."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because it's expensive. The Commission estimates congestion cost the E U about five point two billion euros in twenty twenty-two, and that could reach twenty-six billion a year by twenty thirty. That's money spent paying generators to switch off in one place and switch on somewhere else."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So here's my take, and I'd call it medium confidence. A common scenario plus ring-fenced money means transmission operators have to prove system-wide value, project by project, against shared assumptions. That's portfolio optimisation, basically by law."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd add the resilience category. For years, European grid policy has been about new lines. This puts money behind the condition of assets you already own. That's a different planning problem, and frankly a more familiar one for asset management teams."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But we've been here before with Brussels. What are the caveats?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Plenty. It's provisional. It needs formal endorsement, then legal and linguistic revision. The congestion money doesn't start until twenty twenty-eight. And transmission operators aren't fast buyers."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And ENTSO-E, the body that represents Europe's transmission operators, welcomed it but made the point that none of this matters unless you can actually build, which means permits and supply chains."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the base case is a slow build in European demand for scenario-based planning through twenty twenty-seven. Best case, the resilience money and the new scenario push operators to upgrade tools ahead of the next network plan. Worst case, adoption drags and everyone sticks with spreadsheets until the twenty twenty-eight cash is visible."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you. Always good to have you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks both. Enjoy the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, money itself. This is a big week for central banks, and joining us is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, Maya. Morning, Jordan. Yes, it's a full diary. The Reserve Bank of Australia goes first, tomorrow. Then on Wednesday, both the Federal Reserve and the Bank of Canada. Then American inflation figures on Thursday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Start with the Fed."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Every one of ninety-three economists in a poll last week expects a quarter-point rise on Wednesday, taking the range from three point seven five to four percent up to four to four and a quarter. A majority expect at least one more by the end of March. Inflation on the Fed's preferred measure is around three and a half percent, so nearly double target."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it'll be Chair Warsh's call, with his new projections alongside."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Right. The bigger story for your audience is the long end. The ten-year Treasury yield touched five point oh eight percent last Thursday. Futures now imply two more hikes next year, slightly fewer than before Friday's weak jobs figures, but still a tightening path."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Canada and Australia?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Bank of Canada is at two and a half percent, and market consensus on aggregator sites points to a rise to two and three-quarters, though I'd hold that loosely. The R B A is at four point eight five percent after hiking in November on a six to three vote, and most local economists, including Commonwealth Bank, expect a hold tomorrow."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And at home?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Bank of England meets on the seventeenth. As of last week, markets had priced most of a quarter-point hike. Sterling ended November around one dollar thirty to one dollar thirty-one, its weakest since March last year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's how I'd connect it. Higher rates hit utilities twice. The direct one is financing cost, which we just heard about with W E C. The indirect one is politics: higher bills, more affordability pressure, regulators shaving returns."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And for software, it's the discount rate. Long-duration growth stories get valued on cash flows years out, so a five percent ten-year is a headwind for multiples. You saw it on Friday, when the Nasdaq fell nearly two and a half percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That was the OpenAI story."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Partly. The Wall Street Journal reported that OpenAI's annualised revenue had stalled around fifty billion dollars, nearly twenty percent below its own fourth-quarter target. Broadcom fell nearly eight percent. When AI demand is questioned and yields are high, everything priced for future growth wobbles."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put the macro picture at high confidence in direction. Base case, the Fed and the Bank of Canada hike as expected, markets shrug, and utility deals carry on with a bit more procurement scrutiny."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Best case, a soft inflation number on Thursday convinces people the cycle is nearly done. Yields ease and software multiples steady into year-end."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worst case, a hawkish projection on Wednesday plus hot inflation on Thursday pushes the ten-year further above five, and stretched utilities defer discretionary information technology spend for a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Do you two agree on which matters more this week, Wednesday or Thursday?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thursday, for me. The Fed move is priced. The inflation print isn't."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd say Wednesday, actually. The new projections tell you where the Fed thinks rates settle, and that's what utility finance teams plug into their models."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "We'll agree to disagree."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure. Good luck with the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Back to Britain, and Thames Water. Half-year results last Thursday showed record investment of one point five two billion pounds in the six months to September, up twenty-one percent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Alongside pre-tax profit down to one hundred and fifty-six million pounds from four hundred and fourteen, and debt up to nineteen point eight billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there are two deadlines this month. Creditors have until the eleventh of December to sign up to an extension of what's called the stable platform period, and the meetings to approve the restructuring plans are on or around the seventeenth. About ninety percent of creditors by value have already signed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the bridge. The bigger rescue, from the creditor group, is about ten billion pounds: three and a half billion of equity, more than six and a half billion of new debt, and a forty percent write-down of what creditors are owed, about six point four billion. Ofwat, the water regulator, is expected to decide early in the new year, and the government can veto it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We've covered Thames a lot. Why does it matter today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's the sharpest version of what's happening across water. Investment at record highs, balance sheets under strain. Whatever deal Ofwat approves will come with very close scrutiny of every pound of the current five-year spending plan. That cuts both ways. It favours rigorous investment justification, and it puts anything discretionary under pressure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So your confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. Base case, the plan meetings go through, Ofwat's decision early next year sets the tone for spending discipline across the sector, and software buying in water stays cautious but continues. Best case, a clean recapitalisation releases pent-up asset-health programmes in twenty twenty-seven. Worst case, rejection and special administration freeze discretionary spending and spread uncertainty across the whole supply chain."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Ofwat's decision on mid-period cost reopeners is due by the fifteenth, so that's one to watch as well."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good catch. That one could matter almost as much for the rest of the sector."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Finally, something more cheerful. On Friday, Ofgem approved sixteen long-duration electricity storage projects, seven point six five gigawatts in total, under its cap-and-floor scheme. It's the first approval of its kind in Britain in about forty years."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Pumped hydro, compressed air, lithium-ion and flow batteries. Consumers top up revenue if it falls below a floor and get money back above a cap. The system operator's modelling suggests savings of more than ten billion pounds."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is this a software story?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Not yet. I'd call it medium confidence, but it's one to watch more than act on. It's a new class of regulated, multi-decade assets, and owners of regulated assets eventually need auditable lifecycle plans. But while these are in construction, near-term demand is small."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse on markets, then. Adobe reports on Wednesday, its first results under its new chief executive, and investors will be looking at whether paid A I features are actually bringing in money."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And on Friday we get the results of the Nasdaq one hundred reshuffle, with Anthropic, which listed in November, due to join on the twenty-first. So yet another big A I name in the benchmark that software valuations get compared against. Meanwhile the S and P five hundred finished last week basically flat, despite Friday's drop."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the chief financial officer. This week could move both the discount rate and the dollar. Rerun next year's plan sensitivities against a ten-year above five percent and sterling near one dollar thirty. Know which lines move most, and go in with one question: do we refresh the outlook after Thursday's inflation figure, or wait for the Bank of England on the seventeenth?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, have that answer ready before the C F O asks for it on Thursday afternoon."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales. Here's a talking point for anyone selling to American utilities: W E C just added ten billion dollars to its plan a month after its regulator cut the allowed return. More to spend, less room for error. Every project needs a defensible rank and an evidence trail for the next rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the ask for sales leaders is to list the accounts with a plan rollover or a rate decision in the next two quarters, and lead with defensibility, not features."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing. Europe's new planning scenario and resilience category are a ready-made campaign. Plan to one scenario, prove system-wide value, protect the assets you already have."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd make that a transmission-operator explainer or webinar in the first quarter, before national regulators decide how the congestion money gets spent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And one for customer success. Water companies are under real cash pressure, Thames being the extreme case. Renewals across that sector will face value-for-money questions, so prepare the outcome evidence now. Avoided spend, risk reduced, regulatory submissions supported."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Keep it at sector level, and start with anything renewing in the first half of next year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's it for today. Thanks to Priya and Marcus, and to you for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Big week. We'll be back tomorrow with whatever the R B A decides."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Have a good Monday, everyone. Take care."
+  }
+ ]
+}
