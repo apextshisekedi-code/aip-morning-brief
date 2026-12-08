@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-08",
+ "title": "AIP Morning Brief — 8 Dec — The load that may not turn up",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Tuesday 8 December 2026\n\nGuests: Marcus (capital markets specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** Bloomberg Intelligence has cut its 2027–30 forecast for \"neocloud\" AI data-centre spending by about 40%, from $1.27tn to $754.8bn. Power and AI stocks fell sharply on Monday. US utility capex plans lean heavily on data-centre load, so the questions now are which grid projects are certain, which depend on a big new load turning up, and who carries the risk if it doesn't.\n\n## Stories\n\n### 1. AI data-centre spending forecast cut by 40%; the load growth behind utility capex plans now needs a stress test\n**Confidence: HIGH** (Reliability 4 / Scope 4 / Time 4 / Impact 3 = 3.75) · **Metrics touched:** US pipeline timing, deal size, win rate, pricing power\n\n**What happened.** On Monday Bloomberg Intelligence cut its 2027–30 capex forecast for neoclouds (CoreWeave, Nebius, Iren and others) to $754.8bn from $1.27tn, about $515bn lower. It also trimmed Microsoft by 11% and Amazon by 2%, and now sees spending growth falling from about 40% in 2027 to high single digits in 2028. The analyst blames financing, permitting and construction problems, not weak demand. Markets reacted fast. Bloom Energy fell 9.6%, GE Vernova 6.9%, Nvidia about 6% and Nebius 7.9%. The Nasdaq fell 1.5% and the S&P 500 fell 1.0%. This follows Gartner's October warning of a roughly $5tn gap between AI infrastructure spending and AI revenue through 2030. It also follows Friday's report that OpenAI's revenue run rate had stalled.\n\n**Background.** Large-load growth is the main reason US utilities have been resetting their five-year plans upwards: Duke at about $103bn, AEP at about $100bn, and last week WEC at $47.5bn, $10bn more than its previous plan. At the same time, US grid operators are writing \"the causer pays\" large-load connection rules (comments close this week). Those rules decide who is left holding grid upgrades if a data centre is never built.\n\n**Why it matters (opinion).** This is not a cancellation wave. No orders were reported cancelled, and the hyperscalers barely moved. But the most speculative slice of load is now in doubt: neocloud and financed campuses, often in the queue with many duplicate requests. Expect boards, regulators and consumer advocates to ask utilities to re-test their load forecasts, phase their large-load capex, and show what happens to bills if the load doesn't come. That moves the planning question from \"how fast can we build\" to \"what do we build first, and what can wait\". This is scenario-based portfolio optimisation. Second-order effects: transformer and turbine suppliers lose some pricing power. Reliability and replacement programmes look relatively safer. Utilities with customer-funded upgrade rules are better protected than those that socialised the costs.\n\n- **Base:** Utilities keep headline capex plans, but regulators and boards ask for staged, re-tested load cases. Demand for scenario planning rises and deal timing is broadly unchanged.\n- **Best:** Uncertainty itself becomes the buying trigger (\"show me the plan under both load cases\"), which supports larger scope and faster decisions in 2027 (illustrative).\n- **Worst:** A visible data-centre pullback in 2027 forces utilities to re-cut growth programmes. Planning and IT budgets freeze for one or two quarters while plans are rebuilt.\n\n**What to watch:** Comments on the FERC large-load filings this week. Oracle's results (expected 14 Dec, not yet confirmed) on AI capacity demand. Q4 utility calls in late January and February for revised load forecasts.\n\nSources: [Startup Fortune on the Bloomberg Intelligence cut](https://startupfortune.com/bloomberg-intelligence-cuts-its-neocloud-spending-forecast-by-about-40-through-2030/) · [The Inference: market reaction](https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion) · [Network World: Gartner](https://www.networkworld.com/article/4242389/gartner-warns-3-5t-in-ai-infrastructure-spending-could-be-at-risk-by-2030.html) · [Utility Dive: Duke $103bn](https://www.utilitydive.com/news/103-billion-duke-claims-largest-spending-plan-of-any-regulated-us-utility/812047/) · [WEC 8-K summary](https://www.thefilingfool.com/filing/0000783325-26-000117) · [Foley: FERC large-load deadlines](https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/)\n\n### 2. Affordability pushback hardens: an Oklahoma rate fight reaches the US Supreme Court, and Arizona votes on 17 December\n**Confidence: MEDIUM** (Reliability 5 / Scope 3 / Time 3 / Impact 2 = 3.25) · **Metrics touched:** pipeline timing, win rate (rate-case evidence), deal size\n\n**What happened.** On Monday Oklahoma state Representative Tom Gann asked the US Supreme Court to review an April 2026 Oklahoma Supreme Court ruling that upheld a Corporation Commission rate order. The petition argues due-process failures: customers notified after intervention deadlines, questions over audit standards, and commissioner impartiality. It is one of about 16 appeals against Oklahoma rate orders. Only about 1% of petitions are granted. In Arizona, a judge has recommended an 11% APS increase, down from the 14.69% (over $600m) requested. The recommended return on equity is 9.5%, against 10.7% asked. The judge also backs an annual formula-rate mechanism. Consumer groups want 4.68% and a 9% ROE. Commissioners vote on 17 December.\n\n**Why it matters (opinion).** The Supreme Court petition is a long shot. The direction it points to is not: rate cases are being fought on process and evidence as much as on numbers. Formula rates like APS's FRAM trade a lower ROE for yearly recovery. That means utilities must justify their investment portfolio every year, not every three or four. This raises the value of auditable, repeatable prioritisation. The losers are utilities that can't show their working; regulators are cutting returns on the ones that can't.\n\n- **Base:** More formula-rate and multi-year mechanisms with tighter ROEs, and steady demand for defensible planning evidence.\n- **Best:** Annual filings make investment planning a recurring operational need rather than a once-a-cycle project, which supports expansion and retention.\n- **Worst:** Litigation and political heat slow decisions, and utilities defer discretionary spend until orders are final.\n\n**What to watch:** The Arizona Corporation Commission vote on 17 December. Whether the Supreme Court lists the Oklahoma petition for conference.\n\nSources: [KGOU](https://www.kgou.org/politics-and-government/2026-12-07/oklahoma-lawmaker-files-utility-rate-case-petition-with-u-s-supreme-court) · [KJZZ: judge recommends 11%](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks) · [KJZZ: consumer advocates](https://www.kjzz.org/business/2026-12-03/consumer-advocate-groups-say-even-an-11-aps-rate-increase-would-hit-customers-hard)\n\n### 3. The RBA holds at an 18-year high; the Fed and Bank of Canada expected to hike tomorrow\n**Confidence: HIGH** (Reliability 5 / Scope 4 / Time 5 / Impact 3 = 4.25) · **Metrics touched:** cost of capital, FX translation, deal cycle length\n\n**What happened.** This morning the Reserve Bank of Australia held its cash rate at 4.85%, unanimously, after November's 6–3 split and five hikes this year. It expects inflation to stay above 3% for most of 2027 and said conditions should \"remain restrictive for a time\". Next meeting: 9 February. Tomorrow a Reuters poll expects the Bank of Canada to raise rates 25bp to 2.75% (October CPI 3.1%), and prediction markets price about a 97% chance of a Fed hike. The US 10-year closed at about 5.01%. Sterling hit a 2026 low of 1.2954 against the dollar last Thursday.\n\n**Why it matters (opinion).** Utilities' allowed returns reset slowly, but their debt costs reset quickly. In Australia that gap matters as the AER rate-of-return updates flow through. Across all markets, expect procurement to ask harder questions about payback. A strong dollar flatters USD revenue reported in sterling but pushes up the cost of dollar-priced deals for non-US buyers.\n\n- **Base:** Hikes as expected, markets look past them, and deals proceed with extra scrutiny.\n- **Best:** Soft US CPI on Thursday signals the top of the cycle, and yields and SaaS multiples steady into year-end.\n- **Worst:** A hawkish Fed outlook pushes the 10-year higher, and stretched utilities defer discretionary IT for a quarter.\n\n**What to watch:** Fed and BoC (Wed 9 Dec), US CPI (Thu 10 Dec), BoE and ECB (Thu 17 Dec).\n\nSources: [ABC News: RBA](https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602) · [RBA statement](https://rba.gov.au/media-releases/2026/mr-26-33.html) · [investingLive](https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/) · [Kitco/Reuters: BoC poll](https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year) · [Pound Sterling Live](https://www.poundsterlinglive.com/usd/23986-pound-to-dollar-fresh-2026-lows-below-1-30-fed-hike-bets)\n\n### 4. Deloitte: up to 20% of enterprise application spend is exposed to AI agents by 2030, and the seat licence is on notice\n**Confidence: MEDIUM** (Reliability 4 / Scope 4 / Time 2 / Impact 3 = 3.25) · **Metrics touched:** pricing power, NRR, competitive discounting, valuation benchmarks\n\n**What happened.** Deloitte's 2027 TMT Predictions say up to 20% of enterprise application spending could face \"agentic substitution\" by 2030. Only 18% of AI-product software companies surveyed use outcome-based pricing today. Among large US organisations piloting agents, 67% custom-build them and only 26% buy from specialist vendors. Deloitte also expects 900–1,000 enterprise SaaS M&A deals worth $400–450bn in 2027. Pricing is already moving: Salesforce now charges per agent action ($0.01 standard, $0.10 advanced), and Atlassian has switched on usage billing for automation. On Monday software sold off again (Okta −8.6%, CrowdStrike −8.2%, Zscaler −7.8%).\n\n**Why it matters (opinion).** Planning software built on specialist analytics and industry data is less exposed than generic workflow tools. But buyers will use the \"agents replace seats\" story to push on price and term. Expect more rivals to package AI as consumption add-ons, and expect AI-native entrants to pitch outcome pricing. Incumbents with proprietary data models and regulatory-grade audit trails are the likelier acquirers, or targets.\n\n- **Base:** Seat or module licences stay the norm in asset-intensive verticals through 2027, with usage-priced AI add-ons layered on top.\n- **Best:** Value-based AI add-ons lift expansion revenue where outcomes (deferred capex, risk reduced) are measurable (illustrative).\n- **Worst:** Procurement uses agent hype to compress renewals and shorten terms, and AI natives undercut on price in competitive deals.\n\n**What to watch:** Adobe results (Wed 10 Dec) for paid AI uptake. Oracle (expected 14 Dec). Rival AIP/EAM vendors' 2027 price-list changes.\n\nSources: [Deloitte: AI agents in enterprise software](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html) · [The CODEW: Enterprise Software Watch, 7 Dec](https://www.thecodew.com/2026/12/enterprise-software-watch-december-7.html) · [The Library: US market close](https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/)\n\n### 5. UK infrastructure pipeline grows to £791bn, with energy at almost half\n**Confidence: MEDIUM** (Reliability 5 / Scope 3 / Time 2 / Impact 3 = 3.25) · **Metrics touched:** UK pipeline, TAM narrative\n\n**What happened.** The Treasury and NISTA's December pipeline update (published 2 December) lists 1,234 projects worth £791bn over ten years, up £73bn and about 500 projects since March. Shares: energy 48%, transport 14%, water and wastewater 7%. 407 projects are seeking a further £51bn of private investment, mostly in energy, water and housing. A separate water-sector view identifies £28.6bn of potential private investment.\n\n**Why it matters (opinion).** A national pipeline is not an order book, but it is the list investors and regulators will measure delivery against. Combined with the ED3 plans and RIIO-3, it strengthens the UK case for portfolio-level planning and delivery tracking. The constraint is skills and supply chain (an estimated 730,000–820,000 workers a year), not money.\n\n- **Base:** Supports steady UK demand. No near-term change to buying.\n- **Best:** Private co-investment brings value-for-money reporting requirements that pull planning upgrades forward.\n- **Worst:** Workforce limits slow physical delivery, and owners shift budget from systems to construction.\n\n**What to watch:** NISTA's next update. Ofwat's Thames decisions this month.\n\nSources: [Construction Briefing](https://www.constructionbriefing.com/news/uk-sets-out-791bn-infrastructure-pipeline/8138074.article) · [Water Magazine: £28.6bn water](https://www.watermagazine.co.uk/2026/12/03/government-pipeline-identifies-28-6bn-of-potential-private-investment-in-water-projects/)\n\n## Macro & SaaS pulse\n- **US markets Monday:** S&P 500 −1.0% to 7,222, Nasdaq −1.5%, chip index −4.0%, 10-year about 5.01%. AI-linked names led the fall, including a reported 8% drop in Anthropic shares after its CEO called for slower development of advanced AI. ([Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/))\n- **Sterling** remains near 2026 lows around 1.30 against a dollar index above 105 ahead of the Fed. The BoE decides on 17 Dec. ([Pound Sterling Live](https://www.poundsterlinglive.com/usd/23986-pound-to-dollar-fresh-2026-lows-below-1-30-fed-hike-bets))\n- **SaaS earnings scorecard:** the market rewards acceleration and retention (Snowflake NRR 129%, MongoDB guidance raised) and punishes soft guidance (Salesforce, Okta, UiPath). ([The CODEW](https://www.thecodew.com/2026/12/enterprise-software-watch-december-7.html))\n- **Oracle** (expected 14 Dec) guided 30–34% revenue growth and $90–95bn full-year capex. It's a key read-through for AI infrastructure demand. ([If You Spent](https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026))\n- **Competitors:** no material AIP/EAM competitor announcements in the last 36 hours. Octave (ex-Hexagon) and IBM Maximo's agentic APM push remain the comps to track.\n\n## Takeaways for the business\n1. **[CFO/Finance]** Run a \"load-light\" scenario on the US forecast. Tag open opportunities whose business case leans on data-centre or large-load growth, and model a one-to-two-quarter slip on those alone. Before Wednesday's Fed and the 17 Dec BoE, also confirm which budget FX rate the FY27 plan uses for USD revenue, with sterling near 1.30. *Ask: \"How much of next year's US pipeline depends on large-load growth, and what's the FX sensitivity at 1.25 vs 1.35?\"*\n2. **[Sales]** Talking point for US utility buyers: \"Whatever happens to data centres, your capex plan has to work under both load cases, and your regulator will ask.\" Pair it with Arizona's proposed ROE cut (10.7% asked, 9.5% recommended) and the shift to annual formula rates as reasons to show your working every year.\n3. **[Marketing]** Campaign angle: \"Plan for the load that turns up.\" A short piece or webinar on stress-testing capex portfolios against uncertain large-load growth and affordability scrutiny, timed for January before Q4 utility calls and spring rate filings.\n4. **[Pricing/Deal desk]** Prepare a position on agentic and usage pricing before customers raise it at renewal. Per Deloitte only 18% of AI software firms use outcome pricing, so there's no rush to abandon licences, but have a usage-priced AI add-on option ready. Hold the line on multi-year terms when \"agents will replace seats\" is used as a negotiating lever.\n\n## Sources\n- [Startup Fortune: Bloomberg Intelligence cut](https://startupfortune.com/bloomberg-intelligence-cuts-its-neocloud-spending-forecast-by-about-40-through-2030/)\n- [The Inference: Bloom, GE Vernova fall](https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion)\n- [Network World: Gartner AI infrastructure warning](https://www.networkworld.com/article/4242389/gartner-warns-3-5t-in-ai-infrastructure-spending-could-be-at-risk-by-2030.html)\n- [Utility Dive: Duke $103bn plan](https://www.utilitydive.com/news/103-billion-duke-claims-largest-spending-plan-of-any-regulated-us-utility/812047/)\n- [WEC 8-K summary](https://www.thefilingfool.com/filing/0000783325-26-000117)\n- [Foley: FERC large-load tariffs](https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/)\n- [Reuters via Kuwait Times: grid investment boom](https://kuwaittimes.com/article/55136/business/grid-investment-is-the-next-big-energy-boom/)\n- [KGOU: Oklahoma Supreme Court petition](https://www.kgou.org/politics-and-government/2026-12-07/oklahoma-lawmaker-files-utility-rate-case-petition-with-u-s-supreme-court)\n- [KJZZ: APS recommendation](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks)\n- [KJZZ: consumer advocates on APS](https://www.kjzz.org/business/2026-12-03/consumer-advocate-groups-say-even-an-11-aps-rate-increase-would-hit-customers-hard)\n- [ABC News: RBA holds](https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602)\n- [RBA statement](https://rba.gov.au/media-releases/2026/mr-26-33.html)\n- [investingLive: RBA](https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/)\n- [Kitco/Reuters: Bank of Canada poll](https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year)\n- [Pound Sterling Live: GBP/USD](https://www.poundsterlinglive.com/usd/23986-pound-to-dollar-fresh-2026-lows-below-1-30-fed-hike-bets)\n- [Deloitte: AI agents in enterprise software](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html)\n- [The CODEW: Enterprise Software Watch](https://www.thecodew.com/2026/12/enterprise-software-watch-december-7.html)\n- [The Library: US market close 7 Dec](https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/)\n- [Motley Fool: market today 7 Dec](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/)\n- [Construction Briefing: £791bn pipeline](https://www.constructionbriefing.com/news/uk-sets-out-791bn-infrastructure-pipeline/8138074.article)\n- [Water Magazine: £28.6bn water investment](https://www.watermagazine.co.uk/2026/12/03/government-pipeline-identifies-28-6bn-of-potential-private-investment-in-water-projects/)\n- [If You Spent: Oracle preview](https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Every utility five-year plan written this autumn has a line in it that quietly assumes the data centres actually turn up."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And yesterday somebody crossed out about forty percent of that line. In one corner of the market, at least."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "This is the A I P Morning Brief for Tuesday the eighth of December. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. Good morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our lead today: Bloomberg Intelligence has cut its forecast for spending by the newer A I cloud companies by roughly half a trillion dollars, and power stocks took it badly. Marcus, our capital markets specialist, joins us for that. Later Sofia, our enterprise software analyst, is here on a new forecast that says the software seat licence is living on borrowed time."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Cheerful stuff for a December morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll also have an Australian central bank doing nothing, an Oklahoma rate fight going all the way to Washington, and Britain's infrastructure wish list. Let's start with the money. Marcus, welcome."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both. Glad to be here on a busy week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So set it up for us. What did Bloomberg Intelligence actually change?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "They looked at the so-called neoclouds. That's companies like CoreWeave, Nebius and Iren, which rent out A I computing power and build data centres to do it. Their spending forecast for twenty twenty-seven to twenty thirty went from one point two seven trillion dollars down to about seven hundred and fifty-five billion. That's a cut of roughly five hundred and fifteen billion dollars, or about forty percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the big names? Microsoft, Amazon?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Trimmed, not slashed. Microsoft down eleven percent, Amazon down two. They also see growth in this spending dropping from around forty percent next year to high single digits in twenty twenty-eight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the reason matters here. The analyst wasn't saying demand has collapsed. He blamed financing, permitting and construction. Basically, it's getting harder and more expensive to build these things."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Exactly. These companies borrow heavily. When the US ten-year yield sits around five percent and junk bond markets get choppy, the cost of building a campus jumps. Add permitting fights and slow equipment delivery, and projects slip."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the market reaction was fairly brutal."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Bloom Energy, which makes on-site fuel cells for data centres, fell nearly ten percent. GE Vernova, the turbine and grid equipment maker, fell about seven. Nvidia six. The Nasdaq lost about one and a half percent on the day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's my question, though. Why should anyone who plans utility investment care about a forecast for cloud start-ups?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because a big chunk of the American utility capital spending boom rests on large-load growth. Duke Energy is talking about roughly a hundred and three billion dollars over five years. American Electric Power, around a hundred billion. Last week Wisconsin's W E C Energy added ten billion to its plan, taking it to forty-seven and a half billion. Data centres are a big reason for all of that."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Hang on, though. I'd push back on joining those dots too quickly. The utilities' biggest data centre customers are mostly the hyperscalers, and their forecasts barely moved. A neocloud forecast cut isn't a cancelled substation."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, but I think that's exactly where the risk sits. The connection queues are full of speculative requests: financed campuses, the same project filed with three utilities at once. That speculative tail is the part a financing squeeze hits first. And it's often what sets the top end of a utility's load forecast."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'll give you the queue point. The duplicate requests are a real problem. I just don't want listeners thinking that grid capex is about to fall off a cliff. Nobody has reported a cancelled order."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Marcus, how does this actually flow through to a utility's plan? Walk us through the mechanism."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "A utility builds its plan off a load forecast. That forecast justifies new substations, transmission lines and generation. Those go into a rate case, and if approved they earn a regulated return. If the load arrives later than forecast, or not at all, you have assets earning a return with fewer customers to spread the cost over. Regulators hate that, because it lands on household bills."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's why the large-load connection rules matter so much. We talked on Sunday about every major US grid operator filing rules on who pays when a big new customer triggers an upgrade. Comments close this week. If the data centre pays upfront or signs a long take-or-pay contract, the utility is protected. If the cost has been spread across everyone, the utility and its customers carry the risk."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So who wins and who loses from this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "My view: utilities with strong customer-funded upgrade rules are fine. Equipment suppliers lose a bit of pricing power. Transformer lead times of two to five years start to ease at the margin. And the reliability and replacement side of the plan looks relatively safer, because those assets are needed whatever happens with A I. Remember, the average American utility transformer is about forty years old, according to the Department of Energy."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd add that the credit market is the thing to watch. CoreWeave just priced a big junk bond and a loan sale that was heavily oversubscribed. So money is still there for the strongest names. It's the middle of the pack that gets squeezed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, give me the confidence level and the scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence that it changes the conversation, if not the capex totals, at least not yet. Base case: utilities keep their headline plans, but boards and regulators ask them to re-test load forecasts and stage the large-load spending. That pushes the planning question from how fast can we build, to what do we build first and what can wait. That is portfolio optimisation, which is good for anyone selling planning tools."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The uncertainty itself becomes the reason to buy. Show me the plan under both load cases. That's an illustrative judgement, not a number. Worst case: a visible data centre pullback during twenty twenty-seven forces utilities to rip up their growth programmes, and while they rebuild, planning and I T budgets freeze for a quarter or two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, what would you watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Oracle's results, expected on the fourteenth, though the date isn't confirmed. They've guided to ninety to ninety-five billion dollars of capital spending this year, so they're a good read on whether A I capacity demand is holding. Then the utility fourth-quarter calls from late January. If load forecasts start getting quietly revised, that's your signal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you. Stay with us, actually. I want you back for rates in a moment."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Happy to."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our second story is about affordability. On Monday an Oklahoma state lawmaker, Representative Tom Gann, asked the US Supreme Court to review a state court ruling that upheld a utility rate order."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a long shot. He said himself that only about one percent of petitions get heard."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why are we covering it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because of what it says about the mood. His argument isn't really about the rate level. It's about process: customers told about rate cases after the deadline to intervene, questions about audit standards, and whether commissioners were impartial. It's one of about sixteen appeals against Oklahoma rate orders."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there's a bigger decision coming in Arizona."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes, on the seventeenth. Arizona Public Service asked for nearly fifteen percent, more than six hundred million dollars of extra revenue. A judge has recommended eleven percent instead, and a return on equity of nine and a half percent, against the ten point seven they asked for. Consumer groups want under five percent and a nine percent return."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There's a detail in there I think is the real story. The formula rate."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's it. The judge backs an annual formula rate mechanism, which lets the utility adjust rates every year rather than every few years. The trade-off is a lower return in exchange for faster cost recovery. But it means the utility has to justify its investment portfolio every single year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which turns investment planning from a once-a-cycle exercise into something you do every year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. I'd call this medium confidence. Base case: more formula rates and tighter returns, steady demand for evidence you can defend. Best case: annual filings make planning tools part of the furniture, which is good for retention. Worst case: litigation and political heat slow everything down, and utilities defer spending until orders are final."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Marcus, back to you. The Reserve Bank of Australia met this morning."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And did nothing, which was the plan. It held the cash rate at four point eight five percent, an eighteen-year high, after five hikes this year. This time the vote was unanimous; last month it was split six to three."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What did they say about what comes next?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "That financial conditions should stay restrictive for a time, and that inflation stays above three percent for most of twenty twenty-seven. Next meeting is the ninth of February. There were reports the Aussie dollar hit a one-year low."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And tomorrow's the big one."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Fed and the Bank of Canada both decide on Wednesday. Prediction markets put about ninety-seven percent on a quarter-point Fed hike. A Reuters poll expects Canada to go up a quarter to two point seven five percent, with inflation at three point one. Then US inflation data on Thursday, and the Bank of England and the European Central Bank on the seventeenth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does this matter for utilities specifically?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because their costs and their revenues reset at different speeds. Their debt reprices fast. Their allowed returns only reset at the next rate case or determination. In Australia, the regulator's annual return-on-debt updates help, but there's still a lag. So the squeeze lands on cash flow first, and that's when procurement starts asking harder questions about payback."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And on currency, sterling hit a twenty twenty-six low of about one point two nine five against the dollar last week. If you report in pounds and earn in dollars, that flatters revenue. If you're selling to buyers outside the US in dollar terms, it makes you more expensive."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence and scenarios, quickly."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. Base case, the hikes happen, markets shrug, deals carry on with extra scrutiny. Best case, soft inflation on Thursday signals the top of the cycle. Worst case, a hawkish Fed pushes the ten-year higher and some stretched utilities pause discretionary I T for a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you for staying on."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Any time. Good luck with the rest of the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, software pricing. Joining us is Sofia, our enterprise software and A I analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Deloitte published its predictions for twenty twenty-seven. What's the headline?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That up to twenty percent of enterprise application spending could face what they call agentic substitution by twenty thirty. In plain English, A I agents doing work that people used to buy software licences to do. And the seat licence is the thing most at risk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Twenty percent is an upper bound, though. Let's say that clearly."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It is. And the other numbers are just as interesting. Only eighteen percent of A I software companies they surveyed actually use outcome-based pricing today. And among big US organisations piloting agents, two-thirds build their own. Only about a quarter buy from specialist vendors."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the change is real, but it's early."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Early, but you can already see it in pricing. Salesforce now charges per agent action, a cent for a standard one and ten cents for an advanced one. Atlassian switched on usage billing for automation last week. Zendesk prices per automated resolution. The pattern is a base licence with a usage meter bolted on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And investors are nervous. Software sold off again on Monday."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Okta down about eight and a half percent, CrowdStrike and Zscaler down about eight. And the market is clearly splitting. It rewards growth and retention, like Snowflake with net revenue retention of a hundred and twenty-nine percent. It punishes soft guidance, like Salesforce and Okta."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does this mean for specialist planning software, the sort used in asset-heavy industries?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Less exposure than generic workflow tools, I'd argue. If your value is in specialist analytics, industry data models and an audit trail a regulator accepts, an agent doesn't replace you easily. If anything, agents need that kind of system to work from."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd go a bit further, actually. I think the pricing threat is bigger than the replacement threat. Buyers will use the agents-replace-seats story at renewal time to push on price and shorten terms, whether or not it applies to them."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's fair. But I'd disagree slightly on timing. In regulated industries, procurement cycles are long and multi-year contracts are the norm. I don't think seat licences disappear in these verticals before twenty twenty-eight. Usage-priced A I add-ons on top of the core licence are the likely next step."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fine, but rivals and A I-native start-ups won't wait until twenty twenty-eight to pitch outcome pricing in a competitive deal."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "No, they won't. And there's M and A to watch too. Deloitte expects nine hundred to a thousand enterprise software deals next year, worth four hundred to four hundred and fifty billion dollars. Companies with their own data models and audit trails are the likeliest buyers, or targets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. It's a forecast, not an event. Base case: licences stay the norm in these industries through twenty twenty-seven, with usage-priced A I add-ons layered on top. Best case: where outcomes are measurable, like capital spending deferred or risk reduced, value-based add-ons lift expansion revenue. That's illustrative. Worst case: procurement uses agent hype to squeeze renewals, and A I natives undercut on price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch, Sofia?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Adobe's results on Wednesday, for whether paid A I use is actually growing. Oracle next week. And early-year price-list changes from the asset management vendors. That's usually when packaging shifts show up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks for having me."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "One more story, closer to home. The UK Treasury and the National Infrastructure and Service Transformation Authority updated the national infrastructure pipeline last week. It's now seven hundred and ninety-one billion pounds over ten years."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Up seventy-three billion and about five hundred projects since March. Energy is forty-eight percent of it. Transport fourteen, water and wastewater seven. And four hundred and seven projects are looking for another fifty-one billion pounds of private money."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But a pipeline isn't an order book."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No, and I'd treat it as medium confidence. But it's the list investors and regulators will measure delivery against. Put it next to the electricity distribution plans we covered last week and the transmission price control, and the UK case for portfolio-level planning and delivery tracking gets stronger. The real constraint is people. They estimate up to eight hundred thousand workers a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the risk is that money waits on workers, not the other way round."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Best case, private co-investment brings value-for-money reporting that pulls planning upgrades forward. Worst case, the skills shortage slows delivery and owners shift budget from systems to construction."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before takeaways. US stocks fell on Monday: the S and P down one percent, the Nasdaq down one and a half, chipmakers down four. A I-linked shares led the decline."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The ten-year closed around five point zero one percent. Sterling's still near its lows for the year, around one point three zero. And on competitors, it's been a quiet thirty-six hours. Nothing material from the big asset management players."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "First, for finance and the C F O. Run a load-light scenario on the US forecast. Tag the opportunities whose business case leans on data centre or large-load growth, and model a one- or two-quarter slip on those alone. And before Wednesday's Fed, confirm the budget exchange rate for US dollar revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd make that a straight question for the C F O: how much of next year's US pipeline depends on large-load growth, and what's our sensitivity if sterling is at one twenty-five or one thirty-five?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good. Second, for sales. The talking point for US utility buyers is: whatever happens with data centres, your capex plan has to work under both load cases, and your regulator will ask. Use Arizona as the example: a lower proposed return, but annual rate filings. So you have to show your working every year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, sellers can bring that up with any utility facing a rate filing in the next twelve months."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Third, for marketing. A campaign angle: plan for the load that turns up. A short piece or webinar on stress-testing capex portfolios against uncertain load growth and affordability scrutiny, out in January before the utility earnings calls."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Timing's the point there. Land it before the calls, not after."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And fourth, for pricing and the deal desk. Have a position on agent and usage pricing ready before customers raise it at renewal. No need to abandon licences, but have a usage-priced A I add-on option in your back pocket. And hold the line on multi-year terms when someone uses agents-will-replace-seats as a bargaining chip."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief. Thanks to Marcus and Sofia. Fed day is tomorrow, so we'll have plenty to unpack on Thursday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Bring a strong coffee. Have a good Tuesday, everyone."
+  }
+ ]
+}
