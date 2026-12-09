@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-09",
+ "title": "AIP Morning Brief — 9 Dec — Buying a utility twice",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Wednesday 9 December 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** NextEra and Dominion have offered South Carolina $499m of shareholder-funded sweeteners to win approval for their $67bn merger, which would create America's largest regulated electric utility, as hearings began on Monday. With Virginia's regulator due to rule by 11 January and its staff having recommended rejection, the next five weeks decide whether two of the biggest US utility capital plans merge into one.\n\n## Jargon buster\n- **Rate base:** the value of a utility's network investments (poles, wires, pipes, substations) not yet paid off. The regulator lets the utility earn a return on it, so a bigger rate base means more profit.\n- **Allowed return / ROE:** the profit rate a regulator lets a utility earn on the shareholders' share of its rate base.\n- **Settlement (stipulation):** a deal struck between a utility and some or all of the other parties in a regulatory case, which the regulator can then approve, change or reject.\n- **ARR (annual recurring revenue):** a forward-looking snapshot of the yearly subscription revenue from contracts live today. It is not an accounting number.\n- **10-year Treasury yield:** the interest rate on 10-year US government debt. It is the benchmark for what long-term borrowing costs everyone else, utilities included.\n\n## Stories\n\n### 1. NextEra–Dominion: $499m to win over South Carolina, with Virginia's verdict due by 11 January\n**Confidence:** HIGH on the facts; MEDIUM on the outcome · **Metrics touched:** pipeline timing, deal size, sales cycle length, pricing power\n\n**What happened and the background.** On 8 December NextEra Energy and Dominion Energy announced a settlement with South Carolina's Office of Regulatory Staff (the state's consumer watchdog), SC Appleseed and Carolina Gas Transmission. Evidentiary hearings at the SC Public Service Commission began the same day, and the commission expects to issue a final order by 29 January 2027. The package is worth **$499m, paid by shareholders**: $494m ends the V.C. Summer surcharge early and $5m goes to gas customers as bill credits. The surcharge is what customers have paid since 2017 for two nuclear reactors that were abandoned before they were finished. Homes and churches stop paying it when the deal closes (expected in 2027), small businesses in 2030 and larger businesses in 2036. The package also includes $22m for energy assistance, up to $1.75bn of supplier contracting opportunities, a pledge that customers \"will not pay 1 cent\" for the combination, and the return of the old SCE&G name. NextEra agreed in May to buy Dominion in an all-stock deal worth about **$67bn**. The combined company would serve about 10 million customers across Florida, Virginia and the Carolinas, with a **rate base of about $138bn that it expects to grow around 11% a year** and more than 130GW of large-load requests (mostly data centres). The DOJ has closed its antitrust review. Virginia is the harder test. State Corporation Commission staff recommended rejecting the deal, and six days of hearings ended on 24 November without a decision. Commissioners pushed on the size and shape of the roughly $10/month bill credits, on job protections and on financial ring-fencing. Post-hearing briefs are due on 14 December, and the commission must rule by 11 January.\n\n**Why it matters (opinion).** A US utility merger has to be bought twice: once from shareholders and once from each state regulator. The price of the second is rising because of the affordability politics we've tracked all autumn. For software vendors, mergers tend to pause big system decisions before they close and then trigger consolidation afterwards (\"two of everything becomes one\"). Any integration spending will face extra scrutiny, because the companies have promised customers won't pay for the deal. If utility mega-mergers become a trend, the buyer base gets smaller and larger, which strengthens customers' negotiating power and makes procurement longer and more political.\n\n- **Base:** approval in Q1 2027 with tougher Virginia conditions. Decisions at both companies stay slow until the deal closes, then a consolidation decision follows that is larger but later (judgement).\n- **Best:** a clean approval, and the combined company standardises capital planning across four states. That creates fewer but larger enterprise opportunities, and the \"prove prudence\" theme strengthens demand for planning tools.\n- **Worst:** Virginia rejects the deal or imposes conditions heavy enough to reopen it. Both companies' capital plans and vendor decisions sit in limbo well into 2027, and the template of shareholder-funded sweeteners raises the cost of other utility deals.\n\n**What to watch:** Virginia briefs on 14 Dec; the Virginia SCC ruling by 11 Jan; the SC PSC order by 29 Jan; North Carolina, FERC and NRC approvals.\n\n**What this means for us:** When a utility is in the middle of a merger, expect buying decisions to slow before it closes and get bigger afterwards, so time the pipeline around the regulatory calendar rather than the customer's wish list.\n\nSources: [PR Newswire: SC settlement](https://www.prnewswire.com/news-releases/nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-vc-summer-surcharge-early-and-restore-sceg-302960686.html) · [WIS TV](https://www.wistv.com/2026/12/08/proposed-dominion-nextera-settlement-would-end-vc-summer-charge/) · [Axios Richmond: Virginia hearing takeaways](https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision) · [Deal background](https://en.wikipedia.org/wiki/Proposed_acquisition_of_Dominion_Energy_by_NextEra_Energy)\n\n### 2. Fed and Bank of Canada expected to hike today, with the 10-year Treasury near 5%\n**Confidence:** HIGH · **Metrics touched:** cost of capital, FX, deal timing, valuation\n\n**What happened and the background.** The US Federal Reserve announces its decision tonight (19:00 UK time). It is widely expected to raise rates by 0.25 points to **4.00–4.25%**. Core PCE inflation, the Fed's preferred measure, hit 3.3% in October, a three-year high. That outweighs November's payrolls, which fell by 6,000, while Q3 GDP grew 4.3% annualised. The **Bank of Canada** (also today) is expected to raise its rate from 2.50% to **2.75%**, its second hike in a row. 24 of 30 economists polled by Reuters expect the move, with Canadian CPI at 3.1%. The **US 10-year yield is around 5.02%**. GBP/USD is about 1.2985 and EUR/USD about 1.0855.\n\n**Why it matters (opinion).** Utilities fund 40-year assets with long-term debt, so the 10-year yield feeds straight into the cost of every project. Regulators, meanwhile, are trimming allowed returns because of affordability pressure. That leaves utilities with dearer debt and thinner returns at the same time. They keep investing, but they get much choosier about which projects go ahead. Some formula-based regimes do pass higher rates through to allowed returns, but with a lag of one to two years. For software, 5% risk-free yields compress valuation multiples. Dealroom puts the median listed business-software EV/forward revenue at 2.2x in September 2026, down from 2.9x a year earlier.\n\n- **Base:** both banks hike by 0.25 points and hint at one more in 2027. Utility financing costs stay elevated, and ROI scrutiny on software deals persists.\n- **Best:** the Fed signals it is done and the 10-year slips back below 5%, which eases utility funding and gives software multiples some relief.\n- **Worst:** a hawkish message pushes yields higher (e.g. towards 5.25%, illustrative). Utilities trim discretionary opex, decision cycles lengthen and customers push harder on payment terms.\n\n**What to watch:** the Fed statement and projections tonight; the Bank of England on 17 Dec.\n\n**What this means for us:** Higher rates make customers choosier and push valuation multiples down, so expect harder ROI questions in every deal and keep currency assumptions under review.\n\nSources: [Fed preview (Journal Arta)](https://journalarta.com/en/2026/12/07/fed-set-to-raise-rates-december-9-next-move-unclear/) · [Reuters poll via Kitco: BoC](https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year) · [Global News: BoC](https://globalnews.ca/news/12184115/bank-of-canada-inflation/) · [Market levels (MQL5)](https://www.mql5.com/en/blogs/post/783640) · [Dealroom SaaS multiples](https://dealroom.co/charts/saaspocalypse)\n\n### 3. Adobe reports tonight: the market's test of whether AI revenue can outrun AI fear\n**Confidence:** MEDIUM · **Metrics touched:** pricing model, ARR disclosure, valuation, buyer price pressure\n\n**What happened and the background.** Adobe reports Q4 FY2026 after the US market closes today (call at 22:00 UK). It is the first call under new CEO Anil Chakravarthy, who took over on 1 December, with Shantanu Narayen moving to executive chair. Total ARR was **$27.5bn** at the end of Q3. Q4 revenue guidance is $6.80–6.85bn, and FY2026 revenue guidance is about $26.6bn. Adobe said its \"AI-first\" ARR grew by more than 150% year on year. One analysis estimates it at roughly $650m, or about 2.4% of total ARR, but Adobe hasn't confirmed a dollar figure. There are no FY2027 targets yet. RPO was $22.2bn at Q3, 67% of it current.\n\n**Why it matters (opinion).** Adobe sells seats (per-user licences) plus AI credits (usage). That hybrid is where much of enterprise software, asset management software included, appears to be heading. If investors reward it, expect more vendors to add usage-based AI charges on top of subscriptions. If they punish it, expect another leg of the software sell-off, which tends to make enterprise buyers bolder on price.\n\n- **Base:** results roughly in line and cautious FY2027 targets, with investors still asking for hard AI numbers.\n- **Best:** Adobe puts clear dollar figures on AI and the market treats it as proof that hybrid seat-plus-usage pricing works, which supports pricing power for AI add-ons across software.\n- **Worst:** ARR growth guidance disappoints and software multiples de-rate again, so procurement teams lean harder on discounts at renewals.\n\n**What to watch:** FY2027 ARR and margin targets; how AI revenue is defined and disclosed; Oracle's results on 14 Dec.\n\n**What this means for us:** Boards and investors will increasingly expect software companies to show AI revenue clearly and separately from the core subscription, so watch how Adobe does it.\n\nSources: [Adobe earnings preview](https://news.ifyouspent.com/en/news/adobe-earnings-what-to-watch-december-2026) · [FourWeekMBA analysis](https://fourweekmba.com/ai-adobes-ai-arr-is-2-4-of-its-27-5b-it-reports-wednesday/) · [Adobe CEO announcement](https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo) · [Oracle date](https://finviz.com/news/430577/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement)\n\n## Industry 101: Rate base\nA regulated utility can't set its own prices. The regulator lets it recover its costs and earn a return on the money it has invested in its network and not yet paid off. That pot of invested money is the **rate base**. Example: a utility builds a $100m substation. Once the regulator accepts the spending was prudent, the $100m enters the rate base. Customers repay it slowly through depreciation charges, and the utility earns an allowed return (say about 7% a year across debt and equity, illustrative) on the balance still outstanding. The more a utility builds, the more it can earn, which is why regulators scrutinise spending plans so closely. NextEra–Dominion's promise of about 11% annual rate-base growth is effectively a promise of a lot of capital spending, every dollar of which must be shown to be prudent. Asset investment planning exists to make that case.\n\n## Macro & SaaS pulse\n- **Rates:** US 10-year around 5.02% ahead of tonight's Fed decision; GBP/USD ~1.2985, EUR/USD ~1.0855 ([MQL5](https://www.mql5.com/en/blogs/post/783640)).\n- **Canada:** BoC expected to go from 2.50% to 2.75%, with about half of economists expecting a 3.00% peak in H1 2027 ([Kitco/Reuters](https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year)).\n- **SaaS valuations:** median listed business-software EV/forward revenue 2.2x (Sept 2026) vs 2.9x a year earlier ([Dealroom](https://dealroom.co/charts/saaspocalypse)).\n- **Recurring revenue rewarded:** Broadridge raised FY27 recurring revenue growth guidance to 7–9%; Zeta Global completed its Tealium acquisition ([StockTitan, 8 Dec](https://www.stocktitan.net/news/2026-12-08/)).\n- **Calendar:** Oracle 14 Dec; Bank of England 17 Dec ([Finviz](https://finviz.com/news/430577/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement); [BoE calendar](https://forexfundamentals.com/economic-calendar/boe/2026-12-17)).\n\n## Takeaways for the business\n1. **[CFO/Finance]** Once tonight's Fed and BoC statements are out, refresh two sensitivities: FX and deal-timing risk from higher customer borrowing costs. Ask: \"Do we have a one-page what-if on a stronger dollar and a 5%+ 10-year for the CFO?\"\n2. **[Sales]** For any utility account going through a merger, map the regulatory calendar (approval dates, close dates) and expect pauses before the deal closes. Talking point: \"one capital planning process across many operating companies\" for the consolidation decision that follows. Stay neutral on whether a deal gets approved.\n3. **[Marketing]** Prudence is the theme of the season: regulators want proof that each dollar of rate base is justified. Campaign angle: a short explainer on \"showing your working\" to regulators, and on combining two capital plans after a merger.\n4. **[Pricing/Deal desk]** Watch how Adobe prices and discloses AI tonight. If seats-plus-credits is rewarded, expect customers to ask how AI is priced at every renewal. Agree a clear answer, and a written policy on whether usage-based AI charges count in ARR.\n\n## SaaS School: ARR vs recognised revenue\n**What it is:** ARR (annual recurring revenue) is a forward-looking snapshot: the yearly subscription revenue you would collect from contracts live today if nothing changed. Recognised revenue is what accounting rules (ASC 606 / IFRS 15) say you have earned in a period, spread over the period in which you deliver the service.\n\n**How it's calculated (in words):** ARR = the annualised value of all active recurring subscription contracts at a point in time, excluding one-off services and usually excluding variable usage. Recognised subscription revenue = the contract value spread evenly over the service period, booked month by month.\n\n**Worked example (illustrative, fictional \"Fernbrook Software\"):** On 1 October Fernbrook signs a three-year deal: $1.2m a year of subscription plus $300k of one-off implementation. ARR rises by $1.2m on 1 October. Implementation is not in ARR. In the October–December quarter, recognised subscription revenue is only $300k (three months), and services revenue is recognised as the work is delivered and reported separately. So in that quarter ARR rose $1.2m while subscription revenue rose $300k. That's why a growing company's ARR runs ahead of its revenue. Public example: Adobe's ARR of $27.5bn at Q3 sits against FY2026 revenue guidance of about $26.6bn.\n\n**What good looks like:** there is no universal ratio. Good means a written ARR definition applied consistently, with ARR and revenue moving in a way you can explain. Revenue persistently growing faster than ARR is a warning sign: momentum may be slowing, or one-off services may be propping revenue up.\n\n**Why the CFO and board care, and common traps:** ARR is the momentum and valuation metric, while revenue is the audited one, and the CFO must make sure they tell a consistent story. Traps: (1) **ramped deals**: does a $1m→$2m ramp count as $1m or $2m of ARR? Set a policy and stick to it. (2) **Multi-year prepayments** boost cash and billings but not ARR. (3) **Putting services or usage into ARR** flatters it. (4) Counting signed-but-not-started contracts without disclosing it.\n\n**Link to today:** if Adobe's AI credits are usage-based, whether and how they count as \"recurring\" revenue is exactly the question investors will ask tonight.\n\n## Sources\n- [PR Newswire: NextEra and Dominion SC settlement](https://www.prnewswire.com/news-releases/nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-vc-summer-surcharge-early-and-restore-sceg-302960686.html)\n- [WIS TV: settlement would end V.C. Summer charge](https://www.wistv.com/2026/12/08/proposed-dominion-nextera-settlement-would-end-vc-summer-charge/)\n- [Axios Richmond: takeaways from Virginia's merger hearings](https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision)\n- [Proposed acquisition of Dominion by NextEra (background)](https://en.wikipedia.org/wiki/Proposed_acquisition_of_Dominion_Energy_by_NextEra_Energy)\n- [Journal Arta: Fed set to raise rates 9 December](https://journalarta.com/en/2026/12/07/fed-set-to-raise-rates-december-9-next-move-unclear/)\n- [Kitco/Reuters: Bank of Canada poll](https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year)\n- [Global News: Bank of Canada's options](https://globalnews.ca/news/12184115/bank-of-canada-inflation/)\n- [MQL5 market outlook, 8 Dec](https://www.mql5.com/en/blogs/post/783640)\n- [Dealroom: SaaS multiples](https://dealroom.co/charts/saaspocalypse)\n- [Adobe earnings preview](https://news.ifyouspent.com/en/news/adobe-earnings-what-to-watch-december-2026)\n- [FourWeekMBA: Adobe AI ARR](https://fourweekmba.com/ai-adobes-ai-arr-is-2-4-of-its-27-5b-it-reports-wednesday/)\n- [Adobe: CEO transition](https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo)\n- [Finviz: Oracle results date](https://finviz.com/news/430577/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement)\n- [StockTitan: market news 8 Dec](https://www.stocktitan.net/news/2026-12-08/)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's a question to take into your Wednesday. When two giant companies merge and promise their customers won't pay a single cent for it... who does pay?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...the shareholders, mostly. And in South Carolina this week we found out roughly how much. About half a billion dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the NextEra and Dominion merger, a deal that would create the biggest regulated electric utility in America, and it's in front of regulators in two states right now. Good morning, I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Morning, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "This is the A I P Morning Brief for Wednesday the ninth of December. Priya, our regulation specialist, is here to help us unpick that merger. And Marcus, from capital markets, joins us for a big night for interest rates, because the US Federal Reserve and the Bank of Canada both decide today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Adobe reports tonight too, which matters more than you'd think for anyone selling software. And in SaaS School we go right back to basics: A R R versus recognised revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which I'm told is the most confused pair of numbers in software finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. Even veterans trip over it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with the merger. Back in May, NextEra Energy, the Florida-based giant, agreed to buy Dominion Energy, which serves Virginia and the Carolinas. It's an all-share deal worth around sixty-seven billion dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And it needs permission. Joining us is Priya, our regulation specialist. Welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Good to be here."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what happened this week?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "On Monday the companies announced a settlement in South Carolina with the state's consumer watchdog and others, and formal hearings began at the state's Public Service Commission, which has the final say."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the headline number is half a billion dollars?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Four hundred and ninety-nine million, paid by shareholders, not customers. Almost all of it goes towards ending something called the V C Summer surcharge early."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is what, exactly?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's a bit of a ghost story. Just over a decade ago, the old South Carolina utility, S C E and G, started building two new nuclear reactors at a site called V C Summer. It ran hugely over budget and was abandoned in twenty seventeen. Customers have been paying for that unfinished plant on their bills ever since."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Paying for a power station that never made a single unit of electricity."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Under the settlement, households and churches stop paying it when the merger closes, which is expected some time in twenty twenty-seven. Small businesses stop in twenty thirty, larger ones in twenty thirty-six. And they're even bringing back the old S C E and G name, at shareholders' expense."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Why pay half a billion dollars just for permission to buy a company?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because in a regulated industry a merger isn't only a deal between shareholders. Each state regulator has to be convinced customers will be better off, or at least no worse off. So buyers arrive with sweeteners: bill credits, jobs pledges, and a promise that customers won't pay the costs of the deal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So you're effectively buying the company twice. Once from shareholders, once from regulators."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. And the second price keeps rising, because everyone is worried about bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And is everyone convinced?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Not in Virginia, which is Dominion's biggest market. The staff at the State Corporation Commission, that's Virginia's utility regulator, recommended rejecting the deal before the hearings even started. Six days of hearings ended in late November with no decision. Commissioners pushed hard on the bill credits, about ten dollars a month, and on job protections."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the key dates are close. Final written arguments in Virginia are due on the fourteenth of December, and the commission has until the eleventh of January to rule. South Carolina expects its order by the twenty-ninth of January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does NextEra want Dominion so badly? Is this about data centres?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A lot of it, yes. Northern Virginia has the world's biggest cluster of data centres, and together they'd serve about ten million customers. Combined, the companies talk about more than a hundred and thirty gigawatts of large customers asking to connect, and a rate base of about a hundred and thirty-eight billion dollars that they expect to grow around eleven percent a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "OK, stop there. Rate base. I hear it all the time, I nod wisely, and I don't really know what it means."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's the single most important idea in utility finance, so it's worth a minute. A regulated utility can't set its own prices. Instead, the regulator lets it earn a return on the money it has invested in its network, the poles, wires, pipes and substations, that hasn't been paid off yet. That pot of invested money is the rate base."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's basically the value of the stuff they've built."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The stuff they've built that customers haven't finished paying for, yes. Simple example. A utility builds a new substation for a hundred million dollars. Once the regulator accepts it was a sensible investment, that hundred million goes into the rate base."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And then what?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Customers repay the cost slowly over the life of the asset, through depreciation. And on top of that, the utility earns an allowed return on whatever's still outstanding. Say, for illustration, around seven percent a year across its debt and its shareholders' money."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the more you build, the more you earn."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's the incentive, and it's exactly why regulators scrutinise every big spending plan. When a utility says its rate base will grow eleven percent a year, it's really promising a lot of capital spending."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's the link to software. Every dollar that goes into rate base has to be shown to be prudent, meaning sensible and necessary. Choosing which projects go ahead, and showing why, is the core job of asset investment planning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, your take. How confident are you?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts. The settlement and the dates are all public. On the outcome, medium. My base case is approval in the first quarter of next year, but with tougher conditions in Virginia. Bigger, front-loaded bill credits and longer job protections."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little there, Jordan. Staff recommending outright rejection isn't a small thing. Commissions don't always follow their staff, but the conditions could get heavy enough that the companies have to ask whether the deal is still worth doing."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Let's call that a real tail risk rather than the base case. The best case is a clean approval and a combined company that wants one planning process across four states. The worst case is Virginia saying no, or the deal dragging on, with big decisions at both companies stuck in limbo."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does a merger actually do to a utility's software buying?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the short term it usually pauses things. Nobody signs a big system contract months before a new owner arrives. Then, once the deal closes, you get consolidation. Two of everything becomes one of everything, and that's a big buying decision."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's a second-order effect too. If mega-mergers become a trend, you get fewer, bigger buyers. Each one has more negotiating power, and the sales cycle gets longer and more political."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Priya, what should we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Virginia's ruling by the eleventh of January, then South Carolina by the twenty-ninth. After that, North Carolina and the federal regulators."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Thanks, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, plainly. What does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When a utility is in the middle of a merger, expect deals to slow before it closes and get bigger after it. Time your pipeline around the regulatory calendar, not the customer's wish list."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "On to interest rates. Today both the US Federal Reserve and the Bank of Canada announce decisions, and both are expected to raise rates. Joining us is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Set the scene for us."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Fed is widely expected to raise its main rate by a quarter of a point, to a range of four to four and a quarter percent. That lands at about seven o'clock tonight, UK time. The reason is inflation. The Fed's preferred core measure hit three point three percent in October, a three-year high."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Even though jobs were cut in November?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Even so. Inflation is the bigger worry. The Bank of Canada is expected to go from two and a half to two and three-quarter percent, its second rise in a row, with Canadian inflation at three point one percent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the number I'd hold onto is the yield on ten-year US government bonds. It's sitting at around five percent. That's the anchor for what it costs a utility to borrow for a long-lived asset."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a utility care so much about a ten-year bond?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because utilities fund assets that last forty years with long-term debt. When that yield rises, every new bond costs more, and that flows into the cost of every project."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And they can't just put their prices up."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Not without the regulator's say-so. Which brings us to the squeeze. Over the past few weeks we've seen regulators cut the returns they allow, because customers are struggling with bills. So utilities are facing higher borrowing costs and lower allowed returns at the same time."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the theme we keep coming back to. More to spend, less to earn. They don't stop investing, but they get far choosier about which projects make the cut."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd add one nuance, Jordan. Some regulators use formulas that adjust allowed returns when interest rates move. So in places, higher rates do eventually feed through to higher returns. It's a lag."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "True, but a lag of a year or two feels like forever when you're setting a capital plan now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does all this do to software companies directly?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two things. The first is valuation. When safe government bonds pay five percent, investors pay less for growth that arrives years from now, and software is all about future growth. Dealroom's figures put the typical listed business-software company at about two point two times its expected annual revenue in September, down from two point nine times a year earlier."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the second?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Currency. If the Fed hikes and signals more to come, the dollar tends to strengthen. Sterling is sitting just under a dollar thirty. For anyone reporting in pounds but earning in dollars, that means more pounds per dollar of revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence the hikes happen, they're fully expected. The real news will be the guidance about what comes next. Base case, a quarter point from both, with a hint of one more next year. Best case, the Fed signals it's done, the ten-year slips back below five percent, and that helps both utility funding and software valuations."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And the worst case is a tougher message that pushes yields higher still. Then utilities trim their discretionary spending first, and decisions take longer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Plainly, then. What does this mean for us?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Higher rates make customers choosier and push software valuations down. So expect harder questions on return on investment in every deal, and keep your currency assumptions under review."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story is tonight's results from Adobe, the company behind Photoshop and Acrobat. Jordan, why should anyone in asset investment planning care about a design software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because Adobe has become the test case for a question every software company faces. Can you make money from A I fast enough to outrun the fear that A I eats your business?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are the numbers?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Adobe's annual recurring revenue was twenty-seven and a half billion dollars at the end of its last quarter. It says its A I-first revenue has grown more than a hundred and fifty percent in a year. But one analysis puts that at only around two or three percent of the total."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, growing fast, from a small base."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. And the market has been brutal this year. Software shares fall whenever there's a hint customers might build their own tools with A I, or need fewer user licences."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's also a new boss. Anil Chakravarthy became chief executive on the first of December, with Shantanu Narayen moving to executive chair. Tonight's his first results call, and the company hasn't given any targets for next year yet."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's the bit that matters for us?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Pricing. Adobe sells seats, meaning a licence per user, and then A I credits on top, which you pay for as you use them. That hybrid is where a lot of business software seems to be heading. If investors reward it tonight, expect more vendors, including in asset management software, to add usage-based A I charges on top of their subscriptions."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And your confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. Base case, roughly in line, with cautious targets for next year and investors still asking for hard A I numbers. Best case, Adobe puts real dollar figures on A I and the market takes it as proof that hybrid pricing works."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Growth guidance disappoints and the software sell-off gets another leg. That tends to make big corporate buyers bolder about asking for discounts. Then Oracle reports on Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does this mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Boards and investors will increasingly expect software companies to show their A I revenue clearly, separately from the core subscription. So watch how Adobe does it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before the takeaways. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Software valuations are still well below a year ago. In deals, Zeta Global completed its purchase of Tealium, and Broadridge raised its outlook for recurring revenue growth to seven to nine percent. Not our world exactly, but a reminder that steady recurring revenue still gets rewarded."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Diary dates: Oracle on Monday, the Bank of England on the seventeenth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan, start with finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: tonight's decisions are a good moment to refresh two sensitivities. Currency, and how higher customer borrowing costs could stretch deal timing. Have a one-page what-if ready for the CFO tomorrow morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the practical angle: run it once the Fed's statement is out, not before, because the guidance is what moves the numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good point. For sales: when a utility account is going through a merger, map the regulatory calendar. Expect a pause before the deal closes, and get positioned for the consolidation decision afterwards. The talking point is one capital planning process across many operating companies."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And stay neutral. Sellers shouldn't be predicting whether a deal gets approved."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Definitely. For marketing: the theme of the season is prudence. Regulators want proof that every dollar of rate base is justified. Content on showing your working to regulators will land well."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add a short explainer on bringing two capital plans together after a merger. That's a very concrete headache for anyone living through one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nice. And one for pricing and the deal desk: watch how Adobe prices and discloses A I tonight. If seats-plus-credits gets rewarded, customers will ask how A I is priced at every renewal. Have a clear answer, and a clear policy on whether usage charges count as recurring revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a rather neat bridge into SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, today's lesson, A R R versus recognised revenue. Jordan, start me off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A R R, annual recurring revenue, is a snapshot. It asks: if nothing changed, how much subscription revenue would we collect over the next twelve months from the contracts that are live today? Recognised revenue is what accounting rules say you've actually earned in a period."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So one's a run rate, the other's what's actually happened."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. One looks forward, one looks back. Let's take a made-up company, Fernbrook Software. On the first of October, Fernbrook signs a three-year deal. One point two million dollars a year in subscription, plus three hundred thousand dollars of one-off implementation work."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what happens to A R R on the first of October?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It jumps by one point two million straight away. The implementation fee isn't in A R R at all, because it isn't recurring."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And revenue?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the October to December quarter, Fernbrook recognises just three months of subscription. That's three hundred thousand dollars. The implementation revenue is recognised as the work gets done, and it's reported separately."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So in that quarter, A R R went up by one point two million, but subscription revenue only by three hundred thousand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. That's why a growing company's A R R usually runs ahead of its revenue. Adobe's a real-world example: A R R of twenty-seven and a half billion dollars, against full-year revenue guidance of about twenty-six and a half billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because A R R is the number boards and investors use to judge momentum, and often to value the company. Revenue is the number the auditors sign. The CFO has to make sure the two tell one consistent story."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Common traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three big ones. Ramped deals: if a customer pays one million in year one rising to two million in year three, do you count one or two? Pick a policy and stick to it. Multi-year prepayments: nice cash, but no extra A R R. And quietly slipping services or usage into A R R, which flatters it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no magic ratio. Good is a clear, written definition, applied the same way every quarter, with A R R and revenue moving in a way you can explain. And that's the link to Adobe tonight: if A I credits are paid as you use them, whether they count as recurring is exactly the question investors will be asking."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Lovely. Next time, perhaps, bookings versus billings."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Another pair everyone muddles. We'll sort it out."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for this Wednesday. Thanks to Priya and Marcus for joining us."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Keep half an eye on tonight's Fed statement. The words will matter more than the hike."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll pick it up tomorrow. Enjoy your coffee."
+  }
+ ]
+}
