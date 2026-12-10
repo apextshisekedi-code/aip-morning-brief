@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-10",
+ "title": "AIP Morning Brief — 10 Dec — Shorter commitments, dearer money",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Thursday 10 December 2026\n\nGuests: Marcus (capital markets specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** The US Federal Reserve raised rates for the second time this year and now expects to keep raising them in 2027. Canada also raised rates. Borrowing for long-life grid assets is getting dearer just as regulators trim what utilities may earn. On the same evening, Adobe showed what happens to a software company when customers start signing shorter contracts.\n\n## Jargon buster\n- **Fed funds rate:** the US central bank's main short-term interest rate. It sets the floor for borrowing costs across the economy.\n- **10-year Treasury yield:** the interest rate on 10-year US government bonds, and the baseline price of long-term money. Utilities borrow for decades, so this rate matters more to them than the Fed's overnight rate.\n- **Remaining performance obligations (RPO):** contracted revenue a software company has signed but not yet delivered or recognised. Think of it as its committed backlog.\n- **Consumption-based pricing:** customers pay for what they use, like a meter, rather than a fixed fee per user or per year.\n- **Standard of care (wildfire):** a regulator's rulebook for how much a utility should spend on wildfire prevention, and on what, to count as \"prudent\".\n\n## Stories\n\n### 1. The Fed hikes to 4–4.25% and signals two more rises in 2027; Canada hikes to 2.75%\nConfidence: **HIGH** (R5 · S5 · T4 · I4 = 4.5) · Metrics touched: pipeline timing, deal size, pricing power, valuation and discount rates, FX\n\n**What happened:** On 9 December the Fed raised its target range by 0.25 points to 4.00–4.25%. This is its second hike of 2026, after it resumed hiking in September. The vote was 12–0, despite public pressure from the White House to cut. The median policymaker now sees the rate at about 4.6% by end-2027, which implies roughly two more quarter-point hikes. The Fed raised its 2027 core inflation forecast to 2.7% from 2.5% and no longer expects inflation to reach 2% until 2029. The 10-year Treasury yield sat just under 5% (about 4.98%). Chair Kevin Warsh said the Fed was \"using our tools to lower inflation in a vigorous, resilient economy.\" The Bank of Canada raised rates the same morning by 0.25 points to 2.75%, its second straight hike. Canadian inflation was 3.1% in October, mostly because of energy prices and a weaker Canadian dollar. The Bank dropped its earlier hint that more rises might be needed.\n\n**Background:** After cutting through 2025, central banks turned in autumn 2026 as energy prices, tariffs and AI-driven investment pushed inflation back up. This brief has tracked a \"scissors\" effect for weeks. Utilities' cost of borrowing is rising while US state regulators hold down or trim allowed returns (the profit rate a regulator lets a utility earn on its investments) because customers are angry about bills.\n\n**Why it matters (opinion):** Utilities fund 40-year assets with long-dated debt, so a 10-year yield near 5% makes every refinancing dearer than the bond it replaces. Five-year capex plans just announced, driven by data centres, electrification and ageing networks, will mostly survive. What changes is the financing (more equity raises and asset sales) and how fast projects move: the marginal project slips a year. Higher discount rates also cut what investors pay today for software companies' future cash flows, which keeps pressure on SaaS valuations and on vendors' pricing power. Second-order effect: regulators facing affordability pressure are unlikely to raise allowed returns to match, so the squeeze lands on utility shareholders and procurement teams. Our guests disagreed here. Marcus thinks capex holds up, while Jordan expects timing slippage at the margin.\n\n- **Base:** Rates drift up into 2027 and North American utility capex stays large, but approvals and procurement take longer, so some deals slip by one or two quarters (illustrative).\n- **Best:** Inflation cools faster, the extra 2027 hikes don't happen, and financing pressure eases by mid-2027.\n- **Worst:** The 10-year breaks clearly above 5%, utilities defer discretionary spending, buyers squeeze harder on price, and win rates and deal sizes soften.\n\n**What to watch:** Bank of England and ECB decisions on **17 December** (both expected to hike). The Fed's next meeting is in late January. Watch whether the 10-year yield holds above 5%.\n\n**What this means for us:** Plan for North American customers to take longer to approve spending and to push harder on price through 2027, and stress-test the forecast for that.\n\nSources: [Federal Reserve statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Business Today](https://www.businesstoday.in/world/story/fed-defies-trump-with-second-rate-hike-of-2026-signals-tighter-policy-ahead-next-year-572245-2026-12-10) · [HNGN](https://www.hngn.com/articles/274092/20261209/fed-raises-rates-again-signals-two-more-hikes-next-year.htm) · [Bank of Canada](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/) · [BNN Bloomberg](https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/)\n\n### 2. Adobe beats on the quarter, guides below consensus, and says ARR is \"less indicative\" as customers sign shorter deals\nConfidence: **HIGH** (R5 · S4 · T4 · I4 = 4.25) · Metrics touched: ARR, RPO/backlog, renewals, pricing model, valuation\n\n**What happened:** Adobe's Q4 revenue was $6.87bn, up 11%, and full-year FY2026 revenue was $26.64bn, up 12%. Ending ARR was $28.10bn, up 9.5%, short of its own 10.2% target. FY2027 revenue guidance of $27.9–28.1bn came in below the roughly $29.05bn consensus. That is about 5% growth, or about 3% excluding a 53rd week worth about $520m. Ending ARR is guided to grow only about 3%. RPO was $23.36bn, up just 4%. The interim CFO said ARR is \"less indicative of underlying growth on a quarterly basis\". He said enterprise customers made \"shorter commitments as they tested new products\" and that Adobe is moving towards consumption-based, outcome-based and shorter-duration plans. Adobe assumes no broad price increase in FY2027. AI-first revenue topped $450m in FY2026 and is targeted at more than $850m in FY2027. The Creativity segment, Adobe's largest, is guided roughly flat. Shares fell about 7% after hours, on top of a fall of about 5.7% in the regular session.\n\n**Background:** A new CEO, Anil Chakravarthy, took over on 1 December. Adobe has been the poster child for \"AI disruption\" fears in seat-based software. The results come a week after Salesforce's mixed reception and during a broad software sell-off driven by AI \"build, don't buy\" worries and rising yields.\n\n**Why it matters (opinion):** The most useful signal for finance teams is the gap between revenue growth (11%) and RPO growth (4%). When customers shorten contract terms, committed backlog shrinks before revenue does, even if annual spend is unchanged. Markets now treat backlog as the leading indicator. Sofia argued that short commitments during AI testing are normal experimentation. Jordan's view is that AI revenue is still under 2% of the business and isn't yet offsetting the slowdown in the core. Read-across to industrial software: buyers in every category are asking for pilots, ramps and shorter terms on new AI modules. Vendors may start downplaying ARR in favour of revenue or usage metrics, which makes peer comparisons harder.\n\n- **Base:** Enterprise buyers ask for shorter or usage-linked terms on new AI modules, while core platform contracts stay multi-year.\n- **Best:** AI modules become paid add-ons that lift expansion revenue and NRR.\n- **Worst:** Buyers use AI uncertainty as leverage to shorten all terms and push prices down, so backlog growth and pricing power both weaken.\n\n**What to watch:** Oracle's Q2 FY27 results on **Monday 14 December** (its RPO figure is closely watched). Also watch whether other vendors follow Adobe in de-emphasising ARR.\n\n**What this means for us:** Watch the gap between revenue growth and contracted-backlog growth, because if customers start asking for shorter terms, the backlog shows it first.\n\nSources: [Investing.com](https://www.investing.com/news/company-news/adobe-q4-fy2026-slides-beats-estimates-but-stock-slides-on-arr-miss-93CH-5077820) · [StockTitan](https://www.stocktitan.net/articles/adobe-q4-2026-earnings-arr-growth-fy27-targets) · [The Inference](https://theinference.org/article/adobe-beats-on-q4-but-guides-flat-creativity-and-2027-revenue-below-29-05-billion-estimates-shares-down-7) · [Yahoo Finance call highlights](https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html)\n\n### 3. Oregon's regulator tells lawmakers the wildfire cost system is failing, and floats liability limits plus a pre-funded recovery fund\nConfidence: **MEDIUM** (R4 · S3 · T3 · I3 = 3.25) · Metrics touched: long-term pipeline (West Coast), utility credit and capex capacity\n\n**What happened:** Oregon's Public Utility Commission (PUC) briefed a legislative hearing this week on its report on wildfire costs. PUC chair Letha Tawney said \"nobody is winning in the current structure.\" Portland General Electric, Pacific Power and Idaho Power expect to spend about **$2.2bn** on ignition prevention between 2022 and 2028. For some utilities, up to a quarter of customer bills goes on wildfire risk reduction. Residential rates are up about **47%** since early 2020, from 10.69 to 15.73 cents per kWh (EIA). The PUC has not let the major investor-owned utilities pass the cost of settling major wildfire lawsuits on to customers. Pacific Power (PacifiCorp) faces reported liabilities of more than $1bn from the 2020 Labor Day fires.\n\n**The proposals:** a clearer \"standard of care\" setting out how much utilities should spend and on what; possible limits on utility liability; extending those limits to utilities that pay into a fund that collects money for recovery *before* disasters happen; and shifting some spend towards early detection, home hardening and landscape resilience. Lawmakers could take this up in the **2027 session**. Similar measures failed in 2025.\n\n**Why it matters (opinion):** A \"standard of care\" is a demand for evidence. Utilities will have to show that wildfire spend goes to the highest-risk circuits and justify each dollar. That is a risk-based investment prioritisation problem, the core use case for AIP. A liability cap backed by a fund would also improve West Coast utilities' credit and lower their borrowing costs, which matters more after story 1, and would make mitigation budgets more predictable. Losers if reform stalls: utility shareholders and co-ops, whose managers warned a major fire could bankrupt them or sharply raise rates. Other western states (California, Utah, Washington) are debating similar ideas, so Oregon could become a template.\n\n- **Base:** Incremental progress, with clearer spending standards ahead of any liability cap and slow, steady demand for risk-based planning.\n- **Best:** A cap-plus-fund law passes in 2027, utility credit improves, and mitigation budgets grow more predictable and evidence-led.\n- **Worst:** Nothing passes, and utilities stay defensive, cash-constrained and slow to commit to new programmes.\n\n**What to watch:** Bills filed ahead of Oregon's 2027 session. Also watch PUC rulemaking on a standard of care, and parallel moves in California and Washington.\n\n**What this means for us:** Wildfire states are moving towards rules that make utilities prove their spending is well targeted. That supports longer-term demand for risk-based planning, but it shouldn't be pulled into near-term pipeline.\n\nSources: [Capital Press](https://capitalpress.com/2026/12/09/wildfire-liability-for-utilities-driving-up-power-costs-for-oregonians-regulators-say/) · [Yahoo / The Cool Down (citing OPB)](https://www.yahoo.com/news/us/articles/oregon-report-proposes-capping-utilities-225000596.html) · [KDRV](https://www.kdrv.com/news/oregon-wildfire-costs-hit-2-2b-study-warns-of-rising-bills/article_b1a41168-2d4a-44bd-ad4d-f0724533c9c7.html)\n\n## Industry 101: Wildfire liability and who pays\nOverhead power lines cross forests and grassland. In hot, dry, windy weather, a line can spark or a tree can fall on it and start a fire. Utilities face two kinds of wildfire cost. **Prevention** covers clearing vegetation, burying or insulating lines, installing cameras and sensors, and switching power off in dangerous weather. Regulators usually let utilities recover these \"prudent\" costs through customer bills. **Damages** are what a court orders the utility to pay if its equipment started a fire. These often fall on shareholders. In California, PG&E's wildfire liabilities pushed it into bankruptcy in 2019. *Illustrative example:* a utility with 100,000 customers spends $10m a year on tree-cutting, which works out at about $100 per customer on bills. A fire still happens, and a jury awards $500m. That sum doesn't go on bills. It hits the balance sheet, the credit rating falls and borrowing gets dearer. Liability caps and wildfire funds try to make that second cost predictable. The usual price is tighter rules on the first cost.\n\n## Macro & SaaS pulse\n- **17 December is the next big rates day:** The Bank of England (Bank Rate 4%) and the ECB (deposit rate 2.50%) both meet. Markets price high odds of a 25bp hike from each: about 87% for the BoE (LSEG) and about 94% for the ECB (OIS, late November). [Piq/LSEG](https://piqmarkets.com/story/sterling-heads-for-fourth-straight-gain-against-dollar-before-fed-call) · [MarketPulse](https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/)\n- **Sterling:** about $1.30 and 83.4p per euro, recovering from a 20-month low last week. A weaker pound flatters the sterling value of USD, CAD and EUR revenue. [Piq/LSEG](https://piqmarkets.com/story/sterling-heads-for-fourth-straight-gain-against-dollar-before-fed-call)\n- **US permitting law:** The Bipartisan American Affordability and Jobs Act, signed on 3 December, sets federal review deadlines, limits late-stage lawsuits, expands federal transmission siting authority and is intended to make data centres pay for their grid upgrades. Utilities are now citing it in investor messaging. [White House](https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-landmark-permitting-bill-in-victory-for-white-house)\n- **Software tape:** Adobe was down roughly a tenth across the regular session and after hours, while chip stocks rallied (the semiconductor ETF closed +3%). The market keeps splitting \"AI infrastructure\" winners from \"AI-exposed applications\". Oracle reports 14 December. [StockTitan market wrap](https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026) · [Oracle IR](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Rates are now expected to rise further, not fall. Ask for a 2027 plan sensitivity that assumes US policy rates near 4.6% by end-2027, a 10-year yield around 5%, and BoE and ECB hikes on 17 December. It should cover deal-slippage assumptions for North American pipeline, FX translation at about $1.30, and any discount rate used in LTV or valuation work.\n2. **[Sales]** Talking point for sellers: \"When your bonds cost 5% and your regulator is trimming your returns, every capex dollar has to earn its place. Our job is to help you get the same risk reduction for less spend.\" Expect longer approval cycles in the US and Canada, so start business cases and procurement paperwork earlier.\n3. **[Marketing]** Campaign angle: \"Proving prudence.\" Western regulators are moving towards wildfire \"standards of care\" that require evidence-led, risk-ranked spending. Develop content (webinar, short paper) on risk-based wildfire mitigation planning for West Coast utilities, timed ahead of the 2027 legislative sessions.\n4. **[Pricing/Deal desk]** Adobe shows buyers asking for shorter and usage-linked commitments while they test AI. Before customers ask, agree a standard menu (pilot-to-production conversion, ramped multi-year terms, add-on modules) that offers flexibility without giving up multi-year commitment on the core platform. Agree with Finance how each structure counts in bookings, ARR and RPO.\n\n## SaaS School: Bookings vs billings vs revenue\n**What it is:** These are three different moments in a deal's life. **Bookings** are the value of contracts signed in a period: what the customer *committed* to. **Billings** are what you *invoiced* in the period. **Revenue** is what you *earned* by delivering the service, recognised gradually over the contract under accounting rules.\n\n**How it's calculated (in words):** Bookings are the contract value signed. Many SaaS firms book annual contract value (ACV), others total contract value (TCV), so always check the definition. Billings are the invoices raised in the period. A common shortcut is revenue plus the change in deferred revenue. Revenue is the subscription fee spread evenly over the service period.\n\n**Worked example (illustrative, fictional company \"Northwind Analytics\"):** On 1 January a customer signs a 3-year contract at $300k a year, billed annually in advance.\n- Bookings in January: $900k TCV, or $300k ACV, depending on policy.\n- Billings in January: $300k, the first year's invoice.\n- Revenue in January: $25k ($300k ÷ 12). Q1 revenue is $75k.\n- Deferred revenue at end-January: $275k, billed but not yet earned.\n- If the customer instead paid all three years upfront, January billings would jump to $900k and cash would look great. Revenue would still be exactly $25k a month.\n\n**What good looks like:** No universal benchmark. Over time, bookings and billings growth should broadly track revenue growth. A persistent gap usually means contract length, billing terms or deal timing has changed, not that demand has.\n\n**Why the CFO and board care, and common traps:**\n- Revenue is smooth and audited but lags. Bookings and billings move first and show where revenue is heading.\n- Traps: calling TCV \"bookings\" inflates growth. Billings can be flattered by moving customers to upfront multi-year invoicing. Ramped deals make year-one billings and revenue look small against the bookings headline. Quarter-end deal timing makes bookings lumpy.\n\n**Link to today's news:** Adobe's revenue grew 11%, but its contracted backlog (RPO) grew only 4% because customers signed shorter commitments. Shorter deals mean smaller bookings and less billed in advance long before revenue slows, which is why investors focus on these leading measures. RPO is the next lesson.\n\n## Sources\n- Federal Reserve FOMC statement, 9 Dec 2026: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\n- Business Today on Fed projections: https://www.businesstoday.in/world/story/fed-defies-trump-with-second-rate-hike-of-2026-signals-tighter-policy-ahead-next-year-572245-2026-12-10\n- HNGN on dot plot and yields: https://www.hngn.com/articles/274092/20261209/fed-raises-rates-again-signals-two-more-hikes-next-year.htm\n- Bank of Canada decision: https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/\n- BNN Bloomberg on BoC: https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/\n- Adobe Q4 FY2026 (Investing.com): https://www.investing.com/news/company-news/adobe-q4-fy2026-slides-beats-estimates-but-stock-slides-on-arr-miss-93CH-5077820\n- Adobe FY27 targets (StockTitan): https://www.stocktitan.net/articles/adobe-q4-2026-earnings-arr-growth-fy27-targets\n- Adobe vs consensus (The Inference): https://theinference.org/article/adobe-beats-on-q4-but-guides-flat-creativity-and-2027-revenue-below-29-05-billion-estimates-shares-down-7\n- Adobe call highlights (Yahoo Finance): https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html\n- Oregon PUC wildfire report (Capital Press): https://capitalpress.com/2026/12/09/wildfire-liability-for-utilities-driving-up-power-costs-for-oregonians-regulators-say/\n- Oregon report proposals (Yahoo/The Cool Down): https://www.yahoo.com/news/us/articles/oregon-report-proposes-capping-utilities-225000596.html\n- White House on permitting law: https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/\n- Sterling/BoE odds (Piq/LSEG): https://piqmarkets.com/story/sterling-heads-for-fourth-straight-gain-against-dollar-before-fed-call\n- ECB expectations (MarketPulse): https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/\n- Oracle earnings date: https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yesterday afternoon the price of borrowing money went up, and by the evening one of the world's best-known software companies was worth about a tenth less. I don't think that's a coincidence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Well, partly a coincidence, Jordan. Adobe was going to have a rough night whatever the Fed did."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Partly. But both stories come back to the same question. Who still wants to sign a long commitment when money costs this much?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's our thread this Thursday, the tenth of December. I'm Maya, Jordan is here with the opinions, and this is the A I P Morning Brief, for anyone who plans, funds or sells into asset investment planning."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good morning. Three stories today. America's central bank and the Bank of Canada both raised interest rates. Adobe's results tell us something about how software is now being bought. And Oregon is trying to work out who pays when a power line starts a wildfire."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, our capital markets specialist, joins us for the rates story, and Sofia, our enterprise software analyst, for Adobe. And in SaaS School, Jordan untangles three words people mix up all the time: bookings, billings and revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, the Fed. Yesterday the Federal Reserve raised its main interest rate by a quarter of a percentage point, to a range of four to four and a quarter percent. That's its second rise this year, after it started hiking again in September."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the vote was twelve to nothing. Not a single dissent, despite very public pressure from the White House to cut."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A few hours earlier, the Bank of Canada did the same, up a quarter point to two and three quarter percent. Joining us to make sense of it is Marcus. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both. For me the headline isn't the hike, which everyone expected. It's the Fed's own forecast. The typical policymaker now sees rates at about four point six percent by the end of twenty twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. What does that actually mean?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Roughly two more quarter-point rises next year, not cuts. And they don't see inflation back at their two percent target until twenty twenty-nine."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So \"higher for longer\" isn't a slogan any more. It's the plan."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "That's about right. And the number I'd really watch is the ten-year US government bond yield, which is sitting just under five percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why that number rather than the Fed's own rate?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because utilities don't borrow overnight, they borrow for decades. A substation lasts forty years, so the company pays for it with long-dated bonds. The ten-year yield is the baseline price of that kind of money. When it's near five percent, every new bond a utility issues costs more than the one it's replacing."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And this is where it connects to our world. A regulated utility is allowed to earn a set return on what it invests, and the regulator decides that number. If borrowing costs rise faster than that allowed return, the gap comes out of the shareholders' pocket."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And we've spent weeks on this show watching regulators trim those allowed returns."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right, that's the scissors. Borrowing costs go up while allowed returns are held flat or cut, because customers are angry about their bills. The utility is stuck between the two blades."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Canada's a little different. Inflation there was three point one percent, but the Bank dropped its hint about further hikes. It may be closer to done than the US."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what do utilities actually do about this? Do they just spend less?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Not straight away. Most have just announced bigger five-year plans for data centres and ageing networks. What changes is the financing, and the pressure to prove each dollar is the most valuable one they could spend."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd push back on Marcus a little here. I think some of them will spend more slowly. When your regulator is cutting your return and your bonds cost five percent, the easy move is to quietly push the marginal project out by a year."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "At the edges, possibly. But load growth and ageing assets don't disappear because rates went up."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed on the drivers. I'm talking about timing. Projects get delayed, not cancelled."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And software companies?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Investors value them on profits far in the future. Raise the interest rate used to discount those profits, and they're worth less today. That's why software shares sag when yields jump."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how confident are you, and how could this play out?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. Base case: rates drift up into twenty twenty-seven, and American utility investment plans stay big, but approvals and purchasing decisions take longer. Best case: inflation cools faster, those extra hikes never arrive, and the pressure eases by the summer. Worst case: the ten-year yield breaks clearly above five percent, utilities shelve the discretionary projects, and buyers squeeze software vendors harder on price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what should we watch next?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Next Thursday, the seventeenth. The Bank of England and the European Central Bank both meet that day, and markets see a high chance of a rise from both. The Bank of England is at four percent, and sterling is at around one dollar thirty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure. I suspect I'll be back next week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, for a finance team at a software company selling into utilities..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...plan for North American customers to take longer to approve spending and to push harder on price through twenty twenty-seven, and stress-test the forecast for exactly that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two. Adobe, the company behind Photoshop and Acrobat, reported last night. On the surface, a decent quarter: revenue of six point eight seven billion dollars, up eleven percent. And yet the shares fell by roughly a tenth across the day and after hours."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because of the outlook. Adobe guided next year's revenue to about twenty-eight billion dollars, when analysts had pencilled in about twenty-nine."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us now is Sofia, our enterprise software and AI analyst. Sofia, why should anyone in asset investment planning care about a design software company?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because Adobe is a bellwether for how customers change the way they buy when AI turns up. And the most interesting line wasn't revenue. It was about annual recurring revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which was yesterday's SaaS School topic."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Good timing, then. Adobe's annual recurring revenue, the yearly value of its subscriptions, grew nine and a half percent, short of its own target. Next year it expects that measure to grow only about three percent. And then the interim finance chief said the metric is \"less indicative of underlying growth on a quarterly basis\"."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds like a company politely asking you to look somewhere else."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It does, and the reason is what matters. Adobe said its enterprise customers signed shorter commitments while they tested new products, and that it's moving towards consumption-based, outcome-based and shorter-duration plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does consumption-based actually mean?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "You pay for what you use, a bit like an electricity meter, rather than a fixed fee per user per year. Outcome-based goes further: you pay when the software achieves something specific. Both are more variable, so a tidy annual recurring number gets much harder to pin down."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And here's the bit for finance people. Revenue grew eleven percent. But remaining performance obligations, which is the value of contracts signed but not yet delivered, grew only four percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the backlog of committed future revenue is growing far more slowly than the revenue itself."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. When customers sign shorter deals, that pile of committed future revenue shrinks, even if they spend the same each year. It's a leading indicator, and the market read it as a warning."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd push back on that a bit. Shorter commitments while customers test AI products aren't automatically bad news. Adobe's AI-first revenue more than tripled, to over four hundred and fifty million dollars, and they're aiming for more than eight hundred and fifty million next year. Customers are experimenting before they commit."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair, but four hundred and fifty million is less than two percent of a twenty-eight billion dollar business. The AI growth is real. It just isn't big enough yet to offset the core slowing down, and the main creative business is guided roughly flat."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That much I'll grant you."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what's the read-across to software for utilities, water companies and infrastructure?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Two things. First, buyers everywhere want flexibility while they work out what AI does for them. That means more pilots, more contracts that ramp up over time, and more requests for shorter terms on new modules. Second, investors now reward companies whose committed backlog is growing and punish those where it isn't, even when today's revenue looks healthy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High on the facts, medium on how far it spreads. Base case: enterprise buyers ask for shorter or usage-linked terms on new AI modules, but core platform contracts stay multi-year. Best case: AI modules become paid add-ons that lift expansion revenue from existing customers. Worst case: buyers use AI uncertainty as leverage to shorten everything and push prices down."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Oracle reports on Monday, and its backlog figure is one of the most watched numbers in all of software."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, Maya. It's not every day you watch a company retire its favourite metric in real time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...watch the gap between revenue growth and contracted-backlog growth, because if customers start asking for shorter terms, the backlog tells you first."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story is about wildfires, and it's our infrastructure story today. Oregon's utility regulator, the Public Utility Commission, has been briefing state lawmakers on a report that says the way the state handles wildfire costs is failing everyone."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The commission's chair put it bluntly: \"Nobody is winning in the current structure.\""
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me the key numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Oregon's three big investor-owned utilities, Portland General Electric, Pacific Power and Idaho Power, expect to spend about two point two billion dollars between twenty twenty-two and twenty twenty-eight just on stopping their lines starting fires."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, I need the Industry 101 on this one, from scratch. Why is a power company responsible for wildfires at all?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Overhead power lines run through forests and grassland. In hot, dry, windy weather, two wires can clash, or a branch can fall across a line, and the spark lands in dry grass. If a court decides the utility was negligent, it can owe compensation for every home and business that burned."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which could be enormous."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It can be existential. In California, the utility P G and E filed for bankruptcy in twenty nineteen, largely because of wildfire liabilities. In Oregon, Pacific Power faces claims from the twenty twenty Labor Day fires reported at more than a billion dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So who pays, the customers or the shareholders?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the heart of it. There are two kinds of cost. The first is prevention: cutting back trees, burying or insulating lines, installing cameras and sensors, even switching the power off in dangerous weather. Regulators generally let utilities recover that through customer bills, because it's considered prudent. The second is damages after a fire. Oregon's regulator hasn't let the big utilities put the cost of settling major wildfire lawsuits into bills, so that lands on shareholders."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Can you give me a simple example?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Picture a utility with a hundred thousand customers. It spends ten million dollars a year cutting back trees near its lines. That goes into everyone's bill, roughly a hundred dollars per customer per year. Then a fire happens anyway, and a jury awards five hundred million dollars in damages. That doesn't go into the bill. It hits the company's balance sheet, its credit rating falls, and its borrowing costs go up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which, after story one, hurts. Those numbers are made up, I assume?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Entirely illustrative. But the shape of it is real. Liability caps and wildfire funds are attempts to make that second cost predictable, and the usual price is tighter rules on the first one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what exactly is Oregon proposing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A few ideas. First, a clearer \"standard of care\", meaning a defined rulebook for how much a utility should spend on prevention and on what. Second, possibly limiting what utilities have to pay out, but only for those that pay into a fund that collects money before disasters happen, so victims still get compensated."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does that matter for a software company in asset investment planning?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is my opinion, so label it that way. A standard of care is really a demand for evidence. It says: show us your wildfire spending is aimed at the highest-risk lines, and justify each dollar. That's a risk-based investment prioritisation problem, which is precisely what these planning tools are built for."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But this isn't going to happen quickly."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No. Lawmakers could take it up in the twenty twenty-seven session, and similar ideas failed in twenty twenty-five. I'd call this medium confidence. Base case: slow progress, with clearer spending standards arriving before any liability cap. Best case: a cap-and-fund law passes, utility credit improves, and wildfire budgets become more predictable and evidence-led. Worst case: nothing passes, and utilities stay defensive and short of cash."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...wildfire states are moving towards rules that make utilities prove their spending is well targeted. That's real long-term demand for risk-based planning, but don't pull it into this year's pipeline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse before the takeaways. As Marcus said, next Thursday is a big day for interest rates in Britain and Europe."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Bank of England sits at four percent and markets put high odds on a rise. The European Central Bank's deposit rate is two and a half percent and is expected to go to two and three quarters. Sterling is around one dollar thirty, recovering a little from a twenty-month low last week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in markets, chipmakers rallied while application software stayed under pressure."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Investors keep separating the companies building AI from the ones they fear AI will replace."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan, finance and the CFO first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance: rates are now expected to rise further, not fall. Ask for a twenty twenty-seven plan sensitivity that assumes US rates heading towards four point six percent and a ten-year yield around five. Build in some slippage on North American deals and check currency translation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add one practical point for finance: get that done before the seventeenth, so you're not redoing it after the Bank of England moves."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good point. For sales, here's a talking point for sellers: when your bonds cost five percent and your regulator is trimming your returns, every capital dollar has to earn its place, and good planning gets you the same risk reduction for less spend. And expect longer approvals in the US and Canada, so start business cases and procurement paperwork earlier."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For marketing, I like the angle \"proving prudence\". Western regulators are moving towards wildfire standards of care that demand evidence-led, risk-ranked spending. That's a webinar or a short paper on risk-based wildfire planning, timed ahead of next year's legislative sessions."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. And one for the pricing and deal desk team. Adobe shows buyers asking for shorter and usage-linked terms while they test AI. Agree a standard menu now: pilots that convert to production, ramped multi-year terms, add-on modules. Flexibility, without giving up a multi-year commitment on the core platform."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a perfect bridge to SaaS School. Jordan, bookings, billings and revenue. People use these words interchangeably."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They do, and they shouldn't. They're three different moments in the life of a deal. Bookings are what the customer committed to when they signed. Billings are what you invoiced. Revenue is what you've actually earned by delivering the service, and accounting rules make you spread it over the contract."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through an example with nice round numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, Northwind Analytics. On the first of January a customer signs a three-year contract at three hundred thousand dollars a year, invoiced once a year in advance."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what are the bookings?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Depends on the company's policy, and that's trap number one. Some count the full contract value, nine hundred thousand dollars. Others count the annual value, three hundred thousand. Always ask which."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And billings?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In January, three hundred thousand dollars, the first year's invoice."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And revenue?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Twenty-five thousand dollars in January, because three hundred thousand spread over twelve months is twenty-five thousand a month. So seventy-five thousand in the first quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So at the end of January they've invoiced three hundred thousand but only earned twenty-five. Where does the rest sit?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In deferred revenue: two hundred and seventy-five thousand dollars, billed but not yet earned."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What if the customer paid all three years upfront?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Then January billings jump to nine hundred thousand and cash looks wonderful. But revenue is still exactly twenty-five thousand a month. That's trap number two: billings can be flattered just by changing payment terms."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no single benchmark. Over time, bookings and billings growth should broadly track revenue growth. If they drift apart for several quarters, something has usually changed in contract length, billing terms or deal timing, not necessarily in demand."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because revenue is smooth and audited but always arrives late. Bookings and billings move first, so they tell the board where revenue is heading. One more trap: deals that ramp up over time make the first year's billings and revenue look small next to a big bookings headline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And that brings us back to Adobe."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Revenue up eleven percent, contracted backlog up only four, because customers signed shorter deals. Shorter deals mean smaller bookings and less billed in advance, long before revenue slows. That backlog measure, remaining performance obligations, is next lesson."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the A I P Morning Brief for Thursday. Thanks to Marcus and Sofia, and to Jordan for the arithmetic."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Mind the yield curve, and the dry grass."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back tomorrow morning. Have a good day."
+  }
+ ]
+}
