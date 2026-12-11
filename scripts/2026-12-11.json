@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-11",
+ "title": "AIP Morning Brief — 11 Dec — Eleven gigawatts fewer",
+ "guests": [
+  "GUEST_REG"
+ ],
+ "show_notes": "# AIP Morning Brief — Friday 11 December 2026\n\nGuests: Priya (regulation specialist)\n\n**Top line:** Texas's grid operator has struck 18 data-centre projects, about 11 gigawatts of planned demand, out of its first connection study, and a UK developer has paused a giant West Virginia AI campus because it can't raise the money. The AI-driven demand that sits behind many utility investment plans is now being checked project by project, so expect utilities to phase their spending and regulators to ask harder questions.\n\n## Jargon buster\n- **Large load:** a single very big electricity customer, such as a data centre, that needs its own grid connection study before it can plug in.\n- **Interconnection queue:** the waiting list of projects asking to connect to the grid. Being in the queue isn't a promise that a project will be built.\n- **Load forecast:** a utility's estimate of how much electricity customers will use in future. It drives how much the utility plans to build.\n- **Grid utilisation:** how much of the grid's capacity is actually used over a year, compared with what it could carry.\n- **Deferred revenue:** money a customer has been invoiced for, or has paid, for a service that hasn't been delivered yet. It sits on the balance sheet as a liability.\n\n## Stories\n\n### 1. Texas audits the data-centre queue: 18 projects, about 11 GW, disqualified; Nscale pauses its West Virginia AI campus\n**Confidence: HIGH** (Reliability 5 / Scope 4 / Time 5 / Impact 4 = 4.5) · **Metrics touched:** US pipeline timing, deal size, win rate, sales cycle length\n\n**What happened.** On 10 December ERCOT, which runs most of the Texas grid, filed the results of the data-centre audit that Governor Abbott ordered in August. It disqualified 18 large-load projects totalling 11,237 MW from \"Batch Zero\", its first combined connection study. The reasons were lack of site control, reliance on affiliates or third parties, long-lead equipment that didn't line up with energisation dates, and too little financial security posted. 344 projects, about 180 GW and including 110 already-energised loads, kept their places. ERCOT will send notices by 14 December, the Texas regulator (PUCT) reviews the findings on **17 December**, and the study starts in January 2027. The day before, the UK \"neocloud\" Nscale said it was pausing construction at its Monarch Compute Campus in Mason County, West Virginia. The project has been described as eventually reaching 8 GW, and Anthropic agreed in August to spend up to $45bn on computing there. Nscale is short of cash, its IPO has slipped to next year, it has dropped a $1.65bn acquisition, and it now expects financing to close in Q1 2027. On 10 December, hot US inflation data and AI spending doubts hit at the same time: the S&P 500 fell 2.9%, the Nasdaq fell 3.0%, Caterpillar, which supplies the site's gas generators, fell 7.8%, and Bloom Energy fell 6%. Utilities were the best-performing sector.\n\n**Background.** US utilities have spent 2026 raising five-year capital plans largely on the strength of data-centre demand. Texas's queue was about 474 GW, roughly 90% data centres, and much of it was speculative or duplicated. That is far more than the state could ever build. On 8 December we covered a 40% cut to one AI data-centre spending forecast. This week the same doubt shows up in actual projects.\n\n**Why it matters (opinion).** Most of Texas's queue survived, so this is a clean-up, not a collapse. What it shows is that grid operators and regulators now want proof before they plan for, or charge customers for, new load: site control, money on deposit and equipment on order. Monarch also shows a second risk. It was designed with about 2 GW of on-site gas generation, so its direct hit to any utility's sales is small. Its importance is as a sign that the debt markets are getting choosier about AI projects as interest rates rise. Second-order effects: utilities with heavy data-centre exposure will phase their plans and lean on \"the customer pays up front\" tariffs. Regulators will ask for scenarios showing what happens if load doesn't arrive. Utilities whose investment cases rest on replacing old assets and reliability are relatively insulated.\n\n- **Base:** US utility capex plans hold up, but more spending is staged behind load milestones, so some grid-expansion software deals take one or two quarters longer to approve.\n- **Best:** Utilities need better scenario-based planning to show regulators \"if the load comes\" versus \"if it doesn't\", which lifts demand for investment-planning tools and supports deal size.\n- **Worst:** A wider AI financing pullback leads several utilities to cut 2027 plans at Q4 results in February, so deals tied to growth programmes stall and the pipeline thins in data-centre-heavy regions (illustrative).\n\n**What to watch:** PUCT open meeting on 17 Dec. Whether Nscale closes its financing in Q1. Utility Q4 results and refreshed capital plans in February.\n\n**What this means for us:** Deals where the business case rests on data-centre growth may move more slowly, so separate them from deals driven by replacing old assets and reliability when forecasting the pipeline.\n\nSources: [Energy News Beat — ERCOT filing detail](https://energynewsbeat.co/ai/texas-grid-operator-disqualifies-18-large-load-projects-about-11-gigawatts-from-its-first-study-batch/) · [Utility Dive — audit background](https://www.utilitydive.com/news/ercot-texas-puc-data-center-audit/828472/) · [Bloomberg — Nscale pause](https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic) · [Bisnow](https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project) · [TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) · [Motley Fool — 10 Dec market close](https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/) · [Oninvest — analyst reaction](https://en.oninvest.com/article/it-s-more-than-just-a-delay-in-a-single-project-what-the-pause-in-ai-development-means-for-the-market)\n\n### 2. Virginia's first grid-utilisation numbers give regulators a new way to question capex\n**Confidence: MEDIUM** (Reliability 4 / Scope 3 / Time 2 / Impact 3 = 3.0) · **Metrics touched:** win rate, deal size, product positioning\n\n**What happened.** A 2026 Virginia law made it the first state to require utilities to publish detailed grid-utilisation data. Analysis published on 10 December looks at the first filings. Dominion Energy Virginia reports 41% utilisation, measured hourly by zone over a full year, with about 80% at infrequent local peaks. Appalachian Power, which serves rural south-west Virginia where demand is falling, reports 14% annual utilisation, rising to 54% at peak. The two used different methods, so the gap may be partly about measurement. The data must feed Dominion's 2027 and Appalachian's 2028 long-term resource plans. A Brattle study cited by Utility Dive estimates that better use of the grid could save customers up to $170bn over 10 years, with utility earnings growth of 23% rather than 37% under the status quo. At least eight other states, including New Jersey, North Carolina, Ohio and Montana, are considering similar rules.\n\n**Why it matters (opinion).** Until now, \"do we really need to build this?\" was hard for outsiders to argue with numbers. Utilisation data makes it measurable. Dominion argues the metric should be a screening tool, \"not a deciding factor\" for capital spending. Critics say the filings undervalue flexible demand and batteries. Either way, regulators will push utilities to show they considered \"non-wires alternatives\" before approving new build. This links to Washington's \"use the grid we have\" stance (30 Nov). For software, the money shifts from \"build more\" towards \"build the right thing, and prove it\". That favours planning tools that can compare a new line with a battery or a demand-response scheme on cost, risk and value.\n\n- **Base:** Utilisation becomes a standard rate-case exhibit in a handful of states over 2–3 years, adding analytical requirements to capital plans without cutting them sharply.\n- **Best:** Utilities buy or expand planning software to compare wires and non-wires options and defend plans, which raises win rates where that comparison is a strength.\n- **Worst:** Regulators use low utilisation figures to cut approved capex in some states, so utilities there delay discretionary software purchases (illustrative).\n\n**What to watch:** The Virginia regulator's response to the filings. Copycat bills in the 2027 state legislative sessions. Dominion's 2027 resource plan.\n\n**What this means for us:** Being able to show a utility how to justify, or avoid, a project with data is becoming a selling point in its own right, and that supports pricing power.\n\nSources: [Utility Dive](https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/) · [Latitude Media](https://www.latitudemedia.com/news/what-to-know-about-the-nations-first-grid-utilization-metrics/) · [pv magazine USA](https://pv-magazine-usa.com/2026/10/27/virginia-utilitys-grid-utilization-of-33-to-41-shows-room-for-flexible-load-and-generation/)\n\n### 3. US inflation sticks at 3.7% and the Bank of England's decision next week is close to a coin toss\n**Confidence: HIGH** (Reliability 5 / Scope 4 / Time 4 / Impact 3 = 4.0) · **Metrics touched:** cost of capital, FX translation, deal cycle length, valuation benchmarks\n\n**What happened.** US consumer prices fell 0.1% in November because petrol dropped 8.6%, but annual inflation stayed at 3.7%. Core inflation, which excludes food and energy, rose 0.2% in the month and is 2.9% higher than a year ago. That came a day after the Fed raised rates to 4–4.25% and signalled two more rises in 2027. The 10-year Treasury yield ended near 4.92%. In the UK, a Reuters poll published 10 December found economists split 30 to 26 between a hold at 4% and a hike to 4.25% on **17 December**, while markets price around an 80–90% chance of a move. UK inflation is 3.6% and the poll sees it peaking around 4.2% in early 2027. Sterling is around $1.30, close to its low for the year. UK monthly GDP for October is published at 7am today.\n\n**Why it matters (opinion).** For utilities, higher yields push up the cost of the debt that funds capex. Regulators then face a choice between raising allowed returns, which raises bills, and holding them, which squeezes investment. For buyers, procurement teams want stronger ROI cases and are pushing for payment terms that preserve cash. For SaaS valuations, higher discount rates cut multiples further. A weaker pound against the dollar raises the sterling value of dollar revenue, but it also inflates dollar-denominated costs.\n\n- **Base:** BoE hikes to 4.25% and rates stay high through H1 2027, so sales cycles stay long and customers push harder on billing terms.\n- **Best:** BoE holds and UK data cools, which eases pressure on UK utility financing and on valuation benchmarks.\n- **Worst:** Inflation re-accelerates in early 2027 and both central banks hike twice more, so approvals slow and multi-year commitments get harder to land.\n\n**What to watch:** UK GDP (today, 7am). UK CPI (16 Dec). BoE and ECB (17 Dec). Oracle results (14 Dec) as a read on enterprise and AI demand.\n\n**What this means for us:** Expect more customers to ask to pay quarterly rather than annually upfront, which doesn't change ARR but does reduce cash and deferred revenue, so watch billing terms as closely as price.\n\nSources: [BLS CPI release](https://www.bls.gov/news.release/cpi.nr0.htm) · [CBS News](https://www.cbsnews.com/news/cpi-report-inflation-november-2026/) · [Reuters poll via WBOW](https://1027wbow.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/) · [TradingNews — GBP/USD](https://www.tradingnews.com/news/gbp-usd-pinned-near-1-30-after-cpi-lifts-dollar-above-105-boe-hike-keeps-1-3128-usd-target-alive) · [ONS release calendar](https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026)\n\n## Industry 101: Grid utilisation and \"non-wires alternatives\"\nA grid is built for its busiest hour, not its average one. Picture a motorway built for the bank-holiday rush: on a normal Tuesday night it's mostly empty. Grid utilisation measures that gap. If a substation can carry 100 units of power and, averaged over the year, carries 40, its utilisation is 40%. Low utilisation isn't waste in itself, because you need headroom for peaks and failures. It does raise a question, though: if the only problem is a few peak hours a year, could you avoid a new £20m substation by paying customers to shift use, adding a battery, or managing solar output instead? Those options are called **non-wires alternatives**. Regulators like them because they can be cheaper for bill-payers. Utilities are cautious because they earn their regulated return on assets they build, and a contract with a battery operator isn't an asset in the same way. That tension is why comparing options on cost, risk and value is becoming central to capital planning.\n\n## Macro & SaaS pulse\n- **US CPI:** 3.7% y/y, core 2.9%; 10-year Treasury ~4.92% after a 2.9% S&P 500 drop on 10 Dec. [BLS](https://www.bls.gov/news.release/cpi.nr0.htm) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/)\n- **Oracle reports Monday 14 Dec.** Its shares are near a three-year low, and its remaining performance obligations (contracted backlog) are the number to watch. [Oracle IR](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx) · [Stocktwits](https://stocktwits.com/news-articles/markets/equity/orcl-stock-near-3-year-low-customer-concentration-risk-is-real-say-analysts-ahead-of-earnings/cN5FvsFR9Um)\n- **AI-native entrant to watch:** Rive, an industrial AI start-up founded by former SAP asset-management leaders, raised a $12.5m seed round (10 Dec). It connects maintenance schedules, equipment data and engineering documents across SAP, Oracle and ServiceNow. It's small, but it's another sign of AI \"layers\" being built on top of existing asset systems. [Just AI News](https://justainews.com/companies/funding-news/rive-raises-12-5m-to-bring-ai-to-industrial-operations/)\n- **Oklahoma:** The regulator held a special meeting (10 Dec) on modifying its order in PSO's rate case after a 3.55% increase versus nearly 15% asked. Moody's has moved PSO's outlook to negative. A rate-case squeeze is now showing up in credit ratings. [OK Energy Today](https://okenergytoday.com/2026/12/special-meeting-by-regulators-focuses-on-pso-and-its-rate-increase/)\n- **Pacific Northwest storm:** About 86,000 Puget Sound Energy customers lost power on 10 Dec in a windy atmospheric river, another data point for resilience spending. [Company Chronicle](https://thecompanychronicle.com/story/washington-windstorm-86000-without-power-cascades-snow-december-10-2026)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Split the US utility pipeline into \"growth-driven\" deals (data-centre and load growth) and \"renewal-driven\" deals (ageing assets, reliability, wildfire), and apply a longer slip assumption to the first group in the Q1 forecast. *Ask:* \"How much of our US pipeline depends on load growth that a regulator or grid operator could now challenge?\"\n2. **[Sales]** Talking point for utility buyers: \"Regulators now want proof: proof the load is real, and proof you looked at cheaper options. We help you show both, project by project.\" Use Texas and Virginia as live examples. *Ask sellers:* \"Which deals have a regulatory filing date that the software helps them meet?\"\n3. **[Marketing]** Build a short campaign around \"plan for the load that might not come\": scenario planning, staged investment and comparing non-wires alternatives. Make it a webinar or one-pager for January, ahead of February's utility results season.\n4. **[Pricing/Deal desk]** With rates rising on both sides of the Atlantic, expect more requests for quarterly billing or ramped deals. Agree a standard position now: for example, keep annual-in-advance as the default and price any move to quarterly terms explicitly, rather than conceding it deal by deal.\n\n## SaaS School: Deferred revenue\n**What it is.** Deferred revenue is money a customer has been invoiced for, or has paid, for a service you haven't delivered yet. Because you still owe them the service, it's a liability on the balance sheet, not income.\n\n**How it's calculated (in words).** Opening deferred revenue, plus new invoices raised, minus revenue recognised as the service is delivered, equals closing deferred revenue.\n\n**Worked example (illustrative, fictional company \"Harbourline Software\").** On 1 January a customer signs a one-year subscription for $1.2m, invoiced annually in advance. On day one Harbourline raises a $1.2m invoice: receivables (or cash, once paid) go up $1.2m and deferred revenue goes up $1.2m. Revenue so far: zero. Each month Harbourline recognises $100k of revenue and deferred revenue falls by $100k. At the end of March, $300k has been recognised and $900k is still deferred. If the same customer had been billed quarterly instead, at $300k each quarter, ARR would still be $1.2m and revenue identical, but deferred revenue on 1 January would be only $300k, and Harbourline would have collected $900k less cash upfront.\n\n**What \"good\" looks like.** There's no universal benchmark. Healthy annual-billing SaaS companies typically show deferred revenue building in the quarters when most renewals are invoiced and running down through the year. What matters is the trend in deferred revenue over time, compared with the same quarter last year.\n\n**Why the CFO and board care, and common traps.** Deferred revenue is effectively pre-funded cash, so it's a key reason subscription businesses can be cash-generative. It also gives a view of revenue already \"in the bag\". Traps: (1) a change in billing terms (annual to quarterly) can make deferred revenue fall even while the business is growing; (2) multi-year contracts billed one year at a time only put the current year's invoice in deferred revenue, so it understates the total contracted (that's what RPO, remaining performance obligations, captures); (3) seasonality, because a big Q4 renewal cycle swells the December balance; (4) invoices raised but unpaid still sit in deferred revenue, so check collections too.\n\n**Link to today.** As rates rise, procurement teams push to pay later. Paying later doesn't change ARR, but it does shrink deferred revenue and upfront cash. That's why billing terms deserve the same attention as price.\n\n## Sources\n- ERCOT audit: [Energy News Beat](https://energynewsbeat.co/ai/texas-grid-operator-disqualifies-18-large-load-projects-about-11-gigawatts-from-its-first-study-batch/) · [Utility Dive](https://www.utilitydive.com/news/ercot-texas-puc-data-center-audit/828472/) · [NewsLantern](https://newslantern.com/news/27550/2026-12-11/texas-grid-operator-delays-18-ai-data-center-projects-amid-governor)\n- Nscale: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic) · [Bisnow](https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project) · [TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) · [CoinDesk](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) · [Marcellus Drilling News — on-site gas](https://marcellusdrilling.com/2026/01/huge-new-data-center-coming-to-mason-county-wv-with-2-gw-gas-power/) · [Oninvest](https://en.oninvest.com/article/it-s-more-than-just-a-delay-in-a-single-project-what-the-pause-in-ai-development-means-for-the-market)\n- Virginia utilisation: [Utility Dive](https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/) · [Latitude Media](https://www.latitudemedia.com/news/what-to-know-about-the-nations-first-grid-utilization-metrics/)\n- Macro: [BLS](https://www.bls.gov/news.release/cpi.nr0.htm) · [CBS News](https://www.cbsnews.com/news/cpi-report-inflation-november-2026/) · [Reuters poll via WBOW](https://1027wbow.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/) · [TradingNews](https://www.tradingnews.com/news/gbp-usd-pinned-near-1-30-after-cpi-lifts-dollar-above-105-boe-hike-keeps-1-3128-usd-target-alive) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/)\n- Other: [Oracle IR](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx) · [Just AI News — Rive](https://justainews.com/companies/funding-news/rive-raises-12-5m-to-bring-ai-to-industrial-operations/) · [OK Energy Today](https://okenergytoday.com/2026/12/special-meeting-by-regulators-focuses-on-pso-and-its-rate-increase/) · [Company Chronicle](https://thecompanychronicle.com/story/washington-windstorm-86000-without-power-cascades-snow-december-10-2026)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Friday, so let's start with something being cancelled. Not your weekend plans. About eleven gigawatts of data centres."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which, for scale, is roughly what a mid-sized country uses on a cold evening. Struck off a list in Texas, in one filing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in the same forty-eight hours, one of the biggest AI campuses in America downed tools because it couldn't raise the money. This is the A I P Morning Brief for Friday the eleventh of December. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. And, you'll be glad to hear, nobody's tearing up their grid plan this morning. But the questions just got sharper."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, joins us for that lead story. We'll also look at Virginia, where regulators now have a number for how much of the grid actually gets used. Then inflation, and a Bank of England decision that's close to a coin toss."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And SaaS School today is deferred revenue. It's the bit of the balance sheet that's really money you owe your customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in Texas. The grid operator there is called ERCOT, the Electric Reliability Council of Texas, and it runs most of the state's power system. On Thursday it published the results of an audit the governor ordered back in August."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "An audit of data centres asking to plug into the grid. Texas had a waiting list of about four hundred and seventy-four gigawatts of new demand, and roughly ninety percent of it was data centres."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Four hundred and seventy-four gigawatts. Is that a lot?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's several times what Texas uses on its hottest day. So nobody believed all of it was real. Some developers had applied for the same project in several places just to keep their options open."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's bring in Priya, our regulation and infrastructure specialist. Good morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Lovely to be here on a busy week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a newcomer, what is this waiting list, and why does it matter who's on it?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's called an interconnection queue. If you want to connect something big, a power station or a data centre, you join the queue and the grid operator studies whether the wires can cope and what needs upgrading. The catch is that the utility builds its plans around that queue. If the queue says a huge amount of new demand is coming, the utility plans substations, power lines and sometimes power stations to match."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a fake entry in the queue can lead to real concrete being poured."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly that. And customers pay for the concrete through their bills. That's why regulators care."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So what did ERCOT actually find?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It disqualified eighteen projects, about eleven gigawatts, from what it calls Batch Zero, its first big joint study. The reasons are telling. Some didn't control the land. Some were leaning on an affiliate or a third party. Some hadn't ordered the big equipment in time, or hadn't posted enough money as security."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's the bit I'd push back on, though. Three hundred and forty-four projects kept their place, about a hundred and eighty gigawatts. So the headline is eleven gigawatts out. The real story is that most of the queue passed."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's fair, Jordan, but I'd frame it differently. The number that passed matters less than the test they had to pass. Land, money on deposit, equipment on order. Those are now the price of a place in the queue, and other states will copy that checklist."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's less about how many failed and more about how hard the exam is getting."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Yes. And the Texas regulator, the Public Utility Commission, looks at the findings on the seventeenth of December. The study itself starts in January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And then there's West Virginia. Jordan, tell us about Nscale."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nscale is a British company, what the market calls a neocloud, meaning it builds and rents out AI computing. It was building a huge campus in Mason County, West Virginia, described as eventually reaching eight gigawatts. Anthropic agreed in August to spend up to forty-five billion dollars on computing there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And on Wednesday night they paused construction."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They did. Nscale is short of cash, its stock market listing has slipped to next year, and it dropped a one point six five billion dollar acquisition. It says it expects the financing to close in the first quarter, and then building resumes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, is this a utility story at all? Or just a tech company running out of money?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Interesting question, because this site was designed to make much of its own power. About two gigawatts of on-site gas generators, behind the meter, as we say. So the direct hit to any utility's sales forecast is fairly small."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is why I think the signal matters more than the site. Debt investors are getting choosier about AI projects as rates rise. Caterpillar, which was supplying those generators, fell nearly eight percent on Thursday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, so let me ask the obvious newcomer question. Why does any of this matter for a company that sells investment planning software to utilities?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because data-centre growth is in a lot of the big numbers utilities have filed this year. When the demand behind a plan is being checked project by project, the utility doesn't scrap the plan, it phases it. It releases spending when a customer signs, posts security or breaks ground."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And regulators will start asking for scenarios. Show us your plan if the load arrives. Now show us if it doesn't. We've already seen versions of that, with some states making very large new customers commit to pay for grid capacity whether they end up using it or not."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which sounds like more work for the utility's planners."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Much more work. And that's where it cuts both ways for software. Growth-driven projects may take a quarter or two longer to approve. But proving the case under several scenarios is exactly what planning tools are built for."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, confidence and scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts, this is a regulatory filing. My base case: US utility capital plans hold, but more of the spending is staged behind milestones, so some grid-expansion software deals take one or two quarters longer. Best case: scenario planning becomes a requirement, which supports deal size. Worst case, and this is illustrative, a wider AI financing pullback leads a few utilities to trim their plans at February's results, and deals tied to growth programmes stall."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd add one thing to the best case. Utilities whose spending is about replacing old equipment and storm resilience barely notice any of this. That work doesn't depend on a data centre turning up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what's the date in your diary?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Seventeenth of December for the Texas regulator. Then February, when the big utilities refresh their five-year plans. That's when we'll see whether anyone actually cuts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you, that was really clear."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure. Have a good weekend, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, in plain terms, for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Separate deals that depend on load growth from deals driven by ageing assets and reliability, and expect the first group to move more slowly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two, and it follows straight on. Virginia passed a law this year making it the first state to make utilities publish how much of their grid is actually used. The first numbers are in, and analysis came out this week."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Dominion Energy Virginia says forty-one percent. Appalachian Power, which serves rural south-west Virginia, says fourteen percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Fourteen percent sounds alarming. That's like owning a car and driving it one day a week. Is the grid mostly sitting idle?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is today's Industry 101, so let's do it properly. A grid is built for its busiest hour, not its average one. Think of a motorway built for the bank-holiday rush. On a normal Tuesday night it's mostly empty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So utilisation compares the Tuesday night with the bank holiday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Pretty much. If a substation can carry a hundred units of power and, averaged over a year, it carries forty, that's forty percent utilisation. Some spare room is essential. You need headroom for the peak and for when equipment fails. Dominion's own numbers say its grid runs at around eighty percent at the local peaks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then why do regulators care about the average?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because if the only problem is a handful of peak hours a year, there may be a cheaper fix than a new twenty-million-pound substation. Pay big customers to shift their use. Put in a battery. Dial down solar for a few hours. Those are called non-wires alternatives."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Non-wires, as in solving a grid problem without building more grid."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. And here's the tension. A regulated utility earns its return on assets it owns and builds. A contract with a battery operator doesn't earn that return in the same way. So utilities are naturally cautious."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is there a number on what's at stake?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A study by the consultancy Brattle estimates better use of the grid could save customers up to a hundred and seventy billion dollars over ten years. It also shows utility earnings growing more slowly. That's why Dominion says utilisation should be a screening tool and not a deciding factor."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Appalachian Power's fourteen percent?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Partly real, it serves an area where demand is falling. And partly measurement, the two companies used different methods. So I wouldn't put much weight on the gap between them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Who else is doing this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "At least eight other states are considering similar rules, including New Jersey, North Carolina and Ohio. I'd call this medium confidence. The direction is clear, but it'll take years to bite. Base case, utilisation becomes a standard exhibit in rate cases in a few states, with more analysis required and no sharp cuts. Best case, utilities invest in tools that compare a new line with a battery on cost and risk. Worst case, regulators use low numbers to cut approved spending somewhere, and discretionary software purchases wait."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'll push you a little. Isn't this bad news for anyone selling to utilities? Less building, less spending."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Less building in some places, maybe. But software budgets follow the difficulty of the decision, not just its size. When you have to prove you picked the right option, you need better tools to do it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Fair point. What this means for us, then?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Helping a utility justify or avoid a project with data is becoming a selling point in its own right, and that supports pricing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, and the money. US inflation for November came in at three point seven percent a year, exactly as expected."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Prices actually fell a little in the month because petrol dropped sharply. But core inflation, which strips out food and energy, rose to two point nine percent. And that came the day after the Federal Reserve raised rates and signalled two more increases next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then the markets had a rough Thursday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The S and P five hundred fell nearly three percent. Hot inflation plus the AI financing worries from our first story. Interestingly, utilities were the best-performing sector."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why would utilities do well on a day like that?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They're seen as safe. Regulated income, steady dividends. When investors get nervous about tech, they move money there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And here at home, the Bank of England decides next Thursday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it's close. A Reuters poll of economists this week was split thirty to twenty-six between holding at four percent and a rise to four and a quarter. Markets lean more firmly towards a rise. UK inflation is three point six percent and expected to go higher early next year. And sterling is around one dollar thirty, near its low for the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why should anyone in asset investment planning care about a quarter of a point?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three reasons. Utilities borrow heavily to build, so higher rates raise their costs, and regulators have to decide whether customers pay for that. Procurement teams want stronger returns before they sign. And investors value software companies less when rates rise."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team specifically?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is the practical one. When money gets dearer, customers ask to pay later. Quarterly instead of annually upfront. That doesn't change your annual recurring revenue, but it changes your cash, and it changes something we'll get to in SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High. Base case, the Bank hikes and rates stay high through the first half, so sales cycles stay long. Best case, it holds and UK data cools. Worst case, inflation picks up again and both central banks go twice more, and multi-year commitments get harder to land. UK growth figures for October are out at seven this morning, UK inflation on Wednesday, then the Bank of England and the European Central Bank on Thursday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What this means for us, in one line?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Watch billing terms as closely as price, because paying later is the quiet discount customers will ask for."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before takeaways. Oracle reports on Monday, with its shares near a three-year low. The number to watch is its contracted backlog."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In Oklahoma, the regulator gave the local utility a fraction of the rate rise it asked for, and the credit rating agency Moody's has now moved its outlook to negative. A rate-case squeeze showing up in credit ratings."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A start-up called Rive, founded by former SAP asset-management leaders, raised twelve and a half million dollars to put an AI layer over maintenance and engineering data."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Small, but worth noting. More AI tools are being built on top of existing asset systems rather than replacing them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And a windstorm in Washington State cut power to about eighty-six thousand Puget Sound Energy customers on Thursday. Another reminder of why resilience spending isn't going away."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right, takeaways. First, for finance and the CFO. Split the US utility pipeline into deals driven by load growth and deals driven by ageing assets and reliability, and put a longer slip assumption on the first group."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the question to take to the CFO is simple. How much of our US pipeline rests on demand that a regulator could now challenge?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Second, for sales. The talking point is that regulators want proof. Proof the load is real, and proof you looked at cheaper options. Texas and Virginia are live examples."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd ask sellers which of their deals has a regulatory filing date the software helps the customer meet. That's urgency you don't have to manufacture."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Third, for marketing. A January campaign on planning for the load that might not come. Scenario planning, staged investment, comparing wires with non-wires options. Get it out before utilities report in February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And fourth, for the deal desk, I think."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes, pricing and deal desk. Expect more requests for quarterly billing. Agree a standard position now, for example keep annual in advance as the default and price any change explicitly, rather than giving it away deal by deal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which takes us neatly to SaaS School. Deferred revenue. Jordan, I hear that term constantly and I'm honestly not sure I could define it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Deferred revenue is money a customer has been invoiced for, or has paid, for a service you haven't delivered yet. You still owe them the service, so it sits on the balance sheet as a liability, not as income."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A liability. Even though it's cash in the bank?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Even then. Think of a gym membership paid a year upfront. The gym has your money, but it owes you twelve months of access. Until it's delivered those months, it hasn't earned them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, Harbourline Software. On the first of January a customer signs a one-year subscription for one point two million dollars, invoiced annually in advance. On day one, Harbourline raises the invoice. Deferred revenue goes up by one point two million. Revenue so far is zero."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And then each month..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...a hundred thousand moves from deferred revenue into revenue. By the end of March, three hundred thousand has been recognised and nine hundred thousand is still deferred."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what happens if the customer pays quarterly instead?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the key bit. Annual recurring revenue is still one point two million. Revenue each month is still a hundred thousand. But on the first of January, deferred revenue is only three hundred thousand, and Harbourline has collected nine hundred thousand less cash upfront."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the business looks the same on revenue, but the balance sheet and the bank account look quite different."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Which is why the CFO cares. Deferred revenue is effectively your customers pre-funding the business. It's a big reason subscription companies can generate cash while they grow."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no universal benchmark worth quoting. In a business that bills annually, you'd expect deferred revenue to build when most renewals are invoiced and run down through the year. So compare it with the same quarter last year, not the quarter before."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four. First, a switch from annual to quarterly billing can make deferred revenue fall while the business is actually growing. Second, multi-year deals billed one year at a time only put this year's invoice in deferred revenue, so it understates what's contracted. That's what a measure called remaining performance obligations captures. Third, seasonality. A big December renewal cycle swells the year-end number. And fourth, an invoice raised but not yet paid still counts, so check collections too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today is that rates story."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. Dearer money means customers push to pay later. ARR won't show it. Deferred revenue and cash will."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the week, then. Data centres facing an exam, grids with a utilisation number, and a coin-toss Thursday at the Bank of England."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks to Priya for joining us. Enjoy the weekend, and keep an eye on those billing terms."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We're back on Saturday. Take care."
+  }
+ ]
+}
