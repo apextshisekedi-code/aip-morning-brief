@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-12",
+ "title": "AIP Morning Brief — 12 Dec — Who pays for the grid?",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Saturday 12 December 2026\n\nGuests: Priya (regulation specialist) · Marcus (capital markets specialist)\n\n**Top line:** Several big US utilities are cutting or freezing household bills while still spending billions on their grids, because new federal law and new contracts make data centres pay for the infrastructure they need. Capex keeps flowing, but each project now has to show who it's for and who pays, which makes the spending decisions harder to defend, not easier.\n\n## Jargon buster\n- **Base rate:** the core part of an electricity bill that pays for the utility's poles, wires, plants and its allowed profit, as opposed to fuel or special add-on charges.\n- **Rate freeze:** a promise, approved by the regulator, not to raise base rates for a set period. The utility still has to fund its investment plan inside that limit.\n- **Large-load tariff:** a special price list and set of contract terms for very big customers such as data centres, often with minimum bills, long commitments and collateral.\n- **Rider:** a separate line on the bill that lets a utility recover a specific cost (for example transmission) as it's incurred, without waiting for a full rate case.\n- **Regulatory lag:** the gap between when a utility spends money and when the regulator lets it start charging customers for it.\n- **RPO (remaining performance obligations):** the total value of signed, contracted work a company still has to deliver and recognise as revenue.\n\n## Stories\n\n### 1. Big Tech pays, bills fall: Indiana cuts rates while its utility plans ~$12bn of grid and power spending\n**Confidence: HIGH** (Reliability 4 / Scope 4 / Time 4 / Impact 4 = 4.0) · **Metrics touched:** US pipeline mix, deal size, win rate, sales cycle length\n\n**What happened.** On 9 December Indiana's regulator approved an interim 5% cut to residential base rates for Indiana Michigan Power (I&M, part of AEP) from 1 January. That's about $100 a year for a typical home and about $59m across its Indiana customers in 2027. I&M has also proposed no residential base-rate increases through 2029; that freeze still needs approval. On Friday the Governor and the US Energy Secretary held it up as a national model. The striking bit: I&M expects demand to roughly double by 2030 and is planning about $12bn of infrastructure, including two gas plants (2.45 GW combined), a nuclear licence renewal and grid upgrades. The Department of Energy lists similar moves elsewhere: Alabama Power (about $50 a year in savings from January 2027 and a freeze through 2028), Georgia Power (at least $180 a year from 2029, base-rate freeze through at least 2028), Alliant Energy in Iowa (freeze through at least 2029) and DTE in Michigan (pause on increases until at least 2028). DTE says its agreements with Google and Oracle will contribute nearly $9bn towards system improvements through 2045.\n\n**Background.** For two years the US story has been \"data centres drive huge utility capex, and households fear they'll foot the bill\". The answer has been large-load tariffs that make big users sign long contracts, pay minimum bills and fund the upgrades they cause. In July big tech firms signed a White House \"Ratepayer Protection Pledge\", and the permitting law signed in early December (the Bipartisan American Affordability and Jobs Act) wrote it into law. Spreading fixed grid costs over a lot more electricity sold can, in principle, lower the cost per unit for everyone.\n\n**Why it matters (opinion).** This doesn't shrink capex; it changes its politics and its paperwork. A utility in a freeze can't raise base rates to cover overruns, so every pound or dollar of spending has to fit inside a fixed envelope, and costs have to be clearly split between \"caused by data centres\" and \"for everyone\". That raises the value of rigorous, auditable investment planning. Second-order effects: utilities without big tech customers will look worse on bills by comparison; consumer advocates will test whether the savings are real (Indiana's own legislative report found $825m of data-centre tax exemptions from FY2019 to mid-2026, most of it to one company); and if data-centre demand slips (see Texas this week), the maths behind the freezes gets squeezed.\n\n- **Base:** capex plans hold; utilities in freezes reprioritise inside a fixed envelope, which supports demand for planning tools but lengthens approvals for discretionary software spend.\n- **Best:** \"who pays\" becomes a standard regulatory test, creating new demand for cost-allocation and scenario evidence, so larger AIP deals and stronger win rates where vendors can show it.\n- **Worst:** large-load demand underdelivers, freezes squeeze utility budgets, and non-essential IT spend (including software) is pushed out a year or more (illustrative).\n\n**What to watch:** whether Indiana approves I&M's full three-year freeze; consumer-advocate challenges; whether more utilities announce freezes alongside Q4 results in February.\n\n**What this means for us:** US utilities may keep spending big but under tighter, fixed budgets, so expect buyers to want proof that software helps them allocate costs and prioritise, and to plan for slower sign-off on anything discretionary.\n\nSources: [Indiana Capital Chronicle](https://indianacapitalchronicle.com/2026/12/11/indianas-electricity-rate-cuts-touted-as-national-model-for-data-center-growth/) · [US DOE fact sheet](https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs) · [21Alive](https://www.21alivenews.com/2026/12/12/indianas-electricity-rate-cuts-touted-national-model-data-center-growth/) · [AEP](https://www.aep.com/news/stories/view/12136/)\n\n### 2. A credit warning changes a rate decision: Oklahoma rewrites its PSO order after Moody's turns negative\n**Confidence: MEDIUM** (Reliability 5 / Scope 2 / Time 3 / Impact 3 = 3.25) · **Metrics touched:** pipeline timing, cost of capital, churn risk (sector-level)\n\n**What happened.** On 10 December the Oklahoma Corporation Commission voted 2–1 to revise the rate order it gave Public Service Company of Oklahoma (PSO, also part of AEP) in November. In November it had allowed a 3.55% residential increase against the roughly 15% PSO asked for, and rejected a bigger transmission rider. After Moody's moved PSO's credit outlook from stable to negative on 2 December, citing heavier spending and slow cost recovery, the commission lowered the residential base rate but expanded the transmission rider, letting PSO recover grid costs as it builds rather than years later. PSO says a typical home's bill falls about $3.31 (1.82%) compared with November. The chair said faster recovery now avoids higher borrowing costs later; the dissenting commissioner called it a bad precedent that erodes the commission's authority.\n\n**Why it matters (opinion).** This is regulatory lag meeting the credit markets, explained in Industry 101 below. A regulator changed its own decision within five weeks because of a rating agency. With US 10-year yields near 4.9% and the Fed signalling more hikes, expect more regulators to protect utility credit ratings through riders and faster recovery. That's mildly positive for capex continuity, though it moves cost onto separate bill lines that attract political scrutiny (an Oklahoma lawmaker has already taken a separate PSO rate fight to the US Supreme Court).\n\n- **Base:** more riders and faster recovery in high-capex states keep investment programmes on track; little change to software timing.\n- **Best:** credit-driven regulatory support makes multi-year capex plans more predictable, which shortens sales cycles for planning tools (illustrative).\n- **Worst:** credit downgrades spread, raising utilities' borrowing costs and forcing them to cut discretionary spend, including software and services.\n\n**What to watch:** Moody's and S&P actions on other high-capex US utilities; PSO's large-load tariff, expected to be finalised in 2027.\n\n**What this means for us:** a utility's credit rating is now a live input to how fast it can spend, so a negative outlook at a prospect or customer is an early warning on deal timing and payment terms.\n\nSources: [OKW News](https://okwnews.com/news/whatzup/state/corporation-commission-modifies-pso-interim-order/) · [News On 6](https://newson6.com/tulsa-oklahoma-news/oklahoma-regulators-revise-pso-rate-order) · [OK Energy Today](https://okenergytoday.com/2026/12/special-meeting-by-regulators-focuses-on-pso-and-its-rate-increase/) · [NonDoc](https://nondoc.com/2026/11/05/corporation-commission-approves-pso-request-to-raise-residential-rates-3-55-percent/)\n\n### 3. Oracle reports Monday: a $664bn backlog tests whether contracted revenue still reassures investors\n**Confidence: MEDIUM** (Reliability 4 / Scope 3 / Time 4 / Impact 2 = 3.25) · **Metrics touched:** valuation benchmarks, competitor positioning, disclosure (RPO), cost of capital\n\n**What happened.** Oracle, which sells utility and asset-management software among much else, reports its fiscal Q2 on Monday 14 December. Its remaining performance obligations (RPO, signed but not yet delivered work) stood at $664bn at 31 August, up $209bn in a year, mostly from AI cloud contracts. It has guided revenue growth of 30–34% for the quarter and at least $90bn for the fiscal year. But its shares are down more than 50% in 2026, RBC has cut its target to $100 from $165, its five-year credit default swap spread hit a record 388 basis points, S&P rates it BBB- (the lowest investment grade), first-quarter capex was $28.5bn and free cash flow was about −$5bn.\n\n**Why it matters (opinion).** Investors are no longer treating a big backlog as automatically good news. They're asking how fast it turns into revenue, how concentrated it is, and what it costs to deliver. Only about 13% of Oracle's RPO is expected to be recognised in the next twelve months (per Oracle's filing as summarised by analysts), which is why current RPO is in today's SaaS School. For application vendors, the more relevant line is that Oracle's cloud applications (SaaS) grew 10% last quarter while licence software fell 3%. If Oracle's capital needs squeeze its application investment, that may help specialist rivals in utilities; if Oracle discounts to protect applications share, it could pressure pricing.\n\n- **Base:** in-line quarter; the market keeps applying lower multiples to capital-heavy software, which keeps private software valuations under pressure.\n- **Best:** strong conversion of backlog and steady apps growth calm the sector, helping software multiples recover a little.\n- **Worst:** a miss or weaker backlog conversion extends the software sell-off and tightens funding for software companies, including those backed by private equity.\n\n**What to watch:** RPO and the share due in 12 months; cloud applications growth; capex and free cash flow. Results after the US close Monday.\n\n**What this means for us:** boards and investors now ask how quickly contracted backlog turns into revenue, so be ready to explain ours in those terms rather than quoting a headline total.\n\nSources: [Oracle Q1 FY27 release](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/) · [Invezz](https://invezz.com/news/2026/12/08/oracle-stock-down-50-in-2026-while-analysts-slash-pts-can-earnings-spark-a-rebound/) · [ValueAdd VC preview](https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai)\n\n## Industry 101: regulatory lag, riders and why credit ratings care\nA regulated utility spends money first and is paid back later. It builds a substation this year, but customers start paying for it only after the regulator approves it in a rate case, which can take 12–18 months or more. That delay is **regulatory lag**. In the meantime the utility funds the spending with borrowed money and gets no return on it. Example: a utility spends $1bn a year and recovery lags by two years, so at any time roughly $2bn is \"in the air\", financed with debt that earns nothing yet. Credit rating agencies watch a ratio called funds from operations to debt (how much cash the business generates compared with what it owes). Lag pushes that ratio down. A worse rating means dearer borrowing, which customers pay for eventually. A **rider** cuts the lag: it's a separate bill line that lets the utility recover a specific cost, such as transmission, as it goes. Riders protect credit ratings, but they make bills more complicated and harder for politicians to scrutinise, which is why the Oklahoma vote split.\n\n## Macro & SaaS pulse\n- **Markets:** worst week since late November. S&P 500 down about 3.2% on the week to 7,066; the Nasdaq rose 1.1% on Friday; US 10-year Treasury about 4.88%. Drivers: the Fed's hike and signals of more, sticky inflation and AI build-out doubts. ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html))\n- **Bank of England, Thursday 17 Dec:** economists are split (30 of 56 expect a hold at 4.00%), while markets price close to a 90% chance of a quarter-point hike. UK GDP was flat in October; the 10-year gilt eased to about 5.1%. ([Reuters via KELO](https://kelo.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/) · [Trading Economics](https://tradingeconomics.com/united-kingdom/government-bond-yield/news/601531))\n- **FERC's new to-do list:** the new permitting law gives the US federal grid regulator backstop siting power for interstate transmission lines (if a state doesn't act within a year), mandatory regional and interregional planning, and more than 10 actions to deliver in the coming months, with staffing a concern. Faster US transmission build-out is a medium-term capex positive. ([Utility Dive](https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/))\n- **Minnesota Power:** regulators approved a 15% interim increase from January against a $134m (17.8%) request, with a 12–18-month full review. It's another sign US rate requests are running high. ([Business North](https://www.businessnorth.com/press_releases/mpuc-sets-15-interim-rate-hike-for-minnesota-power-customers/article_93a54006-4fd0-4a71-b988-f19cf86c7eb5.html))\n- **Thames Water:** Ofwat is expected to decide on the creditors' £10bn rescue plan in early January, followed by a six-week consultation, and the government can veto it. ([ITV](https://www.itv.com/news/2026-12-01/thames-water-creditors-submit-final-10bn-rescue-plan-to-get-government-backing))\n\n## Takeaways for the business\n1. **[CFO/Finance]** US utility budgets are moving into fixed envelopes (rate freezes) and credit-driven recovery. *Ask:* in the US forecast, flag deals where the buyer is in, or entering, a rate freeze or has a negative credit outlook, and test a one-quarter slip scenario on those.\n2. **[Sales]** *Talking point for sellers:* \"Under a rate freeze, every project has to fit a fixed budget and show who it serves and who pays. Planning software is how you prove that to the regulator.\" Lead with prioritisation and cost-allocation evidence, not just more capex.\n3. **[Marketing]** *Campaign angle:* a short explainer or webinar, \"Planning under a rate freeze: who pays for the grid?\", aimed at US utility finance and regulatory teams. It's timely because the new federal law codifies the data-centre pledge.\n4. **[CFO/Finance]** Ahead of Oracle on Monday, prepare a one-page plain-English definition set for the board: ARR vs RPO vs current RPO, and how multi-year and ramped deals affect each, so backlog questions get consistent answers.\n5. **[Pricing/Deal desk]** Where a utility's credit outlook weakens, expect requests for longer payment terms or ramped deals. Agree guardrails now on how far ramps and extended terms can go before they hurt cash and price realisation.\n\n## SaaS School: RPO and current RPO (cRPO)\n**What it is.** Remaining performance obligations (RPO) is the total value of contracted revenue a company hasn't recognised yet: signed, committed and still to be delivered. Current RPO (cRPO) is the slice expected to be recognised in the next 12 months.\n\n**How it's calculated (in words).** Take every signed, non-cancellable contract. For each one, add up the value not yet recognised as revenue, whether or not it's been invoiced. The total is RPO. The part scheduled to be recognised within the next year is cRPO. Put simply, RPO is deferred revenue (billed but not yet earned) plus contracted amounts not yet billed.\n\n**Worked example (fictional \"GridWise Software\", illustrative).** On 1 January GridWise signs a customer to a three-year, non-cancellable subscription at $1m a year, billed annually. On day one: ARR = $1m; RPO = $3m (all three years); cRPO = $1m (next 12 months). It bills $1m, so deferred revenue is $1m, and the other $2m in RPO is unbilled. A year later it has recognised $1m, so RPO = $2m and cRPO = $1m. Now suppose a second customer signs a three-year *ramped* deal at $0.5m, $1m and $1.5m. RPO jumps by $3m, but cRPO rises by only $0.5m. RPO looks great; next year's revenue barely moves.\n\n**What good looks like.** There's no universal benchmark, so judge it qualitatively. Healthy companies show cRPO growing at least as fast as revenue, which is a leading indicator. Total RPO growing much faster than cRPO usually means longer contracts rather than more demand. Oracle is an extreme case: per analysts' reading of its filing, only about 13% of its $664bn RPO is due in the next 12 months.\n\n**Why the CFO and board care, and the traps.** cRPO is one of the best forward indicators of next year's revenue and is audited, unlike ARR. Common traps: (1) RPO swells with contract length, so a shift to longer deals flatters it; (2) ramps load value into later years; (3) cancellable contracts and auto-renewals not yet signed are usually excluded, so two companies with the same customers can report very different RPO; (4) don't add RPO to ARR, because they overlap. Link to today: Monday's Oracle print will be read on cRPO and conversion speed, not the headline $664bn. It's also a reminder (see Adobe earlier this week) that shorter commitments shrink RPO even when customers stay.\n\n## Sources\n- [Indiana Capital Chronicle — Indiana rate cuts touted as national model](https://indianacapitalchronicle.com/2026/12/11/indianas-electricity-rate-cuts-touted-as-national-model-for-data-center-growth/)\n- [US DOE — Ratepayer Protection Pledge fact sheet](https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs)\n- [21Alive — Indiana rate cuts](https://www.21alivenews.com/2026/12/12/indianas-electricity-rate-cuts-touted-national-model-data-center-growth/)\n- [AEP — large-load frameworks](https://www.aep.com/news/stories/view/12136/)\n- [OKW News — Commission modifies PSO interim order](https://okwnews.com/news/whatzup/state/corporation-commission-modifies-pso-interim-order/)\n- [News On 6 — OCC revises PSO rate order](https://newson6.com/tulsa-oklahoma-news/oklahoma-regulators-revise-pso-rate-order)\n- [OK Energy Today — special meeting on PSO](https://okenergytoday.com/2026/12/special-meeting-by-regulators-focuses-on-pso-and-its-rate-increase/)\n- [NonDoc — November PSO order](https://nondoc.com/2026/11/05/corporation-commission-approves-pso-request-to-raise-residential-rates-3-55-percent/)\n- [Oracle — Q1 FY27 results](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/)\n- [Invezz — Oracle earnings preview](https://invezz.com/news/2026/12/08/oracle-stock-down-50-in-2026-while-analysts-slash-pts-can-earnings-spark-a-rebound/)\n- [ValueAdd VC — Oracle preview](https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai)\n- [Utility Dive — FERC's new transmission powers](https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/)\n- [Yahoo Finance — markets, 11 Dec](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html)\n- [KELO/Reuters — BoE poll](https://kelo.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/)\n- [Trading Economics — gilts](https://tradingeconomics.com/united-kingdom/government-bond-yield/news/601531)\n- [Business North — Minnesota Power interim rates](https://www.businessnorth.com/press_releases/mpuc-sets-15-interim-rate-hike-for-minnesota-power-customers/article_93a54006-4fd0-4a71-b988-f19cf86c7eb5.html)\n- [ITV — Thames Water rescue plan](https://www.itv.com/news/2026-12-01/thames-water-creditors-submit-final-10bn-rescue-plan-to-get-government-backing)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Picture a room in Indianapolis on Friday. A governor, the US Energy Secretary, a row of union jackets, and a utility announcing that electricity bills are going down."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Down. In twenty twenty-six. I had to read it twice."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the same utility is planning about twelve billion dollars of new spending. Lower bills and a bigger building programme, at the same time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is either very clever or slightly too good to be true. Good morning, it's Saturday the twelfth of December, this is the A I P Morning Brief, I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. We'll work out which of those it is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, is with us for that and for a story from Oklahoma where a credit rating agency effectively rewrote a rate decision. Then Marcus, our capital markets specialist, joins us to look ahead to Oracle's results on Monday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And SaaS School is on R P O, remaining performance obligations. Or, as I like to call it, the backlog number everyone quotes and almost nobody reads properly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in Indiana. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Happy to be here on a Saturday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what actually happened?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "On Wednesday the Indiana regulator approved an interim five per cent cut to household base rates for Indiana Michigan Power, which is part of the big utility group A E P. It starts on the first of January and it's worth about a hundred dollars a year to a typical home. The utility has also proposed no increases in household base rates through twenty twenty-nine, though that freeze still needs approval."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Base rates. What does that actually mean?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "An electricity bill has a few parts. The base rate is the core charge that pays for the utility's poles, wires and power plants, plus the profit the regulator lets it earn on them. Fuel and some special charges sit on separate lines. So a freeze on base rates is a promise about the part that funds investment."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is why the twelve billion matters. This utility expects demand to roughly double by twenty-thirty. It's planning two new gas plants, a nuclear licence renewal and a lot of grid work. And it's promising not to raise the charge that normally pays for all of that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So who does pay for it?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Largely the data centres, or that's the idea. Over the last couple of years utilities have created what are called large-load tariffs. They're special price lists for very big customers, with long contracts, minimum bills and collateral, so that if a data centre turns up, it pays for the substation and the lines it needs. In July the big tech firms signed a White House pledge to pay their own way, and the permitting law signed earlier this month wrote that pledge into law."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Indiana isn't alone?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "No. The Department of Energy lists Alabama Power, Georgia Power, Alliant in Iowa and D T E in Michigan, all with freezes or pauses running to twenty twenty-eight or twenty twenty-nine. D T E says its deals with Google and Oracle will put nearly nine billion dollars towards its system over the next twenty years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a bigger customer make everyone else's bill smaller, though? That's the bit I don't intuitively get."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Think of a grid like a gym. Most of the cost is fixed: the building, the equipment, the staff. If a huge new member joins and pays their full share, plus the cost of the extra equipment they need, the fixed cost gets spread across more people. Everyone else's membership can come down a bit."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "With one important condition. The new member has to actually turn up and keep paying. That's why the contracts have minimum bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And we spent yesterday talking about data centres that don't turn up."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Texas struck about eleven gigawatts of planned data centre demand out of its connection study this week. So the gym analogy works until the big member cancels."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, why does this matter for a software company selling into these utilities?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's my take, and I'd put it at high confidence. This doesn't shrink capital spending. It changes the politics and the paperwork around it. A utility in a rate freeze can't just raise base rates if a project overruns. Every dollar has to fit inside a fixed budget, and every cost has to be split cleanly between \"the data centre caused this\" and \"this is for everyone\"."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And regulators will want to see that split. If a utility says the tech company paid for a substation, the consumer advocates will ask for the evidence."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is the job planning software does. Prioritise inside a fixed envelope, and show your working."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little on how rosy this looks, though. Indiana's own legislative report found about eight hundred and twenty-five million dollars of data centre tax breaks since twenty-nineteen. Critics will say households are paying in a different way. And utilities with no big tech customers will look expensive next to the ones that have them."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Some of this is a political story that happens to be told on an electricity bill."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me the scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: capital plans hold, utilities in freezes reprioritise inside the envelope, and that supports demand for planning tools, but discretionary spending, software included, takes longer to approve. Best case: \"who pays\" becomes a standard test in every rate case, which creates real demand for cost-allocation and scenario evidence, and bigger deals for vendors who can provide it. Worst case: data centre demand underdelivers, the freezes squeeze budgets, and anything non-essential gets pushed out a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what to watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Whether Indiana approves the full three-year freeze, any challenges from consumer groups, and whether more utilities announce freezes alongside their full-year results in February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, for a finance team at a software company like this: US utilities will keep spending, but inside tighter, fixed budgets. Expect buyers to want proof that the software helps them prioritise and allocate costs, and expect discretionary sign-off to be slower."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, stay with us, because the second story is the other side of the same coin. Oklahoma."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Happily. It's a slightly odd one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "In November, Oklahoma's regulator gave Public Service Company of Oklahoma, another A E P utility, a three and a half per cent household increase. The utility had asked for about fifteen. On the second of December, Moody's, the credit rating agency, moved the company's outlook from stable to negative. It cited heavy spending and slow recovery of costs. On Thursday the regulator voted two to one to rewrite its own decision."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Rewrite it how?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It trimmed the household base rate but expanded what's called a transmission rider, so the utility recovers its grid costs as it builds rather than waiting. The utility says a typical bill actually falls by about three dollars a month compared with November."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, I need two things explained. What's a rider, and why does a rating agency get a say?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is today's Industry 101, and it's worth a couple of minutes. A regulated utility spends first and gets paid back later. It builds a substation this year, but customers only start paying for it once the regulator approves it in a rate case, which can take eighteen months or more. That gap is called regulatory lag."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the utility is carrying the cost in the meantime."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With borrowed money, earning nothing on it yet. Simple example. A utility spends a billion dollars a year and recovery runs two years behind. At any moment, roughly two billion dollars is in the air, financed with debt that isn't earning a return."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And the rating agencies watch a ratio called funds from operations to debt. Roughly, how much cash the business generates compared with what it owes. Lag drags that ratio down."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A weaker ratio means a weaker rating. A weaker rating means dearer borrowing. And dearer borrowing ends up on customers' bills eventually. So a rider is a shortcut. It's a separate line on the bill that lets the utility recover one specific cost, like transmission, as it goes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the regulator is saying: we'd rather you charge a bit sooner than borrow a lot dearer."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That was the chair's argument almost word for word. The commissioner who voted against said it raises costs for customers and sets a bad precedent, and that it erodes the commission's own authority."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I have some sympathy with him. Riders make bills harder to scrutinise. But with US ten-year yields near four point nine per cent and the Fed signalling more hikes, I think we'll see more regulators quietly protecting their utilities' credit ratings this way."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How confident?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. Oklahoma is one state, and its politics are unusually lively. Remember a lawmaker there has taken a separate rate fight to the Supreme Court. But the mechanism is general."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "For capital spending it's mildly positive. Faster recovery keeps investment programmes moving. The risk is if downgrades spread faster than regulators respond."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the worst case. Utilities facing dearer debt cut discretionary spending first, and software and services sit in that bucket. Best case, credit-friendly regulation makes multi-year plans more predictable and shortens sales cycles. Base case, very little changes for software timing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's next to watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Rating actions on other high-spending US utilities, and the utility's large-load tariff, which should be finalised in twenty twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What this means for a finance team at a software company: a utility's credit rating is now a live input to how fast it can spend, so a negative outlook is an early warning on deal timing and payment terms. Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Enjoy the weekend, both of you."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to markets, and Monday. Marcus, our capital markets specialist, joins us. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. Good to be here, even after the week we've had."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Oracle reports on Monday. Why should anyone in asset investment planning care?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two reasons. Oracle sells utility and asset management software, so it's a competitor in parts of this market. And it's become the test case for one question: does a huge contracted backlog still reassure investors?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How huge?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Six hundred and sixty-four billion dollars of remaining performance obligations at the end of August, up two hundred and nine billion in a year, mostly from AI cloud contracts. And yet the shares are down more than half this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a big one. Why would a backlog that size not help?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because investors now ask three things. How fast does it turn into revenue? Who's it concentrated with? And what does it cost to deliver? On the last one, Oracle spent twenty-eight and a half billion on capital in a single quarter and free cash flow was negative. Its credit rating is at the lowest investment grade, and the cost of insuring its debt hit a record."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And on speed, analysts reading Oracle's filing say only about thirteen per cent of that backlog is due in the next twelve months. Which is exactly why we're teaching current R P O later."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "There's a line I'd look at that most people will skip. Oracle's cloud applications, the software-as-a-service business, grew ten per cent last quarter. Old-style licence software fell three per cent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does that matter here?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because it's the bit that competes with application vendors. If Oracle's capital needs squeeze investment in its applications, specialist rivals benefit. If it discounts applications to protect its share, pricing gets harder."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd be careful about reading too much into one company, though. Oracle's problem is that it's building data centres. Most software companies aren't. A bad Monday tells you about AI infrastructure financing more than about application demand."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Partly. But valuations move as a group. This week the S and P five hundred fell about three per cent, and private software valuations, the ones that matter when private equity owners refinance, tend to follow public comparables. So a bad Oracle print can tighten funding across the sector."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair. I'd call this medium confidence. Base case, an in-line quarter and the market keeps applying lower multiples to capital-heavy software. Best case, strong backlog conversion calms things a little. Worst case, a miss extends the software sell-off."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what does it mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Boards and investors now ask how quickly contracted backlog becomes revenue. Be ready to answer in those terms, not with a headline total."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "My pleasure. Results land after the US close on Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worst week for US stocks since late November, with the Fed's hike, sticky inflation and AI doubts all weighing. The Bank of England decides on Thursday. Economists are split almost down the middle, but markets put a quarter-point rise at close to ninety per cent. UK growth was flat in October, which doesn't make the decision easier."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And from the regulators?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "America's federal grid regulator now has backstop powers to approve interstate power lines if a state sits on them for a year, plus more than ten new jobs to do in the coming months, and worries about staffing. Minnesota Power got a fifteen per cent interim increase from January. And on Thames Water, Ofwat's decision on the creditors' rescue plan is expected in early January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways, then. Who's first?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: US utility budgets are moving into fixed envelopes and credit-driven recovery. In the US forecast, flag deals where the buyer is in, or entering, a rate freeze, or has a negative credit outlook, and run a one-quarter slip scenario on those."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Practical and quick. For sales?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A talking point: under a rate freeze, every project has to fit a fixed budget and show who it serves and who pays. Planning software is how you prove that to the regulator. Lead with prioritisation and cost allocation, not just more spending."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add, sellers should ask the buyer directly whether they're in a freeze. It changes who signs off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good addition. For marketing: a short explainer or webinar, something like \"planning under a rate freeze: who pays for the grid\", aimed at US utility finance and regulatory teams. It's timely now the pledge is in law."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And two more for specific teams."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance again: before Monday's Oracle numbers prompt questions, prepare a one-page set of definitions for the board, A R R versus R P O versus current R P O, and how multi-year and ramped deals affect each. And for pricing and the deal desk: where a utility's credit weakens, expect requests for longer payment terms or ramps. Agree the guardrails now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us neatly to SaaS School. R P O. Start from scratch for me."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Remaining performance obligations is the total value of signed, committed contracts that you haven't yet recognised as revenue. Work you've promised and not yet delivered. Current R P O, or c R P O, is the slice you expect to recognise in the next twelve months."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How's it different from deferred revenue, which we did yesterday?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Deferred revenue is only what you've already invoiced but not yet earned. R P O is that, plus everything contracted that you haven't even billed yet. It's the bigger bucket."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Example, please. Round numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, GridWise Software. On the first of January it signs a three-year, non-cancellable subscription at one million dollars a year, billed annually. On day one, annual recurring revenue is one million. R P O is three million, all three years. Current R P O is one million, the next twelve months."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And a year later?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's recognised one million of revenue, so R P O drops to two million, and current R P O is still one million. Now the twist. A second customer signs a three-year ramped deal: half a million in year one, one million in year two, one and a half in year three."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So R P O goes up by three million..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...but current R P O goes up by only half a million. The headline backlog looks great. Next year's revenue barely moves."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no universal benchmark, so I'd describe it rather than quote a number. Healthy companies show current R P O growing at least as fast as revenue, because it's a leading indicator. If total R P O is growing much faster than current R P O, that usually means longer contracts, not more demand."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Like Oracle's thirteen per cent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "An extreme version, yes. Most of that backlog is years away."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because current R P O is one of the best forward indicators of next year's revenue, and unlike A R R it's an audited number. The traps: R P O swells when contracts get longer. Ramps push value into later years. Cancellable contracts and renewals not yet signed are usually left out, so two companies with identical customers can report very different figures. And never add R P O to A R R. They overlap."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to this week: Adobe said customers are signing shorter deals. That shrinks R P O even if nobody leaves."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Same customers, smaller backlog. Worth knowing before somebody panics about it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for the week. A cheaper bill in Indiana, a rating agency in Oklahoma, and a very large backlog on Monday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks to Priya and Marcus. Have a restful weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back tomorrow. Look after yourselves."
+  }
+ ]
+}
