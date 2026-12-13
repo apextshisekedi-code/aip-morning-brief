@@ -1,0 +1,539 @@
+{
+ "date": "2026-12-13",
+ "title": "AIP Morning Brief — 13 Dec — When boring falls six percent",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_REG"
+ ],
+ "show_notes": "# AIP Morning Brief — Sunday 13 December 2026\n\nGuests: Marcus (capital markets specialist) · Priya (regulation specialist)\n\n**Top line:** US utility shares had their worst week in about two years (the S&P 500 utilities sector fell roughly 5.9%), hit by a Fed rate rise and fresh doubts about data-centre demand. This Thursday the ECB, the Bank of England and the Bank of Japan are all expected to raise rates too, so it costs more for utilities to fund their building programmes, and they will be more careful about what they approve.\n\n## Jargon buster\n- **Bond proxy:** a share people mainly own for a steady dividend, such as a utility. It tends to fall when interest rates on safe government bonds rise.\n- **Cost of equity:** the return shareholders expect for putting their money into a company. When the share price falls, raising new equity becomes more expensive.\n- **Allowed return (ROE):** the profit on shareholders' money that a regulator lets a utility earn on its investments. If investors want more than the regulator allows, new projects look less attractive.\n- **AMP (asset management period):** the five-year spending and price period Ofwat sets for water companies in England and Wales. AMP8 runs from April 2025 to March 2030.\n- **Special administration:** a form of government-run insolvency for essential utilities. The company keeps operating while a court-appointed administrator replaces the owners in running it.\n- **Gross revenue retention (GRR):** the share of last period's recurring revenue from existing customers that you still have, counting only losses from churn and downgrades.\n\n## Stories\n\n### 1. Utility shares' worst week in about two years, with a G-7 rate-hike sweep due Thursday\n**Confidence: HIGH** (Reliability 4 · Scope 5 · Time sensitivity 5 · Impact 4 = 4.5) · **Metrics touched:** pipeline timing, deal size, win rate (US), FX, forecast\n\n**What happened.** The S&P 500 utilities sector (XLU) fell about 5.9% in the week to Friday 11 December, against about 3.2% for the whole index. Only energy fell further. One market tracker calls it utilities' worst week in about two years. The names with the most data-centre growth priced in fell hardest: according to the same tracker, Constellation fell about 8.9% to a 52-week closing low, NextEra about 8.5% and Dominion about 7.9%. Two things drove it. On 9 December the Fed raised rates to 4.00–4.25% and signalled two more rises in 2027. And on Thursday a developer paused a giant West Virginia AI campus because it couldn't raise the money, which added to doubts about the data-centre demand behind many utility plans. Rates weren't the whole story: the 10-year Treasury ended the week at about 4.88%, and one tracker has it slightly *lower* over the week. *Next:* on Thursday 17 December, all 73 economists in a Reuters poll expect the ECB to raise rates to 2.75%. Markets price about a 90% chance that the Bank of England goes to 4.25%, although economists polled by Reuters are split 30–26 in favour of a hold. The Bank of Japan is expected to go to 1.5%. Bloomberg calls this a G-7 \"sweep\" of rate rises to close 2026.\n\n**Why it matters (opinion).** Utilities fund their capex with roughly half debt and half equity (see Industry 101). A lower share price means issuing more new shares to raise the same money. That dilutes existing shareholders and slows earnings-per-share growth, which is the number utility investors watch. At the same time, regulators in several US states have been *cutting* allowed returns. When the return investors demand rises and the return regulators allow falls, boards defend core reliability spending and phase anything tied to speculative data-centre load. Expect more minority-stake sales to infrastructure funds, more hybrid bonds and more \"re-sequenced\" plans. Our markets guest, Marcus, argues the core replacement and reliability programme is sticky. Jordan agrees for the core but expects growth-linked projects to slip.\n\n- **Base:** 2027 spending already approved by regulators goes ahead, but US buyers scrutinise discretionary spending harder, and some new-logo deals slip about one quarter (illustrative).\n- **Best:** Thursday marks the rate peak, utility shares recover, and February results reaffirm the big five-year plans, so pipeline timing holds.\n- **Worst:** more rate rises plus more cancelled data-centre projects lead utilities to trim five-year plans in February, which lowers deal sizes and slows win rates on growth-linked projects.\n\n**What to watch:** UK November CPI on Wednesday 16 Dec. ECB, BoE and PM Andy Burnham's 10-year \"Plan for Britain\" on Thursday 17 Dec, with the BoJ due the same week. Q4 US utility results in February, which bring updated five-year capital plans. Any surprise utility share sales before then.\n\n**What this means for us:** when a client's share price falls, its board guards every dollar more closely, so expect more questions on value and timing in US deals and build some slip into the pipeline.\n\nSources: [Premarket Daily — sector week](https://premarketdaily.com/2026/12/12/week-in-review-communication-services-leads-as-energy-sinks-6-5/) · [Navera — week that was](https://naveraresearch.substack.com/p/week-that-was-no-hiding-in-defensives-december-13-2026) · [Weekly scan — XLU names](https://github.com/GrandMastaShake/weekly-council-scan/issues/266) · [Finexus — Friday utility moves](https://api.finexus.net/api/news/earnings/136516/html) · [Bloomberg — G-7 sweep](https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026) · [Wisevoter/Reuters poll — ECB](https://wisevoter.com/world/2026/12/12/ecb-rate-decision-euro-eighth-weekly-decline) · [EBC — BoE odds, GBP](https://www.ebc.com/forex/gbp-usd-boe-rate-hike-odds-december-2026)\n\n### 2. English water: reform bill delayed, a £78bn accounting question, and Thames' £438m rescue bill\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.25) · **Metrics touched:** UK pipeline timing, renewal risk, sales cycle length\n\n**What happened.** Three developments in under two weeks:\n1. The government's water reform bill has been pushed back to 2027. The bill covers special administration for failing companies, legal limits on debt, removing the 3% cap on government shareholdings, and regional water councils. Environment Secretary Angela Eagle told MPs on 1 December: \"It will be done when it is finished.\" Reports say the Prime Minister wants a clearer route to public ownership in it.\n2. The ONS is reviewing whether water companies should be classed as public sector after the Water (Special Measures) Act 2025. The OBR estimates reclassification would add about £78bn (2.8% of GDP) to public-sector net financial liabilities and about £4bn a year to borrowing, based on historical averages. A decision is reportedly expected in Q1 2027.\n3. Thames Water disclosed about £438.4m of exceptional adviser and financing costs tied to its recapitalisation since April 2024 (letter of 11 December, as reported by the Guardian). The creditors say these costs are not charged to customers. Ofwat is expected to decide on the creditors' rescue plan (over £10bn of new capital, large debt write-offs, supporting a £21.1bn spending programme) in early January. A six-week consultation follows, and the government can veto the plan.\n\n**Background.** The water companies were privatised in 1989. Ofwat sets their bills and spending in five-year AMPs. AMP8 (2025–30) is the largest yet, with about £104bn of spending approved in PR24 (2022-23 prices). It is being delivered while the biggest company is fighting for survival and the government reconsiders the ownership model.\n\n**Why it matters (opinion).** Jordan's view: uncertainty about ownership makes management cautious, so expect new software commitments at the most stressed companies to slip. Priya's counter: AMP8 investment duties are legal obligations whoever owns the company, and every route (Ofwat, Treasury or an administrator) means harder scrutiny of every pound, which strengthens the case for evidence-based investment planning. They converge on this: the middle of the sector carries on, and the troubled tail slows.\n\n- **Base:** AMP8 spending continues. At the two or three most stressed companies, purchasing and renewal decisions slip one to two quarters (illustrative).\n- **Best:** Ofwat settles Thames in January, clarity returns, and delivery tooling for the back half of AMP8 is bought on schedule.\n- **Worst:** special administration and/or public-sector classification brings public procurement rules and freezes discretionary spend at several companies for most of 2027.\n\n**What to watch:** Ofwat's final cost-change decision (December; the draft allowed £3.39bn of £4.29bn requested). Ofwat's Thames decision in early January, then the consultation. The ONS ruling (reportedly Q1 2027). The redrafted Water Bill (2027).\n\n**What this means for us:** UK water spending is protected by law but its timing at troubled companies isn't, so plan UK water deals and renewals as slower than the calendar says and keep value evidence ready.\n\nSources: [Water Magazine — bill delayed](https://www.watermagazine.co.uk/2026/12/07/government-water-reform-bill-delayed-until-2027-as-proposals-are-strengthened/) · [OBR — water companies and the public finances](https://obr.uk/box/potential-impact-of-water-companies-on-the-public-finances/) · [The British Eye — £90bn debts](https://thebritisheye.com/2026/12/12/uk-take-90bn-in-water-company-debts/) · [Factrail — Thames £438m (citing the Guardian)](https://factrail.ai/articles/thames-water-438-million-restructuring-fees-special-administration-december-2026) · [Water Magazine — Ofwat reviews Thames plan](https://www.watermagazine.co.uk/2026/12/02/ofwat-reiterates-concerns-as-it-reviews-latest-thames-water-rescue-proposal/) · [AJ Bell — cost change draft](https://www.ajbell.co.uk/news/articles/thames-water-among-uk-water-suppliers-set-be-allowed-hike-bills)\n\n### 3. A Kentucky power plant gets 19% dearer in two months: build-cost inflation reaches the regulator\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.5) · **Metrics touched:** deal size, pricing power, budget availability, value messaging\n\n**What happened.** In a 30 November filing with the Kentucky Public Service Commission, PPL's utilities LG&E and KU raised the cost estimate for Mill Creek Unit 6, a 645 MW gas-fired unit, by 19% to $1.68bn (about $2,600/kW). They say comparable new projects now cost $3,000–3,200/kW, because data-centre-driven demand has set off competition for gas turbines and experienced contractors. Regulators approved the project in 2025 at the old price. Construction (EPC) contracts are expected in Q1 2027. Jefferies said the increase could bring negative stakeholder feedback and regulatory scrutiny. The same filing lists 12.4 GW of potential new load, including 11.1 GW of data centres. A 360 MW project was removed after its developer failed to post a required deposit.\n\n**Why it matters (opinion).** When costs jump after approval, regulators can examine whether the project was managed \"prudently\" and may refuse to pass all of the overrun to customers. Inside a fixed capital envelope, a 19% overrun on one big project pushes other projects out. Re-ranking a portfolio when costs move is exactly what AIP software does. The effect cuts both ways: it strengthens the value case and squeezes the budget left to pay for tools.\n\n- **Base:** more US utilities restate project costs over the next two quarters and re-plan around them, so demand for scenario planning holds but deal sizes get negotiated harder.\n- **Best:** visible overruns become the trigger to buy better portfolio-optimisation tools, which helps win rates on value-led deals.\n- **Worst:** overruns absorb discretionary budgets and smaller software projects are deferred (pipeline slippage).\n\n**What to watch:** Mill Creek and E.W. Brown EPC contracts in Q1 2027, and whether the price holds. Any Kentucky PSC response. Cost restatements in other utilities' February results.\n\n**What this means for us:** rising build costs make the case for planning software stronger but leave less money to pay for it, so price and pitch on avoided cost rather than features.\n\nSources: [Utility Dive — PPL 19% increase](https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540) · [Kentucky PSC — MC6 project update filings](https://psc.ky.gov/pscecf/2025-00313/rick.lovekamp%40lge-ku.com/07312026020800/02-LGE-KU_MC6_Project_Update_Rpt_3.pdf)\n\n## Industry 101: How a utility pays for its building programme, and why its share price matters\nA regulated utility funds its capex from two pots: borrowed money (debt) and shareholders' money (equity). Regulators usually assume a mix of roughly half and half. Say a utility plans $10bn of spending over five years. About $5bn is borrowed, and about $5bn has to come from shareholders, either as profit it keeps or as new shares it sells. Suppose it needs $1bn from a share sale. At $100 a share that means 10 million new shares, but at $80 it means 12.5 million. The extra shares dilute existing owners and slow earnings-per-share growth. Meanwhile the regulator sets the *allowed return* on that equity. If investors now demand more than the regulator allows, every new project looks less attractive to the board. Utilities respond by selling minority stakes, issuing hybrid bonds or phasing projects later. (Illustrative numbers.)\n\n## Macro & SaaS pulse\n- **Texas co-location with an off switch:** on 11 Dec the Texas PUC approved Amazon's data centre of up to 1.2 GW connecting directly to Vistra's Comanche Peak nuclear plant. Amazon must cut its full load within 30 minutes of an ERCOT emergency instruction, and the arrangement gets a mandatory review in three to five years. Mainstream confirmation is still thin, so treat details as provisional. ([RuntimeWire](https://runtimewire.com/article/texas-clears-amazon-to-draw-roughly-half-of-comanche-peak-s-nuclear-output) · [Texas Dispatch preview](https://thetexasdispatch.com/public-utility-commission-december-11-2026-comanche-peak-amazon-net-metering/))\n- **Australia:** New South Wales finalised rules requiring data centres to source their own renewables and pay for any network upgrades. Queensland has put a 60-day freeze on the Western Downs Digital Park. ([RenewEconomy](https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/))\n- **US water infrastructure:** Congress agreed a final Water Resources Development Act deal (20+ Army Corps construction projects, including $2.84bn for the Kentucky Lock), attached to the defence bill. Floor votes are pending, and the money still has to be appropriated. ([Wisevoter](https://wisevoter.com/world/us/2026/12/10/wrda-2026-final-agreement-committees))\n- **Software:** Adobe fell about 5.4% on the week after guiding below consensus, and Synopsys beat. Oracle reports Monday after the US close, and Micron on Thursday. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html) · [Navera](https://naveraresearch.substack.com/p/week-that-was-no-hiding-in-defensives-december-13-2026))\n- **FX and UK data:** GBP/USD is around 1.29–1.30 and EUR/USD below 1.08 after an eighth straight weekly fall. UK CPI was 3.6% in October, with November's figure due Wednesday 16 Dec. ([EBC](https://www.ebc.com/forex/gbp-usd-boe-rate-hike-odds-december-2026) · [Wisevoter](https://wisevoter.com/world/2026/12/12/ecb-rate-decision-euro-eighth-weekly-decline))\n\n## Takeaways for the business\n1. **[CFO/Finance]** The cost of capital for clients rose last week and is likely to rise again on Thursday. *Ask:* before 17 Dec, refresh the rate and FX assumptions in the forecast (GBP/USD ~1.29–1.30, EUR/USD <1.08), list the five to ten US deals where the buyer's share price fell hardest, and run a one-quarter-slip scenario on them.\n2. **[Sales]** *Talking point for sellers:* \"Money costs more and projects cost about a fifth more than they did, so every project has to earn its place, and we help you prove which ones do.\" *Ask:* for every Q1 US deal, confirm where the budget sits, who signs off, and whether the project depends on data-centre load. Those are the projects being phased.\n3. **[Marketing]** *Campaign angle:* \"Capital discipline in a dearer world.\" Use public examples such as the 19% Kentucky cost jump and the UK water uncertainty for a short Q1 guide or webinar on re-ranking portfolios when costs and funding costs move.\n4. **[Pricing/Deal desk]** With UK CPI at 3.6% and rates rising, check how inflation-linked uplifts are written into renewal terms, so they're defensible when customers push back and don't mask downgrades in retention reporting.\n5. **[Customer Success]** For UK water accounts, map renewal dates against the January Ofwat decision and the ONS ruling, and prepare value evidence before anyone asks for it.\n\n## SaaS School: Gross revenue retention (GRR)\n**What it is:** the share of recurring revenue from existing customers at the start of a period that you still have at the end, counting only losses (customers who leave and customers who cut back). Upsell is ignored, so GRR can never exceed 100%. It measures how leaky the bucket is before anyone tops it up.\n\n**How it's calculated (in words):** starting ARR from existing customers, minus ARR lost to churn, minus ARR lost to downgrades, divided by starting ARR.\n\n**Worked example (illustrative, fictional company \"GridLedger\"):** GridLedger starts the year with £50m ARR. Two customers leave (−£2m) and some cut back (−£1.5m). Existing customers also buy £6m more, which GRR ignores. GRR = (50 − 2 − 1.5) ÷ 50 = 46.5 ÷ 50 = **93%**. If you add back the £6m you get net revenue retention (NRR) of 52.5 ÷ 50 = 105%, which is the next lesson.\n\n**What good looks like:** SaaS Capital's 2025 survey of 1,000+ private B2B SaaS companies found median GRR of **91%**. For companies with ACVs above $250k, the median was **95%**. Large, embedded enterprise systems should be at the top of the range. ([SaaS Capital 2025 retention benchmarks](https://www.saas-capital.com/wp-content/uploads/2025/09/RB32WS1-2025-B2B-SaaS-Retention-Benchmarks.pdf))\n\n**Why the CFO and board care:** GRR is the floor under the plan. Every point lost has to be won back by sales before any growth happens, and investors read it as the quality of the revenue base. **Common traps:** (1) letting upsell creep in, which turns GRR into NRR; (2) multi-year contracts, where unhappy customers only show up at renewal, so track GRR by renewal cohort; (3) price uplifts and FX, where an uplift on a customer who cut users can hide a downgrade and a weaker currency can look like churn, so measure in constant currency.\n\n**Link to today:** when clients' budgets tighten (falling share prices, cost overruns, ownership uncertainty), the first sign isn't customers leaving but customers trimming. GRR is where that shows up first.\n\n## The wider world\n- **Business:** Broadcom reported revenue up 97% to $35.4bn and raised its next-year AI revenue target to $125bn, and its shares rose about 11% on the week. The market still pays for AI where the orders are signed. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html))\n- **Finance & markets:** US crude fell about 7.5% on the week to roughly $77 a barrel, and Brent and WTI hit their lowest levels since August. That helps on inflation, but energy was the worst sector of the week. ([Premarket Daily](https://premarketdaily.com/2026/12/12/week-in-review-communication-services-leads-as-energy-sinks-6-5/) · [Wisevoter](https://wisevoter.com/world/2026/12/12/ecb-rate-decision-euro-eighth-weekly-decline))\n- **Politics & world:** Gadi Eisenkot, a former military chief of staff, was sworn in as Israel's 15th prime minister on Thursday after the Knesset approved his minority government 58–50. Benjamin Netanyahu is now opposition leader. In Washington, Congress passed a stopgap funding bill on Friday, averting a government shutdown. ([Times of Israel](https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/) · [NPR](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote))\n- **Good to know:** Howard University researchers report in *Science Advances* that slime moulds, which have no brain, find good solutions to the \"travelling salesperson\" shortest-route problem, apparently by using rhythmic pulses in their body fluid. ([BrightSurf science roundup](https://www.brightsurf.com/archive/2026/december/11))\n\n## Sources\n- [Premarket Daily — week in review](https://premarketdaily.com/2026/12/12/week-in-review-communication-services-leads-as-energy-sinks-6-5/)\n- [Navera Research — week that was](https://naveraresearch.substack.com/p/week-that-was-no-hiding-in-defensives-december-13-2026)\n- [Weekly council scan — XLU](https://github.com/GrandMastaShake/weekly-council-scan/issues/266)\n- [Finexus — utility liquidation](https://api.finexus.net/api/news/earnings/136516/html)\n- [Bloomberg — G-7 hike sweep](https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026)\n- [Wisevoter — ECB preview](https://wisevoter.com/world/2026/12/12/ecb-rate-decision-euro-eighth-weekly-decline)\n- [EBC — BoE odds and sterling](https://www.ebc.com/forex/gbp-usd-boe-rate-hike-odds-december-2026)\n- [Yahoo Finance — Burnham's 10-year plan](https://finance.yahoo.com/economy/policy/articles/burnham-faces-mounting-economic-pressures-084911241.html)\n- [Water Magazine — Water Bill delayed](https://www.watermagazine.co.uk/2026/12/07/government-water-reform-bill-delayed-until-2027-as-proposals-are-strengthened/)\n- [OBR — water companies box](https://obr.uk/box/potential-impact-of-water-companies-on-the-public-finances/)\n- [The British Eye — water debts](https://thebritisheye.com/2026/12/12/uk-take-90bn-in-water-company-debts/)\n- [Factrail — Thames £438m](https://factrail.ai/articles/thames-water-438-million-restructuring-fees-special-administration-december-2026)\n- [Water Magazine — Ofwat on Thames plan](https://www.watermagazine.co.uk/2026/12/02/ofwat-reiterates-concerns-as-it-reviews-latest-thames-water-rescue-proposal/)\n- [AJ Bell — Ofwat cost change draft](https://www.ajbell.co.uk/news/articles/thames-water-among-uk-water-suppliers-set-be-allowed-hike-bills)\n- [Utility Dive — PPL Mill Creek 6](https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540)\n- [RuntimeWire — Comanche Peak order](https://runtimewire.com/article/texas-clears-amazon-to-draw-roughly-half-of-comanche-peak-s-nuclear-output)\n- [RenewEconomy — NSW data-centre rules](https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/)\n- [Wisevoter — WRDA 2026](https://wisevoter.com/world/us/2026/12/10/wrda-2026-final-agreement-committees)\n- [SaaS Capital — 2025 retention benchmarks](https://www.saas-capital.com/wp-content/uploads/2025/09/RB32WS1-2025-B2B-SaaS-Retention-Benchmarks.pdf)\n- [Times of Israel — Eisenkot](https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/)\n- [NPR — stopgap passed](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote)\n- [BrightSurf — science roundup](https://www.brightsurf.com/archive/2026/december/11)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities are meant to be the boring corner of the stock market. Last week, boring lost almost six percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which, if I've read this right, is worse than the chipmakers managed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "More than twice as bad. It was their worst week in about two years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Sunday the thirteenth of December, you're listening to the A I P Morning Brief, and I'm Maya. That sell-off is our lead, because this week much of the rest of the rich world is expected to raise interest rates as well."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Our markets specialist Marcus joins us for that one, and later Priya, our regulation specialist, on the slow-burning crisis in English water."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Plus a power plant in Kentucky that got nineteen percent dearer in two months. And in SaaS School, Jordan teaches gross revenue retention... the number that tells you how leaky your bucket is."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The least glamorous metric in software. Quite possibly the most important."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with the facts. In the week to Friday, the utilities sector of the S and P five hundred fell about five point nine percent. The market as a whole fell about three."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for anyone new to this, utility shares are usually where investors hide when things get rough. So what happened?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two things hit at once. On Wednesday the US central bank, the Federal Reserve, raised rates again and said it expects to keep going next year. And there were fresh doubts about whether the data centres that utilities are building for will actually turn up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us to unpick it is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, Maya. Morning, Jordan. Happy Sunday, if a six percent drop counts as happy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Start with the basics. Why do interest rates matter so much for an electricity company's share price?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Investors treat utility shares a bit like bonds. You buy them for a steady dividend. When safe government bonds pay more, that dividend looks less special, so the share price falls until the yield looks competitive again."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So they're sort of... bonds in disguise."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "...that's literally the nickname. Bond proxies. But here's the twist. By Friday the ten-year US Treasury yield was about four point eight eight percent, and on one tracker's numbers it actually ended the week slightly lower."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which tells you this wasn't only about rates."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Exactly. Look at who fell hardest. It was the names with the most data-centre growth priced in. Constellation, the big nuclear operator, closed at a one-year low. NextEra and Dominion each lost around eight percent. And on Thursday a developer paused a giant AI campus in West Virginia because it couldn't raise the money."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We talked about that on Friday. So the market's saying, we priced in a boom, and now we're less sure."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It's trimming the growth premium. It's not abandoning it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this week brings more rate news."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thursday's the big day. The European Central Bank is expected to raise its rate to two point seven five percent. Every one of seventy-three economists in a Reuters poll says so. Markets put the odds of the Bank of England going to four and a quarter at about ninety percent, and the Bank of Japan is expected to move as well. Bloomberg is calling it a G-seven sweep."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "G-seven being the seven big rich economies."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Right. If they all go, every one of them will have raised rates at some point this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, before we go further, I want to stop on something. Why does a utility care so much about its share price? It isn't selling shares to its customers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good question, and it's today's Industry 101. A utility pays for its building programme from two pots. Borrowed money, and shareholders' money."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Picture a utility that wants to spend ten billion dollars over five years. Regulators usually assume something like half debt and half equity. So roughly five billion is borrowed, and the other five has to come from shareholders, either as profits it keeps instead of paying out, or as new shares it sells."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if the share price drops..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...it has to sell more shares to raise the same money. Say it needs a billion dollars from a share sale. At a hundred dollars a share, that's ten million new shares. If the price falls to eighty, it's twelve and a half million. Existing owners get diluted, earnings per share grow more slowly, and that's the number utility investors watch most closely."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a falling share price makes the whole building programme more expensive."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. And there's a second squeeze. The regulator decides what return the utility is allowed to earn on that shareholders' money. If investors now demand more than the regulator allows, every new project looks less attractive to the board. And several US regulators have spent this autumn cutting those allowed returns."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "So the utilities reach for workarounds. They sell minority stakes in their networks to infrastructure funds, issue hybrid bonds that count partly as equity, or simply push projects later."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "\"Push projects later\" is the phrase that worries me."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Me too. So, my view. I'd put this at high confidence: the cost of funding utility investment went up last week, and it's likely to go up again on Thursday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case, the twenty twenty-seven spending that regulators have already approved carries on, but US buyers look much harder at anything discretionary, and some new deals slip by a quarter. Best case, Thursday marks the peak, utility shares recover, and the February results season reaffirms the big five-year plans. Worst case, more rate rises plus more cancelled data centres, and utilities trim those five-year plans in February."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd push back a little on the worst case, Jordan. Most of this spending is replacement and reliability. Old poles, old cables, old pipes. That doesn't stop because the share price fell."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. The core is sticky. It's the growth projects, the ones built around a data centre that may or may not arrive, that get phased."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, what should people watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "UK inflation for November on Wednesday, then Thursday's decisions. And in February, when US utilities report full-year results, they update their five-year capital plans. If any of them rushes out a share sale before then, that's a tell."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "My pleasure. Enjoy the rest of the weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, for a finance team at a software company in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When a client's share price falls, its board guards every dollar more closely. Expect more questions on value and timing in US deals, and build a little slip into the pipeline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to England, where the question of who should own the water companies keeps getting louder. Priya, our regulation specialist, is with us. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Set the scene for someone who's never thought about how water is regulated."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The water companies in England and Wales were privatised in nineteen eighty-nine. They're private businesses, but a regulator, Ofwat, sets their bills and their spending in five-year blocks called A M Ps, asset management periods. We're in the eighth, A M P eight, which runs to twenty thirty, and it's the biggest ever. About a hundred and four billion pounds of spending was approved."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what's changed in the last couple of weeks?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Three things. First, the government's water reform bill, which would make it easier to put a failing company into special administration, has been pushed back to twenty twenty-seven. Reports say the Prime Minister wants a clearer route to public ownership written into it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does special administration actually mean?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's a kind of government-run insolvency for essential services. The company keeps operating and the taps stay on, but a court-appointed administrator runs it instead of the owners."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Second, the national statistics office is reviewing whether water companies should count as part of the public sector in the national accounts. The Office for Budget Responsibility estimates that would add around seventy-eight billion pounds to the government's net liabilities."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Nobody's bought anything, and the government's debt goes up by seventy-eight billion?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "On paper, yes. It's an accounting judgement about how much control the state now has. And there's an irony in it. It weakens one of the main arguments against nationalisation, because the debt would already be on the books."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Third, Thames Water, the biggest and most indebted company, has disclosed about four hundred and thirty-eight million pounds of adviser and financing costs from its rescue fight since April twenty twenty-four. Ofwat is expected to decide on the creditors' rescue plan in early January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, I'll ask the obvious thing. Why does any of this matter to a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because not knowing who will own you makes management cautious. If you don't know whether you'll be in administration or owned by the state next year, you don't sign a new five-year software contract lightly. I'd expect buying decisions at the most stressed companies to slip."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd disagree a little with that, Jordan. The investment obligations are legal. Ofwat has approved the A M P eight programme, and whoever owns the company has to deliver it. And under every one of these outcomes, every pound gets scrutinised harder, whether that's by Ofwat, the Treasury or an administrator. That's exactly when you need to show why each project was chosen."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the strongest version of the optimistic case, and I'd accept it for the sector as a whole. For the two or three companies in real trouble, I still think the clock slows down."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's fair. The middle of the pack is fine. It's the tail that's stuck."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How confident are you on this one, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. The facts are solid, but how it plays out depends on political choices nobody has made yet. Base case, A M P eight spending carries on and the stressed companies delay purchasing by a quarter or two. Best case, Ofwat settles Thames in January and the clarity unlocks the tools the rest of the programme needs. Worst case, administration or public-sector rules freeze discretionary spending at several companies for most of next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what's on your watch list?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Ofwat's Thames decision in early January, then a six-week consultation, and the government can still veto it. The statistics office ruling, reportedly in the first quarter. And this month, Ofwat's final decision on extra funding mid-period. The draft allowed about three point four billion pounds."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Bottom line for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "UK water spending is protected by law, but its timing at the troubled companies isn't. Treat their deals and renewals as slower than the calendar says, and have the evidence of value ready."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story comes down to one number from Kentucky. PPL's two utilities there have told their regulator that a new gas-fired power unit will cost about one point six eight billion dollars. That's nineteen percent more than they estimated just two months earlier."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, is that unusual?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's becoming normal. They say comparable plants now cost three thousand to three thousand two hundred dollars per kilowatt of capacity. Everyone wants gas turbines to power data centres, and there aren't enough turbines or experienced contractors to go round."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's an old-fashioned shortage."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly that. And analysts at Jefferies flagged that it could draw regulatory scrutiny."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does that mean in practice?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The state regulator approved this project last year at the old price. When the cost jumps, it can ask whether the utility managed the project prudently, and whether customers should pay all of the increase. If the answer is no, shareholders eat the difference."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how does that connect to asset investment planning?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Directly. Utilities plan a whole portfolio of projects inside a budget. If one big project costs nineteen percent more, something else gets pushed out. A substation upgrade, a pipe replacement. Re-ranking the portfolio when costs move is precisely the job planning software does."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, good news for the industry?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It cuts both ways. It strengthens the case for disciplined planning, and it squeezes the money left for everything else, software included. I'd put this at high confidence: equipment and contractor inflation is real and it's spreading. Base case, more utilities restate costs over the next two quarters and re-plan around them. Best case, that becomes the trigger to buy better planning tools. Worst case, overruns eat the discretionary budget and smaller projects get deferred."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What do we watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They expect to sign the main construction contracts in the first quarter of twenty twenty-seven, so we'll see whether this price holds. And watch February results for other utilities quietly restating their costs."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for the finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Rising build costs make the case for planning software stronger but leave less money to pay for it, so price and pitch on the cost you help avoid rather than on features."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse. On Friday, Texas regulators approved Amazon connecting a data centre of up to one point two gigawatts straight into the Comanche Peak nuclear plant, on condition that it cuts its power use within thirty minutes if the grid operator says so."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "An off switch as the price of admission. I'd expect that to become the template."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Australia, New South Wales finalised rules making data centres find their own renewable power and pay for any network upgrades they need."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Same idea as in the US. Whoever causes the cost pays for it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in the UK, November inflation lands on Wednesday, the Bank of England decides on Thursday, and the Prime Minister presents his ten-year plan for Britain the same day."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With sterling just under a dollar thirty, it's a busy Thursday for anyone with a currency exposure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's turn all that into actions. Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: before Thursday, refresh the rate and currency assumptions in the forecast, and flag the US deals where the buyer's share price has fallen hardest. Run a scenario where those slip by one quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, that's a short list, not a full re-forecast. Five or ten deals."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, a talking point: \"Money costs more and projects cost about a fifth more than they did. Every project has to earn its place, and we help you prove which ones do.\" And ask sellers to confirm where the budget sits and who signs off on first-quarter deals."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add one question for sellers. Is the project tied to data-centre demand? Those are the ones getting phased."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good addition. For marketing, a campaign angle: capital discipline in a dearer world. Use public examples like the Kentucky cost jump for a short guide or webinar in the first quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for pricing and the deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With UK inflation at three point six percent and rates rising, check how inflation-linked price increases are written into renewals, so they hold up when customers push back."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And customer success?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For customer success: on UK water accounts, line up renewal dates against the January Ofwat decision and the statistics office ruling, and have the value evidence ready before anyone asks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Jordan, gross revenue retention. What is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the share of the recurring revenue you had from existing customers at the start of a year that you still have at the end, counting only the losses. Customers who left, and customers who cut back. Any growth from those customers is ignored."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why ignore the growth? That seems a bit harsh."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's meant to be harsh. It tells you how leaky the bucket is before anyone tops it up. And by design, it can never be above a hundred percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through the sum."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take a made-up company called GridLedger. It starts the year with fifty million pounds of annual recurring revenue from its existing customers. During the year, two customers leave, taking two million with them. A few others cut back, worth another one and a half million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And presumably some customers bought more."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Six million of extra sales. For this metric, we park that. So fifty, minus two, minus one and a half, leaves forty-six and a half million. Divide by the fifty you started with, and you get ninety-three percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if you put the six million back in?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fifty-two and a half over fifty. A hundred and five percent. That's net revenue retention, and it's our next lesson."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "SaaS Capital surveyed more than a thousand private business software companies in twenty twenty-five. The median gross retention was ninety-one percent. For companies with big contracts, above two hundred and fifty thousand dollars a year, the median was ninety-five."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is the bracket that enterprise software for utilities usually sits in."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Typically, yes. Big, embedded systems are sticky, so ninety-five is the bar rather than the aspiration."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's the floor under the whole plan. Every point of gross retention you lose has to be won back by sales before you grow at all. Boards and investors read it as the quality of the revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three. One, letting upsell sneak in, which quietly turns it into net retention. Two, multi-year contracts. A customer who's unhappy in year one doesn't show up until renewal, so gross retention can look fine and then drop all at once. Track it by renewal cohort. Three, price rises and currency. A price increase on a customer who cut users can hide a downgrade, and a weaker pound can look like churn when it's just the exchange rate."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When clients' budgets tighten, the first thing you see isn't customers leaving. It's customers trimming. Gross retention is where that shows up first."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Let's put the spreadsheets down and look up for a minute. The wider world. First, business. Broadcom, the chip company, reported revenue up ninety-seven percent and raised its target for next year's AI chip sales to a hundred and twenty-five billion dollars. Its shares rose about eleven percent on the week."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the same week utilities fell six. The market will pay for AI where the orders are signed, and it's questioning the parts that are still promises."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, oil had a rough week. US crude fell about seven and a half percent to around seventy-seven dollars a barrel, and both main benchmarks hit their lowest since August."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Helpful for inflation, and it's why energy shares were the worst sector of the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, Israel has a new prime minister. Gadi Eisenkot, a former military chief of staff, was sworn in on Thursday after parliament approved his minority government by fifty-eight votes to fifty. Benjamin Netanyahu is now leader of the opposition."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "As a minority government, its first test is simply holding on. And in Washington, Congress passed a stopgap funding bill on Friday, so the US government avoided a shutdown hours before the deadline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something to make your Monday to-do list feel more manageable. Researchers at Howard University report that slime moulds, which have no brain at all, find good solutions to the travelling salesperson problem... the classic puzzle of finding the shortest route between lots of stops."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A problem that keeps computer scientists busy. Apparently the blob manages it with rhythmic pulses in its body fluid."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'm choosing to find that inspiring."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm choosing to find it slightly threatening."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for this Sunday. Thanks to Marcus and Priya. It's a big week ahead, with Oracle on Monday and the central banks on Thursday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Keep an eye on your clients' share prices, not just the headlines. See you tomorrow."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Enjoy the rest of your weekend."
+  }
+ ]
+}
