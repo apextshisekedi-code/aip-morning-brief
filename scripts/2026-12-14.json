@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-14",
+ "title": "AIP Morning Brief — 14 Dec — The promise that didn't last",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Monday 14 December 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** Kentucky's two biggest utilities, LG&E and KU, say they'll file for new rate increases of roughly 7–9.5% on 30 December, even though they promised last year not to raise base rates until August 2028. It shows how fast rising build costs and demand growth are overrunning utility budgets and promises, and it lands in a week when central banks and Oracle's results will reset what money and software are worth.\n\n*A quiet weekend for fresh client news, so today goes deeper on fewer items.*\n\n## Jargon buster\n- **Base rates:** the core part of a utility bill that pays for its poles, wires, pipes and plants and its allowed profit. Fuel and other pass-through costs are billed separately.\n- **Stay-out commitment:** a promise, usually made in a settlement with consumer groups, that a utility won't ask for another base-rate increase before a set date.\n- **Test year (test period):** the 12-month window of costs a utility uses to justify its new rates. Kentucky allows a *forward-looking* one, so the utility can base rates on costs it expects, not only costs it has already had.\n- **Remaining performance obligations (RPO):** the value of signed contracts a company still has to deliver and book as revenue.\n- **Net revenue retention (NRR):** how much recurring revenue you keep and grow from the customers you already had a year ago, counting upgrades as well as losses.\n\n## Stories\n\n### 1. Kentucky's \"no increase until 2028\" promise lasts 14 months: LG&E and KU to file new rate cases on 30 December\n**Confidence: HIGH** (Reliability 4 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.5) · **Metrics touched:** pipeline timing, deal size, pricing power, value messaging\n\n**What happened.** PPL's Kentucky utilities, Louisville Gas & Electric (LG&E) and Kentucky Utilities (KU), said on 11 December that they will file new base-rate requests with the Kentucky Public Service Commission (PSC) on 30 December. For a typical home, they propose about +7% on LG&E electric (about $8.85 a month), +8.5% on LG&E gas (about $7.18) and +9.5% on KU electric (about $14.62). The new rates would start no earlier than 1 August 2027 and are based on expected costs for August 2027 to July 2028. The utilities cite ageing equipment, grid reliability, new generation and expanded gas supply.\n\n**Background.** In October 2025 the utilities agreed a settlement with the state Attorney General and others that included a commitment not to raise base rates until at least 1 August 2028. In February 2026 the PSC approved less than they asked for: LG&E electric +4.73% (they had asked for 8.3%), KU electric +6.54% (asked 11.5%), LG&E gas +11.09% (asked 14%), with an allowed return on equity of 9.775% against the 9.90% in the settlement. The PSC changed key parts of the deal, including rejecting an ROE sharing mechanism, so the utilities withdrew from the settlement in March. They say that ended the promise; a spokesperson said \"That's not how I would characterize it\" when asked whether they were simply walking away from it. Two weeks ago (30 Nov) the same utilities raised the cost of their Mill Creek 6 gas unit by 19% to $1.68bn and listed 12.4 GW of potential new load, including 11.1 GW of data centres.\n\n**Why it matters (opinion).** Rate requests now arrive faster than the old three-to-five-year rhythm. The reason is that costs (equipment, contractors, interest) are rising faster than the assumptions behind the last case, and new large customers need new plant. Each new case is another round of \"show us why every dollar is needed\", with intervenors and the PSC already sceptical of this utility. Utilities that are filing back-to-back cases need defensible, ranked capital plans more than ever, but they also face pressure on every overhead line, including software. Expect other states to see similar early refilings where costs have jumped since the last order.\n\n- **Base:** more US utilities refile early over 2027, keeping capital plans growing but under heavier scrutiny, so planning-software demand holds while procurement asks for clearer ROI cases (deal cycles +1 quarter, illustrative).\n- **Best:** tougher regulators make evidence-based prioritisation a must-have for rate-case filings, lifting win rates and deal sizes for tools that can show the regulator the trade-offs.\n- **Worst:** commissions respond to \"promise fatigue\" by cutting requests hard and disallowing costs, so utilities freeze discretionary IT spend until orders land.\n\n**What to watch:** the full filing on 30 December (total dollars, requested ROE, how much is data-centre driven); the Attorney General's response; Mill Creek 6 and E.W. Brown construction contracts in Q1 2027; PSC order expected around mid-2027.\n\n**What this means for us:** utilities are going back to regulators sooner and under more suspicion, so expect buyers to ask for a sharper, quantified value case and to time purchases around their rate-case calendar.\n\nSources: [WLKY](https://www.wlky.com/article/lge-ku-requesting-rate-hike-2027-utility-bills/74677924) · [Yahoo/WHAS11](https://www.yahoo.com/news/us/articles/lg-e-request-another-rate-175203468.html) · [WiseVoter (test period)](https://wisevoter.com/world/us/ky/2026/12/11/lge-ku-rate-increase-request-kentucky) · [Kentucky Lantern — Feb 2026 order](https://kentuckylantern.com/2026/02/18/lge-ku-customers-will-pay-more-though-not-as-much-as-utility-wanted/) · [Kentucky PSC order](https://psc.ky.gov/pscscf/2025%20Cases/2025-00114/20260216_PSC_ORDER.pdf)\n\n### 2. The week money gets repriced: Oracle reports tonight, then the Bank of England and ECB on Thursday\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 5 · Impact 3 = 4.25) · **Metrics touched:** cost of capital, valuation benchmarks, deal timing, FX\n\n**What happened.** Oracle reports its fiscal Q2 after the US close today (about 9pm UK). Consensus is roughly $21.3bn revenue (about +33%) and non-GAAP EPS of about $1.88–1.89. Its shares (about $95–97) are down about 42% since the last report. The debate is cash: last quarter capex was $28.5bn against free cash flow of about –$5bn, full-year capex guidance is $90–95bn, and only about 13% of its $664bn RPO is expected to become revenue in the next 12 months. On Thursday 17 December the Bank of England is expected to raise Bank Rate by a quarter point to 4.25% (markets priced about 80% on Friday; Standard Chartered expects a 6–3 vote), and all 73 economists in a Reuters poll expect the ECB to raise its deposit rate to 2.75%. The Bank of Canada already raised to 2.75% on 9 December, and the Fed hiked last week. UK November inflation comes out on Wednesday.\n\n**Background.** Rates are rising again across the G7 because inflation, pushed up by energy, has proved sticky. The S&P 500 closed Thursday 11 December nearly 10% below its October high. Software has been hit hardest: investors now pay less for future growth and want proof that big spending turns into cash.\n\n**Why it matters (opinion).** Two things are being priced this week. First, the cost of money: higher rates raise utilities' borrowing costs and make investors demand higher returns, at a time when regulators are holding allowed returns flat (see story 1). Second, what a contract backlog is worth: if Oracle's backlog is seen as slow-converting and capex-hungry, the market will keep marking down software that can't show cash conversion. For private, PE-backed software, public multiples feed valuations and lending terms.\n\n- **Base:** BoE and ECB hike as expected and signal a pause; Oracle is in line; software multiples stay depressed but stable. Customers keep scrutinising multi-year commitments.\n- **Best:** a cooler UK inflation print and an Oracle beat with better cash guidance ease the pressure; sterling steadies and multiples recover a little.\n- **Worst:** hot inflation plus an Oracle cash miss extends the software sell-off; buyers push for shorter terms and lower price escalators, and GBP weakness complicates USD/GBP reporting.\n\n**What to watch:** Oracle's RPO, cloud growth (65–71% guided) and capex/cash commentary tonight; UK CPI Wednesday 16 Dec; BoE vote split and guidance Thursday; Micron Thursday.\n\n**What this means for us:** this week sets the discount rate on both our customers' projects and our own valuation, so refresh FX and rate assumptions in the forecast after Thursday and be ready for customers to push on contract length and escalators.\n\nSources: [FMP — Oracle consensus](https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline) · [Finviz — Oracle cash-flow test](https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report) · [ValueAdd — guidance & RPO](https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai) · [Reuters via Devdiscourse — sterling & BoE pricing](https://www.devdiscourse.com/article/international/4020121-sterling-recoups-some-losses-versus-dollar-but-set-for-weekly-fall) · [FXStreet — StanChart BoE call](https://www.fxstreet.com/news/bank-of-england-december-hike-to-protect-credibility-standard-chartered-202612101718) · [FXStreet — Reuters ECB poll](https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403) · [Bank of Canada](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/) · [Reuters week ahead via Devdiscourse](https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week)\n\n### 3. Trump and Xi meet in Miami with the trade truce expiring 10 January, and grid equipment is in the blast radius\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 4 · Impact 2 = 3.25) · **Metrics touched:** customer capex costs, deal timing, budget availability\n\n**What happened.** The G20 summit runs 13–16 December at Trump National Doral in Miami. Presidents Trump and Xi are due to meet on the sidelines on 14–15 December, their fourth meeting in eight months. The US–China trade truce, which froze new US tariffs and China's tighter controls on critical-mineral exports, especially rare earths, expires on 10 January. Trump has said \"we'll extend it\". China's rare-earth shipments to the US fell 14.1% year on year in October.\n\n**Background.** Rare earths go into magnets for wind turbines, motors and many electrical systems. Grid equipment is already scarce and expensive: a Carnegie Endowment study (8 Dec) finds US prices for finished transformers rose 87% between early 2021 and July 2026, large power transformer lead times went from under a year to about three, and the US imports about 80% of large power transformers. An August 2026 executive order told the Department of Energy to write rules banning Chinese \"bulk-power equipment\", and Section 232 tariffs add 50% on electrical steel and copper.\n\n**Why it matters (opinion).** Utilities budget in dollars, but they build in transformers, cable and steel. When equipment costs jump, the same budget buys fewer projects, which is exactly what happened at Mill Creek (story 1). A truce extension mostly preserves the status quo, which is already tight. A breakdown would add cost and delay to grid programmes and push utilities to re-plan. That raises the value of re-prioritisation tools but squeezes the money left for them.\n\n- **Base:** the truce is extended with little change; equipment costs keep rising slowly (Wood Mackenzie sees another 20–30% by 2030) and utilities re-phase projects rather than cut them.\n- **Best:** a broader deal eases rare-earth flows and steadies equipment prices, reducing capex surprises in 2027 filings.\n- **Worst:** the truce lapses, tariffs and export controls return, and utilities defer or re-scope projects, which pushes out discretionary spend, including software (illustrative).\n\n**What to watch:** the readout from the Trump–Xi meeting this week; any extension before 10 January; DOE's draft rule on Chinese bulk-power equipment; cost restatements in utilities' February results.\n\n**What this means for us:** equipment inflation is now a core part of our customers' capital story, so sales and marketing should be ready to show how the software helps re-plan when costs move.\n\nSources: [RFE/RL — four things to watch](https://www.rferl.org/a/china-trump-us-xi-g20-summit-meeting/33917089.html) · [Malay Mail/AFP — G20 flashpoints](https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801) · [Open — Xi to attend 13–16 Dec](https://openthemagazine.com/world/xi-jinping-to-attend-g20-summit-in-miami-from-december-13-16-china-confirms) · [Carnegie Endowment — transformer shortage](https://carnegieendowment.org/research/2026/12/transformer-shortage-demand-electricity-power-renewable)\n\n## Industry 101: the test year, and why a \"stay-out\" promise can fall apart\nWhen a US utility asks for new rates, it has to show the regulator a full year of costs: operating costs, depreciation, interest and a fair return on its investment. That year is the **test year**. Some states use a *historic* test year (last year's actual costs, adjusted). Others, like Kentucky, allow a *forward-looking* test year based on budgets for the year the new rates will apply. Example: a utility expects to spend $1bn a year to run its business and earn its return from August 2027, but current rates bring in $920m. It asks for the $80m gap, about +8.7%. A **stay-out commitment** is a promise not to file again before a set date, usually given in return for a settlement on the current case. These promises depend on the whole settlement being approved. If the regulator rewrites key terms, the utility may argue the deal, and its promise, no longer stands. That is what happened in Kentucky. For software vendors, the test year matters because it is when the utility locks its cost assumptions, so new spending that isn't in the test year is harder to fund until the next case.\n\n## Macro & SaaS pulse\n- **Data this week:** UK November CPI on Wednesday 16 Dec, US retail sales Wednesday, Micron results Thursday, then the BoE and ECB. GBP/USD was about $1.29 on Friday, with EUR/GBP about 83.5p. ([Reuters via Devdiscourse](https://www.devdiscourse.com/article/international/4020121-sterling-recoups-some-losses-versus-dollar-but-set-for-weekly-fall))\n- **Competitor watch:** Bentley Systems was named a Leader in the 2026 IDC MarketScape for worldwide government digital-twin platforms (9 Dec), another sign it is pitching digital twins to public-sector infrastructure owners. ([Bentley](https://www.bentley.com/en/blog/bentley-systems-named-a-leader-in-the-2026-idc-marketscape-for-worldwide-government-digital-twin-platforms/))\n- **Private equity still raising:** TJC closed its Resolute Fund VII at a record $10.9bn (11 Dec), well above its $8.5bn target, with a new technology focus. Money for mid-market buyouts is still there despite the software sell-off. ([Dealroom](https://dealroom.co/news/181174-tjc-closes-record-10-9b-resolute-fund-vii-beating-target/))\n- **Wisconsin:** final written orders for We Energies and WPS are due in the coming weeks after the PSC cut their allowed ROE from 9.8% to 9.5% (5 Nov vote). Parent WEC has lifted its 2027–31 capital plan to $47.5bn. ([GCN](https://gcn.com/wisconsin-regulators-slash-energies-wps-rate/23668/) · [Defense World](https://www.defenseworld.net/2026/12/06/wec-energy-group-nyse-wec-adds-10-billion-to-its-utility-spending-plan.html))\n\n## Takeaways for the business\n1. **[CFO/Finance]** Central banks reset rates on Thursday. Rerun the FX (GBP/USD, EUR, CAD) and discount-rate assumptions in the forecast and board pack after Thursday's decisions, and flag sensitivity of USD-denominated ARR to a weaker pound.\n2. **[Sales]** Talking point for US utility accounts: \"You're back in front of your regulator sooner and under more scrutiny; we help you show exactly which projects you'd defer if the commission cuts your ask.\" Ask account teams to map each target utility's rate-case calendar (filing, hearings, order) against expected close dates.\n3. **[Marketing]** Build a short campaign on \"re-planning when costs jump\": transformer prices up 87% since 2021, a Kentucky plant up 19% in two months. Position portfolio re-optimisation as the response, using public figures only.\n4. **[Pricing/Deal desk]** With inflation sticky and rates rising, expect pushback on annual price escalators and multi-year terms. Agree in advance where the floor is on CPI-linked uplifts and what you'd trade (term, payment timing) to keep them.\n5. **[Customer Success]** Utilities filing back-to-back rate cases will be cutting overheads. Prioritise value reviews with renewal accounts in high-scrutiny states so the outcome data is ready before their budgets lock.\n\n## SaaS School: Net revenue retention (NRR)\n**What it is.** NRR asks: of the recurring revenue we had from a group of customers a year ago, how much do we have from that same group today, after upgrades, price rises, downgrades and cancellations? It ignores new customers.\n\n**How it's calculated (in words).** Take starting ARR from existing customers. Add expansion (upsells, extra modules, price increases). Subtract contraction (downgrades) and churn (cancellations). Divide by the starting ARR. GRR, from yesterday, is the same calculation without the expansion, so it can never exceed 100%.\n\n**Worked example (illustrative, fictional company).** \"Northline Software\" starts the year with £20m ARR from existing customers. During the year they add £3m in expansion, downgrade by £0.6m and cancel £1m. NRR = (20 + 3 – 0.6 – 1) ÷ 20 = 21.4 ÷ 20 = **107%**. GRR = (20 – 0.6 – 1) ÷ 20 = **92%**. So even with no new customers, Northline would grow 7%.\n\n**What good looks like.** In SaaS Capital's 2025 survey of private B2B SaaS companies (2024 data), the median NRR for companies with $25k–50k average contract values was 102%, with the top quartile at 111% and the bottom quartile at 97% ([SaaS Capital](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/)). Enterprise-focused vendors with large contracts tend to sit higher. Broadly, above 100% means the existing base grows on its own; well above 110% is strong.\n\n**Why the CFO and board care, and the traps.** NRR shows whether customers get enough value to buy more, and it drives valuation because growth from existing customers is cheap growth. Traps: (1) price escalators count as expansion, so in high-inflation years NRR can look healthy without any real increase in use; (2) ramped multi-year deals can show \"expansion\" that was signed on day one; (3) definitions vary (ARR vs revenue, cohort start date, whether you count the expansion of customers who later churned); (4) one big expansion can hide several small losses, so always look at GRR beside NRR.\n\n**Link to today.** As utilities face more scrutiny on every line (story 1), and inflation stays sticky (story 2), watch how much of NRR comes from price uplifts versus customers genuinely adding modules or users. The second kind holds up better when budgets are squeezed.\n\n## The wider world\n- **Business:** Ryanair says about 500,000 passengers' names, contact details and booking references were exposed in a breach at its payment provider APEXX around 3 December. No card data was taken, but customers are being warned about convincing phishing scams. ([BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/))\n- **Finance & markets:** UK mortgage rates are back near 6%: Moneyfacts' average two-year fix is 5.97% and five-year 5.98%, both more than a percentage point higher than a year ago, ahead of an expected Bank of England hike on Thursday. ([Mortgage Solutions](https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/03/mortgage-choice-rebounds-as-average-rates-hit-three-year-high-moneyfacts/))\n- **Politics & world:** The US Supreme Court agreed on Friday to decide how far the administration can keep acting US attorneys in post without Senate confirmation, in cases from Nevada and upstate New York. Arguments are due in the spring, with a ruling by the end of June. ([WSB-TV/AP](https://www.wsbtv.com/news/politics/supreme-court-weigh/GYYPK2IBHMZJDL3QLPCLT4BYVA/))\n- **Good to know:** the Geminid meteor shower, usually the year's best, peaks around 2pm UK time today, and the Moon is out of the way. Tonight after dark is the best chance; find somewhere dark and give your eyes 20 minutes. ([BBC Sky at Night](https://www.skyatnightmagazine.com/news/geminid-meteor-shower-peak-2026-quick-guide))\n\n## Sources\n- WLKY: https://www.wlky.com/article/lge-ku-requesting-rate-hike-2027-utility-bills/74677924\n- Yahoo/WHAS11: https://www.yahoo.com/news/us/articles/lg-e-request-another-rate-175203468.html\n- WiseVoter: https://wisevoter.com/world/us/ky/2026/12/11/lge-ku-rate-increase-request-kentucky\n- Kentucky Lantern: https://kentuckylantern.com/2026/02/18/lge-ku-customers-will-pay-more-though-not-as-much-as-utility-wanted/\n- Kentucky PSC order: https://psc.ky.gov/pscscf/2025%20Cases/2025-00114/20260216_PSC_ORDER.pdf\n- FMP Oracle: https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline\n- Finviz Oracle: https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report\n- ValueAdd Oracle preview: https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai\n- Reuters (sterling/BoE) via Devdiscourse: https://www.devdiscourse.com/article/international/4020121-sterling-recoups-some-losses-versus-dollar-but-set-for-weekly-fall\n- FXStreet StanChart: https://www.fxstreet.com/news/bank-of-england-december-hike-to-protect-credibility-standard-chartered-202612101718\n- FXStreet ECB poll: https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403\n- Bank of Canada: https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/\n- Reuters week ahead: https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week\n- RFE/RL: https://www.rferl.org/a/china-trump-us-xi-g20-summit-meeting/33917089.html\n- Malay Mail: https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801\n- Carnegie Endowment: https://carnegieendowment.org/research/2026/12/transformer-shortage-demand-electricity-power-renewable\n- SaaS Capital: https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Last year, two utilities in Kentucky promised not to raise their base rates until the summer of twenty twenty-eight. That promise has lasted about fourteen months."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "To be fair to them, they'd say it ended back in March."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a story in itself. Good morning, it's Monday the fourteenth of December, I'm Maya, and this is the AIP Morning Brief."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. A quiet weekend for fresh news, so fewer stories today, and deeper."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Three stories. Kentucky's broken rate promise, with Priya, our regulation specialist. Then a week when money gets repriced, with Oracle reporting tonight and two central banks on Thursday, and Marcus from capital markets joins us for that. And then Trump and Xi in Miami, and why a trade truce matters for the price of a transformer."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in SaaS School, the sequel to last time. We did gross revenue retention. Today it's the more glamorous cousin, net revenue retention."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Glamorous is a strong word, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a finance podcast. We take what we can get."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Kentucky. The two utilities are Louisville Gas and Electric and Kentucky Utilities, both owned by a company called PPL. On Friday they said they'll file for new rate increases on the thirtieth of December. For a typical home that's about seven percent on Louisville electric, eight and a half percent on gas, and nine and a half percent for Kentucky Utilities customers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Starting no earlier than August twenty twenty-seven. And the reasons they give are the usual list: ageing equipment, reliability, new power generation, more gas supply."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us to unpick this is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. And I'd say this one's worth unpicking slowly, because the backstory is the interesting bit."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on, then. Where did the promise come from?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Back in October twenty twenty-five, the utilities settled their last rate case with the state Attorney General and a group of others. A settlement is basically a negotiated deal that everyone then asks the regulator to approve. Part of that deal was a commitment not to raise base rates again until at least August twenty twenty-eight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Base rates being?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The core part of the bill. It pays for the poles, wires, pipes and power plants, plus the profit the utility is allowed to earn on them. Fuel costs are usually billed separately and pass straight through."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the promise covered the part of the bill the utility actually controls."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Then in February this year, the Kentucky Public Service Commission, the state regulator, approved less than the utilities wanted. Louisville electric asked for about eight percent and got just under five. Kentucky Utilities asked for eleven and a half and got about six and a half. And it changed key parts of the settlement."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And once you change the deal..."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...the utilities say the deal's off. They withdrew from the settlement in March, and their position is that the promise went with it. When a spokesperson was asked whether they simply didn't have to honour the commitment any more, the answer was, quote, that's not how I would characterize it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is a very careful sentence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. Is that actually allowed? You make a promise, the regulator doesn't give you everything, so you tear it up?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Legally, usually yes. The promise is part of a package, and if the regulator rewrites the package, the utility can argue it's no longer bound. Politically, it's different. The Attorney General signed that deal, so the new case starts with less goodwill."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we go on, there's a phrase in the filing I want us to explain. They say the request is based on costs for August twenty twenty-seven to July twenty twenty-eight. Why that particular window?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's the test year, and it's today's Industry 101. When a utility asks for new rates, it has to show the regulator a full twelve months of costs: running the business, depreciation on its assets, interest on its debt, and a fair return for shareholders. That twelve months is the test year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And it can be in the future?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "In some states, yes. Some use a historic test year, last year's actual costs with adjustments. Kentucky allows a forward-looking one, based on the budget for the year the new rates will actually apply. So imagine a utility expects to need a billion dollars a year from August twenty twenty-seven, and current rates only bring in nine hundred and twenty million. It asks for the eighty-million-dollar gap. That's roughly an eight to nine percent increase."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the forward-looking version matters a lot when costs are rising fast, because a historic year would always be behind."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Right. Which is exactly why utilities like it and consumer advocates are wary of it. You're asking the regulator to trust your forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does a test year matter to a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's when the utility locks in its cost assumptions. If a new system isn't in the test-year budget, it's harder to fund until the next case. So knowing where a customer is in that cycle tells you a lot about when they can actually say yes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, the bigger question. Why are they back so soon?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yesterday we covered the same utilities raising the cost of one new gas plant, Mill Creek six, by nineteen percent in two months, to one point six eight billion dollars. In the same filing they listed about twelve gigawatts of possible new demand, most of it data centres. Costs are rising faster than the assumptions in the last case, and new big customers need new plant. The old rhythm, a rate case every three to five years, is breaking."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And I'd add that the commission has already shown it's willing to cut. It trimmed the allowed return to nine point seven seven five percent. I'd expect the next case to get even closer scrutiny, on the plant costs especially."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is where I'd politely disagree slightly, Priya. I think the scrutiny helps the utility in one way. If the regulator is going to cut, the utility needs a ranked, defensible plan that says: here's what we'd drop first, and here's what it costs customers in reliability. That's an argument for better planning, not less."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Fair point, but the same scrutiny lands on overheads. Every software licence is a line someone in the hearing can question. I'd say both things are true at once."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. So I'd put this at high confidence as a trend. Base case: more US utilities refile early through twenty twenty-seven, capital plans keep growing but under heavier scrutiny, and procurement asks for a clearer return-on-investment case, maybe adding a quarter to deal cycles. Best case: regulators make evidence-based prioritisation a must-have for filings, and that lifts win rates. Worst case: commissions get promise fatigue, cut requests hard, and utilities freeze discretionary IT spend until orders land."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are we watching?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The full filing on the thirtieth: the total dollars, the return they ask for, and how much is driven by data centres. The Attorney General's response. And construction contracts for that Mill Creek plant in the first quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So in a sentence, Jordan, for a finance team at a software company in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities are going back to regulators sooner and under more suspicion, so expect buyers to want a sharper, quantified value case, and to time their purchases around their rate-case calendar."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two. This is the week money gets repriced. Tonight, around nine o'clock UK time, Oracle reports results. Then on Thursday the Bank of England and the European Central Bank both decide on interest rates. Joining us is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. Big week. Possibly an expensive one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We've talked about Oracle before, so remind me why tonight matters beyond Oracle."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because Oracle has become the test case for a question the whole software market is asking. Does a huge pile of signed contracts still reassure investors if turning it into cash takes years and enormous spending? Oracle has six hundred and sixty-four billion dollars of contracted backlog, but only about thirteen percent of it is expected to become revenue in the next twelve months."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it spent twenty-eight and a half billion dollars on capital expenditure last quarter, with free cash flow of about minus five billion. The shares are down about forty-two percent since the last report."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's the market expecting?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "About twenty-one point three billion dollars of revenue, up roughly a third. But the cash commentary matters more. When does spending stop outrunning cash? If Oracle can't answer that, it drags the sector down."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Thursday?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Bank of England is expected to raise its main rate by a quarter point, to four and a quarter percent. Markets were pricing about an eighty percent chance on Friday. The European Central Bank is even more of a lock. All seventy-three economists in a Reuters poll expect a hike. The Bank of Canada already went last Wednesday, and the US Federal Reserve the same day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why is everyone raising at once? I thought rates were meant to be coming down."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "They were. Then energy pushed inflation back up and it's proved sticky, and central banks worry it becomes self-fulfilling. UK inflation for November comes out on Wednesday, the day before the Bank decides."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how does this reach a utility customer?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two ways. Utilities borrow huge amounts, so interest costs rise. And shareholders want a higher return, but the regulator sets the return they're allowed, and as we heard in Kentucky, regulators are holding it flat or trimming it. That gap makes marginal projects look less attractive."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And it reaches software directly. When safe bonds pay more, investors value future profits less, and software is all future profits. For a private, equity-backed software business, that feeds into what it's worth and how easily it borrows."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence that the week matters, though the outcome is genuinely open. Base case: both banks hike and signal a pause, Oracle is roughly in line, software valuations stay low but stable, and customers keep pushing back on long commitments. Best case: a cooler UK inflation number and a convincing Oracle cash story ease the pressure. Worst case: hot inflation plus an Oracle cash miss extends the sell-off, and customers push harder for shorter terms and smaller price increases."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "One thing I'd add for anyone reporting in two currencies. Sterling was around one dollar twenty-nine on Friday. A rate rise is usually good for a currency, but if the Bank sounds reluctant, the pound could weaken. That moves any dollar revenue you translate into pounds."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thanks. Strong coffee for the cash flow line tonight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does this mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This week sets the discount rate on both your customers' projects and your own valuation. Refresh the currency and rate assumptions after Thursday, and be ready for customers to push on contract length and annual price increases."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, and a change of scene to Miami, where the G20 summit runs until Wednesday at Trump National Doral. President Trump and President Xi are due to meet on the sidelines, and the background is a trade truce between America and China that expires on the tenth of January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The truce froze two things: new American tariffs on Chinese goods, and China's tighter controls on exporting critical minerals, especially rare earths. President Trump has said, we'll extend it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'll be honest, Jordan, rare earths is one of those phrases I nod along to. What are they, and why should anyone in asset investment planning care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They're metals used in powerful magnets for wind turbines, motors and electrical equipment, and China dominates processing. Its shipments to the US were down fourteen percent year on year in October, even with the truce. But the bigger issue for utilities is grid equipment more broadly, and the best example is the transformer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The big grey boxes at substations."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Those. A study from the Carnegie Endowment last week found US prices for finished transformers rose eighty-seven percent between early twenty twenty-one and this summer. Lead times for the big ones went from under a year to about three years. And America imports about eighty percent of its large power transformers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Eighty-seven percent. That's a big one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And policy is tightening it: an August order to ban Chinese bulk power equipment, and fifty percent tariffs on electrical steel and copper."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does that matter for a planning software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because utilities budget in dollars but build in transformers, cable and steel. If equipment costs jump, the same budget buys fewer projects. That's what we saw with the Mill Creek plant in Kentucky. The utility has to re-plan: what gets delayed, what gets re-scoped, what risk do we accept. That's exactly what investment planning tools do."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But the same squeeze leaves less money for the tools themselves."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly, so I'd put this at medium confidence. Base case: the truce is extended and equipment costs keep creeping up, with Wood Mackenzie expecting another twenty to thirty percent by twenty thirty. Best case: a broader deal steadies supply and prices. Worst case: the truce lapses, tariffs and export controls return, and utilities defer projects, pushing out discretionary spending, software included."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are we watching?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The meeting readout this week, any extension before the tenth of January, and cost restatements when utilities report in February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Equipment inflation is now a core part of your customers' capital story, so be ready to show how the software helps them re-plan when costs move."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse. UK inflation and US retail sales Wednesday, Micron Thursday. And among competitors, Bentley Systems was named a leader in an analyst ranking for government digital twin platforms, a digital twin being a live digital model of a physical asset."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And private equity is still raising. A buyout firm called TJC closed a record ten point nine billion dollar fund last week, well above target."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the CFO and finance team: after Thursday's decisions, rerun the currency and discount-rate assumptions in the forecast and the board pack, and show how sensitive dollar-denominated annual recurring revenue is to a weaker pound."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales: a talking point for US utility accounts. You're back in front of your regulator sooner and under more scrutiny, and we help you show exactly which projects you'd defer if the commission cuts your ask. And ask account teams to map each target utility's rate-case calendar against expected close dates."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Dull but useful. A deal due to close the month before an order lands is a deal at risk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Very much so. For marketing: a short campaign on re-planning when costs jump. Transformer prices up eighty-seven percent, a Kentucky plant up nineteen percent in two months. Public figures only, and the message is that re-optimising the portfolio is the response."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for the pricing and deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect pushback on annual price escalators and multi-year terms. Agree in advance where the floor is on inflation-linked increases, and what you'd trade, like contract length or payment timing, to keep them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And customer success?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities filing back-to-back rate cases will be cutting overheads. Prioritise value reviews with renewal accounts in high-scrutiny states, so the evidence is ready before their budgets lock."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Last episode was gross revenue retention, what you keep. Today, net revenue retention. Jordan, what is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Net revenue retention asks a simple question. Take the customers you had a year ago. How much recurring revenue do you get from that same group today, counting their upgrades and price increases as well as their downgrades and cancellations? New customers are excluded completely."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the calculation, in words?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Start with last year's recurring revenue from existing customers. Add expansion, which is upsells, new modules, price rises. Subtract contraction, which is downgrades. Subtract churn, which is cancellations. Divide by where you started."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's do the example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, Northline Software. It starts the year with twenty million pounds of annual recurring revenue from existing customers. During the year they add three million in expansion, downgrades lose six hundred thousand, and cancellations lose one million. So twenty, plus three, minus point six, minus one, gives twenty-one point four. Divide by twenty, and net revenue retention is one hundred and seven percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And gross revenue retention for the same company would be?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take the expansion out. Twenty minus point six minus one is eighteen point four, divided by twenty: ninety-two percent. So Northline keeps ninety-two percent of its base, but grows it to one hundred and seven percent, even without a single new customer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So above one hundred means the existing customers alone are growing the business."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. On what good looks like, a SaaS Capital survey of private business software companies found a median of about one hundred and two percent for mid-sized contracts, with the top quarter at one hundred and eleven or better."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because growth from existing customers is the cheapest growth there is, and investors pay a premium for it. It's also a signal of value: people buy more of things that work."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three big ones. First, price escalators count as expansion. In an inflationary year, net retention can look healthy even if no one is actually using more. Second, ramped multi-year deals, where the price steps up automatically, can show expansion that was really signed on day one. Third, one big upsell can hide several small losses, which is why you always read it alongside gross retention."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With utilities under scrutiny and inflation sticky, ask how much of your expansion is price uplifts versus customers genuinely adding modules or users. The second kind survives a budget squeeze. The first is what customers push back on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's step away from the grid for a few minutes. Here's what else is going on in the world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, Ryanair says about half a million passengers had their names, contact details and booking references exposed in a breach at its payment provider, a firm called APEXX. No card details were taken, but customers are being warned to look out for convincing scam emails."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A scam that quotes your real booking reference is far more believable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In finance, UK mortgage rates are back near six percent. The average two-year fix is just under six percent according to Moneyfacts, and the five-year is the same, both more than a percentage point higher than a year ago. And that's before Thursday's expected rate rise."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worth knowing if you, or anyone in your family, is coming off a cheaper fixed deal next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, the US Supreme Court agreed on Friday to decide how far the administration can keep acting federal prosecutors in post without Senate confirmation, in cases from Nevada and upstate New York. Arguments are expected in the spring, with a ruling by the end of June."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A ruling due by summer, then."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something to look up for. The Geminid meteor shower, usually the best of the year, peaks around two o'clock this afternoon UK time. The Moon is out of the way, so tonight after dark is your best chance. Find somewhere dark and give your eyes about twenty minutes."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No telescope needed. Just a coat, and patience."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And a flask. That's it for today. Thanks to Priya and Marcus, and to you, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks, Maya. Keep an eye on Oracle tonight, and on the sky."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back tomorrow. Have a good Monday."
+  }
+ ]
+}
