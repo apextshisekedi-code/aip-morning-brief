@@ -1,0 +1,502 @@
+{
+ "date": "2026-12-15",
+ "title": "AIP Morning Brief — 15 Dec — The backlog that went backwards",
+ "guests": [
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Tuesday 15 December 2026\n\nGuests: Sofia (enterprise software and AI analyst)\n\n**Top line:** Oracle beat its own forecasts last night: revenue rose 38% to $22.1bn and cloud infrastructure grew 146%. Its order backlog fell for the first time in this AI boom, though, from $664bn to $638bn, and it burned another $24.4bn of cash. Separately, Ontario's regulator approved a five-year grid plan for Alectra but trimmed it by roughly 12%, which is a clear example of how regulators now cut a multi-year capex plan before they approve it.\n\n## Jargon buster\n- **RPO (remaining performance obligations):** revenue a company has signed contracts for but hasn't yet recognised. Think of it as the contracted backlog.\n- **Free cash flow:** cash from operations minus capital spending. When it's negative, the company is spending more than it brings in.\n- **Rebasing:** a utility's full, line-by-line cost review in front of its regulator, which resets its rates. In Ontario this usually happens about every five years.\n- **Incentive regulation (\"formula years\"):** in the years between rebasings, rates move by a formula (inflation minus an efficiency factor) and not through a new review. If the utility beats the formula, it keeps the savings until the next rebasing.\n- **Draft / final determinations:** the GB energy regulator Ofgem's provisional, then final, decision on how much a network company may spend and charge over a five-year price control.\n\n## Stories\n\n### 1. Oracle beats on cloud growth, its backlog falls for the first time, and it keeps burning cash\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 3 = 4.0) · **Metrics touched:** competitive landscape, pricing models, backlog/RPO reporting, cost of capital\n\n*What happened:* On Monday, Oracle reported its fiscal Q2 (to 30 November). Revenue rose 38% to $22.1bn, nearly $1bn above its own guidance. Cloud revenue rose 80% to $14.3bn, and cloud infrastructure (OCI, its rented computing capacity) grew 146% to $10.0bn. Cloud applications (its SaaS) grew 10% to $4.3bn, while old-style licence and support \"software\" revenue fell 4%. Non-GAAP EPS was $2.04 against about $1.89 expected. RPO, the contracted backlog, was $638bn. That's up $115bn on a year ago but down from $664bn at the end of August. The CFO said Oracle signed $42bn of new infrastructure contracts in the quarter, and that the decline came from revenue being recognised plus contracts removed after a US Commerce Department rule on remote access to advanced chips. She said most of those were re-signed within the quarter and the rest in early December. Free cash flow was about –$24.4bn, which StockTitan counts as the seventh negative quarter in a row. Capex guidance for the year stays at $90–95bn. In November Oracle raised $20bn ($10bn of shares at $116 and $10bn of bonds with coupons of 7–8.65%), and it now says it is fully funded through fiscal 2030. Management also said consumption- and outcome-based pricing makes up 25% of its industry-SaaS revenue and is growing 25% a year, and it expanded \"Universal Credits\", where a customer makes one commitment and spends it across infrastructure, database and applications. The shares closed at about $98.60 and rose modestly after hours, about 70% below their September 2025 record.\n\n*Why it matters (opinion):* Oracle is two things at once. It's the most leveraged bet on AI data centres, and it's an enterprise applications vendor, including Oracle Utilities, which competes in utility asset and work management. The backlog dip is the first sign that a contracted backlog can move backwards for reasons that have nothing to do with demand, in this case a regulatory rule. That makes investors read the quality of a backlog, not just its size. The more relevant point for a software finance team is pricing. A quarter of Oracle's industry-SaaS revenue is already on consumption or outcome models, and it's pushing commit-once credits that can be spent across products. If buyers get used to that flexibility from big suites, smaller specialist vendors will be asked for it in negotiations. Finally, Oracle borrowing at 7–8.65% is a reminder that capital is expensive even for giants.\n\n- **Base:** No direct change to asset investment planning (AIP) competition. Buyers' finance teams read this as \"the AI build-out continues, money stays dear\", so deal scrutiny and approval layers stay as they are.\n- **Best:** Oracle's capital and management attention stay on infrastructure, so its utility apps get less focus. Specialists could see a small win-rate edge in head-to-head deals (illustrative).\n- **Worst:** Oracle puts utility apps into credit-based bundles in multi-product deals. That would put pressure on price realisation and make the standalone, fixed-subscription pitch harder.\n- **What to watch:** Oracle's fiscal Q3 (quarter ends 28 February, reported around March). Watch whether RPO grows again, how much of the backlog depends on a few AI customers, and whether \"Universal Credits\" shows up in industry-app deals.\n\n**What this means for us:** Expect more buyers to ask for flexible, credit-style or usage-linked pricing, and expect boards to ask harder questions about what's actually behind any backlog number.\n\nSources: [Oracle Q2 FY27 release](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/) · [CNBC](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) · [StockTitan analysis](https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow) · [Investing.com call transcript](https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060) · [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html)\n\n### 2. Ontario approves Alectra's five-year grid plan, about 12% smaller than it asked for\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.75) · **Metrics touched:** Canadian pipeline timing, deal size, renewal risk, pricing power\n\n*What happened:* On 14 December the Ontario Energy Board (OEB) approved a revised settlement of Alectra Utilities' 2027–2031 rate application. Alectra is one of Ontario's largest local electricity distributors, serving more than a million homes and businesses across 17 communities in the Greater Toronto, Hamilton and Niagara area. The approval covers about C$2.72bn of capital investment and about C$1.77bn of operating spending over five years. Alectra originally proposed a C$3.1bn capital plan in November 2025, so the settled capital figure is roughly 12% lower (our calculation from the two public figures). The plan is mostly renewal: replacing deteriorating underground cables, poles, transformers and meters. It also covers growth (population, EVs, heat pumps) and resilience against extreme weather and cyber-attacks. Alectra says it will \"more than double its capital spending by 2031\". New rates start 1 January 2027. Alectra also asked for a custom framework in which 2028–2031 rates move by an inflation-based formula, and asked to merge its legacy rate zones into one. In the original filing, typical residential bill changes for 2027 ranged from –C$2.71 to +C$11.55 a month depending on the area. Final post-settlement figures aren't yet published.\n\n*Background:* Ontario's system operator, the IESO, forecast in 2024 that the province's electricity demand will grow by about 75% by 2050, driven by EVs, electrified heating and industry. Distributors are filing much bigger plans to keep up, and like US regulators, the OEB is approving them with a haircut.\n\n*Why it matters (opinion):* This is the pattern we keep seeing, now in Canada: approve the direction, trim the envelope by around a tenth, and lock in a formula for the in-between years. Two consequences follow. First, a trimmed plan forces the utility to re-prioritise which projects go ahead, and deciding what makes the cut, defensibly, is exactly what an AIP tool does. Second, in formula years the utility's revenue rises with inflation minus an efficiency factor, so any cost it can save or any project it can defer is profit it keeps until the next rebasing. That's a clear return-on-investment case for planning software, but it also means software spend is scrutinised as a cost.\n\n- **Base:** Canadian distributors keep getting multi-year plans approved with modest trims. That supports steady pipeline, with buying decisions clustered around rebasing filings and approvals.\n- **Best:** Formula-year incentives push more utilities to buy optimisation tools to beat the formula, lifting win rates and expansion (illustrative).\n- **Worst:** Utilities absorb the 12% trim by cutting \"discretionary\" IT and software first, which means smaller initial deals or delayed starts.\n- **What to watch:** the final rate order and bill impacts before 1 January. Also watch other large Ontario distributors' rebasing applications, and the Bank of Canada's January decision. Canadian inflation came in at 2.4% for November, below forecasts.\n\n**What this means for us:** Canadian utility budgets are being approved but trimmed, so the strongest pitch is helping a utility decide what to cut and prove it to the regulator. Expect procurement to treat software as a cost to justify within a fixed envelope.\n\nSources: [Alectra / GlobeNewswire — OEB approval](https://globenewswire.com/news-release/2026/12/14/3421139/0/en/alectra-utilities-receives-ontario-energy-board-approval-for-2027-2031-rate-application.html) · [T&D World — C$3.1bn proposal](https://tdworld.com/transmission-reliability/news/55330027/alectra-utilities-proposes-31-billion-2027-2031-investment-plan) · [OEB case EB-2025-0252](https://www.oeb.ca/node/5397) · [Alectra investment plan](https://alectrautilities.com/InvestmentPlan) · [Alectra rate impacts (as filed)](https://alectrautilities.com/NewRateImpacts) · [IESO demand forecast](https://ieso.ca/Corporate-IESO/Media/News-Releases/2024/10/Electricity-Demand-in-Ontario-to-Grow-by-75-per-cent-by-2050)\n\n### 3. Ofgem publishes its 2027–28 calendar: ED3 draft decisions next spring, final decisions in the autumn\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 3 · Impact 3 = 3.75) · **Metrics touched:** UK pipeline timing, deal timing, product/regulatory-reporting fit\n\n*What happened:* On 8 December Ofgem, the GB energy regulator, published its draft Forward Work Programme for 2027–28. Responses are due by 5 February 2027 and the final version will come before 1 April. It puts dates on the next local-grid price control, ED3 (April 2028–March 2033). The consultation on ED3 Draft Determinations is in Q1 and the Final Determinations are in Q3. Our reading is that these are Ofgem's April–March year quarters, so roughly April–June 2027 and October–December 2027. That fits Ofgem's May 2026 guidance of draft decisions in summer 2027 and final ones by the end of 2027. Other dated items include data-centre connection-queue measures (Q2), climate-resilience metrics for networks, equipment-provenance reporting for network owners, and more API-based data collection (all by end of Q4, i.e. March 2028). The distribution companies have already asked for £47.3bn for ED3, about double ED2, which we covered on 4 December.\n\n*Why it matters (opinion):* For anyone selling to UK networks, this is the calendar. Business plans are in; next comes the period where Ofgem challenges them, then draft decisions that cut or reshape them, then final numbers. Ofgem's ED3 rules already say \"build and flex\": use existing capacity and flexibility before building new, with tighter baseline allowances and funding released only when need is proven. So the DNOs, the distribution network operators that run the local grids, will spend 2027 proving which investments are needed and in what order. That is evidence work, which suits AIP. The new reporting asks (provenance, resilience metrics, API data) also add to the data burden on asset owners.\n\n- **Base:** Draft decisions in spring 2027 trim the plans. DNOs re-prioritise, and UK evaluation activity rises around the drafts, with contracts tending to follow the final decisions in late 2027.\n- **Best:** The new reporting and evidence demands create budget for tools that are live before ED3 starts in April 2028, pulling some deals forward (illustrative).\n- **Worst:** The timetable slips, or the drafts cut deeply, and DNOs freeze discretionary spend until the finals, pushing UK deals into 2028.\n- **What to watch:** 5 February 2027 (consultation closes), the final programme by 31 March, and the ED3 drafts in about April–June 2027.\n\n**What this means for us:** Plan UK forecasting and campaigns around the ED3 calendar. Expect evaluation in mid-2027 and signatures clustering after the final decisions in late 2027.\n\nSources: [Ofgem draft Forward Work Programme 2027–28](https://www.ofgem.gov.uk/sites/default/files/2026-12/draft-forward-work-programme-2027-2028_0.pdf) · [Ofgem ED3 methodology press release (May 2026)](https://www.ofgem.gov.uk/press-release/ofgem-sets-rules-2028-2033-grid-investment-meet-growing-electricity-demand) · [Ofgem Future Direction 2026](https://www.ofgem.gov.uk/sites/default/files/2026-12/ofgem-future-direction-2026.pdf)\n\n## Industry 101: Rebasing and the \"formula years\"\nIn many places, Ontario included, a utility doesn't go through a full rate review every year. Every few years it \"rebases\": it shows the regulator all its costs and investment plans, and the regulator sets a fresh starting level for rates. In the years in between, rates move by a formula: inflation minus an efficiency factor (a productivity expectation, plus sometimes a \"stretch\" for less efficient utilities). Example: rates are 100, inflation is 3% and the efficiency factor is 0.5%, so next year's rates are 102.5. If the utility actually holds its cost rise to 1.5%, it keeps the difference as extra profit until the next rebasing, when the regulator resets rates to the new, lower cost base so customers get the savings. That's the incentive. Contrast this with a US-style rate case (see the test year, 14 December), where the utility asks for new rates when it needs them. For a software vendor, formula years mean the customer's revenue is fixed by formula, so a tool that saves money or improves project timing pays back directly. They also mean a new software cost has to be found inside a fixed budget.\n\n## Macro & SaaS pulse\n- **Bank of England, Thursday 17 December:** a Reuters poll had 30 of 56 economists expecting a hold at 4.00% and 26 a 25bp rise. Market pricing leaned more towards a move. UK labour data is out at 7am today and CPI tomorrow. The ECB is expected to raise its deposit rate to 2.75% on Thursday, and the Bank of Japan may go to 1.5% on Friday. [Global Banking & Finance/Reuters poll](https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/)\n- **Canada:** November CPI was 2.4% year on year against 2.6% expected, which cut the odds of a January Bank of Canada rise. USD/CAD is about 1.44. [Babypips recap](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14)\n- **AI sell-off resumes:** the S&P 500 fell more than 1% on Monday on doubts about how the AI build-out is financed. Nvidia is under scrutiny after a delayed filing disclosed material weaknesses in internal controls. [Babypips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14) · [Finviz](https://finviz.com/news/432650/nvidia-shares-fall-to-12430-as-ai-infrastructure-financing-and-regulatory-concerns-persist)\n- **Arizona, Wednesday 17 December:** commissioners are due to vote on Arizona Public Service's (APS) rate case. A judge recommended about 11% instead of the roughly 15% sought, plus annual streamlined filings, and the state Attorney General has asked for a delay into the new year. [KJZZ](https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Oracle's backlog fell for reasons unrelated to demand (a regulatory rule), and investors noticed. Ask: does our board pack show backlog/RPO as a bridge (opening, plus new bookings, minus revenue recognised, minus cancellations or amendments, to closing), so a fall is explained before anyone asks?\n2. **[Sales]** Talking point for utility buyers in rate-review cycles: \"Regulators are approving plans but cutting about a tenth (Alectra was trimmed from C$3.1bn to about C$2.72bn). We help you decide what to cut and defend it.\" Ask sellers to find the next rebasing or rate-filing date for each Canadian and US prospect and tie the close plan to it.\n3. **[Marketing]** Build the 2027 UK calendar around Ofgem's ED3 milestones: consultation closes 5 Feb, drafts about April–June, finals about October–December. Theme: \"Build and flex: proving which grid investment comes first.\" The new resilience-metric and provenance-reporting asks make good content hooks.\n4. **[Pricing/Deal desk]** A quarter of Oracle's industry-SaaS revenue is already on consumption or outcome pricing, and it's selling commit-once credits. Prepare a position for when a buyer asks for credit-style flexibility: what we'd offer, the guardrails, and how it would be treated in ARR and revenue recognition.\n\n## SaaS School: Logo churn vs revenue churn vs downsell\n**What it is:** three different ways a SaaS company loses business. *Logo churn* counts customers lost. *Revenue churn* counts the recurring revenue lost. *Downsell* (contraction) is revenue lost from customers who stay but pay less, for example fewer users, modules or sites, or a lower price at renewal.\n\n**How it's calculated:** logo churn = customers lost in the period ÷ customers at the start. Gross revenue churn = (ARR lost from customers who left + ARR lost to downsell) ÷ ARR at the start. It's the mirror image of GRR (13 December): GRR = 100% minus gross revenue churn.\n\n**Worked example (illustrative, fictional company \"PoleStar Planning\"):** it starts the year with 100 customers and £50m ARR. Five small customers leave, together worth £1m, so logo churn is 5% but revenue lost from leavers is only 2%. Three customers that stay downsell by £1.5m in total. Gross revenue churn is (£1m + £1.5m) ÷ £50m = 5%, so GRR is 95%. Now flip it: instead, one big customer worth £5m leaves and nobody downsells. Logo churn is only 1%, but revenue churn is 10%. The same \"one customer lost\" can be trivial or very bad depending on who it is.\n\n**What good looks like:** we couldn't source a reliable current public benchmark today, so qualitatively: enterprise SaaS selling multi-year contracts to large, regulated organisations usually has low logo churn, because switching costs are high. The risk sits in a few large accounts, and in downsell at renewal when a customer drops modules or renegotiates price. Track all three separately, and track revenue churn by customer-size band.\n\n**Why the CFO cares, and the common traps:** the board wants to know whether customers are leaving (a product or competition problem) or staying and paying less (a price, value or budget problem). Each has a different fix. Traps: (1) counting a customer merger as churn. If two customers combine into one and keep paying, you lose a logo, not revenue. (2) Netting expansion against downsell and hiding contraction; that's NRR's job, not GRR's. (3) Multi-year deals: churn only appears at renewal, so a quiet year can hide a big renewal cliff. (4) Treating a planned move from licence/support to cloud subscription as churn. Oracle's licence and support revenue fell 4% while cloud apps grew 10%, and part of that is customers migrating, not leaving.\n\n**Link to today:** Alectra itself is a combination of several earlier local utilities (it's harmonising legacy rate zones). When customers consolidate like that, a vendor loses a logo but not necessarily revenue, which is why the two measures have to be reported separately.\n\n## The wider world\n- **Business:** Wes Maas, founder of Australia's Maas Group, a construction materials, property and equipment business, has proposed a takeover worth about A$1.4bn (reported at A$4.25 a share) for the roughly 40% he doesn't already own, to take it private. The shares jumped. It's another example of insiders buying back listed companies they think the market undervalues. [ShareCafe](https://www.sharecafe.com.au/2026/12/14/maas-group-founder-launches-1-4-billion-dollar-takeover-bid/) · [Nasdaq/Reuters](https://www.nasdaq.com/articles/maas-group-says-ceo-linked-entity-proposes-425-share-takeover-offer-shares-jump)\n- **Finance & markets:** the US dollar index rose for a seventh straight week to near a 21-month high on bets of more Fed rises. Sterling fell to about $1.284, close to its lowest since April 2025, ahead of Thursday's Bank of England decision, and gold fell about 1.8%. A weaker pound makes dollar costs and holidays dearer, and boosts the sterling value of dollar revenue. [Babypips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14)\n- **Politics & world:** an explosion at the state-owned Prva Iskra explosives plant in Baric, near Belgrade, killed at least 11 people early on Saturday (later reports say 14) and injured more than 1,700. Serbia declared three days of mourning. The cause is unknown and prosecutors are investigating. [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications)\n- **Good to know:** astronomers writing in *Monthly Notices of the Royal Astronomical Society* say simulations suggest a planet of about 1.5–2 Earth masses, dubbed \"Planet X2\", could be orbiting far beyond Neptune, which would explain the odd orbits of icy bodies such as Sedna. It hasn't been seen yet, and the Vera Rubin Observatory could test the idea. [ScienceDaily](https://sciencedaily.com/releases/2026/12/261214013817.htm)\n\n## Sources\n- Oracle: [Q2 FY27 release](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/) · [CNBC](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) · [StockTitan](https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow) · [Investing.com transcript](https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060)\n- Alectra/OEB: [Approval release](https://globenewswire.com/news-release/2026/12/14/3421139/0/en/alectra-utilities-receives-ontario-energy-board-approval-for-2027-2031-rate-application.html) · [T&D World](https://tdworld.com/transmission-reliability/news/55330027/alectra-utilities-proposes-31-billion-2027-2031-investment-plan) · [OEB EB-2025-0252](https://www.oeb.ca/node/5397) · [IESO](https://ieso.ca/Corporate-IESO/Media/News-Releases/2024/10/Electricity-Demand-in-Ontario-to-Grow-by-75-per-cent-by-2050)\n- Ofgem: [Draft FWP 2027–28](https://www.ofgem.gov.uk/sites/default/files/2026-12/draft-forward-work-programme-2027-2028_0.pdf) · [ED3 SSMD release](https://www.ofgem.gov.uk/press-release/ofgem-sets-rules-2028-2033-grid-investment-meet-growing-electricity-demand)\n- Macro: [BoE poll](https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/) · [Market recap](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14) · [KJZZ on APS](https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike)\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's a question to start your Tuesday. If your order book shrank by twenty-six billion dollars in three months, would you call that a good quarter?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Most finance teams would call it a very long meeting with the board."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Oracle called it a beat. And, slightly awkwardly for the rest of us, the market mostly agreed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which tells you a lot about where we are in this AI cycle. Morning, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Morning, Jordan. This is the AIP Morning Brief for Tuesday the fifteenth of December. I'm Maya, the one who asks the questions."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan, the one who has opinions about the answers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Today: Oracle's numbers, and what they say about backlogs and pricing. Sofia, our enterprise software and AI analyst, joins us for that. Then Ontario approves a big five-year grid plan, but trims it. And Britain's energy regulator publishes the calendar for its next round of local grid decisions."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in SaaS School, three ways to lose a customer that look the same on a slide but aren't. Logo churn, revenue churn and downsell."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with Oracle. Sofia, welcome."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, Maya. Good to be here, even this early."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Set the scene for me. What did Oracle actually report last night?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Revenue of twenty-two point one billion dollars for the quarter to the end of November, up thirty-eight percent and nearly a billion above its own guidance. The engine is cloud infrastructure, basically renting out computing power for AI, which grew a hundred and forty-six percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A hundred and forty-six. That's not a typo?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Not a typo. Oracle has turned itself into one of the main landlords for AI labs. Then the bit that got attention. Its contracted backlog fell, from six hundred and sixty-four billion dollars at the end of August to six hundred and thirty-eight billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, newcomer question. What is a backlog in this sense, and why would it fall?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The formal name is R P O, remaining performance obligations. It's revenue you've signed contracts for but haven't earned yet. Every quarter it goes up with new contracts and down as you deliver and recognise revenue. If you deliver faster than you sign, it falls."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And there was a third thing this time. Oracle's finance chief said they signed forty-two billion dollars of new contracts, but some existing ones were taken out after a US Commerce Department rule on remote access to advanced chips. She says most were re-signed within the quarter and the rest in early December."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a rule change, not customers walking away."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's their account, and it's plausible. But it's a lesson. A backlog can go backwards for reasons that have nothing to do with demand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Hang on, though. That's not the whole story. Free cash flow was minus twenty-four billion dollars for the quarter. They're spending ninety to ninety-five billion on data centres this year, and they raised twenty billion in November, half in new shares and half in bonds paying between seven and eight and a half percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Seven to eight and a half percent. For one of the biggest software companies in the world."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the cost of capital right now, even for a giant. The shares edged up after hours, but they're still about seventy percent below their record."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, why should anyone in asset investment planning care about Oracle's data centres?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Mostly you shouldn't care about the data centres. You should care about the other half of Oracle. It sells business applications, including Oracle Utilities, which competes in utility asset and work management. Its cloud applications grew ten percent, steady but not spectacular, while its old licence and support revenue fell four percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And is there anything in the applications side that matters for pricing?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Yes, and it's what I'd underline. Oracle says a quarter of its industry software revenue is now on consumption-based or outcome-based pricing, and that slice is growing twenty-five percent a year. It's also expanding something called Universal Credits. The customer makes one commitment and can spend it across infrastructure, database and applications, and add AI bundles on top."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, what does that actually mean for a smaller software company?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It means buyers get used to flexibility. If a utility's I T team can move spend around inside one Oracle commitment, their procurement people will start asking specialists why they can't do the same."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd push back a little there, Sofia. Utilities are regulated. Their budgets are approved years ahead, and a lot of them like a fixed, predictable subscription they can plan around, sometimes even treat as part of a capital programme. Credits that can float around are a C I O's dream and a regulator's headache."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Fair point for the core platform. But I'd watch the add-ons. AI features are where usage pricing creeps in first, because nobody knows yet how much they'll use."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That I'll agree with. Fixed for the core, and the argument moves to the AI layer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, confidence and scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts. These are audited numbers and the management commentary is on the record. Base case, nothing changes directly in asset planning deals, but buyers' finance teams read this as 'the AI build-out goes on and money stays expensive', so deal scrutiny stays tight. Best case, Oracle's money and management attention stay on data centres and its utility apps get less love, which helps specialists win head to head. Worst case, Oracle starts folding utility apps into those credit bundles in big multi-product deals, and that squeezes price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are we watching?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Oracle's next quarter ends in February, so results around March. Does the backlog grow again, and how much of it rests on a handful of AI customers? And does Universal Credits show up in industry-app deals?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "My pleasure. Enjoy the rest of the show."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, in one line. What does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect more buyers to ask for flexible, credit-style pricing, and expect your board to ask what's really behind your backlog number, not just how big it is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two. Canada, and a decision that landed yesterday. The Ontario Energy Board approved a five-year plan for Alectra Utilities. Alectra serves more than a million homes and businesses around Toronto, Hamilton and Niagara."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the headline is the trim. Alectra originally asked for about three point one billion Canadian dollars of capital investment for twenty twenty-seven to twenty thirty-one. The approved settlement is about two point seven two billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So about twelve percent less."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Roughly, yes, on our arithmetic from the two public figures. Plus about one point seven seven billion of operating spending over the same five years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What is the money actually for?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Mostly renewal: ageing underground cables, poles, transformers and meters. Then growth, because Ontario's system operator expects electricity demand to rise about seventy-five percent by twenty fifty, from electric cars, heat pumps and industry. And then resilience, against storms and cyber-attacks. Alectra says it will more than double its capital spending by twenty thirty-one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how did the regulator get from three point one to two point seven?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Through a settlement. In Ontario the utility and the groups that intervene, consumer groups and big customers, often negotiate a deal, and the board then approves or rejects it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "You said five years. Does Alectra come back every year asking for more?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No, and this is today's Industry one-oh-one. Ontario mostly works on what's called incentive regulation. Every five years or so, a utility 'rebases'. It lays out all its costs and plans, and the regulator sets a fresh starting level for rates."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in between?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In between, rates move by a formula. Inflation, minus an efficiency factor. The regulator is saying: we expect you to get a bit more productive every year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Say rates are a hundred. Inflation is three percent, and the efficiency factor is half a percent. Next year, rates go to a hundred and two and a half. That's it, no hearing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if the utility's costs only rise by one and a half percent?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It keeps the difference as extra profit, until the next rebasing. Then the regulator resets rates to the new, lower cost level, and customers get the benefit from then on. That's the incentive. Beat the formula and you keep the savings for a while."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's quite different from the American rate cases we talked about yesterday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Very. In a US rate case, the utility comes back and asks for new rates whenever its costs justify it. Here, the dates are fixed and the money between them is fixed by formula. Alectra has asked for exactly that kind of formula for twenty twenty-eight to twenty thirty-one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does that matter for a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two ways, and they pull in opposite directions. The good one first. A trimmed plan forces the utility to choose which projects go ahead, and to defend those choices. That's exactly what asset investment planning software is for. And in the formula years, every pound or dollar saved through better planning is profit the utility keeps. That's a real return on investment case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the less good one?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The budget's fixed. So a new software subscription has to be found inside that envelope, and someone in procurement will treat it as a cost to squeeze, not an investment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High. It's a published regulatory decision. Base case, Canadian distributors keep getting plans approved with modest trims, and buying decisions cluster around those rebasing filings and approvals. Best case, the formula-year incentive pushes more utilities to buy optimisation tools to beat the formula. Worst case, they absorb a twelve percent trim by cutting what they see as discretionary, and I T often sits in that bucket, so you get smaller first deals or later starts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are we watching?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The final rate order and bill impacts before new rates start on the first of January. Other big Ontario distributors' rebasing filings. And Canadian interest rates. November inflation came in at two point four percent, below forecasts, which makes a January rise from the Bank of Canada less likely."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Canadian utility budgets are being approved but trimmed, so the strongest pitch is helping a utility decide what to cut and prove it to the regulator. And expect procurement to fight harder on price inside a fixed envelope."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three is about Britain, and it's really a calendar. Ofgem, the energy regulator for Great Britain, has published its draft work programme for twenty twenty-seven to twenty-eight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Not glamorous, but if you sell to UK grid companies, it's one of the year's most useful documents."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it dates the next price control for the local electricity networks, called E D three, which runs from April twenty twenty-eight for five years. A price control is the UK version of a rate case. The regulator decides, five years at a time, how much each network company can spend and charge."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the dates are?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The consultation on draft decisions is in the first quarter and final decisions in the third. Ofgem's year runs April to March, so on our reading that's roughly April to June twenty twenty-seven for the drafts, and October to December for the finals. That matches what Ofgem said in May."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the companies have already put in their plans."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They have. As we covered on the fourth, together they're asking for about forty-seven billion pounds, roughly double the last period. Ofgem's rules say 'build and flex': use the capacity you've got and flexible tools first, and only build new when the need is proven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Anything else in there that matters?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A few new reporting asks. Climate resilience measures for networks, reporting on where equipment comes from, and more data collected by A P I, meaning computer to computer rather than spreadsheets. All extra data work for asset owners."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High on the dates, with the caveat that timetables slip. Base case, the drafts trim the plans next spring, companies re-prioritise, evaluation activity picks up mid twenty twenty-seven, and contracts cluster after the final decisions late in the year. Best case, the new evidence and reporting demands pull some decisions forward so tools are live before April twenty twenty-eight. Worst case, it slips or the drafts cut deeply, and spending freezes until the finals."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Put the E D three dates into the UK forecast. Expect evaluations mid twenty twenty-seven and signatures after the final decisions."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse before the takeaways. The Bank of England decides on Thursday. A Reuters poll had thirty of fifty-six economists expecting a hold at four percent, but markets lean more towards a rise. UK jobs data is out this morning and inflation tomorrow."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the European Central Bank is expected to raise rates on Thursday too, with Japan possibly following on Friday. It's a big week for the cost of money."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Arizona's regulators are due to vote tomorrow on the state's biggest utility. A judge recommended about eleven percent, not the fifteen the utility wanted, and the state's Attorney General has asked for a delay."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Another test of how far bill worries can bend a rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the C F O and finance. Oracle's backlog fell for a reason that had nothing to do with demand, and investors noticed straight away. So check that the board pack shows backlog as a bridge: what we started with, plus new bookings, minus revenue recognised, minus any cancellations or amendments. Explain a fall before anyone has to ask."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the board reads the story, not just the number."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, here's a talking point. 'Regulators are approving plans but cutting about a tenth. Alectra went from three point one billion to about two point seven. We help you decide what to cut and defend it.' And ask sellers to find each prospect's next rate filing date and tie the close plan to it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Practically, that's a column in the pipeline report, isn't it? Next regulatory date."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is, and it's an easy one to add. For marketing, build the UK calendar for next year around the E D three dates. Consultation closes on the fifth of February, drafts around April to June, finals around October to December. The theme writes itself: build and flex, proving which grid investment comes first."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for pricing and the deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. A quarter of Oracle's industry software revenue is now on consumption or outcome pricing. Get a position ready for when a buyer asks for credit-style flexibility. What would we offer, with what guardrails, and how does it count in annual recurring revenue and in recognised revenue?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Today, three kinds of loss."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Logo churn, revenue churn and downsell. Logo churn is simple: how many customers did you lose? 'Logo' because each customer is a company logo on your slide."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And revenue churn?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "How much recurring revenue you lost. And downsell, sometimes called contraction, is revenue lost from customers who stay but pay less. Fewer users, fewer modules, or a lower price at renewal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How do you calculate them?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Logo churn is customers lost in the period divided by customers at the start. Gross revenue churn is the revenue you lost from leavers plus the revenue lost to downsell, divided by your starting annual recurring revenue. It's the mirror image of gross revenue retention, which we did on Sunday. One hundred percent minus one gives you the other."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take a made-up company, PoleStar Planning. It starts the year with a hundred customers and fifty million pounds of annual recurring revenue. Five small customers leave, worth one million pounds between them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So five percent logo churn."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Five percent logo churn, but only two percent of revenue. Now three customers who stay cut back, by one and a half million in total. Add it up: two and a half million lost, out of fifty. Gross revenue churn of five percent, so gross retention of ninety-five."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay. And when does it look different?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Flip it. Instead, one big customer worth five million walks, and nobody downsells. Logo churn is just one percent. Revenue churn is ten percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So 'we only lost one customer' can be either fine or a disaster."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. That's why you report all three, and split revenue churn by customer size."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No public benchmark I'd stand behind today, so in words. Enterprise software sold on multi-year contracts to big, regulated organisations usually has low logo churn, because switching is painful. The risk sits in a few large accounts, and in downsell at renewal, when a customer drops modules or pushes on price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the C F O care which kind it is?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the fix is different. Customers leaving points to product or competition. Customers staying but paying less points to price, value or budget. And watch the traps. If two customers merge and keep paying, you've lost a logo, not revenue, so don't call it churn. Don't let expansion hide downsell, because netting those off is what net retention is for. With multi-year deals, churn only shows up at renewal, so a quiet year can hide a cliff. And a planned move from licences to cloud isn't churn either. Part of Oracle's four percent licence decline is customers migrating to its cloud apps, not leaving."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there's a link to Alectra too, isn't there?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There is. Alectra is itself a combination of several older local utilities, and it's still merging their rate zones. When customers consolidate like that, a vendor can lose a logo and keep the revenue. Report them separately."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now let's step out of utilities and software for a couple of minutes. The wider world. Business first. In Australia, Wes Maas, the founder of Maas Group, a construction materials, property and equipment business, has proposed a takeover worth about one point four billion Australian dollars for the roughly forty percent he doesn't already own. He wants to take it private, and the shares jumped."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Founders and private equity buying back listed companies they think the market undervalues. We're seeing a lot of that this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Markets. The US dollar has risen for seven weeks in a row, close to a twenty-one month high, on bets of more rate rises from the Federal Reserve. Sterling has slipped to about a dollar twenty-eight, near its lowest since April last year, ahead of Thursday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Bad for a Florida holiday. Good if your revenue's in dollars and your costs are in pounds."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "World news. In Serbia, an explosion at a state-owned explosives factory near Belgrade early on Saturday killed at least eleven people, with later reports putting it at fourteen, and injured more than seventeen hundred. The country has declared three days of mourning. The cause isn't known yet and prosecutors are investigating."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A grim one. We'll keep an eye on what the investigation finds."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something further afield. Astronomers say computer simulations point to a planet perhaps one and a half to two times the mass of Earth, orbiting hundreds of times further from the Sun than we are. They're calling it Planet X two. It hasn't been seen yet, but a big new telescope survey in Chile could test the idea."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the solar system may have a spare planet we've never seen. I find that oddly reassuring. Even astronomers have things missing from the register."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for today. Thanks to Sofia, and thanks to you for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Watch for the Bank of England on Thursday. We'll see you tomorrow."
+  }
+ ]
+}
