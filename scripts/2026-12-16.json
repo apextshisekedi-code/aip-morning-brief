@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-16",
+ "title": "AIP Morning Brief — 16 Dec — Funded, but not the digital bit",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Wednesday 16 December 2026\n\nGuests: Priya (regulation specialist) and Marcus (capital markets specialist)\n\n**Top line:** England and Wales' water regulator, Ofwat, approved £3.1bn of extra investment for 11 water companies through its mid-cycle \"cost change\" process, but money for digital and clean-energy plans largely missed out: United Utilities alone saw about £341m of that kind of scope excluded. The lesson is that regulators now fund concrete pipes-and-concrete projects readily, while digital investment has to argue its own case.\n\n## Jargon buster\n- **AMP8 / PR24:** England and Wales water companies work in five-year \"Asset Management Periods\". AMP8 runs April 2025 to March 2030, and PR24 was the 2024 price review that set its budgets.\n- **Cost change process (a \"reopener\"):** a once-a-year window where water companies can ask Ofwat for money for projects whose cost or need wasn't clear when the five-year budget was set.\n- **Excluded scope:** spending a company asked for that the regulator chose not to fund in this decision. The company can still pursue it later or pay for it another way.\n- **Capacity auction (PJM):** an auction in which the grid operator for 13 US states and DC pays power plants to be available years ahead. The cost ends up on customers' bills.\n- **Expansion revenue:** extra recurring revenue from existing customers through upsell, cross-sell, more users or price increases.\n\n## Stories\n\n### 1. Ofwat approves £3.1bn of extra water investment, but digital scope mostly misses out\n**Confidence: HIGH** (Reliability 5, Scope 4, Time sensitivity 4, Impact 4; average 4.25) · Metrics touched: pipeline timing, deal size, win rate\n\n**What happened.** On 15 December Ofwat published final decisions from its 2026 cost change process: £3.1bn of extra AMP8 investment across 11 companies. That is £37m less than its August draft. The biggest awards went to Southern Water (£683m), United Utilities (£639m), Northumbrian (£568m), Severn Trent (£415m) and Thames Water (£302m, almost all for reservoir development). The money is ring-fenced, so Ofwat can claw it back if the work isn't done. Ofwat also set £86m of refunds to customers in 2027–28 for missed performance targets, part of £209m over the coming years. Final average bills from April 2027 will be announced in the new year. United Utilities said the approval is worth about £750m in cash (nominal) terms. That is 13% below its original £718m submission in 2022/23 prices. About £341m of scope, covering \"digital infrastructure and clean energy plans\", was excluded. The company said this \"principally reflects differences in regulatory treatment and timing of investment\", and that it will pursue the funding through other routes. The next window runs from 1 March to 1 May 2027.\n\n**Background.** The 2024 price review set about £104bn of spending for 2025–30, including the c.£38bn upgrade programme that Ofwat tracks. Some big schemes were too uncertain to price in 2024, so Ofwat built in this annual reopener. In the same release, Ofwat's first-year delivery report said companies beat targets on mains renewal (1,133km) and smart meters (2m+). Four companies (Welsh Water, South East Water, Southern Water and Thames Water) must now complete \"delivery capability assessments\". Separately, South East Water pulled a £250m five-year bond on 15 December after investors didn't bite at an indicative yield of about 11%. It was the company's second failed attempt since September.\n\n**Why it matters (opinion).** This is a clear signal about *what kind* of spending UK water regulators fund mid-cycle. Physical capacity, storage and storm-overflow work get through. Digital platforms and energy projects are steered to \"other mechanisms\": the base budget, totex efficiency or shareholder money. For AIP vendors, the funded schemes still need prioritising, sequencing and evidence, and the delivery-capability reviews increase the demand for audit-ready planning. The flip side is that software sold as a stand-alone \"digital transformation\" item competes for discretionary money that the regulator has just declined to top up. Second-order effects: companies under delivery scrutiny will look for tools that prove progress, and financially stretched names (an 11% bond yield is a stress signal) will push for longer payment terms and smaller first phases.\n\n- **Base:** UK water AIP demand holds, and deals are framed around delivering funded schemes and preparing evidence for the March–May 2027 window. Sales cycles are unchanged.\n- **Best:** Ofwat's scrutiny of the four flagged companies speeds up purchases of planning and reporting tools in H1 2027 (illustrative: one or two deals pulled forward a quarter).\n- **Worst:** Stretched companies defer anything not ring-fenced. Digital budgets freeze until bills are settled, and deal sizes shrink or slip into FY27/28.\n\n**What to watch:** Ofwat's April 2027 bill announcement (due in the new year). United Utilities' next steps on the £341m. The reopener window from 1 March to 1 May 2027. South East Water's financing.\n\n**What this means for us:** UK water deals tied to funded, ring-fenced schemes look safer in the forecast than deals pitched as stand-alone digital spend.\n\nSources: [Water Magazine — Ofwat approves £3.1bn](https://www.watermagazine.co.uk/2026/12/15/ofwat-approves-3-1bn-extra-water-company-investment-with-86m-returned-to-customers/) · [Water Magazine — Ofwat first-year progress](https://www.watermagazine.co.uk/2026/12/15/ofwat-reports-early-progress-on-38bn-water-industry-investment-programme/) · [AskTraders — United Utilities, digital scope excluded](https://www.asktraders.com/analysis/ofwat-approves-750m-extra-united-utilities-spending-excludes-digital-scope/) · [United Utilities RNS via TradingView](https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO2462Ha:0-reg-united-utilities-grp-2026-cost-change-final-decision/) · [Water Magazine — South East Water pulls bond](https://watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms)\n\n### 2. UK unemployment hits 4.7% two days before a close Bank of England call, and sterling slips\n**Confidence: MEDIUM-HIGH** (Reliability 4, Scope 4, Time sensitivity 5, Impact 3; average 4.0) · Metrics touched: FX-translated ARR and bookings, cost of capital, deal timing\n\n**What happened.** Office for National Statistics (ONS) figures on 15 December showed UK unemployment rising to 4.7% in the three months to October, up from 4.6%. Regular pay growth slowed to 3.4% from 3.6%, and private-sector pay growth to 3%. The pound weakened to around $1.28, near a 20-month low. The Bank of England decides on Thursday 17 December with Bank Rate at 4%. Market pricing leans towards a rise to 4.25% (about 80% by one count), while many economists expect a hold until February. The European Central Bank (ECB) is widely expected to raise its deposit rate from 2.50% to 2.75% the same day. November UK inflation figures are due at 7am today.\n\n**Background.** Central banks have turned back to raising rates this autumn. The Fed raised to 4.00–4.25% on 9 December, and the Bank of Canada also raised. A weakening jobs market makes the Bank of England's choice harder: inflation argues for a rise, while softer pay and rising joblessness argue for waiting.\n\n**Why it matters (opinion).** There are three channels for an AIP software company. (1) Customers' cost of capital: higher gilt yields raise the interest utilities pay on the debt behind their capex. Regulators eventually allow some of that back, but stretched companies feel it first (see South East Water's ~11% bond). (2) FX: a weaker pound inflates the sterling value of dollar and Canadian-dollar revenue, which flatters reported growth. Finance needs to show constant-currency figures alongside reported ones. (3) Valuations: software multiples have been squeezed as yields rise, which affects the M&A appetite of rivals and private-equity owners.\n\n- **Base:** A narrow hike or a split-vote hold. Gilts move little and sterling stays around $1.28–1.30. No change to deal timing.\n- **Best:** Today's inflation figure is soft, the Bank holds and signals a peak, and gilt yields ease into 2027, which helps stretched UK customers fund programmes.\n- **Worst:** A hawkish hike with more signalled. Gilts sell off, the weakest UK utilities delay non-essential spend by a quarter, and reported growth is distorted by FX swings.\n\n**What to watch:** UK CPI at 7am today. Bank of England and ECB decisions on Thursday 17 December (including the vote split). The Bank of Japan on Friday.\n\n**What this means for us:** Report growth in constant currency this month, and expect financially stretched customers to ask for gentler payment terms if borrowing costs rise again.\n\nSources: [InvestingCube — UK unemployment 4.7%](https://www.investingcube.com/deep-analysis/uk-unemployment-rate-rises-to-4-7-as-wage-growth-slows-ahead-of-boe-decision/) · [Wisevoter — UK unemployment](https://wisevoter.com/world/uk/2026/12/15/uk-unemployment-rises-to-4-7-percent) · [Morningstar — ECB preview](https://global.morningstar.com/en-nd/economy/ecb-rate-decision-what-expect-dec-17) · [Admiral Markets — central bank calendar](https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times)\n\n### 3. PJM's capacity auction closes amid a data-centre cost fight; results due 22 December\n**Confidence: MEDIUM** (Reliability 4, Scope 3, Time sensitivity 3, Impact 3; average 3.25) · Metrics touched: US pipeline timing, customer affordability pressure\n\n**What happened.** Bidding in PJM's auction for the June 2029 to May 2030 delivery year opened on 9 December and closed on 15 December. Results are due on 22 December. The allowed price range runs from about $182 to $338 per megawatt-day, and recent auctions have cleared at the cap. Consumer advocates for Maryland, Delaware, Illinois, Pennsylvania and Ohio asked the US Federal Energy Regulatory Commission (FERC) to delay the auction. They argue that customers will pay for supply needed by data centres, some of which may never be built, and cite $5–10bn of possible extra cost. FERC did not act in time, and PJM said a delay would be \"disruptive\". Separately, Arizona's regulator is due to vote on 17 December on the APS rate case, where a judge recommended an 11% rise rather than the 15% requested. The Arizona Attorney General has asked for a delay.\n\n**Background.** PJM runs the grid and wholesale markets for 13 states plus DC. Capacity payments flow into customers' bills, so another auction at the cap adds to the \"affordability\" pressure that has made state regulators trim utilities' returns and rate requests this year.\n\n**Why it matters (opinion).** The capacity charge mostly pays power plants, not utilities' wires. But every dollar of bill pressure makes regulators tougher on the grid capex that utilities *do* control. Expect more \"prove it\" demands: show the load is real and show the plan is optimised. That favours rigorous investment planning, though it can slow approvals.\n\n- **Base:** Clears at or near the cap again. Bill headlines in January, more pressure on rate cases, and steady demand for justification tools.\n- **Best:** States push PJM and FERC to separate data-centre costs (the \"causer pays\" idea). That reduces political risk to utility capex plans.\n- **Worst:** A political backlash leads to rate freezes in PJM states, and utilities pause discretionary spending, including planning software, for a cycle.\n\n**What to watch:** Results on 22 December (after 4pm ET). The Arizona vote on 17 December.\n\n**What this means for us:** In US mid-Atlantic deals, expect buyers to need more help justifying spend to regulators, which supports value-based selling but may lengthen approval cycles.\n\nSources: [Maryland Matters](https://marylandmatters.org/2026/12/09/pjm-power-auction-proceeds-despite-pleas-for-delay-from-maryland-other-states/) · [OptionBeast — auction timing and collar](https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/) · [S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/113026-consumer-groups-ask-ferc-to-delay-pjm-capacity-auction-to-remove-data-center-demand) · [KJZZ — APS vote](https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike)\n\n## Industry 101: AMP cycles and the \"reopener\"\nEngland and Wales water companies are regulated in five-year blocks called Asset Management Periods (AMPs). Before each one, the company submits a business plan. Ofwat, the regulator, decides in a \"price review\" how much it can spend and what customers pay. AMP8 runs from 2025 to 2030. The problem is that some projects, such as a new reservoir, can't be costed accurately five years ahead. So Ofwat added a reopener, the cost change process: once a year, a company can come back and say \"this scheme is now ready, here is the evidence, please add it to our allowance\". A simple example: a company planned £100m for sewer upgrades but surveys show it needs £150m. It can ask for the extra £50m mid-cycle, and if Ofwat agrees, bills rise slightly to pay for it. If the work then isn't delivered, the money goes back to customers. Why it matters for software sellers: each reopener window creates a deadline when companies need strong evidence, and the funded schemes become the work programmes that planning tools have to optimise.\n\n## Macro & SaaS pulse\n- **UK CPI today (7am)** and three central banks in two days: Bank of England and ECB on Thursday, Bank of Japan Friday (a rise to 1.5% widely expected). [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times)\n- **SAP's CFO** told a UBS conference that Q4 current cloud backlog growth will moderate, with 24% at the upper end, after about 26% in Q2 and Q3. [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/sap-stock-cfo-cites-ai-contracts-as-q4-growth-softens/70665245)\n- **Adobe** fell about 2.4% on Tuesday after a broker downgrade, still weighed down by last week's guidance and its comment on shorter contracts. **Cloudflare** rose about 5.6% on a seven-year enterprise agreement, a reminder that long commitments still get rewarded. [Everhint market wrap](https://www.everhint.com/stock-market-news-december-15-2026-morning-update-last-12-hours-pacific-time/)\n- **UK water financing stress:** South East Water pulled a £250m bond at an indicative ~11% yield. [Water Magazine](https://watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Split the UK water pipeline into deals linked to funded, ring-fenced schemes and deals that depend on discretionary \"digital\" budgets. Weight the second group more cautiously in the forecast. Separately, prepare constant-currency versions of ARR and bookings before Thursday's Bank of England decision moves sterling.\n2. **[Sales]** Talking point: \"Ofwat funds evidence-backed schemes and makes companies prove delivery.\" Position AIP as the way to deliver the funded programme and to build the case for the next reopener window (1 March to 1 May 2027), not as a separate digital project.\n3. **[Marketing]** Campaign angle for UK water: \"Making the case in the 2027 cost change window\", covering what evidence regulators reward and how to show delivery capability. Make it timely, practical and focused on evidence.\n4. **[Pricing/Deal desk]** Expect stretched water customers (borrowing at around 11% in one case) to ask for phased starts, deferred billing or smaller first modules. Agree guardrails now on how far ramps and payment terms can stretch without hurting ARR quality or cash.\n\n## SaaS School: Expansion revenue\n**What it is:** extra recurring revenue from customers you already have. It comes from upsell (a bigger edition), cross-sell (a new module), more usage, users or sites, and price increases.\n\n**How it's calculated:** take the recurring revenue added by existing customers during the period and divide by the recurring revenue you started the period with. That gives the expansion rate. Net revenue retention (NRR) is then starting ARR plus expansion minus downsell minus churn, all divided by starting ARR.\n\n**Worked example (illustrative, fictional company \"GridLedger\"):** opening ARR £50m. During the year, existing customers add £3.5m in new modules, £1.5m in more users and sites, and £1m from price uplifts. That is £6m of expansion, a 12% expansion rate. Churn is £2m and downsell £1m. NRR = (50 + 6 − 2 − 1) ÷ 50 = 106%. Strip out the £1m of price uplift and \"real\" volume expansion is 10%.\n\n**What good looks like:** there is no single sourced benchmark used here. Qualitatively, enterprise SaaS companies with net retention comfortably above 100% are getting most of their growth from the base. Expansion that comes mainly from price rises is seen as lower quality than expansion from customers adopting more product.\n\n**Why the CFO cares, and the traps:** expansion is usually the cheapest growth, because there is no new-logo acquisition cost, so it drives both efficiency and valuation. Common traps: (1) counting contractual ramp steps or inflation uplifts as \"expansion\" when they were agreed at signing; (2) treating a customer's new subsidiary as expansion rather than a new logo (be consistent); (3) booking expansion on signature when the uplift starts months later; (4) letting price rises hide falling usage.\n\n**Link to today:** Ofwat's reopener is the regulated version of expansion. Mid-cycle money flows into existing programmes, and funded schemes create natural module and scope expansion for incumbent vendors.\n\n## The wider world\n- **Business:** AstraZeneca agreed on 15 December to buy US obesity and rare-disease drugmaker Rhythm Pharmaceuticals for $128 a share in cash, about $10.1bn, plus up to $14 a share more if regulatory milestones are met. It expects to complete in the first half of 2027. [Rhythm 8-K (SEC)](https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm)\n- **Finance & markets:** The Bank of Japan meets on Friday and is widely expected to raise its rate from 1.25% to 1.5%, the highest since 1995. Japan has been one of the world's last sources of near-free money, so this matters for global bond yields. [Marketintellabs](https://marketintellabs.com/research/ecb-boe-boj-decision-week)\n- **Politics & world:** France's President Macron and Ukraine's President Zelenskiy agreed to hold a meeting of a ballistic-missile-defence coalition in Paris today, 16 December. [Reuters summary via Devdiscourse](https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary)\n- **Good to know:** US forecasters at the Climate Prediction Center say a strong to very strong El Niño is likely through January to March. They put the chance of a record-strength event at about one in four. El Niño shifts weather worldwide, from droughts to winter storms. [Claims Journal](https://www.claimsjournal.com/news/national/2026/12/11/341777.htm)\n\n## Sources\n- Water Magazine: [Ofwat £3.1bn](https://www.watermagazine.co.uk/2026/12/15/ofwat-approves-3-1bn-extra-water-company-investment-with-86m-returned-to-customers/), [first-year delivery](https://www.watermagazine.co.uk/2026/12/15/ofwat-reports-early-progress-on-38bn-water-industry-investment-programme/), [South East Water bond](https://watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks)\n- [AskTraders — United Utilities](https://www.asktraders.com/analysis/ofwat-approves-750m-extra-united-utilities-spending-excludes-digital-scope/) · [United Utilities RNS (TradingView)](https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO2462Ha:0-reg-united-utilities-grp-2026-cost-change-final-decision/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms)\n- [InvestingCube — UK labour market](https://www.investingcube.com/deep-analysis/uk-unemployment-rate-rises-to-4-7-as-wage-growth-slows-ahead-of-boe-decision/) · [Morningstar — ECB preview](https://global.morningstar.com/en-nd/economy/ecb-rate-decision-what-expect-dec-17)\n- [Maryland Matters — PJM](https://marylandmatters.org/2026/12/09/pjm-power-auction-proceeds-despite-pleas-for-delay-from-maryland-other-states/) · [S&P Global — PJM](https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/113026-consumer-groups-ask-ferc-to-delay-pjm-capacity-auction-to-remove-data-center-demand) · [KJZZ — APS](https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike)\n- [SEC — AstraZeneca/Rhythm](https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm) · [Claims Journal — El Niño](https://www.claimsjournal.com/news/national/2026/12/11/341777.htm)\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "...and that's the part nobody puts in the headline. Three point one billion pounds approved, and the digital bit mostly told to try again later."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, we haven't even said good morning yet."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good morning. But it's a good line."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It is, and we'll get to it properly. It's Wednesday the sixteenth of December, I'm Maya, that's Jordan, and today England's water regulator has handed out a lot of extra money and been quite particular about what it's for."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Then the Bank of England has a close call tomorrow, and an American power auction that closed yesterday could land on people's bills just before Christmas."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, joins us for the water story, and Marcus from capital markets for the rates. And in SaaS School, expansion revenue: the growth you get from customers you already have."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Yesterday Ofwat, the water regulator for England and Wales, approved three point one billion pounds of extra investment for eleven water companies. And joining us to unpack it is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Yes, this is the final decision from something Ofwat calls the cost change process. The biggest winners were Southern Water at about six hundred and eighty million pounds, United Utilities at about six hundred and forty million, and Northumbrian at over half a billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we go further, I need the basics. Extra investment on top of what?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Good place to start. Water companies here are regulated in five-year blocks called Asset Management Periods, or AMPs. We're in the eighth one, AMP8, which runs from twenty twenty-five to twenty thirty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's a five-year budget."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Before each period, every company sends Ofwat a business plan. Ofwat goes through it line by line and decides how much the company can spend and what customers pay. That's the price review. The last one, in late twenty twenty-four, set roughly a hundred and four billion pounds of spending for the five years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the catch is that you can't know everything five years ahead."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's it. Take a new reservoir. In twenty twenty-four nobody could cost it properly because the design wasn't finished. So Ofwat built in what people call a reopener. Once a year, a company can come back and say this scheme is now ready, here's the evidence, please add it to our allowance."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me a simple example."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Say a company budgeted a hundred million pounds for sewer upgrades. Then the surveys come back and show it needs a hundred and fifty. It can ask for the extra fifty mid-cycle. If Ofwat agrees, bills go up slightly to pay for it. The money is also ring-fenced, so if the work isn't done, it goes back to customers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which, for a finance listener, works like a mid-year budget reforecast. The difference is that the regulator signs it off, and there's a clawback if you don't deliver."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So where's the line you opened with, Jordan? The bit about digital?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "United Utilities, the big north-west water company, said the approval is worth about seven hundred and fifty million pounds in cash terms. But about three hundred and forty million pounds of what it asked for was excluded. Its own description of that is digital infrastructure and clean energy plans."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And to be fair to everyone, United Utilities says the exclusion mainly reflects regulatory treatment and timing. In other words, Ofwat thinks some of that spending belongs in a different pot, or comes later, rather than that it's a bad idea. The company says it'll pursue the money through other routes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. Why does that matter for a software company? Surely a big project is still a big project."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why. Look at what got through: sewer surveys, wastewater capacity, network storage, reservoirs. Physical, measurable things. Digital platforms got sent back to be paid for somewhere else. That could be the company's normal budget, its efficiency savings or its shareholders."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little there, Jordan. It isn't that regulators dislike digital. Ofwat's general view is that technology is part of running the business efficiently, so it expects much of it to come out of the base allowance rather than special top-ups."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, and that's actually my argument. If it comes out of base, it's competing with everything else the company has to pay for. A digital project pitched as a standalone transformation is fighting for discretionary money. A tool that helps deliver the funded schemes is riding on ring-fenced money."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, there was a second release on the same day, wasn't there? About how the companies are doing?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Yes, Ofwat's first-year delivery report. Broadly encouraging. Companies renewed over eleven hundred kilometres of water mains and fitted more than two million smart meters, both ahead of target. But four companies have been told to complete what Ofwat calls delivery capability assessments: Welsh Water, South East Water, Southern Water and Thames Water."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds like a polite way of saying show us you can actually do this."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's exactly what it is. They'll be checked every six months. And the same day, South East Water pulled a two hundred and fifty million pound bond after investors wanted a yield of around eleven percent. It's the second time since September."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Eleven percent for a regulated water company is a stress signal. Some of the customers with the biggest programmes are also the most financially stretched."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, scenarios. Jordan, how confident are you?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts and on the direction. My base case is that UK water demand for investment planning holds, and deals get framed around delivering funded schemes and preparing evidence for the next window, which opens on the first of March and closes on the first of May."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The scrutiny on those four companies speeds things up. If you have to prove delivery capability every six months, you need planning and reporting you can defend, so a deal or two might come forward a quarter. I'd call that illustrative, not a forecast."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And the worst case is the stretched companies freezing anything that isn't ring-fenced until their bills are settled in the new year. Smaller first phases, longer payment terms."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what would you watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Ofwat's announcement of April bills in the new year, what United Utilities does with that three hundred and forty million, and how many companies use the spring window."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the rates debate."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, what does this mean for a finance team at a software company in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "UK water deals tied to funded, ring-fenced schemes deserve more confidence in the forecast than deals pitched as standalone digital spend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two. Yesterday's UK jobs figures showed unemployment rising to four point seven percent, two days before the Bank of England decides on rates. Marcus, our capital markets specialist, is here. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. The headline is unemployment up from four point six to four point seven percent in the three months to October. Regular pay growth slowed to three point four percent, and the pound slipped to around a dollar twenty-eight, close to a twenty-month low."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the Bank meets tomorrow with rates at four percent."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Right, and it's genuinely close. Markets lean towards a rise to four and a quarter. A lot of economists think the Bank waits until February. The European Central Bank is expected to raise on the same day, and Japan on Friday. And this morning at seven we get November's inflation figures, which could tip it either way."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why is it so hard? Inflation's high, so they raise. Isn't that the rule?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Normally, yes. But a softening jobs market means pay pressure is easing on its own. Raise too far and you push a slowing economy over. Wait too long and inflation settles in. That's the knife-edge."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For a software company there are three channels. The first is customers' cost of borrowing. Utilities fund their building with a lot of debt, and when gilt yields rise, so does their interest bill."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Gilts being UK government bonds."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. Regulators do eventually allow higher borrowing costs back into bills, but with a lag. Stretched companies feel it first. That South East Water bond is a live example."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The second channel is currency. If you earn in dollars or Canadian dollars and report in pounds, a weak pound makes your revenue look bigger. That isn't real growth."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is why finance should show constant-currency numbers next to reported ones this month. If the board sees ARR jump and it's mostly sterling, someone needs to say so first."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And the third is valuation. Software multiples have been squeezed as yields rose this autumn, which shapes what rivals and private-equity owners can afford to buy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Do you two agree on what happens tomorrow?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd lean towards a narrow hike, with a split vote."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd say it's closer to a coin toss than the market thinks. Today's inflation number matters more than usual."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, then. Marcus?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Base case: a narrow hike or a split hold, gilts barely move and sterling stays in a dollar twenty-eight to a dollar thirty range. Best case: soft inflation today, a hold, and a hint that this is the peak, which helps stretched utilities fund their programmes in twenty twenty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worst case: a hawkish hike with more signalled. Gilts sell off, and the weakest UK customers push non-essential spend back a quarter. I'd put the whole story at medium-high confidence. The data's solid, the outcome isn't."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What it means for us, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Report growth in constant currency this month, and expect stretched customers to ask for gentler payment terms if borrowing gets dearer again."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, briefly. Over in the US, bidding closed yesterday in PJM's capacity auction. PJM runs the grid for thirteen states and Washington DC. What's a capacity auction, in one breath?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The grid operator pays power plants to be available years ahead. This auction covers mid twenty twenty-nine to mid twenty thirty. It's like paying a retainer so the power's there on the coldest night. And the retainer ends up on household bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And recent auctions have hit the price cap."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Every time recently, and the cap this round is about three hundred and thirty-eight dollars per megawatt-day. Consumer advocates from five states, including Maryland and Pennsylvania, asked the federal regulator to delay it. Their argument is that customers are paying for supply needed by data centres that may never be built. They put the possible extra cost at five to ten billion dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the regulator didn't step in."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No, and PJM said a delay would be disruptive. Results come out on the twenty-second of December."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Most of that money goes to power plants, not to the wires companies. So why do we care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because bill pressure is cumulative. When customers are angry about capacity charges, regulators get tougher on the spending utilities do control, which is grid capex. So expect more prove-it demands: show the load is real and show the plan is optimised. That suits investment planning, but approvals can slow down."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there's a vote tomorrow in Arizona as well."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes, on Arizona Public Service's rate case. A judge recommended an eleven percent rise rather than the fifteen it asked for, and the state attorney general wants the vote delayed. Medium confidence overall. Base case, the auction clears near the cap, there are bill headlines in January and more rate-case pressure. Best case, states push data-centre costs onto data centres. Worst case, political backlash and rate freezes in the region."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which means, for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In mid-Atlantic US deals, buyers will need more help justifying spend to regulators. That supports selling on value, but budget approval cycles may run longer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. UK inflation lands at seven this morning, and then three central banks in two days. SAP's finance chief told investors its cloud backlog growth will slow in the fourth quarter, to twenty-four percent at best, from about twenty-six. And yesterday Cloudflare's shares rose on a seven-year enterprise agreement, while Adobe slipped again after a downgrade."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Same theme as last week. Investors reward long, committed contracts and get nervous about anything that looks like customers committing for less time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: split the UK water pipeline into deals linked to funded, ring-fenced schemes and deals that rely on discretionary digital budgets, and weight the second group more carefully. And prepare constant-currency views of ARR and bookings before tomorrow's Bank decision moves sterling."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add one practical point: decide now how you'll explain an FX-driven jump, so it isn't a surprise in the board pack."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good. For sales: a simple talking point. Ofwat funds evidence-backed schemes and makes companies prove they can deliver. Position investment planning as the way to deliver the funded programme and build the case for the spring window, not as a separate digital project."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For marketing, there's an obvious campaign: making the case in the twenty twenty-seven cost change window. What evidence regulators reward, and how to show delivery capability. Practical, timely, and focused on evidence."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And one for pricing and the deal desk. Expect stretched water customers to ask for phased starts, deferred billing or smaller first modules. Agree the guardrails now, so a ramp doesn't quietly damage the quality of ARR or cash."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. SaaS School. Today, expansion revenue. Jordan, plain words."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expansion revenue is extra recurring revenue from customers you already have. They buy a bigger edition, add a module, add users or sites, or pay a higher price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how do you measure it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Add up the recurring revenue your existing customers added during the year and divide it by the recurring revenue you started with. That's your expansion rate. It's also the positive half of net revenue retention, which we covered on Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's do numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, GridLedger. It starts the year with fifty million pounds of annual recurring revenue. Existing customers add three and a half million in new modules, one and a half million in extra users and sites, and one million from price rises. That's six million of expansion, a twelve percent expansion rate."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And then some customers leave or shrink."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two million churns and one million is downsell. So net revenue retention is fifty, plus six, minus two, minus one, all over fifty. That's a hundred and six percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So far so tidy. Where's the trap?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The million from price rises. Take it out and real volume expansion is ten percent, not twelve. Boards rightly see growth from customers using more of the product as higher quality than growth from charging more for the same thing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What else catches people out?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three things. Counting ramp steps that were agreed at signing as new expansion. Being inconsistent about whether a customer's new subsidiary is expansion or a new logo. And booking expansion the day it's signed when the uplift doesn't start for six months."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I won't quote a single benchmark number, because they vary a lot by source. Qualitatively, strong enterprise software companies get a big share of their growth from the existing base, with retention comfortably above a hundred percent, driven by adoption rather than price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does the CFO care so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's the cheapest growth there is. You don't have to win a new logo, so the cost of acquiring that revenue is tiny, and investors pay more for it. And there's a nice link to today. Ofwat's reopener is basically the regulated version of expansion: extra money flowing into programmes that are already running."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, time for a change of scene. A few things from beyond pipes and price controls."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, AstraZeneca agreed yesterday to buy the US drugmaker Rhythm Pharmaceuticals for a hundred and twenty-eight dollars a share in cash, about ten billion dollars, with up to fourteen dollars a share more if regulatory milestones are hit."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that last bit is a classic structure. When buyer and seller can't agree on value, you pay part of the price later if things go well. Deal desks will recognise it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, the Bank of Japan meets on Friday and is widely expected to raise rates to one and a half percent, the highest since the mid-nineties."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worth noticing, because Japan has been one of the world's last sources of nearly free money. When that changes, it ripples into bond yields everywhere."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, France's President Macron and Ukraine's President Zelenskiy agreed to hold a meeting of a ballistic-missile-defence coalition in Paris today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One to follow through the day for what it produces in practice."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, the weather on a planetary scale. US forecasters say a strong to very strong El Niño is likely through the winter, and they put the chance of a record-breaking one at about one in four."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which, for the uninitiated, means a warm patch of the Pacific that shifts weather everywhere. Droughts in some places, storms in others. And for anyone in asset investment planning, weather is never just small talk."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Never is. That's us for Wednesday. Thanks to Priya and Marcus, and thanks for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Keep an eye on seven o'clock and tomorrow lunchtime. We'll see you tomorrow."
+  }
+ ]
+}
