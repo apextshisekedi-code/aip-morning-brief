@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-17",
+ "title": "AIP Morning Brief — 17 Dec — Prove the need",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Thursday 17 December 2026\n\nGuests: Priya (regulation specialist) and Sofia (enterprise software and AI analyst)\n\n**Top line:** Illinois regulators approved ComEd's 2028–31 grid plan on Tuesday but cut it by about $2.3bn (14.7%) from $15.3bn, striking three proposed substations and money tied to uncertain data-centre load. They also trimmed Ameren Illinois' plan by about 10%. The lesson for anyone selling into utilities: regulators are still saying yes to big grid spending, but only to the parts a utility can prove it needs.\n\n## Jargon buster\n- **Grid plan (Illinois \"multi-year grid plan\"):** a four-year roadmap that Illinois' two biggest electric utilities must file, setting out what they'll build and maintain and what performance targets they'll hit. The regulator approves, trims or rejects it *before* the money is spent.\n- **Rate case:** the separate process in which a utility asks its regulator to raise customers' bills to pay for that spending, plus an allowed profit. ComEd is expected to file one in January 2027.\n- **Return on equity (ROE):** the profit rate the regulator lets a utility earn on the money its shareholders have invested. ComEd's is currently 8.905%.\n- **Substation:** a site that steps electricity down from high voltage to the levels local streets and buildings use. Each one is a big, lumpy capital project.\n- **Net new ARR:** the change in annual recurring revenue over a period: new customers plus upsell, minus downsell and lost customers.\n\n## Stories\n\n### 1. Illinois approves ComEd's grid plan but cuts $2.3bn, including three substations and data-centre-linked spend\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 4) · *Metrics touched: pipeline timing, deal size, win rate, pricing power*\n\n**What happened.** On Tuesday 15 December the Illinois Commerce Commission (ICC) issued its final order on ComEd's 2028–2031 grid plan (Docket 26-0047). ComEd, the Exelon-owned utility serving about four million customers in northern Illinois, had proposed $15.3bn: roughly $9.5bn of new infrastructure and $5.7bn of operations and maintenance. The ICC cut about $2.3bn (14.7%). It struck three of five proposed substations (including a contested Lincoln Park site on Chicago's North Side), removed costs for grid work tied to uncertain data-centre projects, denied extra money for unspecified projects and removed early, costly meter replacement. It also told ComEd to make affordability a bigger part of planning. The same day it cut Ameren Illinois' plan by about $374m (9.9%) from $3.8bn. The order does not change either company's ROE; ComEd's rate case to recover the costs is expected in January 2027.\n\n**Background.** Illinois' 2021 clean energy law (CEJA) made the big utilities file multi-year grid plans. The ICC rejected ComEd's first plan in 2023 as unaffordable, then approved a refiled plan and a multi-year $606m rate rise in December 2024, about 11% below the request. ComEd's January 2026 filing cited demand growth at more than 70 substations and \"large load\" projects. Separately, consumer advocates say ComEd estimates more than $3bn of upgrades for 30 large-load projects (mostly data centres) against about $721m of customer deposits, and a dedicated ICC investigation into who pays is running.\n\n**Why it matters (opinion).** This is the pattern we've seen from Ontario to Ofwat in the past fortnight: approve most of the plan, cut 10–15%, and cut hardest where the need is forecast rather than proven. Substations were struck because ComEd \"failed to justify the need or the proposed scale,\" which is precisely the evidence problem that planning and prioritisation software exists to solve. Second-order: ComEd now has to re-plan within a smaller envelope and re-justify scaled-down projects in its January rate case; Ameren too. Other US regulators facing affordability pressure (Arizona votes on APS's rate case today) will notice the template. Data-centre-driven spend is the most exposed category, so utilities will lean harder on tariffs that make large customers pay up front.\n\n- **Base:** US utilities keep getting big plans approved with 10–15% trims; demand for tools that rank projects and show the evidence holds, with deals timed around filings and orders.\n- **Best:** the \"prove the need\" message makes defensible prioritisation a must-have before the next filing, lifting win rates and deal sizes for planning tools (illustrative).\n- **Worst:** utilities absorb cuts by trimming discretionary IT first, so software starts slip a quarter or two while plans are re-baselined.\n\n**What to watch:** ComEd's rate case filing (expected January 2027); the ICC's separate data-centre cost investigation (Docket 26-0364) and ComEd's first large-load compliance report due 1 February 2027; whether Exelon restates its Illinois capital plan at Q4 results.\n\n**What this means for us:** utility customers will still spend heavily, but every project now needs evidence that survives a regulator, so expect budgets 10–15% below the ask and buying decisions tied to filing dates.\n\nSources: [CUB statement](https://www.citizensutilityboard.org/blog/2026/12/15/cub-statement-icc-approval-of-comed-grid-plan/) · [Chicago City Wire](https://chicagocitywire.com/illinois-commerce-commission-cuts-about-2-3-billion-from-comed-s-2028-2031-grid-plan-and-strikes-three-proposed-substations) · [WTWO via AOL (Ameren)](https://www.aol.com/articles/illinois-commerce-commission-modifies-multiple-022627000.html) · [Substation ruling](https://www.rockfordnewsfirst.com/2026/12/16/regulators-reject-comeds-proposal-north-side-chicago-substation/) · [ComEd filing, Jan 2026](https://www.businesswire.com/news/home/20260116231757/en/ComEd-Files-Four-Year-Grid-Plan-to-Sustain-Reliability-Maintain-Affordability-and-Adapt-to-Rising-Energy-Demands/) · [Data-centre cost docket summary](https://ltdsolarconsulting.com/blog/comed-data-center-costs-2-billion-gap/)\n\n### 2. CIOs say AI will eat traditional software budgets, while Guidewire pays $1.7bn for an AI-native vertical tool\n**Confidence: HIGH** (Reliability 4 · Scope 4 · Time sensitivity 3 · Impact 4) · *Metrics touched: win rate, pricing power, churn risk, deal size*\n\n**What happened.** On Wednesday KeyBanc downgraded Salesforce to Underweight (sell-equivalent) with a $145 target, citing its CIO survey: 38% of chief information officers now expect AI to reduce their spending with traditional software vendors, up from 14% in the first half of 2026. Salesforce and ServiceNow were named the most exposed. KeyBanc said, \"We believe 2027 will be the year that IT budget competition begins to weigh on the fundamentals of enterprise applications,\" with hardware and cybersecurity also competing for budget. Salesforce fell 4.6% to $153.81, down 39% this year. The day before, Guidewire, the insurance-industry software company, closed its purchase of London-based AI underwriting and pricing firm hyperexponential: $1.7bn cash (part-funded by a $1bn term loan) plus up to $400m more if recurring-revenue targets are hit.\n\n**Why it matters (opinion).** Put together, these say the money isn't leaving software; it's moving. Budgets are being taken from broad, seat-priced horizontal apps and given to AI and to tools that do a specific, valuable industry job. Guidewire paying up to $2.1bn, with the earn-out tied to recurring revenue, shows buyers still pay premium prices for vertical, AI-enabled products that sit on top of a system of record. For asset-heavy industries, the analogue is AIP and asset management software that's tied to capital decisions. The risk is procurement: CIOs hunting for savings will push to consolidate vendors, swap seats for AI credits or bundle \"good enough\" modules from ERP suites.\n\n- **Base:** specialist, decision-critical tools keep budget; buyers ask for AI features and clearer ROI, and push harder on renewal price rises.\n- **Best:** IT consolidation pushes buyers to fewer, deeper vertical platforms, helping win rates and expansion for specialists with AI on the roadmap (illustrative).\n- **Worst:** CFO-led savings drives hit all software lines equally; renewals see more downsell pressure and longer approvals.\n\n**What to watch:** Salesforce and ServiceNow commentary at Q4 results (late January); whether more CIO surveys (Gartner, Morgan Stanley) show the same shift; further vertical-AI M&A in the new year.\n\n**What this means for us:** expect buyers to ask \"what does this replace and what's the AI value?\" at renewals and in new deals, so the value case and pricing guardrails matter more than list price.\n\nSources: [MoneyCheck](https://moneycheck.com/salesforce-crm-stock-falls-after-keybanc-warns-ai-could-cut-software-budgets/) · [Bay Area Brief](https://thebayareabrief.com/articles/salesforce-stock-downgraded-keybanc-underweight-sell-145-price-target-ai-software-budgets-cio-survey-bookings-benioff-dec-16-2026) · [Guidewire 8-K (closing)](https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000086/hxclosingannouncement-1226.htm)\n\n### 3. Super Thursday: UK inflation holds at 3.6%, sterling near a 20-month low, BoE and ECB decide today\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 5 · Impact 3) · *Metrics touched: FX-reported ARR, cost, deal timing*\n\n**What happened.** UK consumer price inflation held at 3.6% in November, below the 3.7% expected; core inflation held at 2.8%, also a touch soft. Sterling still fell to about $1.27, near its lowest since April 2025, because markets expect the Bank of England (BoE) to raise Bank Rate today from 4.00% to 4.25% (one bank's estimate put the odds at 71%), with some economists expecting a hold. The European Central Bank (ECB) is all but certain to raise its deposit rate from 2.50% to 2.75%, its third rise this year, after euro-area inflation eased to 3.7%. The Fed raised rates on 9 December. US ten-year Treasury yields closed near 4.9%.\n\n**Why it matters (opinion).** Rate rises push up utilities' cost of borrowing, which is the money they use to build. Regulators then face a choice: let returns and bills rise, or squeeze spending plans, and the Illinois decision shows which way the wind blows. For a software company reporting in more than one currency, a weak pound changes the reported value of sterling contracts. That's why constant-currency ARR matters.\n\n- **Base:** BoE hikes with dovish guidance (\"probably the last\"), ECB hikes; sterling stays around $1.27–1.29; no change to deal timing.\n- **Best:** BoE holds or signals a clear peak; gilt yields ease into 2027, helping stretched UK utilities fund their programmes.\n- **Worst:** a hawkish hike with more signalled; gilts sell off and the weakest UK utilities delay non-essential spending by a quarter.\n\n**What to watch:** BoE at 12:00 UK time and the vote split; ECB at 1:15pm UK with new staff forecasts; Bank of Japan on Friday.\n\n**What this means for us:** refresh FX and interest-rate assumptions in the plan, and show ARR growth in constant currency so sterling's slide isn't mistaken for a sales problem.\n\nSources: [FXStreet](https://www.fxstreet.com/analysis/british-pound-sits-near-a-20-month-record-low-after-uk-inflation-misses-at-36-202612161545) · [Morningstar ECB preview](https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17) · [Market close, 16 Dec](https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/)\n\n## Industry 101: approving the plan vs approving the bill\nA US utility usually goes through two separate gates. First, it may need permission for *what it wants to build*: a grid plan (Illinois), an integrated resource plan or a certificate for a big project. Second, in a **rate case**, it asks to *charge customers for it*. Even with an approved plan, the regulator can later refuse to put costs into bills if it decides the spending wasn't **prudent** (sensible given what was known at the time) or the asset isn't **\"used and useful\"** (actually serving customers). Example: a utility plans a $100m substation. If the regulator strikes it from the plan, building it anyway is risky; if it's approved but the forecast demand never arrives, the regulator might later disallow part of the cost, and shareholders, not customers, eat it. That's why utilities want evidence-backed plans: good evidence reduces the risk of being refused later.\n\n## Macro & SaaS pulse\n- **Arizona:** commissioners are due to vote today on Arizona Public Service's rate case. A judge recommended about 11% against roughly 15% sought, plus annual streamlined rate requests; the state attorney general asked for a delay. [KJZZ](https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike)\n- **Ad-tech M&A:** AppLovin made a binding offer for Criteo at $27.50 a share in cash, about $1.5bn of equity value. [StockTitan](https://www.stocktitan.net/news/2026-12-16/)\n- **US markets rebound:** the S&P 500 rose 1.17% and the Nasdaq 1.48% on Wednesday, led by chipmakers; the VIX fell to about 23.8. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/)\n- **Diary:** PJM capacity auction results due 22 December; ComEd rate case in January.\n\n## Takeaways for the business\n1. **[CFO/Finance]** Regulators from Illinois to Ontario to Ofwat are funding about 85–90% of what utilities ask. Ask: does our pipeline and expansion forecast assume customers get their full plans? Run a sensitivity with 10–15% trimmed budgets and a one-quarter slip on deals linked to regulatory orders. Separately, refresh FX assumptions after today's BoE/ECB decisions and report ARR growth in constant currency.\n2. **[Sales]** Talking point for sellers: \"Illinois struck three substations because the utility couldn't justify the need. Our job is to make sure your plan survives that test.\" Ask reps to tag each US utility opportunity with its next filing date (e.g. rate case, grid plan) so forecast timing follows the regulatory calendar.\n3. **[Marketing]** Campaign angle: \"From plan to proof\": content on defending capital plans in front of regulators, using public decisions (ComEd, Alectra, Ofwat) as case studies. Position against horizontal, seat-priced software that CIOs say they're cutting: decision-critical, industry-specific, measurable value.\n4. **[Pricing/Deal desk]** With 38% of CIOs expecting AI to cut traditional software spend, expect renewal pushback on price rises and requests to swap modules or seats for AI features. Agree guardrails now: minimum uplift, what can be traded, and how AI value is packaged, so sellers aren't improvising at year-end.\n\n## SaaS School: the net new ARR bridge\n**What it is.** A \"bridge\" (or waterfall) that explains how ARR moved from the start to the end of a period, broken into its causes.\n\n**How it's calculated.** Opening ARR, plus new-logo ARR (new customers), plus expansion (upsell, cross-sell, price uplift), minus contraction (downsell), minus churn (customers lost), equals closing ARR. Net new ARR is closing minus opening. Many companies add separate lines for acquired ARR (from M&A) and FX movements, so organic, constant-currency performance is visible.\n\n**Worked example (fictional \"GridWise Software\", illustrative numbers).** Opening ARR $50m. New logos +$6m. Expansion +$4m. Contraction −$1m. Churn −$2m. Organic closing ARR = $57m, so net new ARR is $7m (14% growth). If GridWise also bought a small company with $3m of ARR and a weaker pound knocked $1m off sterling contracts in dollar terms, reported closing ARR is $59m. Headline growth is 18%, but the engine underneath is still $7m.\n\n**What good looks like.** There's no single public benchmark worth quoting here; qualitatively, healthy companies show most net new ARR coming from a balance of new logos and expansion, with churn and contraction small and stable, and they show organic and constant-currency growth separately.\n\n**Why the CFO cares, and traps.** The bridge tells the board *why* ARR moved, not just *how much*: is growth bought (M&A), borrowed (FX), or earned? Traps: counting signed-but-not-live deals inconsistently; booking a multi-year ramp's final-year value as day-one ARR; mixing price increases into \"expansion\" without disclosing them; letting FX swings hide churn.\n\n**Link to today.** Guidewire's earn-out depends on hyperexponential hitting recurring-revenue targets, and its outlook now blends acquired ARR. Sterling's slide is a live example of why the FX line belongs in the bridge.\n\n## The wider world\n- **Business:** Apple and Micron agreed about $8.5bn of US memory-chip purchase commitments tied to Micron's Virginia plant; Micron shares rose about 8% and led a tech rally. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/)\n- **Finance & markets:** US borrowing costs keep climbing: the ten-year Treasury yield rose to about 4.9% and the thirty-year to about 5.3% after in-line retail sales, while the dollar tested its highs for the year and Brent crude rose about 3.6% to $86. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/)\n- **Politics & world:** Russia and Ukraine began what both sides call the largest prisoner exchange of the war, 3,404 people in total (1,702 each), carried out in Belarus this week under a deal announced on 11 December alongside brief holiday ceasefires. [Kyiv Independent](https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/) · [10 Things](https://www.10things.news/p/10-things-global-news-16th-december-a90)\n- **Good to know:** Voyager 1, launched in 1977 and now about 16 billion miles away, is sending data to Earth again after more than three weeks of silence, NASA confirmed. A radio signal takes nearly a day each way. [NASA](https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/) · [Popular Science](https://www.popsci.com/science/voyager-1-back-online-2026)\n\n## Sources\n- [CUB: ICC approval of ComEd grid plan](https://www.citizensutilityboard.org/blog/2026/12/15/cub-statement-icc-approval-of-comed-grid-plan/)\n- [Chicago City Wire: ICC cuts $2.3bn from ComEd plan](https://chicagocitywire.com/illinois-commerce-commission-cuts-about-2-3-billion-from-comed-s-2028-2031-grid-plan-and-strikes-three-proposed-substations)\n- [WTWO/AOL: ICC modifies ComEd and Ameren plans](https://www.aol.com/articles/illinois-commerce-commission-modifies-multiple-022627000.html)\n- [Regulators reject ComEd North Side substation](https://www.rockfordnewsfirst.com/2026/12/16/regulators-reject-comeds-proposal-north-side-chicago-substation/)\n- [ComEd grid plan filing (Jan 2026)](https://www.businesswire.com/news/home/20260116231757/en/ComEd-Files-Four-Year-Grid-Plan-to-Sustain-Reliability-Maintain-Affordability-and-Adapt-to-Rising-Energy-Demands/)\n- [ComEd data-centre costs docket summary](https://ltdsolarconsulting.com/blog/comed-data-center-costs-2-billion-gap/)\n- [MoneyCheck: KeyBanc downgrade of Salesforce](https://moneycheck.com/salesforce-crm-stock-falls-after-keybanc-warns-ai-could-cut-software-budgets/)\n- [Bay Area Brief: KeyBanc CIO survey](https://thebayareabrief.com/articles/salesforce-stock-downgraded-keybanc-underweight-sell-145-price-target-ai-software-budgets-cio-survey-bookings-benioff-dec-16-2026)\n- [Guidewire 8-K: hyperexponential closing](https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000086/hxclosingannouncement-1226.htm)\n- [FXStreet: UK CPI and sterling](https://www.fxstreet.com/analysis/british-pound-sits-near-a-20-month-record-low-after-uk-inflation-misses-at-36-202612161545)\n- [Morningstar: ECB preview](https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17)\n- [KJZZ: APS rate case vote](https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike)\n- [StockTitan: 16 Dec company news](https://www.stocktitan.net/news/2026-12-16/)\n- [Eurasia Business News: US market close 16 Dec](https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/)\n- [Kyiv Independent: prisoner exchange](https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/)\n- [NASA: Voyager 1 sending data again](https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "If you're the kind of person who sets a reminder for a central bank, today is your day. Two of them, about an hour apart, both expected to raise rates."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And yet the decision I keep rereading was made on Tuesday, in Springfield, Illinois. A regulator took a fifteen billion dollar grid plan and crossed out about two point three billion of it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Including three substations. So, a lot of crossing out. It's Thursday the seventeenth of December, I'm Maya, and this is the AIP Morning Brief."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. Later, Priya joins us on what Illinois tells us about how regulators now treat big spending plans, and Sofia on a survey suggesting chief information officers are about to raid their software budgets to pay for AI."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in SaaS School, the net new ARR bridge, which is the chart that explains where your growth actually came from. Right, Illinois."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, the facts. On Tuesday, the Illinois Commerce Commission, the state's utility regulator, gave its final ruling on ComEd's grid plan for twenty twenty-eight to twenty thirty-one. ComEd is the big utility for Chicago and northern Illinois, about four million customers, owned by Exelon."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And ComEd asked for fifteen point three billion dollars. Roughly nine and a half billion of new kit, and the rest is running and maintaining the network."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The regulator approved it, but cut about two point three billion, which is just under fifteen percent. It struck three of the five new substations ComEd wanted, took out spending linked to data centres that might or might not arrive, and refused what one consumer group called a slush fund for unspecified projects."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It also trimmed the other big Illinois utility, Ameren, by about ten percent on the same day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us to unpack it is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Good timing, because this is a very clean example of something we've been circling for weeks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we get there, what actually is a grid plan? I'd assumed utilities just put up their prices in a rate case."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Fair question. Since a clean energy law in twenty twenty-one, Illinois has made its two biggest electric utilities file a four-year roadmap: what they'll build, what they'll maintain, and what performance targets they'll hit. The regulator approves or trims that roadmap before the money gets spent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the rate case is something separate?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Separate, and later. The rate case is where the utility asks to put the cost on customers' bills, plus an allowed profit. ComEd is expected to file that in January. So Tuesday was about what gets built. January is about who pays and how much."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is worth a proper explainer, actually, because it's the bit that confuses most people coming into this industry."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on then. Approving the plan versus approving the bill."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Think of it as two gates. Gate one is permission for what you want to build. Gate two is permission to charge for it. And even if you pass gate one, the regulator can still refuse some of the cost at gate two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "On what grounds?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Two classic tests. Was the spending prudent, meaning sensible given what you knew at the time? And is the asset used and useful, meaning is it actually serving customers? Say a utility builds a hundred million dollar substation for demand that never turns up. The regulator might later say, we're only letting you recover part of that. The rest comes out of shareholders' pockets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So if a substation's been struck from the plan, and you build it anyway..."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...you're taking a very big bet. Which is why ComEd will probably come back with smaller versions. The order said, more or less, if you still think you need it, bring a more appropriately scaled project to the rate case."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And here's why it matters. The reason those substations went wasn't that substations are bad. It was that ComEd, in the regulator's words, failed to justify the need or the scale."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the phrase that jumped out at me too."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the evidence problem. Consumer groups and the attorney general argued the load growth forecasts didn't support three new substations. The utility said they did. The regulator sided with the side that had the more convincing evidence."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And the data centre point is important. ComEd's own estimate, according to consumer advocates, is more than three billion dollars of grid upgrades for thirty big new customers, mostly data centres. The deposits those customers have paid cover about a quarter of that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the question is who covers the other three quarters."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly, and there's a separate investigation running on that. Regulators everywhere are drawing the same line: if the demand is speculative, the big customer should carry the risk, not households."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, is this good or bad news for anyone selling planning software into utilities? Because on the face of it, someone just lost two billion dollars of budget."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "On balance I think it's quietly good, and I'd put this at high confidence. Thirteen billion dollars still got approved. And the message to every utility watching is, you will get money, but only for what you can prove. That's the job asset investment planning tools exist to do: rank projects, show the trade-offs, and produce evidence that survives a hearing."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back slightly. In the short term, a fifteen percent cut means re-planning, and when utilities re-plan, the things that aren't concrete and copper often get deferred first. Software included."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's fair. So, base case: US utilities keep getting big plans approved with trims of ten to fifteen percent, and demand for prioritisation tools holds, with buying timed around filings. Best case: prove-the-need becomes the norm and these tools go from nice-to-have to must-have before the next filing."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And worst case, what I just said. Budgets get cut at the edges, software starts slip a quarter or two while plans are rebuilt."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are you watching, Priya?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "ComEd's rate case in January. The data centre cost investigation, and ComEd's first report on its large customers, due on the first of February. And Arizona, where commissioners are due to vote today on their biggest utility's rate case. A judge recommended about eleven percent against roughly fifteen requested."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the same affordability argument, a different state. Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the central banks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company like this, the line is: customers are still spending heavily, but expect budgets ten to fifteen percent below what they ask for, and buying decisions that follow the regulatory calendar."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two, and a change of scene. On Wednesday the investment bank KeyBanc downgraded Salesforce to the equivalent of a sell. The reason was a survey of chief information officers, the people who run company IT budgets."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the number is striking. Thirty-eight percent of them now expect AI to reduce what they spend with traditional software vendors. In the first half of this year, it was fourteen percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us for this one is Sofia, our enterprise software and AI analyst. Sofia, what does that number actually tell us?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It tells us the budget conversation has changed. A year ago AI was extra money on top. Now IT leaders are being asked to fund AI, rising hardware costs and cyber security out of roughly the same pot. Something has to give, and the obvious target is software that's priced per user and does fairly general work."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Per user meaning per seat. Pay for every person with a login."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Right. If an AI agent can do some of the work a person did, you need fewer seats. So the vendors KeyBanc named as most exposed were Salesforce and ServiceNow, big horizontal platforms. Salesforce fell about four and a half percent on the day and it's down thirty-nine percent this year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Hang on, though, that's not the whole story. The same week, Guidewire, which makes core software for insurance companies, closed a deal to buy hyperexponential, a London firm that uses AI for insurance pricing and underwriting. One point seven billion dollars in cash, and up to four hundred million more."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And that extra four hundred million is tied to recurring revenue targets. So the buyer is saying, we'll pay a premium, but only if the subscription revenue actually shows up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So money is fleeing software in one place and pouring into it in another."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's how I'd read it. It isn't leaving software, it's moving. Away from general tools that can be squeezed, towards specialist ones that do a valuable job for a particular industry and have AI built in. Insurance pricing is a good example. In asset-heavy industries, deciding where billions of capital go is another."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'll take the other side for a moment. CIOs hunting for savings don't always distinguish neatly. If the instruction from the chief financial officer is cut software spend by ten percent, every vendor gets the letter."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "True. And there's a second risk. The big suites, the ERP vendors, will say, why pay a specialist when we can bundle a good-enough module in with AI credits? That's a pricing threat more than a product threat."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does that mean in practice for a specialist?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Buyers will ask two questions at every renewal. What does this replace? And where's the AI value? If you can't answer both crisply, you'll face pressure on price rises."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So I'd put this at high confidence as a trend, medium on how fast it bites. Base case: decision-critical specialist tools keep their budget, but buyers push harder on renewal uplifts and ask for AI features. Best case: consolidation helps the specialists, because IT wants fewer, deeper platforms. Worst case: a blunt savings drive hits everyone equally, and you see more downsell at renewal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what's next to watch, Sofia?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Salesforce and ServiceNow results in late January, for what they say about seat counts. And whether other surveys show the same jump. One survey is a signal. Three is a trend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks for having me."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What this means for a finance team at a software company: expect more renewal conversations that start with what does this replace, so the value case and pricing guardrails matter more than the list price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, and back to today's alarm clocks. UK inflation came in yesterday at three point six percent for November, unchanged and slightly below forecasts."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And underlying inflation, stripping out food and energy, held at two point eight. Both a touch softer than expected."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, good news. Except the pound fell anyway, to about a dollar twenty-seven, which is near its lowest since April last year. Why?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because markets still expect the Bank of England to raise rates today, from four percent to four and a quarter. When inflation is cooling and the economy is soft, a rate rise starts to look like the last one, and currencies trade on where rates are heading, not where they are."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the European Central Bank?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Almost certain to raise too, from two and a half to two and three quarter percent, its third rise this year. And the Fed already went last week. So all three big central banks in our world are tightening at once."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does that matter for a utility, never mind a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities build with borrowed money. When rates rise, every pound of building costs more to finance, and that ends up in bills. Regulators then choose between letting bills rise or trimming the plans. Illinois this week shows you which way they're leaning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for the software company itself?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Currency. If you report in dollars and sell in sterling, a weaker pound shrinks the reported value of those contracts, even if nothing has changed with the customer. That's why you want growth shown in constant currency."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So base, best and worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the base: the Bank hikes but sounds like it's done, the ECB hikes, sterling stays around a dollar twenty-seven to a dollar twenty-nine. Best case, the Bank holds and signals a peak and borrowing costs ease for stretched UK utilities. Worst case, a hawkish hike with more to come, and the weakest UK customers delay non-essential spending by a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Bank of England at noon, ECB just after one, our time. For a finance team: refresh the currency and rate assumptions in the plan, and show growth in constant currency so a weak pound isn't mistaken for a sales problem."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. Arizona votes today on Arizona Public Service's rate case. AppLovin made a binding offer for the French ad-tech firm Criteo, about one and a half billion dollars. US stocks bounced on Wednesday, the S&P up just over one percent, led by chipmakers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And diary dates: the big PJM capacity auction results on the twenty-second, and ComEd's rate case in January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us to takeaways for the business. Jordan, finance and the CFO first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance: regulators from Illinois to Ontario to Ofwat are funding roughly eighty-five to ninety percent of what utilities ask for. So the question for the CFO is, does our pipeline and expansion forecast assume customers get their full plans? Run a sensitivity with budgets ten to fifteen percent lower, and a one-quarter slip on deals linked to regulatory decisions."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the currency point belongs there too. Refresh the FX assumptions after today's decisions, and report ARR growth in constant currency."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales, a talking point: Illinois struck three substations because the utility couldn't justify the need. Our job is to make sure your plan survives that test. And a practical ask: tag every US utility opportunity with its next filing date, so the forecast follows the regulatory calendar."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That last bit is very doable. Most of those dates are public."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing: a campaign angle I'd call from plan to proof. Content on defending capital plans in front of regulators, using public decisions like ComEd, Alectra and Ofwat as case studies. And position clearly against generic, seat-priced software, which is exactly what CIOs say they're cutting."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for pricing and the deal desk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. With thirty-eight percent of CIOs expecting AI to cut traditional software spend, expect pushback on renewal price rises and requests to swap modules or seats for AI features. Agree the guardrails now, what can be traded and what can't, so sellers aren't improvising in the last week of the quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Jordan, the net new ARR bridge. Sounds like civil engineering."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's closer than you'd think. It's a chart that walks you from where ARR, annual recurring revenue, started the period to where it ended, one cause at a time. Accountants call it a waterfall."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are the steps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Start with opening ARR. Add new customers, what people call new logos. Add expansion, which is existing customers buying more or paying more. Take away contraction, customers who stay but spend less. Take away churn, customers who leave. That gives you closing ARR. Net new ARR is simply the difference."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's do numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, GridWise Software. Opening ARR, fifty million dollars. New logos add six million. Expansion adds four. Contraction takes off one, churn takes off two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So fifty, plus ten, minus three. Fifty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fifty-seven. Net new ARR of seven million, fourteen percent growth. Now the twist. Say GridWise also buys a small company with three million of ARR, and a weaker pound knocks a million off its sterling contracts in dollar terms."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the reported number is fifty-nine."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fifty-nine, which looks like eighteen percent growth. But the engine underneath is still seven million. That's why good bridges show acquired ARR and currency as separate bars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the board can see what's earned, what's bought and what's just the exchange rate."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Earned, bought or borrowed from the currency markets. That's the question every CFO wants answered. Which brings us to what good looks like. I won't quote a magic benchmark, but healthy companies tend to show a balance between new logos and expansion, with churn and contraction small and steady, quarter after quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A few. Counting signed deals as ARR before they're live, and not doing it consistently. Taking the final year of a multi-year ramp deal and treating it as ARR on day one. Lumping price increases into expansion without saying so. And letting currency swings hide churn, or hide good performance."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And today's link is Guidewire, presumably."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two links. Guidewire's extra four hundred million depends on the acquired company hitting recurring revenue targets, and its outlook now blends in acquired ARR. And the pound at a dollar twenty-seven is a live reminder of why the currency bar belongs on the chart."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, a change of gear. Let's step outside our corner of the world for a few minutes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, Apple and Micron agreed about eight and a half billion dollars of memory-chip purchase commitments tied to Micron's plant in Virginia. Micron's shares rose about eight percent and led a broad tech rally."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A big customer guaranteeing demand so a supplier can build. Not a million miles from how utilities ask big customers to pay up front for grid connections."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, US borrowing costs keep climbing. The ten-year Treasury yield is close to four point nine percent, the thirty-year around five point three, the dollar is testing its highs for the year, and Brent crude rose more than three percent to about eighty-six dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is the backdrop to everything we said about central banks. Money is not getting cheaper in a hurry."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, Russia and Ukraine have begun what both sides call the largest prisoner exchange of the war, three thousand four hundred and four people in total, carried out in Belarus this week. It was announced last Friday alongside brief holiday ceasefires."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And for the families involved, that's the headline that matters most this week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something to look up at. Voyager one, launched in nineteen seventy-seven and now about sixteen billion miles away, is sending data home again after more than three weeks of silence, NASA has confirmed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nearly fifty years old, a radio signal that takes about a day to arrive, and it still answers. There's a lesson in asset life there somewhere."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There's always an asset management lesson with you, Jordan. That's the brief for Thursday. Thanks to Priya and Sofia, and thanks for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Watch the vote splits at lunchtime. We'll be back tomorrow."
+  }
+ ]
+}
