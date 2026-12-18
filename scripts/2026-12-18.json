@@ -1,0 +1,535 @@
+{
+ "date": "2026-12-18",
+ "title": "AIP Morning Brief — 18 Dec — Fail, and you lose the keys",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Friday 18 December 2026\n\nGuests: Priya (regulation specialist) and Marcus (capital markets specialist)\n\n**Top line:** The UK government plans to let ministers take persistently failing water companies in England into public, mutual or not-for-profit ownership. It will also replace the regulator Ofwat, put hard limits on company debt and ring-fence money for fixing ageing pipes and plants. For anyone selling planning software to UK water, the rules of the game are being rewritten, though the detail and the law come in 2027.\n\n## Jargon buster\n- **Gearing:** how much of a company's asset base is paid for with debt rather than shareholders' money. A water company with £10bn of assets and £8bn of debt is 80% geared.\n- **Special administration / \"statutory process\":** a legal route that lets the government step in and run a failing utility so the taps stay on. Today's plan adds a route from there into new ownership.\n- **Asset health:** the condition of the existing pipes, sewers, treatment works, dams and so on, and how fast they're wearing out.\n- **Monetary Policy Committee (MPC):** the nine people at the Bank of England who vote on interest rates.\n- **Decommissioning:** safely retiring an asset at the end of its life. For a dam, that can mean removing it altogether.\n\n## Stories\n\n### 1. UK water overhaul: failing companies could lose their owners, Ofwat to be replaced, debt to be capped\n**Confidence: HIGH** (Reliability 5 · Scope 5 · Time sensitivity 3 · Impact 4) · *Metrics touched: UK pipeline timing, deal size, win rate, renewal risk, contract terms*\n\n**What happened.** On Thursday Prime Minister Andy Burnham published his \"10-year Plan for Britain\". Its water section says that companies in England that \"seriously and persistently\" fail customers or the environment will get a deadline to produce a recovery plan. If they don't deliver one, the government can take control through a statutory process and move them into public, mutual or not-for-profit ownership. Shareholders would get compensation set by an independent valuation. A consensual sale to new private investors who will fund the turnaround is also an option. The aim is a mixed sector by 2036, with well-run private companies alongside the new models. Other measures:\n- a new \"stronger, integrated\" regulator replaces Ofwat, with independent economic regulation kept and recruitment of a chair starting early next year;\n- hard debt limits, set by the regulator after consultation, with a transition period;\n- curbs on excessive bonuses and shareholder payouts;\n- asset-health funding locked so it \"can only be spent for that purpose\", plus statutory resilience standards and stronger asset mapping;\n- a right for the consumer body (the renamed Water Watchdog) to appeal price decisions;\n- a national push to deliver nine planned major reservoirs (the government says 10,000+ construction jobs);\n- removal of the 3% cap on government shareholdings in water companies.\n\nA strengthened Water Bill next year will set the failure thresholds in law. They will cover financial resilience, pollution, supply interruptions and delivery failures. [GOV.UK](https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202) · [Technical note](https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note) · [Water Magazine](https://www.watermagazine.co.uk/2026/12/17/failing-water-companies-face-public-or-not-for-profit-ownership-under-major-industry-overhaul/)\n\n**Background.** England's water companies were privatised in 1989. They're regulated in five-year \"AMP\" periods; the current one, AMP8, runs to March 2030. Anger over sewage spills, leaks (the government cites nearly a trillion litres lost a year) and debt piled up while dividends were paid has built for years. Thames Water, with about £20bn of debt, has been near collapse since 2023. Its creditors submitted a final £10bn rescue plan on 1 December, and the government is on standby to take it over. On Tuesday Ofwat approved £3.1bn of extra AMP8 spend but left out most digital scope (covered on 16 December). Shares barely moved: in late dealing Pennon fell 0.6%, Severn Trent 0.3% and United Utilities 0.6%, which suggests investors had expected much of this. The Conservative leader, Kemi Badenoch, called the wider plan \"a Christmas wish list\". [LSE.co.uk](https://www.lse.co.uk/news/uk-pm-announces-new-law-to-allow-public-ownership-of-water-firms-jd77jzvkuei4qgz.html) · [Global Banking & Finance](https://globalbankingandfinance.com/britain-moves-bring-failing-water-companies-mutual-ownership-20261217) · [The National](https://thenationalnews.com/news/uk/2026/12/17/uk-government-will-take-over-failing-water-companies-under-10-year-plan)\n\n**Why it matters (opinion).** For planning software, three parts matter more than the ownership headline:\n- **Ring-fenced asset-health money.** Spending on existing assets gets protected and can't be quietly diverted.\n- **Statutory resilience standards and asset mapping.** Companies will need to *prove* the condition of what they own.\n- **Failure thresholds published in advance.** Every board will want an early-warning view of how close it is to the line.\n\nEach of these raises the value of evidence-based, auditable investment planning. The risk sits at the weakest companies. A firm heading into a turnaround, or into government hands, tends to freeze discretionary spending and re-run procurement under new owners. A regulator handover in the run-up to the next price review (PR29) could also slow decisions. Second-order effects: debt caps push some owners to inject equity or sell, rival vendors will pitch \"compliance with the new regime\", and lenders will price more risk into the weakest names. South East Water pulled a bond at about 11% this week.\n\n- **Base:** Most companies stay private; the Bill passes in 2027; ring-fenced asset-health money and asset mapping support steady UK water demand, with contracts carrying change-of-ownership language and cycles at stretched firms running a quarter or two longer (illustrative).\n- **Best:** Resilience standards and published thresholds make auditable asset planning a board-level must-have across the sector, lifting win rates and deal sizes ahead of PR29 (illustrative).\n- **Worst:** Uncertainty raises borrowing costs for weaker companies; those in turnaround freeze discretionary IT and the regulator transition delays PR29 decisions, pushing UK water deals into 2028.\n\n**What to watch:** the Water Bill text in 2027, especially the failure thresholds and the debt-limit consultation. Also the appointment of the new regulator's chair (recruitment starts early 2027) and the government's decision on Thames Water's creditor plan.\n\n**What this means for us:** UK water buyers are about to be judged on asset health and resilience evidence, which supports demand, but deals at the weakest companies may slow while ownership is sorted out.\n\n### 2. The central banks split: Bank of England surprises with a 5–4 hold, ECB and Bank of Japan hike\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 3) · *Metrics touched: FX on reported ARR, customer cost of capital, deal approvals, valuation multiples*\n\n**What happened.** The Bank of England held Bank Rate at 4% on Thursday in a 5–4 vote. Markets had priced roughly a 75–80% chance of a rise. Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill voted to go to 4.25%; Governor Andrew Bailey cast the deciding vote to hold. The Bank said a rise as soon as February is possible and cut its forecast peak for inflation to about 4% in mid-2027, from roughly 5%. UK inflation is 3.6%. Sterling dipped to about $1.271, its weakest since April 2025. The ten-year gilt yield stayed around 5.0%. [Eastern Herald](https://easternherald.com/2026/12/17/bank-of-england-holds-rates-4-percent-5-4-vote/) · [Quartz](https://qz.com/bank-england-holds-rate-ecb-raises-121726)\n\nAn hour later the European Central Bank raised its deposit rate by a quarter point to 2.75%, its third rise this year. It lifted its 2027 inflation forecast to 3.1% (from 2.5%). It was Christine Lagarde's last meeting; Pablo Hernández de Cos takes over on 8 February. Traders put about 80% odds on another rise in March. The euro rose about 0.3% to around $1.07. [Eastern Herald](https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/) · [Euronews](https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty) This morning the Bank of Japan raised its rate to 1.5% (7–2 vote), its highest in about 31 years, and said it will keep raising. The yen is around 161 to the dollar. [MLQ](https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/) · [Nikkei Asia](https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989) Overnight the US ten-year Treasury yield rose to about 4.99%. [WPTF/AP](https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/)\n\n**Background.** An energy shock since March, linked to the war involving Iran, pushed inflation up again across Europe. Central banks that were cutting in 2025 have been raising through 2026.\n\n**Why it matters (opinion).** The money is still expensive. A pause is not a cut, and long-term borrowing costs, which drive utilities' financing, are near 5% in both the UK and the US. Utilities borrow heavily to build, so higher debt costs squeeze budgets and feed into the returns regulators allow. Customers' finance teams keep asking harder ROI questions. For a software company that bills in several currencies, a weak pound and a stronger euro move reported numbers without a single customer changing anything. Second-order effects: lower-than-feared UK inflation could make February the last rise, which would help stretched UK water companies refinance. Software valuation multiples stay compressed while rates sit here.\n\n- **Base:** The Bank of England hikes once more in February or holds; rates stay high through H1 2027; deal approvals unchanged; FX adds noise to reported ARR.\n- **Best:** Inflation peaks lower than feared, the Bank signals it's done, and gilt yields ease into spring, helping UK utilities fund programmes and lifting software multiples a little.\n- **Worst:** February hike, ECB in March, gilts stay above 5%; the weakest UK utilities defer non-essential spending by a quarter and multi-year commitments get harder to sign.\n\n**What to watch:** UK inflation data in January; the Bank of England in early February; the ECB in March under its new president.\n\n**What this means for us:** Plan for borrowing costs to stay high into 2027 and report growth in constant currency, so FX swings don't get mistaken for real momentum.\n\n### 3. Michigan says no to selling 13 century-old dams for $1 each, and the utility will now remove them\n**Confidence: MEDIUM** (Reliability 5 · Scope 2 · Time sensitivity 3 · Impact 3) · *Metrics touched: US pipeline (long-term), positioning, win rate*\n\n**What happened.** On Thursday the Michigan Public Service Commission rejected Consumers Energy's plan to sell 13 hydroelectric dams on five rivers (132 megawatts in total) to Confluence Hydro, a subsidiary of private equity firm Hull Street Energy. The buyer would have paid $1 per dam and sold the power back to Consumers for 30 years, starting at $160 per megawatt-hour and rising every year. Consumers would also have received a $270m \"compensation mechanism\". The commission said the long-term maintenance and funding weren't addressed and the buyer hadn't shown it could afford to run the dams. It also found the price and the $270m weren't shown to be reasonable for customers. Lumping all 13 dams together ignored their different hazards, investment needs and community support, and alternatives were not properly studied: partial decommissioning, keeping dams without generating, or local ownership. It cited the 2020 Edenville and Sanford dam failures. Consumers says it will now decommission and fully remove all 13, a process that will take years. [MPSC](https://www.michigan.gov/mpsc/commission/news-releases/2026/12/17/mpsc-rejects-consumers-energy-bid-to-sell-hydroelectric-dams) · [WCMU](https://www.wcmu.org/local-regional-news/2026-12-17/consumers-to-decommission-13-dams-after-state-rejects-sale) · [Michigan Advance](https://michiganadvance.com/2026/12/10/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale/)\n\n**Why it matters (opinion).** This is a clean public example of the core asset-investment question: *for each asset, do you maintain it, refurbish it, sell it or retire it, and can you show your working?* The regulator specifically objected to a bundled, all-or-nothing decision and asked for asset-by-asset analysis. Second-order effects: other utilities with ageing, low-value assets will find \"sell the problem\" harder to get approved, and decommissioning costs will now have to be planned and funded alongside the rest of Consumers' capital programme.\n\n- **Base:** Multi-year decommissioning studies; regulators elsewhere cite the ruling when utilities propose bundled asset sales; no near-term effect on software demand.\n- **Best:** \"Show us asset-by-asset options\" becomes a more common regulatory expectation, strengthening the case for tools that compare maintain/refurbish/retire scenarios (illustrative).\n- **Worst:** Mostly a local story. Decommissioning costs crowd other spending in one utility's plan, with little read-across.\n\n**What to watch:** whether Consumers seeks a rehearing, its decommissioning filings, and the dam-by-dam talks the commission chair says can now begin.\n\n**What this means for us:** Regulators increasingly want option-by-option, asset-by-asset evidence, which is exactly the story AIP tools tell, so this is a ready-made public example for sellers and marketers.\n\n## Industry 101: Gearing, and why a \"hard debt limit\" matters\nGearing is the share of a company's asset base funded by borrowing. Think of a house worth £100,000 with an £80,000 mortgage: it's 80% geared. If house prices or your income wobble, you're under pressure quickly, and lenders charge you more. Water companies work the same way. The regulator puts a value on their asset base (in water this is the \"regulatory capital value\", much like the \"rate base\" we covered earlier this month). Investors fund it with a mix of debt and equity. Debt is usually cheaper, so for years some owners borrowed heavily and paid out dividends. Ofwat's own assumption for a sensibly financed company is around 55% gearing; some of the most stretched companies have run far higher. When interest rates rise, as they have, highly geared companies face big refinancing bills just as they need to invest more. A \"hard debt limit\" caps gearing in law or licence. It forces owners to put in more equity or sell. That makes companies safer, but it can also slow spending while balance sheets are repaired.\n\n## Macro & SaaS pulse\n- **Software valuations:** median horizontal SaaS trades at about 1.9x next-12-months revenue, vertical SaaS 2.1x and infrastructure software 2.8x (as of 17 December). [Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples)\n- **Accenture**, a bellwether for enterprise tech spending, reported Q1 FY27 revenue of $19.4bn (+5% in local currency) and bookings of $21.5bn (book-to-bill 1.1), kept its 3–6% growth guidance, and now expects about a 2% FX drag. [SEC filing](https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm)\n- **Arizona:** commissioners met on Thursday to vote on Arizona Public Service's rate case (a judge had recommended about 11% against roughly 15% requested). Final figures weren't confirmed at the time of writing. [AZFamily](https://www.azfamily.com/2026/12/17/meeting-underway-arizona-regulators-weigh-aps-rate-increase/)\n- **Diary:** PJM capacity auction results on 22 December; ComEd's Illinois rate case in January; Bank of England early February.\n\n## Takeaways for the business\n1. **[CFO/Finance]** The Bank of England paused but kept a February rise on the table, and sterling is near a 20-month low. Ask for a constant-currency view of ARR and bookings in the next CFO pack and a simple sensitivity for GBP at $1.25–1.30 and EUR at $1.05–1.10, so FX isn't confused with momentum.\n2. **[Sales]** Talking point for UK water: the government wants ring-fenced asset-health money, statutory resilience standards, better asset mapping and failure thresholds published in advance. Position AIP as how a company *proves* it's well run. Expect longer cycles at the most stretched companies and qualify accordingly.\n3. **[Marketing]** Build a short content piece or webinar around \"maintain, refurbish, sell or retire: what regulators now expect\", using two public examples: Michigan's rejection of a bundled dam sale and the UK's new asset-health and resilience rules.\n4. **[Pricing/Deal desk]** With UK water ownership models set to change over the decade, review standard assignment and change-of-control wording and multi-year term structures for UK water deals, so contracts survive a change of owner cleanly.\n5. **[CFO/Finance]** In the 2027 plan, flag UK water timing as a scenario, not a certainty: model a one-to-two-quarter slip for the most financially stretched prospects (illustrative), offset by sector-wide demand from the new rules.\n\n## SaaS School: ACV vs TCV, and multi-year deals\n**What it is.** *Annual contract value (ACV)* is what a contract is worth per year. *Total contract value (TCV)* is what it's worth over its whole term. Both answer the question \"how big is this deal?\", over different time spans.\n\n**How it's calculated.** TCV = everything the customer has committed to pay over the term. ACV = the recurring subscription value divided by the number of years. Definitions vary by company, so always check whether one-off fees (implementation, training) are included. Most SaaS finance teams exclude them from ACV and ARR.\n\n**Worked example (fictional \"Northwind Analytics\", illustrative numbers).** Northwind signs a customer for three years at £200,000 a year, plus a one-off £60,000 implementation fee.\n- TCV including services = £660,000; subscription TCV = £600,000.\n- ACV = £200,000, and this is what goes into ARR.\n\nNow the customer offers a five-year term if Northwind gives 10% off. ACV drops to £180,000, but subscription TCV jumps to £900,000. The headline gets bigger and the annual price gets smaller. Whether that's a good trade depends on how much you value the extra two years of certainty against a lower price per year, plus any price escalators.\n\n**What good looks like.** There's no reliable public benchmark for \"good\" contract length. Many enterprise SaaS deals run one to three years, and longer terms are common in regulated, slow-moving sectors. Healthy signs are qualitative: ACV rising over time, discounts for term that are modest and governed, and annual price escalators that keep pace with inflation.\n\n**Why the CFO and board care, and common traps.**\n- TCV makes press releases look great, but ARR and revenue follow ACV.\n- Bookings may be reported on either basis, so compare like with like.\n- Multi-year deals billed upfront boost cash and deferred revenue; billed annually, they don't.\n- A long term locks in a price: if inflation runs at 3.6% and there's no escalator, real value erodes each year.\n- Trading price for term can flatter TCV while diluting price realisation.\n- Termination-for-convenience or change-of-ownership clauses can make \"committed\" years less committed than they look.\n\n**Link to today.** With borrowing costs high and UK water ownership set to change, buyers will weigh term length and exit rights more carefully. Knowing the ACV-versus-TCV trade-off is the starting point for every deal-desk conversation about term discounts.\n\n## The wider world\n- **Business:** Accenture's results (above) showed steady but unspectacular growth: bookings up 4% in local currency and full-year guidance held, with a weaker outlook for FX. It's a useful read on how cautiously large companies are spending on technology and consulting. [SEC filing](https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm)\n- **Finance & markets:** Wall Street had a huge day on Thursday. The S&P 500 rose 3.2% to 7,196.60, the Nasdaq 4.1% and the Dow more than 1,000 points, led by Nvidia (+11.9%), as AI stocks recovered recent losses. The ten-year Treasury yield still rose to about 4.99%. [WPTF/AP](https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/)\n- **Politics & world:** Beyond water, the Prime Minister's 10-year plan includes £60bn for council housing (with the next wave of carbon capture and storage not going ahead), replacing the House of Lords with an elected senate, a cap on long-distance rail fares and free bus travel for 16–17-year-olds in England. The Prime Minister acknowledged it will require spending cuts elsewhere; the Conservative leader called it a plan for \"10 years of tax rises\". [The National](https://thenationalnews.com/news/uk/2026/12/17/uk-government-will-take-over-failing-water-companies-under-10-year-plan)\n- **Good to know:** NASA's OSIRIS-APEX spacecraft looked back at Earth from about 10 million miles away and caught the glint of sunlight off our oceans. Scientists say, in a paper in *Nature*, that the same trick could one day help spot oceans on planets around other stars. [ZME Science](https://www.zmescience.com/science/news-science/far-away-earth-like-alien-planet/)\n\n## Sources\n- [GOV.UK: water overhaul press release](https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202)\n- [GOV.UK: water background technical note](https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note)\n- [Water Magazine](https://www.watermagazine.co.uk/2026/12/17/failing-water-companies-face-public-or-not-for-profit-ownership-under-major-industry-overhaul/)\n- [The National](https://thenationalnews.com/news/uk/2026/12/17/uk-government-will-take-over-failing-water-companies-under-10-year-plan)\n- [LSE.co.uk](https://www.lse.co.uk/news/uk-pm-announces-new-law-to-allow-public-ownership-of-water-firms-jd77jzvkuei4qgz.html)\n- [Global Banking & Finance](https://globalbankingandfinance.com/britain-moves-bring-failing-water-companies-mutual-ownership-20261217)\n- [ITV: Thames Water creditors' £10bn plan](https://www.itv.com/news/2026-12-01/thames-water-creditors-submit-final-10bn-rescue-plan-to-get-government-backing)\n- [Eastern Herald: BoE hold](https://easternherald.com/2026/12/17/bank-of-england-holds-rates-4-percent-5-4-vote/)\n- [Eastern Herald: ECB hike](https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/)\n- [Euronews: Lagarde](https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty)\n- [Quartz](https://qz.com/bank-england-holds-rate-ecb-raises-121726)\n- [MLQ: Bank of Japan](https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/)\n- [Nikkei Asia](https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989)\n- [Michigan PSC](https://www.michigan.gov/mpsc/commission/news-releases/2026/12/17/mpsc-rejects-consumers-energy-bid-to-sell-hydroelectric-dams)\n- [WCMU](https://www.wcmu.org/local-regional-news/2026-12-17/consumers-to-decommission-13-dams-after-state-rejects-sale)\n- [Michigan Advance](https://michiganadvance.com/2026/12/10/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale/)\n- [Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples)\n- [Accenture 8-K exhibit](https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm)\n- [AZFamily](https://www.azfamily.com/2026/12/17/meeting-underway-arizona-regulators-weigh-aps-rate-increase/)\n- [WPTF/AP closing bell](https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/)\n- [ZME Science](https://www.zmescience.com/science/news-science/far-away-earth-like-alien-planet/)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Maya, quick one before we start. What would you pay for a dam?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is this a trick question? I've never priced a dam."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In Michigan this week, the offer was one dollar. Each. For thirteen of them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the regulator said no, which tells you something about what owning old infrastructure really costs. Good morning, it's Friday the eighteenth of December. I'm Maya, and this is the AIP Morning Brief."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. The dams come later. First, the biggest change to how England's water industry is run in a generation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The government says it will take failing water companies off their owners, replace the regulator and cap their debts. Priya, our regulation specialist, joins us for that. Marcus, our markets specialist, is here for a very odd Thursday at the central banks. And in SaaS School, annual contract value versus total contract value. Or, why the biggest number in the press release isn't always the one that matters."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which turns out to be quite relevant to the water story, so stay with us."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, water. Yesterday the Prime Minister, Andy Burnham, published what he calls his ten-year Plan for Britain, and water is one of its centrepieces. The short version: a water company in England that seriously and persistently fails its customers or the environment gets a deadline to come up with a recovery plan. If it can't, the government can take control and move it into public, mutual or not-for-profit ownership."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And there's more. Ofwat, the current regulator, is to be replaced by a new one. There'll be hard limits on how much these companies can borrow, curbs on bonuses and dividends, and the money for fixing existing pipes and plants gets ring-fenced."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's bring in Priya. Good morning."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. It's quite a document."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For someone who's new to this, how did we get here?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "England's water companies were privatised in nineteen eighty-nine. They're regulated in five-year blocks called asset management periods. The current one, AMP eight, runs to March twenty-thirty. Over the years there's been a lot of public anger about sewage spills and leaks. The government says nearly a trillion litres of treated water are lost to leaks every year. And some companies built up very large debts while still paying dividends."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thames Water being the obvious example. About twenty billion pounds of debt, near collapse since twenty twenty-three, and its creditors put in a final ten billion pound rescue plan at the start of this month."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So is this nationalisation?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Not a blanket one, and the government is careful to say so. Well-run private companies carry on, under tougher rules. The aim is a mixed sector by twenty thirty-six: some private, some mutual, some not-for-profit, some public. Shareholders in a company that's taken over would get compensation set by an independent valuation. There's also a friendlier route where new private investors buy the company and fund the turnaround."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does a failure actually look like? Who decides?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's the key unanswered question. A new Water Bill next year will set the thresholds in law. They'll cover financial resilience, pollution, supply interruptions and failure to deliver promised work. They'll be published in advance, so every company will know where the line is."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that part matters more than the headline, I think. If you're on the board of a water company, the first question on Monday morning is: how close are we to that line, and can we prove we're not?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. You said the debt limits matter too. Why would a software company care how much a water company borrows?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good moment for today's Industry one-oh-one, actually. Priya, do you want to explain gearing?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Happily. Gearing is simply how much of a company's assets are paid for with borrowed money. Think of a house worth a hundred thousand pounds with an eighty thousand pound mortgage. You're eighty percent geared."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So if house prices fall or rates go up, you feel it fast."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly, and lenders charge you more. Water companies work the same way. The regulator puts a value on everything the company owns, the pipes, the treatment works, the reservoirs. That's called the regulatory capital value, a close cousin of the rate base we talked about earlier this month. Investors fund it with a mix of debt and shareholders' money. Debt's usually cheaper, so some owners borrowed a lot."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Ofwat's own assumption for a sensibly financed company is around fifty-five percent gearing. Some of the most stretched companies have run far higher than that."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And when rates rose, those companies faced huge refinancing bills just as they needed to spend more. A hard debt limit caps that. Owners either put in more equity or sell."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, to answer my own question: a company that's being forced to repair its balance sheet might not be rushing to buy new software."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the risk, yes. Companies in a turnaround, or heading into government hands, tend to freeze anything discretionary and re-run procurement under the new owners."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little, though, Jordan. Look at what's actually being ring-fenced. Money for asset health, meaning the condition of what they already own, can only be spent on that. There'll be legal resilience standards and stronger asset mapping. That's a regime that demands evidence."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, and I don't disagree on direction. My worry is timing. You've got a new regulator being set up, its chair only starting to be recruited early next year, and the next price review coming up behind it. Regulatory handovers rarely speed things up."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's fair. Though in the past, uncertainty about the regulator hasn't stopped companies preparing their evidence. If anything, they prepare more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How did investors take it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Calmly. In late trading Pennon was down about half a percent, Severn Trent about a third of a percent, United Utilities about half a percent. That tells me the market had largely priced this in. The pressure is at the weak end. South East Water pulled a bond this week that was being talked about at around eleven percent."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And politically, the opposition called the wider plan a Christmas wish list. Much depends on the Bill."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, confidence and scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. It's an official government plan with a clear direction, even if the detail comes later. Base case: most companies stay private, the Bill passes next year, and ring-fenced asset-health money keeps UK water demand steady. Expect contracts to carry change-of-ownership language, and maybe a quarter or two longer on deals at the most stretched companies. That's illustrative."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Published failure thresholds and resilience standards make auditable investment planning a board-level must-have across the whole sector before the next price review. Worst case: borrowing costs rise for the weaker companies, the ones in turnaround freeze spending, and the regulator handover pushes decisions into twenty twenty-eight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what should people watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The Water Bill text next year, especially the thresholds and the consultation on debt limits. The appointment of the new regulator's chair. And the government's decision on Thames Water's creditor plan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thank you, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure. Have a good weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company selling into this world?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "UK water buyers are about to be judged on evidence about asset health and resilience. That supports demand. But deals at the weakest companies could slow while ownership gets sorted out. Plan for both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two. Yesterday was the day two central banks were meant to raise rates together. One did."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the one that didn't was ours."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. Not the Thursday most people had pencilled in."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Talk us through it."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Bank of England held its main rate at four percent. Markets had priced roughly a seventy-five to eighty percent chance of a rise. The vote was five to four. Four members wanted to go to four and a quarter, and the Governor, Andrew Bailey, cast the deciding vote to hold."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, close."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Very. And the Bank said a rise in February is possible. But it also cut its forecast for the peak in inflation to about four percent next summer, from roughly five. Inflation is three point six percent now."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why that matters. A pause isn't a cut. Long-term borrowing costs barely moved: the ten-year gilt yield is still around five percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does that actually mean for a utility?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Utilities fund their building programmes largely with long-term debt. When long-term yields sit around five percent, every new bond costs more, and that feeds through to the returns regulators allow and the bills customers pay. In the US overnight, the ten-year Treasury yield rose to about four point nine nine percent. So it's the same picture on both sides of the Atlantic."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the European Central Bank did raise rates."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "A quarter point, to two point seven five percent on its deposit rate, its third rise this year. It raised its inflation forecast for next year to three point one percent. That was Christine Lagarde's last meeting; Pablo Hernández de Cos takes over in February. Traders think another rise in March is likely."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And this morning, the Bank of Japan went to one and a half percent, its highest in about thirty-one years, and said it'll keep going."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why are they all raising again? I thought this was meant to be the year of cuts."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It was, until the energy shock that started in March, linked to the war involving Iran. Energy prices jumped and inflation came back, particularly in Europe."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What about the pound?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It dipped to about a dollar twenty-seven, the weakest since April last year, then recovered a bit. The euro firmed to around a dollar seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is where it bites for a software finance team. If you bill in pounds, dollars and euros and report in one of them, a currency swing can move your reported recurring revenue without a single customer doing anything differently."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd add that a hold with a five-four split is unusual. It tells you the committee is genuinely divided, which means February is a coin toss."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd lean slightly the other way. Cutting the inflation peak by a full point is a big signal, and I think February may turn out to be the last rise, if it comes at all."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Possibly. I'd want to see January's inflation figures before I believed it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts. Base case: one more rise in February or a hold, rates high through the first half of next year, no change to how customers approve deals, and currency noise in reported numbers. Best case: inflation peaks lower, the Bank signals it's done, and gilt yields ease into spring. That helps stretched UK utilities, and software valuations lift a little. Worst case: February hike, ECB in March, gilts stuck above five percent, and the weakest UK utilities push back non-essential spending by a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thanks, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thanks both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Assume borrowing costs stay high into next year, and report growth in constant currency so a weak pound isn't mistaken for momentum, good or bad."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, and back to those dams. Thirteen hydroelectric dams on five Michigan rivers, owned by Consumers Energy. Many are nearly a hundred years old."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Consumers wanted to sell all thirteen to a private equity-owned company for a dollar each. The buyer would then sell the power back for thirty years, starting at a hundred and sixty dollars a megawatt-hour and rising every year. And Consumers would have collected a two hundred and seventy million dollar compensation payment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And yesterday the state regulator said no. Why?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Several reasons. The long-term maintenance and funding weren't nailed down. The buyer hadn't shown it could afford to run the dams safely. The price wasn't shown to be fair to customers. And the bit I find most interesting: the regulator objected to lumping all thirteen together, because they have different hazards, different investment needs and different levels of local support."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There's a safety backstory here."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There is. In twenty twenty, two Michigan dams, Edenville and Sanford, failed and forced widespread evacuations. Neither was one of these thirteen, but it hangs over every conversation about who should own an old dam."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what happens now?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Consumers says it will decommission all thirteen, meaning remove them completely, which will take years of engineering and environmental studies. The regulator's chair says the decision opens the door to dam-by-dam conversations."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does this matter for anyone in asset investment planning?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's the core question in one clean, public example. For each asset, do you maintain it, refurbish it, sell it or retire it, and can you show your working? The regulator didn't say you can't sell. It said you can't make a bundled, all-or-nothing decision without asset-by-asset evidence and proper alternatives."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. The facts are solid, but it's one utility and one state. Base case: years of studies, and regulators elsewhere cite this ruling when utilities propose bundled sales of old assets. Best case: asset-by-asset options become a more common expectation, which strengthens the case for tools that compare scenarios. That's illustrative. Worst case: it stays a local story, and decommissioning costs crowd other spending in one company's plan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What to watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Whether Consumers asks for a rehearing, its decommissioning filings, and those dam-by-dam talks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what it means for a software finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a ready-made public case study of exactly the decision these tools support, useful for sellers and marketers. Just don't expect it to move anyone's forecast this quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before takeaways."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Software valuations: the median horizontal software company trades at about one point nine times next year's revenue, vertical software about two point one times."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Accenture, often read as a gauge of corporate tech spending, grew revenue about five percent in local currency, held its guidance, and now expects currencies to knock about two percent off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In Arizona, regulators met yesterday to vote on Arizona Public Service's rate case. We'll bring you the confirmed numbers once they're out. And the big grid operator auction in the eastern US, PJM, reports on Tuesday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, start with finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: the Bank paused but kept February open, and sterling is near a twenty-month low. Ask for a constant-currency view of recurring revenue and bookings in the next CFO pack, with a simple currency sensitivity."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, a range for the pound of roughly a dollar twenty-five to a dollar thirty is a sensible place to start."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Also for finance: in next year's plan, treat UK water timing as a scenario. Model a one to two quarter slip for the most financially stretched prospects, illustratively, balanced against sector-wide demand from the new rules."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For sales?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A talking point for UK water: ring-fenced asset-health money, legal resilience standards, better asset mapping and published failure thresholds. Position planning software as how a company proves it's well run."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And qualify carefully at the stretched companies, because their cycles will be longer."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing: a short piece or webinar on maintain, refurbish, sell or retire, and what regulators now expect, using Michigan's dams and the new UK water rules as public examples."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for the deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. With ownership models set to change, check that standard assignment and change-of-control wording, and multi-year terms, will survive a change of owner cleanly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us to SaaS School. Annual contract value versus total contract value."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two ways of answering the question: how big is this deal? Total contract value, T C V, is everything the customer commits to pay over the whole term. Annual contract value, A C V, is the recurring subscription value per year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a three-year deal has a T C V three times its A C V?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Roughly, if the price is flat. Let's take a fictional company, Northwind Analytics. It signs a customer for three years at two hundred thousand pounds a year, plus a one-off sixty thousand pound implementation fee."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the press release says six hundred and sixty thousand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It probably does. But subscription T C V is six hundred thousand, and A C V is two hundred thousand. That two hundred thousand is what goes into annual recurring revenue. Most finance teams leave one-off services out of A C V."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Most, not all?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Definitions vary, which is the first trap. Always ask what's included. Now the twist. The customer says: we'll sign for five years if you give us ten percent off."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the annual price drops to a hundred and eighty thousand..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...and subscription T C V jumps to nine hundred thousand. The headline gets bigger while the price per year gets smaller."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is that a good trade?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It depends. Two extra years of certainty are valuable, especially with a customer that's unlikely to leave. But you've locked in a lower price. With inflation at three point six percent and no annual price escalator, the real value shrinks every year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There isn't a reliable public benchmark for the right contract length. Many enterprise deals run one to three years, and longer in slow-moving regulated sectors. Good signs are A C V rising over time, discounts for term that are modest and properly approved, and escalators that keep up with inflation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because T C V flatters, but revenue and recurring revenue follow A C V. Bookings can be reported either way, so compare like with like. Multi-year deals billed upfront boost cash and deferred revenue; billed annually, they don't. And watch exit clauses. A termination-for-convenience clause can make committed years a lot less committed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us back to water."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. If ownership might change during a five-year contract, buyers and sellers will both look harder at term length and exit rights. Knowing the A C V versus T C V trade-off is where every one of those conversations starts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's step outside our world for a couple of minutes. The wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. Accenture's results showed bookings up about four percent in local currency, with guidance held. Steady, not spectacular."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fair snapshot of how carefully big companies are spending on technology right now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Markets. Wall Street had an enormous day yesterday. The S&P five hundred rose three point two percent, the Nasdaq more than four, and the Dow over a thousand points, led by Nvidia, up nearly twelve percent, as AI stocks recovered recent losses."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And bond yields still rose. Investors love AI more than they fear rates, for now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Politics. Beyond water, the Prime Minister's ten-year plan includes sixty billion pounds for council housing, with the next wave of carbon capture and storage not going ahead. It also proposes replacing the House of Lords with an elected senate, capping long-distance rail fares and free bus travel for sixteen and seventeen year olds in England. The Prime Minister acknowledged it'll need spending cuts elsewhere. The Conservative leader called it a plan for ten years of tax rises."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Much of it needs legislation, so expect a long debate in twenty twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something lovely. NASA's OSIRIS-APEX spacecraft looked back at Earth from about ten million miles away and caught the glint of sunlight bouncing off our oceans. Scientists writing in Nature say the same trick could one day help find oceans on planets around other stars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The only reflection on water today that doesn't need a regulator."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's it for this week. Thanks to Priya and Marcus, and thanks for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Have a restful weekend. We're back on Monday."
+  }
+ ]
+}
