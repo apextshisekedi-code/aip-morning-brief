@@ -1,0 +1,491 @@
+{
+ "date": "2026-12-19",
+ "title": "AIP Morning Brief — 19 Dec — Annual evidence",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Saturday 19 December 2026\n\nGuests: Priya (regulation specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** Arizona's regulators approved an 11% rise in electricity rates for the state's biggest utility, APS, in a 3–2 vote that ran overnight after a 15-hour meeting. They also gave it a \"formula rate\", which lets it ask for smaller increases every year instead of every few years, in exchange for a lower allowed profit rate. For anyone selling planning software to utilities, this matters because a utility that has to justify its spending every year needs evidence every year.\n\n## Jargon buster\n- **Rate case:** the formal process where a utility asks its regulator to raise customer bills to cover its costs and investment, plus an allowed profit. It usually takes a year or more.\n- **Allowed return on equity (ROE):** the profit rate the regulator lets a utility earn on the money its shareholders have put in. APS asked for 10.7% and got 9.5%.\n- **Formula rate (in Arizona, the \"formula rate adjustment mechanism\"):** a set formula that lets a utility adjust its rates every year based on its actual costs, with the regulator checking each annual adjustment, instead of a full rate case every few years.\n- **Net revenue retention (NRR):** this year's recurring revenue from last year's customers, divided by what those same customers paid a year ago. Below 100% means the existing base shrank.\n- **PLM (product lifecycle management):** software that holds the full record of a manufactured product, including its designs, parts lists, versions and change history. It's the factory-world cousin of asset management software.\n\n## Stories\n\n### 1. Arizona approves an 11% APS rate rise and annual \"formula rates\", with a lower allowed return\n**Confidence: HIGH** (Reliability 5, Scope 4, Time sensitivity 4, Impact 4) · *Metrics touched: pipeline timing, deal size, win rate, pricing power*\n\n**What happened.** Late on Thursday 17 December, in a meeting that ran about 15 hours and finished overnight, the Arizona Corporation Commission voted 3–2 to approve an increase of about 11% (reported as 11.15%) for Arizona Public Service (APS), the state's largest electric utility, with about 1.5 million customers. APS had asked for 14.7%, more than $600m of extra revenue. The commission adopted the judge's recommended return on equity of 9.5%, against the 10.7% APS requested. APS's own filing puts the net extra revenue at about $370m a year. The average home will pay roughly $15–20 a month more from 1 January. Commissioners also approved APS's formula rate mechanism, which lets it ask for smaller adjustments every year, each still needing approval. An amendment to cap cumulative rises at 10% over five years failed. The commission also approved \"growth pays for growth\" protections so that very large new users, such as data centres, pay for the grid they need.\n\n**Background.** This is APS's third rate rise in about five years. The last one, approaching 10%, was less than three years ago. APS says demand could double in 10–15 years, largely from big new users like data centres. It argued that inflation, rising demand and \"regulatory lag\" (the gap between spending money and being allowed to recover it through bills) justified the request. Arizona adopted a formula-rate policy in 2024. UniSource's gas business was the first utility to use it, in February 2026. Opponents included the state's Attorney General, the residential consumer office, AARP, Walmart and Microsoft. The Attorney General had asked for the vote to wait until two newly elected commissioners take their seats in January, and the commission declined.\n\n**Why it matters (opinion).** The headline is the 11%, but the more important change is the formula rate. A utility on a full rate case every three years makes its big case for investment once per cycle. A utility on a formula rate effectively has to show its homework every year: what it spent, why, and what customers got for it. The judge explicitly lowered the allowed return *because* the formula gives APS faster cost recovery. That trade, lower profit rate in return for less lag, is spreading across US regulation. It also raises the value of systems that can show, year after year, why each project was chosen and what risk it reduces. Second-order effects: other Arizona utilities will push for the same treatment. Consumer groups in other states will cite the failed 10% cap. And because the vote was 3–2 against a backdrop of new commissioners arriving, rehearing requests and political pressure are likely. Rivals selling to US utilities will all pitch \"audit-ready capital planning\". Differentiation will come from proof, not slogans.\n\n- **Base:** Formula rates and trimmed ROEs keep spreading in fast-growing US states. Utilities keep investing but face more frequent scrutiny, which supports steady demand for planning and justification tools, with deals timed around annual filing cycles.\n- **Best:** Annual filings make defensible, repeatable prioritisation a must-have rather than a nice-to-have, which lifts win rates and deal sizes in US utilities over 2027 (illustrative: a few points of win rate).\n- **Worst:** An affordability backlash, a reconsideration under the new commission or appeals create uncertainty. Utilities hold discretionary IT spend until the dust settles, pushing some US starts back a quarter or two.\n\n**What to watch:** any rehearing or reconsideration requests once the new commissioners are seated in January. APS's first formula-rate filing. UniSource's pending 7.7% formula-rate request. Pinnacle West's (APS's parent) capital plan update with its full-year results in February.\n\n**What this means for us:** utilities moving to annual rate adjustments need annual evidence for their spending, which supports demand for planning software and argues for timing deals around each utility's filing calendar.\n\nSources: [Fox 10 Phoenix](https://www.fox10phoenix.com/news/aps-rate-hike-approved-arizona-electric-bills-rise-11-starting-jan-1) · [Copper Courier](https://coppercourier.com/news/politics/acc-approves-aps-rate-hike/) · [KJZZ on the judge's recommendation](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks) · [AZFamily](https://www.azfamily.com/2026/12/18/arizona-regulators-approve-aps-rate-increase-after-nearly-15-hour-meeting/) · [ByteWire](https://bytewire.news/arizona-regulators-approve-11-15-aps-rate-hike-and-formula-rates-after-15-hour-hearing/) · [Sierra Club (an opposing party)](https://www.sierraclub.org/press-releases/2026/12/yet-again-arizona-corporation-commission-sides-utility-its-rate-increase-and)\n\n### 2. Progress Software misses on revenue: deals slipped, cycles lengthened, and NRR is under 100%\n**Confidence: MEDIUM-HIGH** (Reliability 5, Scope 3, Time sensitivity 4, Impact 3) · *Metrics touched: forecast accuracy, pipeline conversion, NRR, sales cycle*\n\n**What happened.** Progress Software, a US infrastructure software company with about $1bn of revenue, pre-announced on 17 December that fiscal Q4 revenue (quarter to 30 November) would be about $288m, below its own $297–305m guidance. Full-year revenue was about $1,035m against guidance of $1,044–1,052m. It gave three reasons: late-quarter slippage of some deals into next year, a lower in-quarter close rate on certain products, and foreign-exchange headwinds. Annual recurring revenue (ARR) was about $1,152m including Domo, acquired in September. Excluding Domo it grew only about 1% in constant currency, and net revenue retention was 99% (98% including Domo). New CEO Loren Jarrett, in post since 1 December, cited \"lengthened sales cycles and increased scrutiny of spending by customers\". Profit and free cash flow came in *above* guidance (adjusted free cash flow about $291m). The shares closed down 21.7% at $29.16 on Friday, on a day the Nasdaq rose 1.9%.\n\n**Background.** Progress has grown mainly by buying mature software businesses and running them for cash. Its pitch to investors is steady, predictable recurring revenue, which is exactly why a revenue miss hurts so much. December is also when many enterprise buyers close their budgets, so late-quarter slippage is the classic symptom of tighter approval chains.\n\n**Why it matters (opinion).** Three lessons carry over to any enterprise SaaS finance team. First, the market punishes a miss on revenue far more than it rewards a beat on margin and cash. Second, NRR just under 100% tells you the existing base is no longer growing on its own, so every dollar of growth must come from new logos, which are the deals most exposed to longer cycles. Third, \"slipped, not lost\" is only reassuring if the deals actually close next quarter. Second-order effect: expect other software firms with November or December year-ends to guide more cautiously in January, and buyers to keep pushing for longer approval chains and ramped or phased contracts.\n\n- **Base:** Enterprise buyers stay cautious into Q1 2027. Cycles run a little longer and more deals need CFO sign-off, but decision-critical software still gets bought.\n- **Best:** Slipped deals close in January as budgets reset, and Progress-style misses prove to be timing, not demand (watch its 19 January call).\n- **Worst:** \"Scrutiny of spending\" spreads into renewals, so NRR across mid-market enterprise software drifts below 100% and late-quarter slippage becomes the norm, hurting forecast accuracy.\n\n**What to watch:** Progress's full results and FY27 outlook on 19 January 2027, and whether peers with similar year-ends pre-announce.\n\n**What this means for us:** treat late-quarter deals as at-risk in the forecast, track slipped deals separately from lost ones, and report ARR in constant currency so FX doesn't hide or flatter the trend.\n\nSources: [Progress Software preliminary results](https://investors.progress.com/news-releases/news-release-details/progress-software-announces-preliminary-fourth-quarter-and) · [24/7 Wall St.](https://247wallst.com/investing/2026/12/18/progress-software-stock-crashes-18-after-hours-on-a-revenue-miss/) · [Benzinga](https://www.benzinga.com/markets/guidance/26/12/64286770/why-is-progress-software-stock-sinking-friday) · [MLQ (closing price)](https://mlq.ai/news/progress-software-sinks-22-after-warning-q4-revenue-will-miss-guidance/)\n\n### 3. Renesas pays $2.25bn (about 13 times revenue) for Aras, as industrial companies keep buying lifecycle data platforms\n**Confidence: MEDIUM** (Reliability 5, Scope 3, Time sensitivity 2, Impact 3) · *Metrics touched: valuation benchmarks, competitive landscape, partnerships*\n\n**What happened.** Japanese chipmaker Renesas agreed on 17 December to buy Aras, a product lifecycle management (PLM) software company, from private equity firm GI Partners for $2.25bn in cash. Aras had $175m of revenue in 2025 and more than 500 customers across automotive, manufacturing and medical devices. That works out at roughly 13 times revenue (analysts' arithmetic, not a company figure). Closing is expected in the first half of 2027. Renesas will connect Aras to Altium, the circuit-board design software it bought earlier, to build a \"digital thread\": one connected record of a product from design to manufacturing.\n\n**Background.** This is the second industrial owner buying lifecycle software this autumn. In October, Schneider Electric agreed to buy PTC for $22.6bn. Schneider already owns AVEVA and has a stake in Cognite, both of which sell industrial data and asset software. For comparison, median listed vertical SaaS traded at about 2.1 times next-12-months revenue as of 17 December (Multiples.vc). So the price says buyers will pay a big premium for a platform that holds years of trusted, structured engineering data.\n\n**Why it matters (opinion).** The common thread is data, not features. An AI agent can draft a report, but it can't invent fifteen years of governed records of what was built, changed and approved. Asset investment planning has the same kind of moat: years of asset condition, risk scores, decisions and outcomes. Second-order effects: more industrial and engineering groups (Schneider, Siemens, Hexagon, Bentley and others) may want to own the \"system of record\" for physical assets. Customers will ask harder questions about openness and data portability when their vendor changes hands. Valuations will split even further between software that owns hard-to-replace data and \"seat-based\" tools.\n\n- **Base:** More mid-sized industrial software deals in 2027 at premium multiples for data-rich platforms. Little direct change to AIP competition near term.\n- **Best:** The premium for \"system of record\" assets supports the valuation case for specialist asset planning software and makes partnerships with data platforms more attractive (illustrative).\n- **Worst:** A large industrial group bundles lifecycle, operations and asset planning into one platform deal, putting pressure on standalone pricing and win rates in big accounts.\n\n**What to watch:** regulatory approval and close (H1 2027). Whether Schneider–PTC closes on schedule (Q3 2027). Any further take-outs of asset or engineering data platforms.\n\n**What this means for us:** buyers are paying for owned, trusted asset data, so make data openness, history and integration a central part of the value story and of how we defend price.\n\nSources: [Renesas/Aras announcement via Yahoo Finance](https://finance.yahoo.com/technology/articles/renesas-acquire-aras-connect-product-030000933.html) · [Startup Fortune](https://startupfortune.com/renesas-agrees-to-buy-aras-the-plm-software-maker-from-gi-partners/) · [Beyond PLM analysis](https://beyondplm.com/2026/12/18/renesas-aras-acquisition-plm-data-platform-ai) · [Constellation Research on Schneider–PTC](https://www.constellationr.com/insights/news/schneider-electric-buys-ptc-226-billion-it-eyes-industrial-ai-energy-data-flywheel) · [Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples)\n\n## Industry 101: the allowed return on equity, and the \"lag for return\" trade\nA regulated utility can't set its own prices, so the regulator decides how much profit it may earn. It does that by setting an allowed **return on equity (ROE)**: a percentage applied to the part of the utility's investment funded by shareholders. **Example:** a utility has $10bn of assets in its \"rate base\", half funded by shareholders. At a 10% allowed ROE, it may earn up to $500m a year of profit through bills. At 9.5%, that falls to $475m: $25m less every year. Regulators set the number by looking at what investors could earn elsewhere at similar risk (government bond yields plus a risk premium) and what other regulators allow. Here's the subtlety Arizona just showed: **risk affects the return.** A formula rate lets the utility recover costs faster and more predictably, so it is less risky to own, so the regulator trims the return. For software sellers, the takeaway is that a utility with a lower return and annual scrutiny cares even more about getting each dollar of capital approved, which is exactly the problem planning tools solve.\n\n## Macro & SaaS pulse\n- **Fed:** under Chair Kevin Warsh, the Federal Reserve is weighing an overhaul or even an end to the \"dot plot\" of officials' rate forecasts, with task forces due to report at the January meeting. The 10-year Treasury yield ended the week near 4.98%. [Vista Partners weekly summary](https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/) · [The Star](https://www.thestar.com.my/business/business-news/2026/12/10/fed039s-warsh-signals-dot-plot039s-days-are-numbered)\n- **UK:** November retail sales rose 0.3% against an expected 0.3% fall, a day after the Bank of England's 5–4 hold. Sterling hovered around $1.28. [FXStreet](https://www.fxstreet.com/news/british-pound-appreciates-above-12800-amid-unexpected-uk-retail-sales-growth-202612180726)\n- **Software dispersion:** on the day Progress fell 22%, cybersecurity rallied (CrowdStrike and Zscaler both +7.4%) and the Nasdaq rose 1.9%. Investors are rewarding perceived AI winners and punishing slow growers. [Vista Partners](https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/)\n- **Data-centre tariffs:** Colorado regulators approved Xcel Energy's large-load tariff, lowering the threshold to 25 megawatts and adding a $2 per megawatt-hour charge, another \"growth pays for growth\" rule. [mGrid](https://mgrid.org/2026/12/14/colorado-regulators-approve-xcels-large-load-tariff-cut-the-threshold-to-25-mw-and-set-a-2-per-mwh-charge/)\n- **Diary:** PJM capacity auction results Tuesday 22 December. Progress Software's full results 19 January. Bank of England next decides in early February.\n\n## Takeaways for the business\n1. **[CFO/Finance]** Progress shows how quickly late-quarter slippage turns into a revenue miss. *Ask:* in the year-end forecast, split \"slipped\" from \"lost\", put a probability haircut on deals that depend on December sign-offs, and show ARR in constant currency alongside reported.\n2. **[Sales]** Talking point for utility accounts: \"Arizona just moved its biggest utility to annual rate adjustments with a lower allowed return. If you justify spending every year, you need a repeatable, auditable way to rank projects every year.\" *Action:* map which target utilities are on, or applying for, formula rates or multi-year plans, and align outreach to their filing calendars.\n3. **[Marketing]** The Renesas–Aras and Schneider–PTC deals show buyers paying for owned, trusted data. *Action:* build a campaign around \"your asset decisions are your evidence\": the decision history, risk scores and outcomes a planning system accumulates, and how they support annual regulatory scrutiny.\n4. **[Pricing/Deal desk]** With customers citing \"scrutiny of spending\", expect more requests for ramped or phased contracts. *Action:* agree guardrails now: maximum ramp length, minimum first-year value, and how ramped ARR is reported, so ramps don't become hidden discounts (see SaaS School).\n\n## SaaS School: ramped deals\n**What it is.** A ramped deal is a multi-year contract where the annual price steps up over time, for example because the customer rolls the software out to more regions or users in stages. The customer commits to the whole schedule at signing.\n\n**How it's calculated (in words).** Write down each year's contracted price. ARR today is the price for the current year only, not the average and not the final year. The future step-ups are contracted, so they sit in RPO (remaining performance obligations), and they turn into ARR only when each step starts. Under the accounting rules, recognised revenue is usually spread more evenly over the contract when the customer gets the same service throughout. That can make recognised revenue differ from the year-one ARR.\n\n**Worked example (illustrative, fictional company).** GridWise Software signs a three-year deal with a fictional water utility: $100k in year 1, $200k in year 2 and $300k in year 3, a total contract value (TCV) of $600k. Average annual value is $200k.\n- On day one, GridWise reports **$100k of ARR**, and $500k of future value sits in RPO.\n- In year 2, ARR steps up to $200k. That +$100k shows up as **expansion** in the net new ARR bridge, even though no new selling happened.\n- If GridWise booked \"ARR\" at the $200k average, it would overstate today's run-rate by $100k. Booking it at the $300k final year would overstate it by $200k.\n- The trap: in year 2, NRR looks strong because of a step-up agreed two years earlier, which tells you nothing about how happy the customer is today.\n\n**What good looks like.** There's no single public benchmark for ramp share. Good practice (qualitative) is to keep ramps short (two to three steps), tie each step to a real deployment milestone, disclose \"contracted step-ups\" separately from organic expansion, and keep year-one value high enough to cover the cost of implementation.\n\n**Why the CFO cares and common traps.** Ramps help close deals when buyers are cautious, but they push value into the future and can flatter later NRR. Traps: counting the average or final-year price as ARR. Treating contracted step-ups as \"earned\" expansion in board reporting. Ramps that are really discounts in disguise (a cheap year one with no real deployment reason). Forgetting that a customer who churns before the step-ups never pays them.\n\n**Link to today's news.** Progress cited \"scrutiny of spending\" and longer cycles. That's exactly when buyers ask to start small and pay more later. And APS's formula rate is a ramp of sorts too: smaller, more frequent steps instead of one big jump, with the regulator checking each step.\n\n## The wider world\n- **Business:** Canadian IT services group CGI agreed to buy French consultancy Aubay for €80 a share in cash, a 42.6% premium and about €1bn in total, adding more than 9,500 staff and doubling its presence in Spain and Portugal. It's a sign of consolidation in IT services as clients shift spend towards AI work. [CP24](https://www.cp24.com/news/money/2026/12/17/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/)\n- **Finance & markets:** Wall Street finished a strong week. The S&P 500 rose 1.46% on Friday to 7,301 after a 3.2% jump on Thursday, and the Nasdaq gained about 5% for the week but is still more than 11% below its record. The 10-year Treasury yield stayed near 5%, so borrowing costs remain high even as shares recover. [Vista Partners](https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/)\n- **Politics & world:** the US Congress overrode a presidential veto for the first time in President Trump's second term. The House voted 415–5 and the Senate 98–1 to enact a second Epstein files transparency law, which lets victims, members of Congress and state attorneys general sue the Justice Department over withheld records. [Axios](https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress)\n- **Good to know:** SpaceX's next Starship test flight could launch as early as Sunday 20 December, pending approval. It aims to bring back both stages of the giant rocket, a step towards fully reusable heavy launch. [Advanced Television](https://www.advanced-television.com/2026/12/14/next-starship-launch-on-dec-20/) · [Fox Weather](https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi)\n\n## Sources\n- Arizona/APS: [Fox 10](https://www.fox10phoenix.com/news/aps-rate-hike-approved-arizona-electric-bills-rise-11-starting-jan-1), [Copper Courier](https://coppercourier.com/news/politics/acc-approves-aps-rate-hike/), [KJZZ](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks), [AZFamily](https://www.azfamily.com/2026/12/18/arizona-regulators-approve-aps-rate-increase-after-nearly-15-hour-meeting/), [ByteWire](https://bytewire.news/arizona-regulators-approve-11-15-aps-rate-hike-and-formula-rates-after-15-hour-hearing/), [Sierra Club](https://www.sierraclub.org/press-releases/2026/12/yet-again-arizona-corporation-commission-sides-utility-its-rate-increase-and)\n- Progress Software: [company release](https://investors.progress.com/news-releases/news-release-details/progress-software-announces-preliminary-fourth-quarter-and), [24/7 Wall St.](https://247wallst.com/investing/2026/12/18/progress-software-stock-crashes-18-after-hours-on-a-revenue-miss/), [Benzinga](https://www.benzinga.com/markets/guidance/26/12/64286770/why-is-progress-software-stock-sinking-friday), [MLQ](https://mlq.ai/news/progress-software-sinks-22-after-warning-q4-revenue-will-miss-guidance/)\n- Renesas/Aras: [announcement](https://finance.yahoo.com/technology/articles/renesas-acquire-aras-connect-product-030000933.html), [Startup Fortune](https://startupfortune.com/renesas-agrees-to-buy-aras-the-plm-software-maker-from-gi-partners/), [Beyond PLM](https://beyondplm.com/2026/12/18/renesas-aras-acquisition-plm-data-platform-ai), [Constellation Research](https://www.constellationr.com/insights/news/schneider-electric-buys-ptc-226-billion-it-eyes-industrial-ai-energy-data-flywheel)\n- Macro/markets: [Vista Partners](https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/), [The Star](https://www.thestar.com.my/business/business-news/2026/12/10/fed039s-warsh-signals-dot-plot039s-days-are-numbered), [FXStreet](https://www.fxstreet.com/news/british-pound-appreciates-above-12800-amid-unexpected-uk-retail-sales-growth-202612180726), [mGrid](https://mgrid.org/2026/12/14/colorado-regulators-approve-xcels-large-load-tariff-cut-the-threshold-to-25-mw-and-set-a-2-per-mwh-charge/)\n- Wider world: [CP24](https://www.cp24.com/news/money/2026/12/17/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/), [Axios](https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress), [Advanced Television](https://www.advanced-television.com/2026/12/14/next-starship-launch-on-dec-20/)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Picture a hearing room in Phoenix, Arizona. It's well past midnight, more than five hundred people have signed up to speak, and each of them gets one minute."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And after about fifteen hours, five commissioners vote three to two to put up electricity bills for one and a half million customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's where we start. It's Saturday the nineteenth of December, I'm Maya, with Jordan, and you're listening to the AIP Morning Brief."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good morning. The eleven percent rise is the headline, but the bigger change is in how Arizona will regulate its biggest utility from now on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, joins us for that. Later Sofia, our enterprise software analyst, helps with a software company that missed its numbers and a chipmaker paying a striking price for some data. And in SaaS School, Jordan explains ramped deals."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Contracts that start small and step up. Very seasonal, as it turns out."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Arizona. On Thursday the Arizona Corporation Commission, the state's utility regulator, started a meeting on the rate case for Arizona Public Service, known as A P S. It finished overnight with a three to two vote approving an increase of about eleven percent from the first of January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A P S had asked for nearly fifteen percent, more than six hundred million dollars a year. An administrative judge recommended eleven, and that's essentially what the commission gave it. A P S's own filing puts the extra revenue at about three hundred and seventy million dollars a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we go on, Jordan, what is a rate case, for anyone who's never sat through one?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's how a regulated utility asks permission to change its prices. It can't just raise bills like a normal company. It files a huge case showing its costs and what it plans to invest, the regulator and other parties pick it apart, often for over a year, and then a decision sets what customers pay."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this one had a twist. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. The twist is something called a formula rate. Normally A P S would come back for a full rate case every few years. Under a formula rate it can ask for smaller adjustments every year, based on its actual costs, using a formula agreed in advance. Each adjustment still needs the commission's approval."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So instead of one big jump every three years, smaller steps every year."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Arizona adopted a policy allowing this in twenty twenty-four, and a gas utility, UniSource, became the first to use it earlier this year. A P S is now the big one. There was an amendment to cap total increases at ten percent over five years. It failed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's what the opponents were most worried about. It wasn't a small group either. The state's Attorney General, the residential consumer office, AARP, Walmart and, interestingly, Microsoft all opposed parts of this."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Microsoft? Why would a tech company care about Arizona electricity rates?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the very large users, the data centres, are a big part of this story. A P S says demand on its system could double in ten to fifteen years, much of it from large new customers. The commission approved what it calls growth pays for growth protections, meaning those big users should pay for the grid built for them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's where I need the Industry 101 bit. The commission also cut A P S's allowed return. What does allowed return actually mean?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's the profit rate the regulator lets a utility earn on the money its shareholders have invested. A P S asked for ten point seven percent and got nine point five."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Sure. Imagine a utility with ten billion dollars of assets, half paid for by shareholders. At a ten percent allowed return, it can earn up to five hundred million dollars a year of profit through bills. At nine and a half percent, that's four hundred and seventy-five million. Twenty-five million dollars less, every year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how does the regulator pick the number? It sounds a bit arbitrary."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's meant to be what investors could earn elsewhere for similar risk. Regulators look at government bond yields, add a premium for the risk of owning a utility, and compare with what other states allow. And here's the subtle part: the judge lowered the return partly because of the formula rate."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Because?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the formula lets A P S recover its costs faster and more predictably. Less waiting, less risk for shareholders, so a lower return. Think of it as a trade: less lag in exchange for a lower return."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is why I think the formula rate matters more than the eleven percent. Under a three-year cycle, the utility makes its big argument for investment once. Under a formula rate, it's effectively showing its homework every single year. What did we spend, why that project and not another, what did customers get for it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does that matter to a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because asset investment planning software exists to answer exactly those questions: which projects, in which order, and what risk each one reduces. If you need that answer once every three years, you might do it in spreadsheets. If you need it every year, with lower returns and closer scrutiny, a repeatable, auditable system looks a lot more valuable."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little there, Jordan. Formula rates can also mean lighter scrutiny. Critics in Arizona argue the annual reviews will be quicker and less detailed than a full rate case. So the evidence bar might actually be lower in any single year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. But it's lighter scrutiny more often, and with a commission that's clearly under political pressure. I'd still rather have the evidence ready."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "On that we agree. And the politics matter. Two newly elected commissioners take office in January. The Attorney General asked for the vote to wait for them, and the commission said no. So expect requests to reconsider, and possibly appeals."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how confident are you, and what are the scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the direction. The base case is that formula rates and slightly lower returns keep spreading in fast-growing US states, utilities keep investing, and demand for justification tools holds steady, with deals timed around each utility's filing calendar. The best case is that annual filings make defensible prioritisation a must-have, lifting win rates over twenty twenty-seven. Call that illustrative."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And the worst case is the politics. A backlash, a reconsideration, appeals, and utilities freezing discretionary spending, including software, until things settle. That could push some starts back a quarter or two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Any rehearing requests once the new commissioners are seated. A P S's first annual formula filing. And UniSource's pending seven point seven percent formula request, which will show how hard the commission looks at these in practice."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, in one line, Jordan, for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities moving to annual rate adjustments need annual evidence for their spending. That supports demand for planning software, and it means we should know each customer's filing calendar as well as our own quarter-ends."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two is about one of those quarter-ends. Sofia, welcome."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, Maya. Good to be here."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Progress Software is a US company with about a billion dollars a year of revenue. On Thursday evening it warned that its fourth-quarter revenue would be about two hundred and eighty-eight million dollars, below its own forecast of two hundred and ninety-seven to three hundred and five. The shares fell almost twenty-two percent on Friday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "On a day the Nasdaq rose nearly two percent, so this was about Progress, not the market."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But hang on, they beat on profit and cash flow. Why such a big fall?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because Progress sells predictability. It buys mature software businesses and runs them for steady revenue and cash. Missing your own revenue guidance, in your final quarter, a few weeks after a new chief executive starts, breaks that story. The market cares much more about the top line than about a few cents of extra profit."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What reasons did they give?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Three. Some deals slipped late in the quarter into next year. They closed fewer deals than expected on certain products. And foreign exchange hurt. The new chief executive talked about lengthened sales cycles and increased scrutiny of spending by customers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the number I'd circle is net revenue retention, ninety-nine percent. Excluding the business they bought in September, recurring revenue grew about one percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Ninety-nine sounds fine to me. Almost a hundred."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's just under the line that matters. Net revenue retention takes last year's customers and asks: are they paying you more or less now, after upsells, downgrades and cancellations? Below a hundred means the existing base is shrinking slightly. So every bit of growth has to come from new customers."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And new customer deals are exactly the ones most exposed to longer cycles and extra sign-offs. That's the squeeze."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, is this a Progress problem, or something wider?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Some of each. Progress sells fairly mature infrastructure software, the kind buyers can postpone. But the language, scrutiny of spending and longer cycles, is what we're hearing across enterprise software this winter. Buyers are adding approval steps, often a finance sign-off, and December budget deadlines make late slippage more likely."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And software is splitting. The same day, cybersecurity names rose seven percent. Investors reward what looks essential and punish slow growth hard."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Which is a lesson for any vertical software company. If your product sits in the must-have column, buyers stretch the cycle but still buy. If it sits in the nice-to-have column, the deal slips."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence and scenarios, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium to high on the read-across. The base case is that buyers stay cautious into the first quarter of next year, cycles run a bit longer and more deals need sign-off from the buyer's finance chief, but decision-critical software still gets bought. The best case is these slipped deals close in January when budgets reset, and it proves to be timing. The worst case is that scrutiny spreads into renewals and retention drifts below a hundred percent more widely."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the date to watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Progress gives full results and next year's outlook on the nineteenth of January. Also watch whether other software companies with similar year-ends warn early."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does this mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Treat late-quarter deals as at risk in the forecast, track slipped deals separately from lost ones, and show recurring revenue in constant currency so exchange rates don't hide the real trend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, stay with us for story three. A Japanese chipmaker, Renesas, agreed on Thursday to buy Aras, a software company, for two point two five billion dollars in cash. Aras had about one hundred and seventy-five million dollars of revenue last year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's roughly thirteen times revenue. For comparison, the median listed vertical software company currently trades at about two times next year's revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thirteen versus two. What on earth does Aras do?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It makes product lifecycle management software, P L M for short. It's the master record of a manufactured product: the designs, the parts lists, every version, every change and who approved it. Think of it as the factory-world cousin of asset management software. Instead of pipes and substations, it's car parts and medical devices."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why would a chipmaker want that?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Renesas already bought Altium, which makes circuit-board design software. Aras extends that into what the industry calls a digital thread, one connected record of a product from design through manufacturing. And this isn't the only deal. In October, Schneider Electric agreed to buy P T C, a much bigger player in this space, for twenty-two point six billion dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the pattern is industrial companies buying the software that holds the system of record."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why pay so much for records, though? Surely A I can generate a lot of this now."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's the point. A I can write a report, but it can't invent fifteen years of trusted records of what was built, changed and approved. That history is the moat. And A I agents are only as useful as the data underneath them, so whoever owns that data owns the valuable bit."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Same logic applies in asset investment planning. Years of asset condition data, risk scores, decisions and what happened afterwards. That's hard to replace."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd add a caution, though. When an industrial giant buys a neutral software vendor, customers start asking whether it'll stay open to other systems, or quietly favour the new owner's products. Openness becomes a selling point for everyone else."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at medium confidence for us. It doesn't change anything in the market tomorrow. The base case is more mid-sized deals for data-rich industrial software at premium prices. The best case is that the premium supports the value of specialist asset planning software and makes partnerships with data platforms more attractive. The worst case is a big industrial group bundling operations, lifecycle and planning software into one platform deal and squeezing standalone pricing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what to watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Regulatory approval, with closing expected in the first half of next year, and whether Schneider and P T C close on schedule in the third quarter. If another asset data platform gets bought in the meantime, that's a pattern, not a coincidence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thank you both. Enjoy the weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, the one line?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Buyers are paying for owned, trusted asset data, so data openness, history and integration should sit at the centre of the value story, and of how we defend price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now a quick pulse. Jordan, rates."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Federal Reserve, under Chair Kevin Warsh, is weighing a major overhaul of its dot plot, the chart of officials' rate forecasts, with task forces due to report in January. Meanwhile the ten-year US Treasury yield finished the week near five percent, so borrowing stays expensive for utilities."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In the U K, November retail sales rose point three percent when economists expected a fall, a day after the Bank of England's five to four hold. Sterling is around a dollar twenty-eight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And Colorado's regulator approved a large-load tariff for Xcel Energy, cutting the threshold to twenty-five megawatts. Another growth pays for growth rule, like the one in Arizona."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In the diary: the results of P J M's capacity auction, the big power market covering thirteen US states, are due on Tuesday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the C F O and finance: Progress shows how fast late slippage turns into a miss. In the year-end forecast, separate slipped deals from lost ones, put a probability haircut on anything waiting for a December signature, and show recurring revenue in constant currency next to the reported figure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Practical version: one extra column in the forecast. Slipped, lost or live."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, a talking point for utility accounts: Arizona just moved its biggest utility to annual rate adjustments with a lower allowed return. If you justify spending every year, you need a repeatable, auditable way to rank projects every year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add: map which target utilities are on formula rates or applying for them, and line up outreach with their filing dates."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing: the Renesas and Schneider deals show buyers paying for trusted data. A campaign idea is your asset decisions are your evidence. The decision history a planning system builds up becomes the support for every annual regulatory review."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for the deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes, for pricing and the deal desk. With customers citing scrutiny of spending, expect more requests for contracts that start small and step up. Agree the guardrails now, so a ramp doesn't turn into a hidden discount. Which brings us neatly to SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Ramped deals. Start from the beginning."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A ramped deal is a multi-year contract where the price steps up each year, usually because the customer rolls the software out in stages. The key is that the customer commits to the whole schedule when they sign."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, GridWise Software, signs a three-year deal with a water utility. One hundred thousand dollars in year one, two hundred thousand in year two, three hundred thousand in year three. Six hundred thousand in total, so the average is two hundred thousand a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what's the annual recurring revenue on day one? Two hundred thousand, the average?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the trap. It's one hundred thousand. Recurring revenue should reflect what the customer is paying right now. The other five hundred thousand is contracted but in the future, so it sits in what's called remaining performance obligations, the signed backlog."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And when year two starts?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Recurring revenue steps up to two hundred thousand. In the bridge that explains how recurring revenue changed, that extra hundred thousand shows up as expansion, even though nobody sold anything new that year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So retention looks great in year two, but it was decided two years earlier."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. A strong retention number could just be old step-ups coming through. That's why good companies disclose contracted step-ups separately from genuine upsell. And one more wrinkle: the accounting revenue is often spread more evenly across the contract, so recognised revenue in year one can be higher than the recurring revenue figure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no single public benchmark I'd quote for how much of a book should be ramped. Good practice is short ramps, two or three steps, each tied to a real rollout milestone, and a first year big enough to cover the cost of implementation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does the C F O care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Ramps help close deals when buyers are cautious, which is exactly the Progress environment. But they push value into the future, they can flatter later retention, and if the customer leaves before the steps, you never see that money. The classic mistakes are booking the average or the final year as recurring revenue, and a cheap year one with no real reason behind it, which is just a discount."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there's a link to Arizona, isn't there?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There is. A formula rate is a sort of ramp: smaller, more frequent steps instead of one big jump, with the regulator checking each one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, time to change gear. Here's what else is happening in the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, Canadian I T services group C G I agreed to buy French consultancy Aubay for about one billion euros, a forty-two point six percent premium, adding over nine and a half thousand staff."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Consultancies are consolidating as clients shift spending towards A I projects."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, Wall Street had a strong week. The S and P five hundred rose nearly one and a half percent on Friday after more than three percent on Thursday, though the Nasdaq is still more than eleven percent below its record."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And with the ten-year yield near five percent, shares are recovering while borrowing stays expensive. That's an unusual combination."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In politics, the US Congress overrode a presidential veto for the first time in President Trump's second term. The House voted four hundred and fifteen to five and the Senate ninety-eight to one to enact a second Epstein files transparency law. It lets victims, members of Congress and state attorneys general sue the Justice Department over withheld records."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Overrides are rare. Axios counts ten since the Reagan years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, good to know. SpaceX's next Starship test flight could launch as early as Sunday, pending approval, and it aims to bring back both stages of the rocket."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Catching a rocket that size still sounds made up. If it works, fully reusable rockets get much closer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for this Saturday. Thanks for spending part of your weekend with us, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Always. See you on Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Enjoy the weekend, everyone."
+  }
+ ]
+}
