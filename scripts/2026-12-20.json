@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-20",
+ "title": "AIP Morning Brief — 20 Dec — The grid that may run short",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Sunday 20 December 2026\n\nGuests: Marcus (capital markets specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** America's biggest grid operator, PJM, warned this week that it may have to cut power to data centres in the Washington area next summer to avoid rolling blackouts, while all 13 of its states (plus DC) asked the federal regulator to overhaul how PJM is run. On Tuesday it publishes another capacity auction expected to clear at the price cap and fall short again, and the cost and \"who pays\" fight that follows will shape how hard US regulators push back on utility spending in 2027.\n\n*A quiet weekend for fresh news, so today goes deeper on the week's most important threads and what's coming next week.*\n\n## Jargon buster\n- **Grid operator (RTO/ISO):** a non-profit body that runs the high-voltage grid and the wholesale power markets across a region. It plans and dispatches but owns no wires. PJM is the biggest in the US, covering 13 states and DC (about 67 million people).\n- **Capacity auction:** an auction in which the grid operator pays power plants (and some batteries and demand cuts) to promise they'll be available years ahead. The cost ends up on customers' bills.\n- **Transmission vs distribution:** transmission is the motorway network of high-voltage lines that moves power long distances; distribution is the local roads that carry it to homes and businesses.\n- **Rate base:** the value of the assets a regulated utility has invested in and is allowed to earn a return on. Growing it is how a utility grows its profits.\n- **CAC payback:** how many months of gross profit from new customers it takes to earn back what you spent on sales and marketing to win them.\n\n## Stories\n\n### 1. PJM warns of possible data-centre power cuts next summer as all 13 states challenge its governance; auction results due Tuesday\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 5 · Impact 4; average 4.5) · *Metrics touched: US pipeline timing, deal size, win rate, customer affordability pressure*\n\n**What happened and background.** On Wednesday 16 December PJM warned that parts of Maryland, Northern Virginia and Washington DC could face controlled outages as early as summer 2027 if supply runs short on the hottest days. It wants a dependable way to cut power to new large users such as data centres, or move them onto their own back-up generation, before households lose power; today it can only do that under emergency federal orders. PJM stresses this is a last resort and nothing is scheduled. About 400 generation projects (nearly 47GW) have signed grid-connection agreements but aren't yet running, and critical transmission projects are running three or more years late. The same day, all 13 PJM states and DC filed a complaint at FERC (the US federal energy regulator) asking for a formal state role in PJM's governance and the right to file their own market rules. On Tuesday 22 December PJM publishes its capacity auction for June 2029 to May 2030. Analysts and PJM's market monitor expect it to clear at the cap (about $325–338 per megawatt-day depending on the measure used) and fall short of the reliability target for a third time. The last auction (July, for 2028/29) cost $16.4bn and came up 6,831MW short. Consumer advocates in several states estimate this one could add $5–10bn to bills.\n\n**Why it matters (opinion).** This is one market, but it's where the US \"AI load meets affordability\" collision is most visible. Three effects matter for asset-planning software. First, the fix PJM itself names is \"get the transmission and generation built\", which means more wires capex and more pressure on delivery. Second, as wholesale costs climb, state regulators have less room on the bill for everything else, so they will scrutinise utility wires plans harder: expect more \"prove the need\" trims of the kind we saw in Illinois and Arizona this month. Third, the \"who pays\" fight (data centres or households) is pushing regulators towards cost rules that need project-by-project evidence. Our markets guest, Marcus, sees the auction as mostly priced in and argues the bigger signal is the states' governance push. Jordan thinks Tuesday's number will still be the headline that drives January's rate-case politics.\n\n- **Base:** The auction clears at or near the cap and short again. Utility wires spending in PJM states continues, but rate cases face tougher affordability scrutiny and software decisions there take a little longer.\n- **Best:** States and FERC move towards \"causer pays\" cost rules and faster transmission approvals, so utilities need defensible project-by-project prioritisation and PJM-region demand for planning tools rises in 2027 (illustrative).\n- **Worst:** Bill shock plus a drawn-out governance fight freezes decisions; regulators squeeze utility operating budgets, including software, and PJM-state deals slip by one or two quarters.\n\n**What to watch:** auction results Tuesday 22 December; PJM's market-reform workshop on 21 December; PJM's revised large-load filing, planned for the end of January; FERC's response to the states' complaint; whether the May 2027 auction is delayed.\n\n**What this means for us:** expect PJM-state utilities to face harder questions on every dollar of wires spending in 2027, which supports demand for tools that prove the need but could add a quarter to some decision cycles.\n\nSources: [Utility Dive — states' FERC complaint](https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/) · [Company Chronicle — PJM outage warning](https://thecompanychronicle.com/story/pjm-data-center-power-cuts-maryland-virginia-dc-summer-2027) · [Yahoo/AP — PJM may cut data-centre power](https://www.yahoo.com/news/us/articles/america-largest-grid-operator-may-173248124.html) · [Latitude Media — auction preview](https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/) · [Pennsylvania Capital-Star — auction costs](https://www.newsfromthestates.com/node/442255) · [PJM — 2028/29 auction results](https://insidelines.pjm.com/pjm-capacity-auction-procures-138318-mw-of-generation-resources-as-work-continues-to-address-growing-electricity-demand/) · [Modo Energy — shortfall and backstop](https://modoenergy.com/research/en/pjm-capacity-auction-shortfall-reliability-fixes-backstop-eit)\n\n### 2. Capex plans keep rising, especially for transmission, while regulators keep trimming the bill\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 3 · Impact 3; average 3.5) · *Metrics touched: pipeline (US mid-size utilities), deal size, pricing power*\n\n**What happened and background.** On Thursday 17 December Otter Tail Corporation, a mid-sized Midwest utility group, raised its five-year capital plan to $2.4bn for 2027–31, 18% more than its previous plan. The increase is mainly large regional transmission projects; its utility expects about 10% a year rate base growth, with another $850m of possible projects not yet in the plan, and no new shares needed. It follows WEC Energy's $10bn increase to $47.5bn (4 December, driven by Microsoft and other data-centre load) and MDU Resources' 12% increase (November). On the same day as Otter Tail's update, Pennsylvania's regulator voted 5–0 to give UGI's electric business a $13.2m (9.08%) increase against the $17.3m (11.89%) it asked for, about three-quarters of the ask. And on 16 December Georgia's regulator unanimously approved a settlement that makes large users such as data centres pay a bigger share of some costs from 2027, deferring the bigger questions to Georgia Power's 2028 rate case.\n\n**Why it matters (opinion).** The pattern is now consistent: utilities plan to spend more, the extra money is tilting towards transmission and growth, and regulators approve most but not all of what's asked. That gap between \"what we want to build\" and \"what we're allowed to charge\" is exactly where portfolio prioritisation earns its keep. Smaller utilities like Otter Tail and UGI matter too: they're numerous, and their plans are now big enough to justify proper planning tools.\n\n- **Base:** Utilities keep lifting five-year plans (transmission-heavy) while regulators award roughly 70–80% of requested increases; demand for prioritisation stays steady.\n- **Best:** The plan-versus-approval gap makes evidence-based prioritisation a must-have, lifting deal sizes at transmission-heavy utilities (illustrative).\n- **Worst:** Affordability backlash means trims land on operating budgets, including IT, and smaller utilities defer software projects.\n\n**What to watch:** Q4 results season in February, when most US utilities roll their five-year plans forward; ComEd's Illinois rate case in January; Georgia Power's 2028 rate case.\n\n**What this means for us:** more capex at more utilities widens the market, but buyers will need to show regulators value, so the ROI story has to be in the customer's language, not ours.\n\nSources: [Otter Tail — capital plan](https://www.financialcontent.com/article/bizwire-2026-12-17-otter-tail-corporation-announces-five-year-capital-investment-plan-totaling-24-billion) · [WEC 8-K summary](https://www.thefilingfool.com/filing/0000783325-26-000117) · [MDU — plan raised 12%](https://finance.yahoo.com/energy/articles/mdu-resources-raises-five-capital-171000881.html) · [PA PUC — UGI decision](https://www.firstnewsnowpa.com/puc-issues-decision-in-ugi-electric-rate-proceeding/) · [Georgia Recorder via Cobb Courier — Georgia PSC](https://cobbcountycourier.com/2026/12/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/)\n\n### 3. How incumbents are pricing AI: Bentley bundles core AI and charges only for heavy use, as markets reward usage pricing\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 2 · Impact 3; average 3.0) · *Metrics touched: pricing power, NRR/expansion, gross margin, win rate*\n\n**What happened and background.** At a Nasdaq investor conference in London (reported 8 December), Bentley Systems, which sells infrastructure engineering and asset analytics software, set out its AI pricing. Core AI features are included in normal subscriptions and its \"E365\" usage-based licences; customers pay a surcharge only when they go well beyond expected AI use. Its computer-vision asset analytics business is already charged for (it passed a $50m run rate in late 2025), and Bentley expects to start charging in 2027 for letting third-party AI agents work inside its software. Its ARR growth accelerated to 13% in Q3, with electric grid work a main driver, and management said the constraint in infrastructure is engineering capacity, not demand. Meanwhile, one analysis of 15 US software stocks found usage-priced names up about 33% this year to 8 December and seat-priced names down about 14% (a small, self-selected sample, so treat it as a signal rather than proof).\n\n**Why it matters (opinion, caveated).** Buyers are learning to expect AI \"in the box\". If a large incumbent bundles it, specialists will find it harder to charge a separate AI premium, but a usage meter for heavy or agent-driven use can become a new expansion line. The cost side matters too: AI compute lowers gross margin unless pricing covers it. Our software guest, Sofia, thinks the hybrid model (base included, meter above a threshold) will become the industry default; Jordan is more cautious about how quickly utilities, with fixed annual budgets, will accept variable bills.\n\n- **Base:** Incumbents bundle core AI and charge only for heavy use; buyers expect AI included at renewal, so AI adds little list-price uplift in 2027.\n- **Best:** Usage add-ons for heavy or agent-driven use create a new expansion line (illustrative: a point or two of NRR over time).\n- **Worst:** \"AI included\" becomes universal, erodes premium pricing, and compute costs dent gross margin.\n\n**What to watch:** Bentley's Q4 results (late February) for detail on AI charging; 2027 price-list changes from Hexagon, IBM and SAP; renewal conversations where buyers ask \"is AI included?\"\n\n**What this means for us:** have a clear, consistent answer on what AI is included and what's metered before buyers ask, and check AI compute costs are in the gross-margin forecast.\n\nSources: [Investing.com — Bentley at Nasdaq London conference](https://www.investing.com/news/transcripts/bentley-systems-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073053) · [FourWeekMBA — usage vs seat-priced stocks](https://fourweekmba.com/ai-usage-priced-software-up-32-8-in-2026-seat-apps-down-13-9/)\n\n## Industry 101: grid operators vs utilities, who does what\nThink of the US power system as a road network. The **utilities** own the roads: transmission utilities own the motorways (high-voltage lines) and distribution utilities own the local streets and the connections to your house. They build, maintain and replace those assets, and a regulator sets how much they can charge for them. The **grid operator** (an RTO or ISO, such as PJM) is the traffic-control centre: it owns almost nothing, but it decides minute by minute which power plants run, runs the wholesale markets (including the capacity auction), and plans which new regional motorways are needed. Simple example: PJM can decide a new high-voltage line is needed between Ohio and Maryland, but a utility actually builds and owns it, earns a return on it in its rate base, and recovers the cost through bills. For asset-planning software, the utility is the buyer, but the grid operator's plans, prices and warnings shape what that utility has to build and how hard it must justify it.\n\n## Macro & SaaS pulse\n- **US water funding:** the House approved the Water Resources Development Act on 16 December, authorising at least $23bn for 23 projects and reauthorising the clean water and drinking water state revolving funds (cheap loans for local water systems) for four years. It now goes to the Senate, and the money still depends on annual appropriations. [Rock Products](https://rockproducts.com/2026/12/18/house-approves-sam-graves-water-resources-development-act/) · [Construction Dive](https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/)\n- **Rates elsewhere:** the Bank of Canada raised its rate to 2.75% on 9 December and the Reserve Bank of Australia held at 3.6% while warning of hikes next year, so customers' borrowing costs are rising in CAD and AUD markets too. [Bank of Canada](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/) · [AMP](https://www.amp.com.au/resources/insights-hub/olivers-insights-rba-holds-rate-with-hawkish-tone)\n- **US inflation next:** November PCE inflation (the Fed's preferred measure) is due Wednesday 23 December; October was 3.8% headline and 3.3% core. [StockAnalysis](https://stockanalysis.com/news/us-pce-inflation-october-2026/)\n- **UK diary:** public finances for November on Tuesday 22 December at 7am. [GOV.UK](https://www.gov.uk/government/statistics/announcements/public-sector-finances-uk-november-2026)\n- **Diary:** PJM workshop Monday 21 December; PJM auction results Tuesday 22 December; US PCE Wednesday; Russia–Ukraine holiday ceasefire 24–26 December.\n\n## Takeaways for the business\n1. **[CFO/Finance]** US affordability pressure is now concentrated in PJM states, where wholesale costs are rising fast. *Ask:* add a sensitivity to the 2027 plan where US deals in PJM states take one quarter longer to close, and refresh it after Tuesday's auction result.\n2. **[Sales]** PJM's own answer to the shortage is \"get the transmission and generation built\", and utilities like Otter Tail are adding transmission to their plans. *Talking point for sellers:* \"Regulators are approving about three-quarters of what's asked. We help you decide which projects make the cut and show the evidence.\"\n3. **[Marketing]** The \"who pays for the grid\" debate (data centres versus households) is now national news. *Campaign angle:* a short explainer or webinar on building a project-by-project evidence pack for regulators, timed for January rate-case season.\n4. **[Pricing/Deal desk]** Large incumbents are bundling core AI and charging only for heavy use. *Ask:* agree one consistent answer to \"is AI included?\", decide whether any usage threshold applies, and make sure AI compute costs are reflected in deal margin.\n\n## SaaS School: CAC and CAC payback\n**What it is.** CAC (customer acquisition cost) is what you spend on sales and marketing to win new business. CAC payback is how many months of gross profit from that new business it takes to earn the spend back.\n\n**How it's calculated (in words).** Take sales and marketing spend for a period. Divide it by the new ARR won in that period multiplied by gross margin. That gives years; multiply by 12 for months. (Some companies use the previous quarter's spend, because deals won today were paid for earlier.)\n\n**Worked example (fictional \"Harbourline Software\", illustrative numbers).** In a quarter, Harbourline spends £3m on sales and marketing and wins £4m of new ARR. Its gross margin is 75%, so that new ARR produces £3m of gross profit a year. £3m spend ÷ £3m gross profit a year = 1 year, so CAC payback is 12 months. If a slower market stretches the same spend to win only £3m of new ARR, gross profit falls to £2.25m a year and payback lengthens to 16 months.\n\n**What good looks like.** One widely cited private-SaaS benchmark ties the target to retention: companies with net revenue retention below 100% should aim for payback under 12 months; those at 100–120% can accept 12–18 months ([Growth Unhinged](https://growthunhinged.com/p/your-guide-to-cac-payback-period), based on a survey of 660 private SaaS companies). Enterprise software with long sales cycles and sticky customers typically runs longer, which is acceptable only if retention is strong.\n\n**Why the CFO and board care, and common traps.** It shows how efficiently growth is bought and how much cash the business ties up before customers become profitable. Traps: using revenue rather than gross profit (flatters the answer); counting a ramped deal at its year-three ARR; including multi-year prepayments as if they were ARR; leaving out sales salaries, partner fees or pre-sales staff; and mixing new-logo spend with expansion spend.\n\n**Link to today's news.** If utilities in PJM states take a quarter longer to decide, the same sales spend wins less ARR in the period, so payback lengthens. And if AI is bundled into the price but costs compute, gross margin falls, which also lengthens payback.\n\n## The wider world\n- **Business:** Nike's revenue fell 11% to $11.0bn in its quarter to November, missing forecasts, with Greater China down 29%. It kept its full-year outlook, and the shares are about half their 52-week high. [StockAnalysis](https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/)\n- **Finance & markets:** the FTSE 100 is above 11,000 and up around 10% this year, on course to beat the S&P 500 and the DAX, helped by energy stocks and \"safe haven\" utilities (United Utilities is up more than 30%) as investors turned away from AI-linked shares. [FXStreet](https://www.fxstreet.com/news/ftse-100-on-course-to-outperform-the-sp500-in-2026-202612151725)\n- **Politics & world:** President Zelenskyy said on Friday that Ukraine supports an uninterrupted ceasefire from 24 December to 8 January. That would extend the 24–26 December truce President Trump announced at the G20 in Florida on 14 December. He said he had not yet seen a positive signal from Russia. [APA](https://en.apa.az/europe/zelenskyy-ukraine-supports-uninterrupted-ceasefire-from-december-24-to-january-8-543133) · [ABC News](https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178)\n- **Good to know:** scientists led by Flinders University propose a \"fecal revolution\": as early animals evolved better guts, their waste spread nutrients through the oceans and may have helped trigger the Cambrian Explosion of life about 540 million years ago. [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214013835.htm)\n\n## Sources\n- Utility Dive — States file FERC complaint over PJM governance: https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/\n- The Company Chronicle — PJM outage warning: https://thecompanychronicle.com/story/pjm-data-center-power-cuts-maryland-virginia-dc-summer-2027\n- Yahoo News/AP — PJM may cut power to data centres: https://www.yahoo.com/news/us/articles/america-largest-grid-operator-may-173248124.html\n- Magica — PJM large-load proposal: https://magica.com/news/pjm-controlled-outages-2027-data-center-curtailment\n- Latitude Media — PJM auction preview: https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/\n- Pennsylvania Capital-Star (News From The States): https://www.newsfromthestates.com/node/442255\n- PJM Inside Lines — 2028/29 auction: https://insidelines.pjm.com/pjm-capacity-auction-procures-138318-mw-of-generation-resources-as-work-continues-to-address-growing-electricity-demand/\n- Modo Energy — PJM shortfall: https://modoenergy.com/research/en/pjm-capacity-auction-shortfall-reliability-fixes-backstop-eit\n- Otter Tail capital plan: https://www.financialcontent.com/article/bizwire-2026-12-17-otter-tail-corporation-announces-five-year-capital-investment-plan-totaling-24-billion\n- WEC 8-K summary: https://www.thefilingfool.com/filing/0000783325-26-000117\n- MDU Resources plan: https://finance.yahoo.com/energy/articles/mdu-resources-raises-five-capital-171000881.html\n- PA PUC UGI decision: https://www.firstnewsnowpa.com/puc-issues-decision-in-ugi-electric-rate-proceeding/\n- Georgia PSC settlement: https://cobbcountycourier.com/2026/12/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/\n- Bentley at Nasdaq London: https://www.investing.com/news/transcripts/bentley-systems-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073053\n- Usage vs seat-priced software: https://fourweekmba.com/ai-usage-priced-software-up-32-8-in-2026-seat-apps-down-13-9/\n- WRDA House passage: https://rockproducts.com/2026/12/18/house-approves-sam-graves-water-resources-development-act/\n- Bank of Canada: https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/\n- RBA (AMP): https://www.amp.com.au/resources/insights-hub/olivers-insights-rba-holds-rate-with-hawkish-tone\n- US PCE: https://stockanalysis.com/news/us-pce-inflation-october-2026/\n- Growth Unhinged — CAC payback: https://growthunhinged.com/p/your-guide-to-cac-payback-period\n- Nike Q2: https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/\n- FTSE 100 2026: https://www.fxstreet.com/news/ftse-100-on-course-to-outperform-the-sp500-in-2026-202612151725\n- Zelenskyy ceasefire: https://en.apa.az/europe/zelenskyy-ukraine-supports-uninterrupted-ceasefire-from-december-24-to-january-8-543133\n- G20 ceasefire: https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178\n- Cambrian study: https://www.sciencedaily.com/releases/2026/12/261214013835.htm\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Forty-seven gigawatts. That's roughly how much new power in America's biggest grid has signed all the paperwork and still isn't switched on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this week the people who run that grid said that, next summer, they might have to switch off data centres to keep the lights on for everyone else."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is not a sentence you expect to hear from a grid operator in the most powerful economy in the world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Sunday the twentieth of December. I'm Maya, Jordan's here with me, and this is the AIP Morning Brief. The weekend's been quiet, so we're going deeper on the week's biggest thread."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Later we've got Marcus, our capital markets specialist, on that grid story, and Sofia, our enterprise software analyst, on how the big software companies are starting to charge for AI. And in SaaS School, Jordan's teaching CAC payback: how long it takes to earn back what you spent winning a customer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, the grid. The organisation is called PJM. Joining us to unpack it is Marcus. Good morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both. Happy to be the bearer of megawatts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with what actually happened. On Wednesday PJM warned that parts of Maryland, Northern Virginia and Washington, D.C. could face controlled outages as early as summer twenty twenty-seven, on the hottest days."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And to be fair, they were careful. It's a last resort and nothing is scheduled. First they'd buy emergency power, stop exports and ask big users to cut back voluntarily. Only then would they cut new large users like data centres."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we go further, I have to ask the newcomer question. What is PJM? Is it a utility?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's not, and this is worth two minutes, because it confuses almost everyone. Think of the power system as a road network."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The utilities own the roads. Transmission utilities own the motorways, the big high-voltage lines that move power long distances. Distribution utilities own the local streets, the wires and transformers that bring it to your house. They build them, maintain them, replace them, and a regulator decides what they can charge for that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So that's who actually spends the capital."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. A grid operator like PJM is the traffic-control centre. It owns almost nothing. But it decides minute by minute which power plants run, it runs the wholesale markets, and it plans which new regional motorways are needed. PJM does that for thirteen states plus D.C., about sixty-seven million people."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So if PJM says a new line is needed between, say, Ohio and Maryland..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...a utility builds it, owns it, earns a regulated return on it, and recovers the cost through customers' bills. PJM draws the map, the utility pours the concrete."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a software company, the buyer is the utility, not PJM."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. But PJM's plans, prices and warnings shape what that utility has to build and how hard it has to justify it. That's why we care."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, so why is PJM short of power?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Demand has jumped, mostly data centres, and supply hasn't kept up. Plants are retiring, and new ones are stuck. PJM says about four hundred projects, nearly forty-seven gigawatts, have signed connection agreements but aren't running yet. And critical transmission projects are running three or more years behind."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Three years late. That's not a rounding error."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "No. One of PJM's operations leads put it very simply at a members' meeting: we need to get the transmission and generation built, that is the solution."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then on the same day, something unusual. All thirteen states plus D.C. filed a complaint against PJM."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "With FERC, the Federal Energy Regulatory Commission, which oversees grid operators. They want a formal role in how PJM is governed and the right to file their own market rules. Right now, PJM's members, the utilities and generators, have most of the say. The states feel they get the bill without the vote."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And then Tuesday is the big one."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Tuesday the twenty-second PJM publishes its capacity auction for mid twenty twenty-nine to mid twenty-thirty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Remind me what a capacity auction is."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Think of it as a retainer. PJM pays power plants, and some batteries and big users who agree to cut back, to promise they'll be available years ahead. Customers pay that retainer through their bills. The last auction, in July, cost sixteen point four billion dollars and still came up nearly seven gigawatts short of the reliability target."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And this one?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Almost everyone expects it to clear at the price cap again, roughly three hundred and thirty dollars per megawatt per day, and fall short again. Consumer advocates reckon it could add five to ten billion dollars to bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Marcus, why should anyone in asset investment planning care about a power-plant auction? It's not wires."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because it all lands on the same bill. The customer doesn't see a capacity line and a wires line separately in their head. They see one number going up. If wholesale costs are climbing that fast, state regulators have less room for everything else on the bill."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is the bit I'd underline. When the generation part of the bill jumps, the part the regulator can actually control is the utility's own spending. So they lean harder on rate cases. We saw Illinois cut over two billion dollars from ComEd's grid plan this month, and Arizona trim the allowed return at A P S."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the squeeze lands on the very companies that buy planning software."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes, but it cuts both ways. A tougher regulator means every project needs evidence. That's the job of a good investment planning tool."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Can I push back a little on the drama, though?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Please."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I think the auction result is largely priced in. Everyone expects the cap and a shortfall. The real signal this week was the states' complaint. If states get filing rights, you get cost rules written by people who answer to voters. That probably means \"causer pays\": data centres paying for what they trigger."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I agree that's the long-run story, but I think you're underrating the headline effect. A big round number on Tuesday, add billions to bills, is what lands in every state hearing room in January. Politics runs on headlines, not footnotes."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Fair. Let's say the headline drives January and the governance fight drives twenty twenty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'll take that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, give us the confidence and the scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. The facts are solid and the timing is close. Base case: the auction clears at or near the cap and short again. Utilities in PJM states keep investing in wires, but rate cases get tougher and software decisions there take a little longer."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Best case: states and FERC move to cost rules that charge data centres for what they cause, and speed up transmission approvals. That makes project-by-project evidence essential."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which would lift demand for planning tools in that region in twenty twenty-seven, illustratively. Worst case: bill shock plus a long governance fight freezes decisions, regulators squeeze utility operating budgets, software included, and some deals slip a quarter or two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "PJM's market reform workshop on Monday, the result on Tuesday, a revised plan for large users at the end of January, and whether next May's auction gets delayed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the plain version, for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect utilities in PJM states to face harder questions on every dollar of wires spending next year. That helps the case for tools that prove the need, but it could add a quarter to some decisions."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure. I'll be refreshing the page on Tuesday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two stays with utilities, but zooms in on the money. On Thursday, Otter Tail, a mid-sized utility group in the American Midwest, raised its five-year spending plan to two point four billion dollars. That's eighteen percent more than its last plan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the extra is mostly big regional transmission lines. The motorways again. It expects its rate base to grow about ten percent a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Rate base. Explain that one for me."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the value of the assets the utility has invested in that it's allowed to earn a return on. Build more, the rate base grows, profits grow. So when a utility raises its capex plan, it's really announcing it wants to grow faster."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And it's not alone."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No. Earlier this month W E C Energy added ten billion dollars to its plan, largely for Microsoft and other data centres. M D U Resources raised its plan by twelve percent in November. The direction is very consistent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But the same day as Otter Tail, Pennsylvania's regulator gave a utility called U G I a rate increase of about nine percent, when it had asked for almost twelve."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "About three-quarters of what it asked for. And Georgia's regulator made large users like data centres pay a bigger share of some costs from next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, plans going up, approvals coming in short."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the pattern, and I'd put it at high confidence because we keep seeing it. Utilities want to build more, regulators approve most but not all of it. That gap, between what you want to build and what you're allowed to charge, is exactly where portfolio prioritisation earns its keep."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why do the small ones matter? Otter Tail isn't exactly a household name."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because there are lots of them, and their plans are now big enough to justify proper planning tools. Two billion dollars over five years is a lot of decisions to get right."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base: plans keep rising, heavy on transmission, and regulators keep awarding roughly seventy to eighty percent of what's asked. Steady demand. Best: that gap makes evidence-based prioritisation a must-have and deal sizes grow at transmission-heavy utilities. Worst: an affordability backlash, the trims land on operating budgets, including IT, and smaller utilities put software projects off."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And to watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "February, when most US utilities roll their five-year plans forward with their annual results. And ComEd's Illinois rate case in January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What it means for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "More capex at more utilities widens the market. But buyers have to show their regulator value, so the return on investment story has to be told in the customer's language, not ours."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three is about software itself. Joining us is Sofia, our enterprise software and AI analyst. Hi, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Hi, Maya. Hi, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "This one's from earlier in the month, but we haven't covered it, and it's useful. Bentley Systems, which makes infrastructure engineering software and asset analytics, explained at an investor conference in London how it charges for AI."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And it's a neat model. The core AI features are included in the normal subscription. You only pay a surcharge if you use AI well beyond what they'd expect. The bit that's already charged separately is computer vision for asset analytics, spotting cracks or corrosion in images, and they plan to start charging next year for letting outside AI agents work inside their software."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does an outside AI agent working inside the software actually mean?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Imagine a utility's own AI assistant logging into the engineering tool and running hundreds of design options overnight, without a person clicking through them. That's a lot of computing, so they want a meter on it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And context matters. Bentley's annual recurring revenue growth sped up to thirteen percent last quarter, with electric grid work a big driver. Management said the problem in infrastructure isn't demand, it's not enough engineers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does how they price it matter for everyone else?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because buyers learn quickly. If a big incumbent says AI is included, every buyer starts asking every vendor, is AI included? It gets much harder to charge a separate AI premium."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And investors seem to have a view on pricing models too."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "One analysis of fifteen US software stocks found the ones that charge by usage were up about thirty-three percent this year, and the ones that charge per user seat were down about fourteen. Small sample, I wouldn't bet the house on it, but the direction is clear. Markets like pricing that grows with use."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's where I'd be a bit more cautious than you, Sofia. Utilities run on fixed annual budgets approved by regulators. A variable software bill is not what a utility finance director dreams about."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's exactly why I think the hybrid wins. A predictable base with the AI included, and a meter only above a threshold. The finance director gets certainty, and the vendor gets upside when usage really takes off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd agree it's the likely default. I just think utilities will take longer to accept the meter than tech buyers. Medium confidence on all of this."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the cost side?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "AI computing costs real money. If you bundle it into the price and don't charge for heavy use, your gross margin, what's left after the cost of running the service, quietly shrinks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base: incumbents bundle core AI and charge only for heavy use. Buyers expect AI included at renewal, so it adds little to list prices next year. Best: usage add-ons become a new expansion line, illustratively a point or two of net revenue retention over time. Worst: AI included becomes universal, premiums disappear, and computing costs dent margins."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And watch Bentley's fourth-quarter results in late February for detail, plus any price-list changes from Hexagon, IBM and SAP in the new year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does it mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Have a clear, consistent answer on what AI is included and what's metered before the customer asks. And make sure AI computing costs are in the gross margin forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks both. Have a good Christmas week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse. In the US, the House passed the big water infrastructure bill on Wednesday, authorising at least twenty-three billion dollars of projects and four more years of the cheap-loan funds for local water systems. It now needs the Senate, and the actual money depends on annual budgets."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "On rates, Canada's central bank raised its rate to two point seven five percent this month and Australia's held but warned of hikes next year. So customers' borrowing costs are rising in Canadian and Australian dollars too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up: US inflation figures on Wednesday, and UK public finances on Tuesday morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the CFO and finance team: affordability pressure is now concentrated in PJM states. Add a sensitivity to next year's plan where US deals in those states take one quarter longer to close, and refresh it after Tuesday's result."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, that's a scenario tab, not a forecast change. You don't move the base case on one auction."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales: PJM's own answer is \"get the transmission built\", and utilities like Otter Tail are adding transmission. The talking point is: regulators are approving about three-quarters of what's asked, and we help you decide which projects make the cut and show the evidence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For marketing: the who-pays-for-the-grid debate is national news now. A short explainer or webinar on building a project-by-project evidence pack for regulators, timed for January rate-case season."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And one for pricing and the deal desk: big incumbents are bundling core AI and charging only for heavy use. Agree one consistent answer to \"is AI included?\", decide whether any usage threshold applies, and check AI computing costs are reflected in deal margin."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, SaaS School. CAC payback. Start with the basics."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "CAC is customer acquisition cost: what you spend on sales and marketing to win new business. CAC payback is how many months of gross profit from that new business it takes to earn the spend back."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Gross profit, not revenue?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Gross profit. Revenue isn't yours to keep. You've got hosting, support, the cost of delivering the service. Gross profit is what's actually left to pay back the sales effort."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So how do you calculate it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take sales and marketing spend for a period. Divide it by the new annual recurring revenue you won, multiplied by your gross margin. That gives you years. Times twelve for months."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, Harbourline Software. In a quarter it spends three million pounds on sales and marketing and wins four million pounds of new annual recurring revenue. Gross margin is seventy-five percent, so that new business produces three million pounds of gross profit a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Three million spent, three million a year back. So one year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Twelve months. Now imagine the market slows. Same three million of spend, but only three million of new recurring revenue. Gross profit drops to two point two five million a year, and payback stretches to sixteen months."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the sales team didn't spend any more, but the number got worse."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Which is why longer sales cycles hurt this metric so much."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One well-known benchmark from a survey of six hundred and sixty private software companies ties it to retention. If your net revenue retention is below a hundred percent, aim for under twelve months. Between a hundred and a hundred and twenty percent, twelve to eighteen months is fine. Enterprise software with long cycles often runs longer, which is acceptable only if customers stick around and grow."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It shows how efficiently you're buying growth, and how much cash is tied up before customers become profitable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Using revenue instead of gross profit. Counting a ramped deal at its year-three value. Treating a multi-year prepayment as if it were recurring revenue. Leaving out sales salaries, partner fees or pre-sales engineers. And mixing new-customer spend with expansion spend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two, actually. If utilities in PJM states take a quarter longer to decide, the same spend wins less in the period, so payback lengthens. And if AI is bundled into the price but costs real computing, gross margin falls, and payback lengthens again."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Both stories, one metric. Very tidy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's step away from grids and software for a few minutes. Here's what's been happening in the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, Nike's revenue fell eleven percent to eleven billion dollars in its latest quarter, missing forecasts, with sales in Greater China down twenty-nine percent. It kept its full-year outlook, but the shares are about half their high of the past year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A reminder that even the strongest brands can lose a market quickly. China's been the hard part for a while now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, the FTSE 100 is above eleven thousand and up around ten percent this year, on course to beat both the S&P 500 and Germany's DAX."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Helped by energy companies and so-called safe haven stocks, including utilities. United Utilities is up more than thirty percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, President Zelenskyy said on Friday that Ukraine supports an uninterrupted ceasefire from the twenty-fourth of December to the eighth of January. That would extend the three-day Christmas truce President Trump announced at the G20 summit in Florida last Monday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "He also said he hadn't yet seen a positive signal from Russia, so worth watching through the week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something to bring up over Christmas lunch, or perhaps not. Scientists led by Flinders University in Australia propose a \"fecal revolution\". As early animals evolved better guts, their waste spread nutrients through the oceans, and that may have helped trigger the Cambrian Explosion, the great burst of animal life about five hundred and forty million years ago."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the history of life on Earth may come down to good digestion. I'll leave that there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Please do. That's the AIP Morning Brief for this Sunday. Big diary this week: the PJM result on Tuesday, and we'll be on it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Enjoy the rest of your weekend, everyone."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "From Jordan and me, take care, and we'll talk tomorrow."
+  }
+ ]
+}
