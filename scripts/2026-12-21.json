@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-21",
+ "title": "AIP Morning Brief — 21 Dec — The queue gets reset",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Monday 21 December 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** On Friday the UK government told the grid companies to stop issuing new connection offers for projects due to connect after 2030, so it can reorder a queue it says is badly oversubscribed. It doesn't cut the grid budget, but it changes *which* grid gets built and *when*, and it puts a premium on planning that can show why one project should go ahead before another.\n\n## Jargon buster\n- **Connection queue:** the waiting list of power stations, batteries and big users (like data centres) that have asked to be plugged into the grid. Each gets an \"offer\" with a date and a connection point.\n- **Gate 2 / \"Phase 2\":** Britain's new queue rules (since 2025) only give firm dates to projects that are ready (land, planning) and fit the national plan. Phase 1 covered projects connecting by about 2030; Phase 2 covered roughly 2031–2035. Phase 2 is now paused.\n- **Constraint costs:** money the system operator pays generators to switch off when the wires can't carry their power. A sign the grid is too small in the wrong places.\n- **Allowed return on equity (ROE):** the profit rate a regulator lets a utility earn on the money shareholders have invested in its network. Higher ROE means bigger bills but makes it easier to raise money for capex.\n- **LTV to CAC:** how much gross profit a customer is worth over their lifetime compared with what it cost to win them (today's SaaS School).\n\n## Stories\n\n### 1. Britain pauses post-2030 grid connection offers to \"reset\" the queue; Ofgem proposes penalties and rewards for delivering connections on time\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 5 · Impact 4 = 4.5) · *Metrics touched: UK pipeline timing, deal scope, win rate, sales cycle*\n\n**What happened and background.** On Friday 18 December the Energy Secretary, Miatta Fahnbulleh, and Energy Minister Michael Shanks wrote to the National Energy System Operator (NESO), the transmission owners and the distribution network operators (DNOs), asking them to stop developing and issuing \"Gate 2 Phase 2\" connection offers with immediate effect. Phase 2 covers projects due to connect roughly between 2031 and 2035, including about 86GW of transmission-connected *demand* such as data centres (techUK). Offers had been due by the end of January 2027. Phase 1 offers (mostly connecting by 2030) are unaffected. The government says it will reorder the queue by strategic need rather than readiness alone, using powers in the Planning and Infrastructure Act 2025 (subject to consultation), with a reform timetable \"as early as possible in 2027\" and an Energy White Paper in the new year. Its stated reasons: oversubscription, the risk of billions of pounds of unnecessary network spending and stranded assets, and offer dates that may be undeliverable. The background: the queue was over 700GW before the 2025 reforms and is now under 400GW, still far more than needed; NESO's cost of managing grid bottlenecks hit a record £3.2bn this year to 6 December (Bloomberg). The day before, on 17 December, Ofgem consulted on putting target dates for a first cohort of \"protected\" transmission connections into the transmission owners' licences, with a financial reward or penalty for each one (reported as 169 connections, with maximum penalties of about £250m and maximum rewards of about £500m; consultation closes 3 February 2027). Ofgem has already said 210 of 340 protected projects will see their dates or locations change, mostly because network build is late (techUK).\n\n**Why it matters (opinion).** This isn't a cut to grid investment. NESO still estimates around £89bn of grid spending is needed over the 2030s (cited by Pinsent Masons). It's a shift from \"build for whoever queues\" to \"build what the plan says is needed, in an order we can defend\". Three effects matter for planning software. First, *prioritisation becomes the product*: network companies will have to rank projects by strategic value, show why, and re-plan as the queue is reordered. Second, *delivery is now being paid for*: once connection dates sit in licences with rewards and penalties, slipping a date costs real money, which raises the value of tools that link asset plans to delivery schedules. Ofgem's draft 2027–28 work programme also has its new Asset Health Inspectorate starting a full audit programme in 2027–28. Third, *uncertainty delays some decisions*: developers, data-centre builders (techUK says most data-centre applications are post-2030) and the network investment that serves them may wait until the new rules are known. Industry bodies (Energy UK, RenewableUK, Scottish Renewables, the CBI) all warned about investor confidence. Second-order: transmission owners and DNOs may slow commitments on speculative reinforcement while speeding up work tied to Phase 1 and strategic projects; Ofgem's ED3 draft decisions (electricity distribution, 2028–33) in Q1 2027 will need to reflect the reset.\n\n- **Base:** UK network demand for planning and prioritisation tools holds up, but some deals tied to post-2030 connection growth slip by one or two quarters while the rules settle (illustrative).\n- **Best:** the reset and the new licence incentives make \"show your prioritisation\" a regulatory requirement, lifting win rates and deal scope for planning tools in 2027.\n- **Worst:** a long, open-ended pause freezes discretionary spend at network companies and developers, stretching UK sales cycles into late 2027.\n\n**What to watch:** the government's reform timetable and consultation in early 2027; the Energy White Paper; Ofgem's connections consultation closing 3 February; ED3 draft determinations in Q1 2027.\n\n**What this means for us:** UK network deals may take a little longer to close in early 2027, but the case for evidence-based prioritisation just got stronger, so plan for timing risk, not demand risk.\n\nSources: [GOV.UK open letter](https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset) · [Bloomberg via Energy Connects](https://www.energyconnects.com/news/utilities/2026/december/uk-halts-new-grid-connection-offers-amid-serious-queue-woes/) · [techUK](https://www.techuk.org/insights/policy-views/government-announces-pauses-to-post-2030-grid-connections) · [Pinsent Masons Out-Law](https://www.pinsentmasons.com/out-law/news/grid-connection-offer-reset) · [Daily Business](https://dailybusinessgroup.co.uk/2026/12/grid-pause-risks-delays-to-renewables-projects/) · [Ofgem ET3 connections incentive consultation](https://www.ofgem.gov.uk/consultation/riio-et3-connections-output-delivery-incentive-odi-f-target-dates-and-connection-unit-values) · [Ofgem draft Forward Work Programme 2027–28](https://www.ofgem.gov.uk/sites/default/files/2026-12/draft-forward-work-programme-2027-2028_0.pdf) · [Edge Consultancy summary](https://edgeconsultancykw.com/uk-energy-reforms-public-control-grid-connections-reset-desnz/)\n\n### 2. Washington cuts Avista's rate request and its allowed return, as the state's attorney general proposes tying utility profits to Treasury yields\n**Confidence: HIGH on the decision; the proposed law is MEDIUM** (Reliability 5 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.75) · *Metrics touched: US pipeline timing, deal size, win rate, pricing power*\n\n**What happened and background.** On Tuesday 16 December Washington's Utilities and Transportation Commission (UTC) rejected Avista's request to raise electricity rates 25% and gas 10% over four years, and to lift its allowed ROE from 9.8% to 10.2%. It approved a two-year plan instead: electricity up 10.3% (about $84.8m) in 2027 and 3.9% (about $35.1m) in 2028, gas up 2.1% and 2.4%, and it *cut* the allowed ROE to 9.55%. The commission said Avista's proposal looked \"biased towards higher (return on equity) results\", that Avista earned above its authorised return in 2025 and appears on pace to do so again in 2026, and that shareholders may be benefiting disproportionately from the assumed capital structure. Avista called the decision \"constructive\". Two days earlier, Attorney General Nick Brown proposed the RATE Act for the session starting 11 January: it would set utilities' allowed ROE at the 10-year Treasury yield plus 2 percentage points (about 6.9% today), make utilities prove the case for anything higher, and bar recovery of costs such as executive bonuses, lobbying and some legal fees. Puget Sound Energy, which wants electricity up 29.3% and gas up 19.8% over three years with ROE rising from 9.9% to 10.8%, gets its decision by late January. This follows Wisconsin trimming two utilities' ROE from 9.8% to 9.5% in November.\n\n**Why it matters (opinion).** The rate decision is the familiar pattern: approve the core work (substations, dam maintenance, gas pipe replacement, wildfire mitigation), cut the ask, shave the return. The proposed law is the bigger signal. A formula of Treasuries plus two points would put equity returns close to what utilities pay on their debt, which investors would see as too thin for the risk. If something like it passed, utilities would likely respond by slowing discretionary capex, pushing for more costs to be recovered through separate charges, or arguing case-by-case for exceptions. It's a proposal, not law; PSE says a fixed formula \"risks increasing the cost of financing\" and Avista calls it \"untested\". But the direction across several US states is clear: lower returns, tighter scrutiny of every cost. That makes utilities more careful buyers, but also more in need of tools that show each dollar of capex is justified.\n\n- **Base:** US deals stay on track but face more procurement scrutiny and longer approvals in states under affordability pressure (illustrative: one extra approval step).\n- **Best:** \"prove every dollar\" regulation makes risk-based prioritisation a must-have, supporting win rates and protecting price.\n- **Worst:** returns-based caps spread, utilities cut discretionary spend (including software and IT) to protect earnings, and some deals shrink or slip a year.\n\n**What to watch:** the RATE Act once the legislature sits from 11 January; the UTC's PSE decision by late January; whether other states' attorneys general copy the Treasury-plus formula.\n\n**What this means for us:** in the US, expect buyers who must defend every dollar to regulators, so sell evidence and prioritisation, and forecast with a little more slippage in affordability-hit states.\n\nSources: [Washington State Standard](https://washingtonstatestandard.com/2026/12/17/wa-regulators-reject-avistas-proposed-rate-hike-tell-utility-to-go-lower/) · [Avista release via Finviz](https://finviz.com/news/434415/washington-commission-approves-two-year-rate-plan-for-avista) · [OPB on the RATE Act](https://www.opb.org/article/2026/12/15/washington-attorney-general-aims-limit-energy-rate-hikes/) · [KIRO 7](https://www.kiro7.com/news/local/washington-rate-act-would-limit-utility-investor-returns-bar-lobbying-charges-energy-bills-rise/BV5MTFCFN5CRBCPAKX7KX7DTAY/) · [GCN on Wisconsin](https://gcn.com/wisconsin-regulators-slash-energies-wps-rate/23668/)\n\n### 3. Software is cheap and buyers are busy: valuations near 2017 levels, record software M&A in Q4\n**Confidence: MEDIUM** (Reliability 4 · Scope 4 · Time sensitivity 2 · Impact 3 = 3.25) · *Metrics touched: pricing power, deal timing, board narrative, cost of capital*\n\n**What happened and background.** Software valuations have fallen to their lowest in roughly a decade. Dedale's tracker puts the median listed software company at 4.7 times next-12-months revenue in November (5.0x in October), against a 10-year average of 6.6x and close to early-2017 levels. The premium investors pay for growth over cash generation has almost disappeared: 1.5%, down from 77% in March 2025. Companies meeting the \"Rule of 40\" (growth plus margin of at least 40%) trade at 7.5x; those below 20 at 2.5x. European software trades at 2.8x versus 5.4x in the US. On Multiples.vc's narrower data (20 December), the median vertical SaaS company is on 2.1x. At the same time, corporate software M&A in Q4 to date is about €96bn across 162 deals, more than three times Q3, led by CrowdStrike's roughly $44bn deal for Zscaler and a roughly €21bn deal for industrial software maker PTC. Private-equity software buying this year (about €51bn) has already passed 2025.\n\n**Why it matters (opinion).** Cheap public valuations plus active buyers is a classic consolidation setup. Our markets guest, Marcus, reads it as investors paying for proof (efficient growth and durable retention) rather than promise, and expects more strategic buyers to pick up specialists, as Renesas did with Aras last week at about 13 times revenue. Jordan's view: the gap between 2.5x and 7.5x is the clearest message to any board. Efficiency and retention now decide valuation, so expect more scrutiny of discounting, renewals and cost. Second-order: customers notice vendor M&A and ask about long-term viability and roadmap, especially for multi-year planning tools; rivals that get acquired may cut prices to win share or freeze roadmaps during integration.\n\n- **Base:** no direct pipeline effect; more board focus on Rule of 40, retention and price realisation in 2027 planning.\n- **Best:** competitor consolidation creates disruption that loyal, well-supported vendors can win from (illustrative: a few points of win rate in contested deals).\n- **Worst:** an acquired rival backed by a large buyer bundles or discounts AIP-adjacent features, pressuring price in competitive deals.\n\n**What to watch:** January software earnings and guidance; whether Q4 M&A momentum continues into 2027; US 10-year yields near 5%, which keep pressure on valuations.\n\n**What this means for us:** expect the board and owners to judge everything through efficiency and retention, so tie every 2027 plan line to NRR, gross margin and price realisation.\n\nSources: [Dedale software market trends, December 2026](https://www.dedale.com/articles/software-market-trends-december-2026-record-ma-valuations-it-services) · [Multiples.vc](https://multiples.vc/insights/software-saas-valuation-multiples) · [CNBC on CrowdStrike/Zscaler](https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html)\n\n## Industry 101: the grid connection queue, and why \"first come, first served\" broke\nIf you want to plug a new wind farm, battery or data centre into the grid, you apply to the network company and join a queue. You get an \"offer\": a date and a place where you can connect, and sometimes a bill for the reinforcement needed. For decades Britain ran this first come, first served. That works when a few projects apply. It fails when thousands apply speculatively, because applying is cheap and a queue position is valuable. By 2024 the queue held more than 700GW of projects, several times what Britain needs. Network companies then had to plan reinforcements for projects that might never be built, and real projects got dates in the late 2030s. Simple example: imagine a restaurant that takes 700 bookings for a 100-seat room, without knowing who'll turn up. It either builds a far bigger kitchen than needed (stranded cost) or makes genuine diners wait years. The 2025 reform (\"Gate 2\") asked for proof of readiness. Friday's pause goes further: government, not the queue, will decide which projects matter most. For a utility's planners, that means the investment plan now depends on a political ranking that can change, so plans need to be re-run quickly and justified clearly.\n\n## Macro & SaaS pulse\n- **US inflation and the Fed:** November core PCE (the Fed's preferred inflation measure) is due Wednesday 23 December, expected at 3.3–3.4%. Markets price about two more Fed rate rises in 2027 after December's hike, and the 10-year Treasury yield is near 4.98%. The S&P 500 is on course for four straight monthly falls. [Reuters via Business Recorder](https://www.brecorder.com/news/40454550/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally) · [Investing.com](https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170)\n- **Sterling:** about $1.2785 early Monday, recovering from a 20-month low of $1.271 after the Bank of England's 5–4 hold. UK final Q3 GDP (expected 0.7%) and November public borrowing come Tuesday at 7am. [FXStreet](https://fxstreet.com/news/british-pound-edges-higher-as-risk-on-mood-undermines-safe-haven-usd-202612210107) · [Stockopedia](https://www.stockopedia.com/content/the-week-ahead-21-december-25-december-uk-gdp-us-inflation-paychex-kb-home-jadestone-energy-happy-christmas-1062962/)\n- **Data-centre generation:** Louisiana's regulators voted 4–1 on 16 December to approve seven Entergy gas plants for Meta's Richland Parish data-centre campus; the lone dissenting commissioner cited \"too many unknowns and outstanding risks\". [WAFB](https://wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/) · [Utility Dive](https://utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/)\n- **California deadlines:** the CPUC (17 December) ordered the big utilities to hire a joint auditor and file remedial plans for missed \"energisation\" (new connection) timelines under SB 254, another regulator tying money to delivery dates. [Stoel Rives](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-16-2026)\n- **Diary:** PJM capacity auction results Tuesday 22 December; US markets close early Thursday and are shut Friday for Christmas.\n\n## Takeaways for the business\n1. **[CFO/Finance]** The UK pause is a timing risk, not a demand collapse. Ask for UK pipeline to be tagged where the customer's case depends on post-2030 connection growth, and show those deals with a one-to-two-quarter slip scenario in the January forecast.\n2. **[Sales]** Talking point for UK network companies: \"Government will now rank projects by strategic need, and Ofgem wants to put connection dates in your licence with rewards and penalties. Can you show, quickly, why each project is in the plan and what happens to your delivery dates when the queue is reordered?\"\n3. **[Marketing]** Run a short early-2027 campaign on \"defending every dollar\": what lower allowed returns and tighter scrutiny (Washington, Wisconsin) mean for capital planning, aimed at US utility finance and regulatory teams, with the UK connection reset as a parallel piece.\n4. **[Pricing/Deal desk]** With software valuations near decade lows and consolidation rising, customers may ask about vendor stability in multi-year deals. Prepare a standard answer on roadmap and support commitments, and hold price discipline instead of discounting to calm the nerves.\n5. **[CFO/Finance]** The market pays 7.5x revenue for Rule of 40 companies and 2.5x for those below 20. Frame the 2027 plan pack around the levers the owners will judge (NRR, gross margin, price realisation, CAC payback) rather than growth alone.\n\n## SaaS School: LTV to CAC\n**What it is.** Lifetime value (LTV) to customer acquisition cost (CAC) compares how much a customer is worth to you over the whole relationship with what it cost to win them. It answers: \"for every pound we spend winning customers, how many pounds of profit come back?\"\n\n**How it's calculated (in words).** LTV = average annual revenue per customer × gross margin ÷ annual revenue churn rate. (Dividing by churn gives the expected customer lifetime: 10% churn means about ten years.) CAC = total sales and marketing cost to win new customers in a period ÷ number of new customers won. Then divide LTV by CAC.\n\n**Worked example (illustrative, fictional company).** \"Ridgeline Software\" sells planning software. Its average customer pays £200,000 a year; gross margin is 80%, so each customer brings £160,000 a year of gross profit. Annual revenue churn is 8%, so the expected lifetime is 12.5 years and LTV is £160,000 × 12.5 = £2.0m. Last year Ridgeline spent £5m on sales and marketing and won 10 new customers, so CAC is £500,000. LTV to CAC = £2.0m ÷ £0.5m = 4 to 1.\n\n**What good looks like.** A widely cited rule of thumb is about 3:1 or better (for example [Chargebee](https://chargebee.com/resources/glossaries/ltv-cac-ratio) and [FE International](https://www.feinternational.com/blog/ltv-to-cac-ratio-what-benchmark-do-buyers-expect)). Much below that and growth may destroy value; far above it can mean you're under-investing in growth.\n\n**Why the CFO cares, and common traps.** It's the clearest single test of whether growth spending creates value, and boards and PE owners use it to decide how hard to push sales and marketing. Traps: (1) LTV is very sensitive to churn. Move Ridgeline's churn from 8% to 5% and LTV jumps to £3.2m, so small retention assumptions drive big conclusions. (2) Using revenue instead of gross profit flatters the ratio. (3) Long enterprise lifetimes (10+ years) are assumptions, not facts; many finance teams cap the lifetime at five to seven years. (4) Multi-year and ramped deals distort early revenue per customer. (5) It ignores timing: a 4:1 ratio that takes six years to pay back still ties up cash, so read it with CAC payback (Sunday's lesson).\n\n**Link to today's news.** Story 3 is LTV to CAC at market scale: investors are paying for proven unit economics, which is why efficient, high-retention software trades at three times the multiple of the rest.\n\n## The wider world\n- **Business:** Progressive, the US car insurer, agreed to buy Fetch Pet Insurance for $1.2bn, a sign of insurers pushing into fast-growing pet cover. [Insurance Journal](https://www.insurancejournal.com/news/national/2026/12/18/896490.htm)\n- **Finance & markets:** the S&P 500 is up about 5% this year but about 8% below its 6 October record and heading for four straight monthly falls, the first such year-end run since 1941. The Fed's vice chair for supervision, Michelle Bowman, warned that off-balance-sheet and circular financing make it hard to see who bears data-centre risk. [Reuters via Business Recorder](https://www.brecorder.com/news/40454550/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally) · [FT via weekly roundup](https://dedicated.substack.com/p/headlines-this-week-dec-20-2026)\n- **Politics & world:** at last week's G20 in Florida, President Trump said the US rejects a \"globalist regime\" for regulating AI but would adopt guardrails if China did, while President Xi promoted a Beijing-led international AI body. Separately, US states passed 181 AI laws across 40 states this year (NYU, via the FT). [Reuters](https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/)\n- **Good to know:** SpaceX's Starship Flight 16 was scrubbed on Sunday after a propellant-system leak at the pad; the next attempt could come as soon as today. The goal is to catch *both* stages of the giant rocket, which would be a first. [Spaceflight Now](https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/)\n\n## Sources\n- GOV.UK — Open letter on connections reform Gate 2 Phase 2 reset: https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset\n- Energy Connects (Bloomberg) — UK halts new grid connection offers: https://www.energyconnects.com/news/utilities/2026/december/uk-halts-new-grid-connection-offers-amid-serious-queue-woes/\n- techUK — Government pauses post-2030 grid connections: https://www.techuk.org/insights/policy-views/government-announces-pauses-to-post-2030-grid-connections\n- Pinsent Masons Out-Law — Grid connection offer reset: https://www.pinsentmasons.com/out-law/news/grid-connection-offer-reset\n- Daily Business — Grid pause risks delays: https://dailybusinessgroup.co.uk/2026/12/grid-pause-risks-delays-to-renewables-projects/\n- Ofgem — RIIO-ET3 connections ODI-F consultation: https://www.ofgem.gov.uk/consultation/riio-et3-connections-output-delivery-incentive-odi-f-target-dates-and-connection-unit-values\n- Ofgem — Draft Forward Work Programme 2027–28: https://www.ofgem.gov.uk/sites/default/files/2026-12/draft-forward-work-programme-2027-2028_0.pdf\n- Edge Consultancy — UK energy reforms summary: https://edgeconsultancykw.com/uk-energy-reforms-public-control-grid-connections-reset-desnz/\n- Washington State Standard — Avista decision: https://washingtonstatestandard.com/2026/12/17/wa-regulators-reject-avistas-proposed-rate-hike-tell-utility-to-go-lower/\n- Finviz (Avista release): https://finviz.com/news/434415/washington-commission-approves-two-year-rate-plan-for-avista\n- OPB — RATE Act: https://www.opb.org/article/2026/12/15/washington-attorney-general-aims-limit-energy-rate-hikes/\n- KIRO 7 — RATE Act: https://www.kiro7.com/news/local/washington-rate-act-would-limit-utility-investor-returns-bar-lobbying-charges-energy-bills-rise/BV5MTFCFN5CRBCPAKX7KX7DTAY/\n- GCN — Wisconsin rate decisions: https://gcn.com/wisconsin-regulators-slash-energies-wps-rate/23668/\n- Dedale — Software market trends December 2026: https://www.dedale.com/articles/software-market-trends-december-2026-record-ma-valuations-it-services\n- Multiples.vc — Public software valuation multiples: https://multiples.vc/insights/software-saas-valuation-multiples\n- CNBC — CrowdStrike/Zscaler: https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html\n- Business Recorder (Reuters) — Wall Street week ahead: https://www.brecorder.com/news/40454550/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally\n- Investing.com — Week ahead: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170\n- FXStreet — GBP/USD: https://fxstreet.com/news/british-pound-edges-higher-as-risk-on-mood-undermines-safe-haven-usd-202612210107\n- Stockopedia — Week ahead: https://www.stockopedia.com/content/the-week-ahead-21-december-25-december-uk-gdp-us-inflation-paychex-kb-home-jadestone-energy-happy-christmas-1062962/\n- WAFB — Louisiana PSC vote: https://wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/\n- Stoel Rives — Energy regulatory updates 16 Dec 2026: https://www.stoel.com/insights/reports/energy-regulatory-updates/december-16-2026\n- Insurance Journal — Progressive/Fetch: https://www.insurancejournal.com/news/national/2026/12/18/896490.htm\n- Reuters — Trump at G20 on AI: https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/\n- Spaceflight Now — Starship Flight 16: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/\n- Chargebee — LTV:CAC: https://chargebee.com/resources/glossaries/ltv-cac-ratio\n- FE International — LTV:CAC benchmark: https://www.feinternational.com/blog/ltv-to-cac-ratio-what-benchmark-do-buyers-expect\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "There's a queue in Britain you can't see, it's several times longer than it needs to be, and as of Friday nobody new is being given a place in it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it's not the post office queue before Christmas, sadly. It's the queue to plug into the electricity grid."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's our lead. The government has paused new grid connection offers for anything due to connect after twenty thirty, so it can reorder the whole list. It's Monday the twenty-first of December, I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. Good morning, and welcome to the AIP Morning Brief, the last full week before Christmas."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up: Priya, our regulation specialist, on that grid pause. A Washington State ruling that cuts a utility's profit rate, and a proposal to cut it much further. And Marcus from capital markets on why software is cheap, and who's buying."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in SaaS School, lifetime value to customer acquisition cost. Or, put simply, is the customer worth what we paid to win them?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with the grid. Joining us is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Happy almost-Christmas."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what actually happened on Friday?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The Energy Secretary, Miatta Fahnbulleh, and the Energy Minister, Michael Shanks, wrote an open letter to the National Energy System Operator, which runs Britain's grid, and to the companies that own the wires. It told them to stop issuing what's called Gate 2 Phase 2 connection offers, with immediate effect."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, I'm going to stop you there, because I suspect half the listeners just glazed over. What's a connection offer, and what's a gate?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Fair. If you want to build a wind farm, a battery or a data centre, you apply to the grid company to be plugged in. You join a queue, and eventually you get an offer: here's your date, here's where you connect, and here's what reinforcement it needs."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And for decades that queue was first come, first served."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Which works when a handful of projects apply. It breaks when applying is cheap and a place in the queue is valuable. People applied speculatively, sometimes for the same project in several places. By twenty twenty-four the queue was over seven hundred gigawatts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is that a lot?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Several times what Britain actually needs. Think of a restaurant with a hundred seats taking seven hundred bookings, with no idea who'll turn up. Either you build a giant kitchen you'll never use, or genuine diners get told to come back in the late twenty-thirties."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "So last year they brought in Gate 2. To get a firm date you had to prove you were ready, with land and planning in place, and that you fitted the national plan. That cut the queue to under four hundred gigawatts. Still too many. Phase 1 covered projects connecting by about twenty thirty. Phase 2 covered roughly twenty thirty-one to twenty thirty-five."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Phase 2 is what's paused."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Yes. Including, says the industry body techUK, about eighty-six gigawatts of big electricity users, mostly data centres. Offers were due by the end of January. Now the government will reorder the queue by strategic need, with a timetable promised early in twenty twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why now?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Partly cost. The system operator has spent a record three point two billion pounds this year paying generators to switch off because the wires can't carry their power. And the government fears billions of upgrades for projects that may never be built."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why that matters. This is not a cut to grid spending. The system operator still reckons something like eighty-nine billion pounds of grid investment is needed over the twenty-thirties. What changes is who decides the order. It moves from the queue to the state."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there was a second piece of news the day before, wasn't there, Priya?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "There was, and it's easy to miss. On the seventeenth, Ofgem, the energy regulator, proposed writing target dates for individual transmission connections into the network companies' licences, with a reward if they hit the date and a penalty if they don't. Reported at around a hundred and sixty-nine connections in the first batch, with maximum penalties of about two hundred and fifty million pounds and maximum rewards of about five hundred million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So on Thursday, the regulator says: deliver connections on time or pay. And on Friday, the government says: we're changing which connections exist."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Neat summary. And Ofgem's new Asset Health Inspectorate starts a full audit programme next year. So network companies must prioritise, deliver on dates and prove the condition of their assets, all at once."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, why does any of this matter for a company that sells planning software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three reasons. First, prioritisation becomes the whole game. If the government is going to rank projects by strategic value, the network companies need to re-run their investment plans every time the ranking moves, and explain why each project is in or out."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...and explain it to a regulator who's now paying them by the date."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Second point. Once a connection date sits in your licence with money attached, a slipped date isn't an embarrassment, it's a cost. That raises the value of anything that links the asset plan to the delivery schedule. Third, and this is the risk, uncertainty delays decisions. Developers and data-centre builders will wait to see the new rules, and some network spending tied to them waits too."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back slightly on how big that third effect is, Jordan. Phase 1 is untouched, and it's already a huge pipeline of work that's running late. Ofgem has told two hundred and ten out of three hundred and forty protected projects that their dates or locations will change, mostly because network build is behind. The network companies have more than enough to do."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. The core work doesn't stop. But a network company's budget committee in January may well say, let's not commit to reinforcement for post-twenty-thirty demand until we know who's in the queue. That's where I'd expect slippage."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How confident are you both on what this means?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put the facts at high confidence. My base case: demand for planning and prioritisation tools in the UK holds up, but deals tied to post-twenty-thirty connection growth slip by a quarter or two while the rules settle. Best case, the reset effectively makes showing your prioritisation a regulatory requirement, and that lifts win rates next year. Worst case, an open-ended pause freezes discretionary spending and UK sales cycles stretch into late twenty twenty-seven."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And what to watch: the government's reform timetable early in the new year, an Energy White Paper, Ofgem's consultation closing on the third of February, and the draft decisions for the next electricity distribution price control, called ED3, in the first quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you. That was genuinely clarifying."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, for a finance team at a software company like this, in one line?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Treat it as timing risk, not demand risk. UK network deals may take a bit longer in early twenty twenty-seven, but the case for evidence-based prioritisation just got stronger."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two takes us to the Pacific Northwest. Washington State's regulator, the Utilities and Transportation Commission, ruled last Tuesday on a rate case for Avista, a utility based in Spokane."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Quick reminder for newer listeners: a rate case is when a utility asks its regulator for permission to raise prices, usually to pay for investment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Avista asked for electricity up twenty-five percent and gas up ten percent over four years. It also asked to raise its allowed return on equity, from nine point eight percent to ten point two."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "We covered allowed return on Saturday, but in one sentence: it's the profit rate the regulator lets the utility earn on the money its shareholders have put into the network."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the regulator said no to most of it. It approved a two-year plan instead, with electricity up about ten percent next year and about four percent the year after. And it cut the allowed return to nine point five five percent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The language was pointed. The commission said the request looked biased towards higher returns, and that Avista had earned more than its allowed return in twenty twenty-five and looked on track to do it again this year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. The bigger story is what came two days earlier. The state's attorney general, Nick Brown, proposed a law called the RATE Act. It would set a utility's allowed return at the yield on ten-year US government bonds plus two percentage points."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, what would that actually come to?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With ten-year yields near five percent, about seven percent. Against nine and a half today."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a big drop. Why would a utility care so much about two and a half points?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it competes for investors' money. If the return on shareholders' money is barely above what the utility pays on its debt, investors ask why they'd take the extra risk. So the shares fall, or the utility invests less, or it fights for exceptions project by project."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Potentially. And to be clear, this is a proposal. The legislature sits from the eleventh of January for a hundred and five days. Puget Sound Energy says a fixed formula risks raising the cost of financing, and Avista's chief executive calls it untested. It may never pass in this form."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why should anyone outside Washington care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the direction is the same in several states. Wisconsin cut two utilities' returns in November, and affordability is the political issue of the moment. Allowed returns are the easiest lever."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what does that do to a utility as a buyer of software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two things pull in opposite directions. They get more careful, with more sign-offs on every line of spend, including IT. But they also need, more than ever, to show the regulator each dollar of capex is justified. That's exactly what asset investment planning does."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High on the decision, medium on what the proposed law means, because it's early. Base case, US deals stay on track but with an extra approval step in states under affordability pressure. Best case, prove-every-dollar regulation makes risk-based prioritisation a must-have. Worst case, return caps spread and utilities cut discretionary spending, software included, to protect earnings."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for the finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect US buyers who have to defend every dollar to their regulator. Sell evidence, and forecast a bit more slippage in states where bills are the headline."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three is about our own industry. Software. Joining us now is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. Cheerful topic for Christmas week, this one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Set the scene. How cheap is software right now?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Roughly the cheapest in a decade. One tracker, from the advisory firm Dedale, puts the typical listed software company at four point seven times next year's revenue in November. The ten-year average is six point six. You'd have to go back to early twenty seventeen to find it this low."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And yet you said people are buying."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "That's the interesting bit. Corporate software deals this quarter add up to about ninety-six billion euros, more than three times the third quarter, led by CrowdStrike's roughly forty-four billion dollar deal for Zscaler. Private equity has already spent more on software this year than in all of last year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why buy when everyone else is selling?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because cheap and good is a buying opportunity. If you're a big strategic buyer with a strong share price, or a fund with money to spend, a specialist trading at two or three times revenue is tempting. We saw Renesas pay about thirteen times revenue for Aras last week, so quality still commands a price."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that's the real message for me. The market hasn't stopped paying for software. It's stopped paying for growth on its own. Companies that hit the Rule of Forty, where growth plus profit margin adds up to forty percent or more, trade at about seven and a half times revenue. Those below twenty trade at about two and a half."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Three times the value, for the same revenue."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Right. And the premium for growth over cash generation has almost vanished. In March last year investors paid a big premium for faster growers. Now it's close to zero. They want proof: efficient growth and customers who stay."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does it mean for customers? Do they even notice?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "They do when a vendor gets bought. A utility signing a multi-year contract will ask who owns you next year, and whether the roadmap survives."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at medium confidence for our purposes, because it's a backdrop, not an event. Base case, no direct pipeline effect, but much more board focus on the Rule of Forty, retention and price realisation in next year's plans. Best case, disruption at consolidating rivals creates openings. Worst case, an acquired rival backed by a big buyer bundles or discounts features that overlap with asset investment planning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, what should we watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "January earnings season and guidance, whether the deal momentum carries into the new year, and ten-year Treasury yields. If they stay near five percent, valuations stay under pressure."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thanks, Marcus."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the finance team line: the owners and the board will judge everything through efficiency and retention, so tie every line of the twenty twenty-seven plan to net revenue retention, gross margin and price realisation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "US inflation is the big one this week. November's core figure for personal consumption prices, the Fed's preferred measure, lands on Wednesday, expected around three point three or three point four percent. Markets are pricing roughly two more Fed rate rises next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sterling has steadied at about one dollar twenty-eight, after hitting a twenty-month low following the Bank of England's split decision. UK growth and borrowing figures come out tomorrow at seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Louisiana's regulators approved seven new gas plants for Meta's data-centre campus, four votes to one. And California is auditing its utilities over missed deadlines for connecting new customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the results of America's biggest capacity auction, PJM's, are due tomorrow. Right, takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: the UK pause is a timing risk. Tag UK pipeline where the customer's case depends on post-twenty-thirty connection growth, and show those deals with a one-to-two-quarter slip scenario in the January forecast."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, a talking point for UK network companies: government will rank projects by strategic need, and Ofgem wants your connection dates in your licence with money attached. Can you show quickly why each project is in the plan, and what happens to your dates when the queue is reordered?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a good opening question for a meeting. Marketing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, an early twenty twenty-seven campaign on defending every dollar. What lower allowed returns and tighter scrutiny mean for capital planning, aimed at US utility finance and regulatory teams, with the UK reset as a companion piece."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add the pricing and deal desk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. With valuations low and consolidation rising, customers may ask about vendor stability in multi-year deals. Have a standard answer ready on roadmap and support commitments, and hold price rather than discounting to calm nerves."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one more for finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The market pays seven and a half times revenue for Rule of Forty companies and two and a half for the rest. Build the twenty twenty-seven plan pack around the levers owners judge: retention, gross margin, price realisation and payback."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us neatly to SaaS School. Jordan, lifetime value to customer acquisition cost. LTV to CAC. What is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It compares what a customer is worth to you over the whole relationship with what it cost to win them. For every pound spent winning customers, how many pounds of profit come back?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How do you work out what a customer's worth over their lifetime? That sounds like guesswork."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's an estimate, and you're right to be suspicious. The usual formula: take average annual revenue per customer, multiply by gross margin to get annual gross profit, then divide by your annual revenue churn rate. Dividing by churn gives you the expected lifetime. Ten percent churn means about ten years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And acquisition cost?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Total sales and marketing spend to win new customers in a period, divided by how many new customers you won. We did that one yesterday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, Ridgeline Software. Average customer pays two hundred thousand pounds a year. Gross margin eighty percent, so each customer brings a hundred and sixty thousand pounds of gross profit a year. Annual churn is eight percent, so the expected lifetime is twelve and a half years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So lifetime value is a hundred and sixty thousand times twelve and a half..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...two million pounds. Last year Ridgeline spent five million on sales and marketing and won ten customers. So acquisition cost is five hundred thousand each. Two million divided by half a million: four to one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is four to one good?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A widely quoted rule of thumb is three to one or better. Much below that and growth may be destroying value. Far above it, and you may be under-investing in growth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The big one is churn sensitivity. Move Ridgeline's churn from eight percent to five, and lifetime value jumps from two million to three point two million. A small retention assumption completely changes the answer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So whoever picks the churn number picks the conclusion."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Pretty much. Other traps: using revenue rather than gross profit, which flatters it. Assuming twelve-year lifetimes as if they were facts, so many finance teams cap the lifetime at five to seven years. Multi-year and ramped deals distorting early revenue. And it ignores timing. A four-to-one ratio that takes six years to pay back still ties up a lot of cash. So always read it next to CAC payback."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the cleanest single test of whether growth spending creates value. Owners and boards use it to decide how hard to push sales and marketing. And it links to story three. The market paying three times more for efficient, sticky software companies is LTV to CAC at the scale of the whole stock market."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, time to look up from the spreadsheets and out of the window. A few things from the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, Progressive, the big US car insurer, has agreed to buy Fetch Pet Insurance for one point two billion dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "People will cut back on a lot before they cut back on the dog."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, America's main share index, the S&P five hundred, is up about five percent this year but around eight percent below its October record, and it's heading for four monthly falls in a row. That would be the first year-end run like it since nineteen forty-one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And a senior Fed official, Michelle Bowman, warned that complex data-centre financing makes it hard to see who carries the risk."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world politics, at last week's G20 in Florida, President Trump said the US rejects a global regime for regulating artificial intelligence, but would adopt guardrails if China did. President Xi promoted a Beijing-led international AI body. Meanwhile, US states passed a hundred and eighty-one AI laws this year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So AI rules are being written in a lot of places at once."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, good to know. SpaceX's giant Starship rocket was meant to fly on Sunday, aiming to catch both stages back at the launch site for the first time. It was scrubbed after a fuel leak at the pad. The next try could be as soon as today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Catching a skyscraper-sized rocket twice, on a Monday. I'll stick with forecasting."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Probably wise. That's us for today. Thanks to Priya and Marcus, and thank you for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Short week for many of you. Go easy on the spreadsheets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back tomorrow with the PJM auction results. Take care."
+  }
+ ]
+}
