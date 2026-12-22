@@ -1,0 +1,535 @@
+{
+ "date": "2026-12-22",
+ "title": "AIP Morning Brief — 22 Dec — Four dollars in five",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Tuesday 22 December 2026\n\nGuests: Priya (regulation specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** A new US Department of Energy-funded study from Berkeley Lab finds that American utilities' spending on transmission (the high-voltage \"motorways\" of the grid) has doubled since 2010, to about $51bn a year. Four of every five dollars now goes on projects the utilities choose themselves, mostly replacing and refurbishing ageing kit, with much less outside scrutiny. That spending is set to jump again, and regulators are starting to ask utilities to prove each project is needed, which is exactly the job asset investment planning does.\n\n## Jargon buster\n- **Transmission vs distribution:** transmission is the high-voltage network that moves power long distances (the motorways); distribution is the lower-voltage local network that delivers it to homes and businesses (the local roads). Today's Industry 101.\n- **Utility-initiated / \"asset condition\" projects:** grid projects a utility decides it needs on its own, usually to replace or refurbish old equipment, rather than projects chosen in a regional plan by the grid operator.\n- **Formula rate:** a pricing method where a utility's charges update automatically each year from a set formula, with checks mostly done after the money is spent. Common for US transmission, which is regulated by the federal regulator, FERC.\n- **ISO / RTO:** an independent grid operator (such as PJM or ISO New England) that runs the high-voltage system and the wholesale market across a region, but doesn't own the wires.\n- **Magic number:** a measure of sales efficiency: how much new annual revenue a software company adds for each pound it spends on sales and marketing (today's SaaS School).\n\n## Stories\n\n### 1. US transmission spending has doubled, and four in five dollars now go on projects utilities choose themselves, with little review\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 3 · Impact 4 = 4.0) · *Metrics touched: US pipeline, deal timing, win rate, pricing power*\n\n**What happened.** Lawrence Berkeley National Laboratory (a US government lab) published *The Price of Power Delivery* on 15 December. It finds US utility transmission spending roughly doubled in real terms, from about $26bn in 2010 to about $51bn in 2025, while the miles of new line built roughly halved. Transmission's share of the average retail power price rose from 4.8% to 9.1%, and it accounts for about a fifth of the rise in US power prices since 2010. The key finding for us: in the seven regions run by grid operators, projects the utility identifies itself (mostly \"asset management\", meaning replacing and refurbishing ageing equipment, often local) rose from 52% of investment in 2010–17 to 80% in 2022–25, about $19bn a year. Projects planned regionally by grid operators fell from about $10bn to about $5bn a year. In PJM, America's biggest grid region, utility-initiated projects were about 85% of 2021–25 capex. Spending in these seven regions is forecast to rise about 67%, from $29bn in 2025 to $48bn in 2027, with utility-initiated projects taking 61% of that growth.\n\n**Background.** Ageing equipment (much of it built in the 1960s–80s), storm hardening and now data-centre load growth are the drivers. Much US transmission is paid for through formula rates, where charges update automatically and reviews happen after the money is spent. The authors say these projects \"generally receive less regulatory review\" and that this \"may provide incentives for over-investment\", citing information gaps between utilities and regulators. Scrutiny is already starting: the federal regulator, FERC, approved ISO New England's \"Asset Condition Reviewer\" in October. From January, ISO-NE will publish a view on each local refurbishment project's need, cost-effectiveness and alternatives. New England owners expect about $5bn of such projects by 2034. California also runs a transmission project review process, and two FERC commissioners have urged other grid operators to copy New England.\n\n*Why it matters (opinion).* This is the clearest public evidence yet that the biggest, fastest-growing slice of US grid spending is asset replacement decided inside the utility, which is precisely the decision AIP software supports. The second-order effect is a shift from \"spend and recover\" to \"prove it first\". Utilities that can show, project by project, why a replacement beats an alternative will keep their capex. Those that can't risk cuts or delays, as Illinois showed with ComEd's plan last week. Expect consumer advocates to cite this report in rate cases, and expect other grid operators (PJM above all) to face pressure for New England-style reviews.\n\n- **Base:** Scrutiny spreads slowly over 2027. It strengthens the business case for AIP among US transmission owners and modestly improves win rates, but procurement doesn't speed up much.\n- **Best:** PJM or FERC moves to a formal asset-condition review in 2027, making a project-by-project evidence pack a regulatory requirement and pulling US deals forward by one to two quarters (illustrative).\n- **Worst:** Scrutiny lands as blunt cost cuts rather than better evidence. Utilities freeze discretionary spend, including software, while they wait for clarity, and deal cycles lengthen.\n\n**What to watch:** ISO-NE's Asset Condition Reviewer takes on its formal role in January 2027. Watch for consumer advocates citing the report in PJM-region rate cases, and for any FERC follow-up under the new federal BAAJA law (see pulse).\n\n**What this means for us:** The fastest-growing part of US grid spending is now the part where utilities must justify each replacement decision, so the case for AIP is getting stronger, even if buying decisions may take longer as reviews add steps.\n\nSources: [Berkeley Lab summary](https://emp.lbl.gov/news/price-power-delivery-transmission-cost-trends-and-drivers) · [Full report (PDF)](https://eta-publications.lbl.gov/sites/default/files/2026-12/transmission_cost_trends_final.pdf) · [Utility Dive on ISO-NE reviewer](https://www.utilitydive.com/news/ferc-iso-ne-asset-condition-transmission-review/833328/) · [CPUC transmission project review](https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/transmission-project-review-process)\n\n### 2. Savitar raises $45m for an \"AI-native operating system\" that bundles field crews with software for utilities\n**Confidence: MEDIUM** (Reliability 3 · Scope 2 · Time sensitivity 3 · Impact 3 = 2.75) · *Metrics touched: competitive win rate, pricing model, deal size*\n\n**What happened.** Savitar Enterprises, a California firm, raised $45m from RMB Capitalworks (a joint venture of South Africa's Rand Merchant Bank and Capitalworks), announced on 19 December. It combines three units: Paxon (field engineering, asset inspections and pipeline safety checks), Epik (workflow software) and Sequantix (AI that decides where crews go and what to fix first). It says it serves five of the top ten US utility operators, has grown about 45% a year for three years and gets about 90% of revenue from existing customers. It expects one major US utility relationship to be worth about $200m over three years, \"subject to program execution and customer authorizations\". The money will fund expansion in the US and Middle East and engineering hiring in India, which could reach 1,000 staff in three years.\n\n**Background.** These are company claims: Savitar hasn't named customers or disclosed revenue. It joins a crowd of well-funded \"AI for the grid\" companies (BrightAI raised $97m for AI sensors and robots on pipes and power lines), all chasing the roughly $1.4trn US utilities plan to spend on networks by 2030.\n\n*Why it matters (opinion).* The interesting part isn't the size; it's the model. Savitar sells outcomes (inspections done, risks prioritised, work scheduled) with people and software bundled, priced like a programme rather than a licence. That's a different way into the same budget AIP vendors target: the decision about which assets to fix first. Second-order effect: utilities may start comparing a software subscription with a services-plus-AI contract that promises results. Traditional AIP and EAM vendors will need either partners in field services or a clear story on why the planning layer should be separate from the people doing the work.\n\n- **Base:** Savitar-style firms win inspection and operations budgets, mostly complementary to investment planning; little direct effect on AIP deals.\n- **Best:** These firms generate better asset-condition data, which makes AIP models more valuable and creates partnership opportunities.\n- **Worst:** Bundled \"AI plus crews\" offers start capturing the prioritisation decision itself, squeezing standalone planning software on price in operations-led deals.\n\n**What to watch:** Whether Savitar names utility customers or publishes revenue; any incumbent (IBM Maximo, Hexagon/Octave, Bentley) partnering with field-services firms in 2027.\n\n**What this means for us:** Expect more competitors that sell \"results\" rather than software, so sales and pricing teams should be ready to explain why the investment plan deserves its own system, and what it's worth.\n\nSources: [YourStory](https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform) · [The Next Web](https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai)\n\n### 3. Planned grids on both sides of the Atlantic: New York advances its transmission portfolio, and Europe says every €1 of extra grid saves €2\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.25) · *Metrics touched: pipeline timing (US Northeast, EU), deal size*\n\n**What happened.** New York's Public Service Commission advanced a set of transmission investments, reported on 21 December. It sent two big needs to the state grid operator's competitive planning process: a \"Downstate Connector\" of at least 750 MW of extra capacity into New York City, and an \"East-West Link\" across the Southern Tier. It approved National Grid's Oneida County upgrade (in service 2034) and declined six other utility proposals \"for now\". No cost figures were published; commissioners said the choices would save \"billions\". In Europe, ENTSO-E (the association of national grid operators) published its draft Ten-Year Network Development Plan on 18 December. It estimates that up to €4bn a year of extra grid investment by 2040 could cut system costs by up to €8bn a year, about €2 saved per €1 spent, and avoid wasting up to 61 TWh of renewable power a year. Consultation runs until 29 January 2027.\n\n**Background.** Both are the *other* side of yesterday's Berkeley Lab story: projects chosen centrally in a plan, rather than by individual utilities. New York's decision followed an order for its utilities (Con Edison, National Grid, NYSEG, RG&E, Central Hudson) to plan for bottlenecks on the state's central east–west corridor. Europe's plan follows the EU grids package agreed earlier this month.\n\n*Why it matters (opinion).* Regulators are getting choosier: New York approved one project and parked six. That's a pattern we've seen all month (Illinois, Washington, Arizona). The winners are utilities that can rank projects on value and show the trade-offs. Europe's \"€1 in, €2 back\" framing gives grid companies a ready-made argument for capex, but the consultation and national approvals mean money flows slowly.\n\n- **Base:** Northeast US and EU grid capex keeps rising, with approvals more selective; steady demand for portfolio-ranking tools, no near-term change in deal timing.\n- **Best:** Competitive processes and value-for-money framing make \"show your ranking\" a standard requirement, raising AIP's strategic value and deal sizes.\n- **Worst:** Parked projects and long consultations delay utility programmes, pushing some software decisions into 2028.\n\n**What to watch:** NYISO's next steps on the two needs; ENTSO-E consultation close on 29 January 2027 and webinar on 19 January.\n\n**What this means for us:** Whether projects are picked by a utility or by a central plan, regulators now want ranked, evidenced portfolios, which supports demand, though approvals are getting slower and more selective.\n\nSources: [Daily Energy Insider](https://dailyenergyinsider.com/news/54823-new-yorks-public-service-commission-advances-portfolio-of-transmission-investments/) · [ENTSO-E draft TYNDP 2026](https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/)\n\n## Industry 101: transmission vs distribution, and who regulates which\nThink of the grid as a road network. **Transmission** is the motorway system: very high-voltage lines and big substations carrying power long distances from power stations to towns. **Distribution** is the local roads: lower-voltage lines, poles and transformers that take power the last few miles into homes and businesses. In the US they're regulated differently. Transmission crosses state lines, so its prices are set by the federal regulator, FERC, often through *formula rates*, where charges update every year automatically and checks come afterwards. Distribution is regulated by each state's utility commission through *rate cases*, where the utility asks in advance and the state approves, trims or rejects the request. Simple example: a utility replaces a 1970s transmission substation for $40m. Under a formula rate, that cost can flow into bills the following year, with any challenge coming later. A similar $40m distribution upgrade would usually need to be justified in a state rate case first. That difference is why Berkeley Lab worries about light-touch review of utility-chosen transmission projects. In Britain, Ofgem regulates both, but under separate price controls: RIIO-T for transmission and RIIO-ED for distribution.\n\n## Macro & SaaS pulse\n- **US borrowing costs back above 5%:** the 10-year Treasury yield closed Monday at about 5.02%, up about 4bp, on bets of more Fed rises after December's hike. November core PCE (the Fed's preferred inflation gauge) is due Wednesday. Higher Treasury yields lift utilities' cost of debt. [Babypips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21)\n- **FX:** GBP/USD about 1.277, EUR/USD about 1.070 (bouncing from a 21-month low), USD/CAD about 1.437, AUD/USD about 0.649. UK final Q3 GDP and public borrowing figures are out at 7am today. [Babypips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21)\n- **PJM auction results tonight:** results for the 2029/30 capacity auction post after 4pm Eastern (9pm UK). The price cap is $337.83/MW-day; analysts expect another clear at or near the cap and a shortfall against the reliability target. [ChargedUp Pro](https://www.chargeduppro.com/p/pjm-closes-its-auction-under-a-33783) · [Latitude Media](https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/)\n- **New US law on data-centre costs:** the Bipartisan American Affordability and Jobs Act (BAAJA), signed 3 December, makes new data-centre sites pay the full extra cost of serving them and gives FERC 90 days to start revising its transmission pricing policy. [Data Center Knowledge](https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers)\n- **SaaS scorecard 2026:** 46 of 90 public SaaS and AI companies (51%) finished the year flat or down; application software lost about 36% of enterprise value as a group, while security gained about 116%. [Tomasz Tunguz](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Berkeley Lab says utility-chosen transmission capex is heading from about $19bn towards $33bn a year in the US grid-operator regions, but under growing review. Ask for US transmission-owner pipeline to be tagged by region (especially PJM and New England) and add a scenario where reviews add a quarter to sales cycles, so the 2027 forecast isn't caught out by slower, more evidence-heavy procurement.\n2. **[Sales]** Talking point for US transmission owners: \"Four in five transmission dollars are now projects you choose yourselves, and from January New England will publish a view on each one's need, cost and alternatives. If your regulator asked tomorrow, could you show why each replacement beats the alternatives?\"\n3. **[Marketing]** Build an early-2027 campaign around the Berkeley Lab report, along the lines of \"The $19bn question: proving the need for asset-condition spend\", timed before ISO-NE's reviewer goes live. Aim it at transmission planning and regulatory affairs teams, using only the public report's figures.\n4. **[Partnerships]** Field-services-plus-AI firms such as Savitar are raising serious money. Map which ones are active with target utilities, and assess whether a data partnership (their inspection data feeding our planning models) beats competing with them head-on.\n5. **[CFO/Finance]** With application software down about a third this year, investors are judging sales efficiency closely. Add the magic number (today's SaaS School), tracked by region with a lag that matches our sales cycle, to the 2027 plan pack alongside CAC payback.\n\n## SaaS School: the magic number\n**What it is.** A quick test of sales efficiency: for every pound spent on sales and marketing, how much new annual recurring revenue did the company add?\n\n**How it's calculated (in words).** Take the increase in quarterly revenue from last quarter to this quarter, multiply by four to make it annual, then divide by last quarter's sales and marketing spend. Last quarter's spend is used because spending takes time to turn into revenue. An ARR version divides net new ARR in a period by the sales and marketing spend of the period before.\n\n**Worked example (illustrative, fictional company \"Gridwise Software\").** Quarterly revenue goes from £20m in Q3 to £21.5m in Q4, an increase of £1.5m. Annualised, that's £6m. Q3 sales and marketing spend was £8m. £6m ÷ £8m = **0.75**. Gridwise adds 75p of new annual revenue for every £1 spent on sales and marketing.\n\n**What good looks like.** Scale Venture Partners, who popularised the metric, treat about 0.7x as a healthy baseline for most SaaS businesses, and note the long-term median for private SaaS has hovered around 0.7x but has recently been trending down ([Scale VP](https://www.scalevp.com/blog/the-magic-number)). Broadly: well below that suggests spend isn't converting; well above it suggests room to invest more in growth.\n\n**Why the CFO and board care, and common traps.** It tells the board whether the next £1m of sales and marketing is likely to pay off, so it shapes hiring plans and budgets. Common traps:\n- **Lag mismatch:** enterprise deals (like utility software) can take 9–18 months, so a one-quarter lag can make efficient teams look bad. Use a longer lag or a rolling year.\n- **Revenue vs ARR:** recognised revenue includes services and can be distorted by multi-year or ramped deals; the ARR version is cleaner.\n- **It's net:** churn and downsell reduce it, so a weak number may be a retention problem, not a sales one.\n- **Cut to flatter:** slashing marketing makes the ratio jump for a quarter or two, then pipeline dries up.\n\n**Link to today's news.** When regulators add review steps (Berkeley Lab, ISO-NE), utility sales cycles lengthen, which pushes down a short-lag magic number even if the market is getting bigger. Measure it over a window that matches how long customers actually take to buy.\n\n## The wider world\n- **Business:** Trane Technologies agreed on 21 December to buy Baltimore Aircoil, a maker of cooling towers and heat-rejection equipment, for $6.75bn ($6.23bn net of tax benefits), about 16 times next year's expected earnings before interest, tax, depreciation and amortisation. It's another big bet on cooling for AI data centres. [Trane 8-K](https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm)\n- **Finance & markets:** company insolvencies in England and Wales rose to 1,929 in November, up 10% on October and 5% on a year earlier, according to the Insolvency Service. The 12-month rate is still a little lower than last year, at about one in 203 companies. [Insolvency Service](https://www.gov.uk/government/statistics/company-insolvencies-november-2026/commentary-company-insolvency-statistics-november-2026)\n- **Politics & world:** Serbian police arrested former Prime Minister Miloš Vučević and eight others on Monday on suspicion of abuse of office, money laundering and tax evasion, relating to his time as mayor of Novi Sad. Former President Aleksandar Vučić called it \"political persecution\". The student-backed movement that won October's election on an anti-corruption platform has not yet formed a government. [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption)\n- **Good to know:** Stanford Medicine researchers report in *Cell* a natural 26-amino-acid molecule, BRP3, that cut appetite and body weight in mice, working partly like Ozempic-style drugs. It's early: there's no human data yet, and the researchers hold patents on the work. [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261219011213.htm)\n\n## Sources\n- Berkeley Lab — The Price of Power Delivery (summary): https://emp.lbl.gov/news/price-power-delivery-transmission-cost-trends-and-drivers\n- Berkeley Lab — full report: https://eta-publications.lbl.gov/sites/default/files/2026-12/transmission_cost_trends_final.pdf\n- Utility Dive — FERC approves ISO-NE asset condition review: https://www.utilitydive.com/news/ferc-iso-ne-asset-condition-transmission-review/833328/\n- CPUC — Transmission Project Review Process: https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/transmission-project-review-process\n- YourStory — Savitar raises $45M: https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform\n- The Next Web — Savitar: https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai\n- Daily Energy Insider — NY PSC transmission portfolio: https://dailyenergyinsider.com/news/54823-new-yorks-public-service-commission-advances-portfolio-of-transmission-investments/\n- ENTSO-E — Draft TYNDP 2026: https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/\n- Babypips — Market recap 21 Dec 2026: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21\n- ChargedUp Pro — PJM auction: https://www.chargeduppro.com/p/pjm-closes-its-auction-under-a-33783\n- Latitude Media — PJM auction: https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/\n- Data Center Knowledge — BAAJA: https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers\n- Tomasz Tunguz — 2026 software scorecard: https://tomtunguz.com/half-of-software-gained-no-value-in-2026/\n- Scale Venture Partners — The magic number: https://www.scalevp.com/blog/the-magic-number\n- Trane Technologies 8-K — Baltimore Aircoil: https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm\n- Insolvency Service — November 2026: https://www.gov.uk/government/statistics/company-insolvencies-november-2026/commentary-company-insolvency-statistics-november-2026\n- Al Jazeera — Serbia arrests: https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption\n- ScienceDaily — Stanford BRP3: https://www.sciencedaily.com/releases/2026/12/261219011213.htm\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "...so four out of every five dollars, and in a lot of cases nobody outside the utility really checks whether it was needed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, we haven't even said good morning yet."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Sorry. Good morning. I've been reading a government lab report since about five, and it's got under my skin."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then let's start there. It's Tuesday the twenty-second of December, I'm Maya, that's Jordan, and this is the AIP Morning Brief, for anyone in asset investment planning who wants the week's news with the jargon taken out."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The hook is simple. America now spends about fifty-one billion dollars a year on its high-voltage grid, double what it did in twenty ten, and most of it goes on projects the utilities pick for themselves."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, joins us to unpick that. Later, Sofia, our enterprise software analyst, is here on a start-up that sells field crews and AI in one box. And in SaaS School, Jordan teaches the magic number, which sounds like a card trick but is actually about sales and marketing spend."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a bit of both, honestly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, the report. It comes from Lawrence Berkeley National Laboratory, which is funded by the US Department of Energy, and it was published last week. The title is The Price of Power Delivery. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Happy to be here, especially for this one, because it puts numbers on something people in the industry have muttered about for years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before the numbers, I need the basics. The report is about transmission. What actually is transmission, as opposed to the rest of the grid?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Think of the grid as a road network. Transmission is the motorways: very high-voltage lines and big substations that move power long distances, from power stations to towns. Distribution is the local roads: the lower-voltage lines, poles and transformers that take it the last few miles into your street."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And are they run by the same people?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Often the same company owns both, but in America they're regulated by different bodies. Transmission crosses state lines, so its prices are overseen by the federal regulator, FERC, the Federal Energy Regulatory Commission. Distribution is regulated by each state's utility commission."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the way they're paid for is different too, which turns out to be the whole story."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "For distribution, a utility usually has to file a rate case. That's a formal request to the state regulator saying, here's what we want to spend and here's the bill increase we need. The regulator approves, trims or rejects it, mostly before the money goes out. A lot of transmission instead runs on what's called a formula rate. Charges update automatically every year from a set formula, and any challenge tends to come afterwards."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me an example I can picture."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Say a utility replaces an old substation from the nineteen seventies for forty million dollars. If it's transmission on a formula rate, that cost can flow into bills next year more or less automatically. If it's a similar distribution upgrade, the utility usually has to argue for it in a rate case first. Same forty million, very different level of scrutiny."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a useful picture. In Britain, does the same split exist?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The split exists, but one regulator, Ofgem, covers both, through separate five-year price controls. There's one for transmission and one for distribution. So the American formula-rate shortcut doesn't really have a British twin."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Now the numbers."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Three matter. First, spending on transmission roughly doubled, from about twenty-six billion dollars in twenty ten to about fifty-one billion last year, even though the miles of new line built roughly halved. Second, in the regions run by independent grid operators, projects the utility identifies for itself went from about half of investment to eighty percent. That's around nineteen billion dollars a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the third?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's about to jump. Across those seven regions, spending is forecast to rise about sixty-seven percent in two years, to forty-eight billion dollars by twenty twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. If they're building fewer new lines, what's the money going on?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Mostly replacing and refurbishing what's already there. The report calls it asset management: old towers, old transformers, old substations, plus storm hardening. Much of America's grid was built in the sixties, seventies and eighties, and it's wearing out at once."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which, for anyone in asset investment planning, is the sentence of the year. The biggest, fastest-growing slice of US grid spending is literally the decision our kind of software exists to support: which old assets to replace, when, and why."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does the report sound worried?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the authors say these utility-chosen projects get less regulatory review, and they suggest that may encourage over-investment. Utilities earn a return on what they build, regulators have less information than the utility, and with formula rates the checks come late. Put those together and there's a natural pull towards spending."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I think the important word there is \"may\". They're not saying utilities are gold-plating. They're saying the system can't easily tell."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's fair. And scrutiny is already arriving. In October, FERC approved something in New England called an Asset Condition Reviewer. From January, the grid operator there will publish a view on each local refurbishment project: is it needed, is it cost-effective, and were the alternatives considered."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How much spending is that covering?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "New England's utilities expect about five billion dollars of these projects by twenty thirty-four. California has its own review process, and two FERC commissioners have openly urged other grid operators to copy New England."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how confident are you that this matters for a software business?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence. It's a primary source, it's government-funded, and the direction matches what we've watched all month, Illinois cutting two point three billion from a grid plan last week, Washington trimming returns. Regulators want proof."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, then."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: scrutiny spreads slowly through twenty twenty-seven. It strengthens the case for investment planning tools with US transmission owners, and win rates improve a little, but buying doesn't speed up much. Best case: the biggest region, PJM, or FERC itself, moves to New England-style reviews, and a project-by-project evidence pack becomes a requirement. That could pull deals forward by a quarter or two, and I'd call that illustrative."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Scrutiny turns into blunt cuts rather than better evidence. Utilities freeze anything discretionary, software included, while they wait for the rules, and sales cycles stretch."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back slightly on the best case. In my experience a new review step rarely speeds anything up in year one. Utilities spend the first cycle working out what the reviewer wants."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Maybe the best case is that they buy the tool to work that out."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That I'll accept."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "New England's reviewer goes formal in January. Watch for consumer advocates quoting this report in rate cases in the PJM region, and for whether FERC uses a new federal law on data-centre costs, signed this month, to look again at how transmission is priced."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks both. Merry Christmas."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, the plain version. What does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The fastest-growing part of US grid spending is now the part where utilities have to justify each replacement. That makes the case for investment planning stronger, but expect some buying decisions to take longer while the reviews bed in."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two is smaller, but Jordan thinks it's a sign of things to come. Joining us is Sofia, our enterprise software and AI analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning. Yes, small cheque, interesting shape."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Tell us what happened."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "A California company called Savitar Enterprises raised forty-five million dollars on Saturday, from an investor backed by South Africa's Rand Merchant Bank. Savitar has three parts. One sends engineers out to inspect assets and check pipelines. One is workflow software. And one is AI that decides where the crews should go and what to fix first."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's people and software in one contract."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. It calls itself an AI-native operating system for utilities, with humans making the final safety call. It says it works with five of the top ten US utility operators and has grown about forty-five percent a year for three years."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which we should treat as company claims. They haven't named customers or published revenue."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Agreed. They also say one big US utility relationship could be worth about two hundred million dollars over three years, but with a caveat that it depends on the programme going ahead."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a software company care about a firm that sends people out with clipboards?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because of what the AI part does. Deciding what to fix first is prioritisation, and prioritisation is the heart of asset investment planning. Savitar is selling that decision bundled with the people who carry it out, and pricing it like a programme, by results, rather than as a software licence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does pricing by results actually mean here?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Instead of paying per user per year, the utility pays for outcomes: so many inspections done, risks ranked, work scheduled. It feels safer to a buyer, because they're paying for work done, not for a tool they then have to make useful."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's where I'd disagree a little, Sofia. Fixing this crack on this pole this week is operations. Deciding whether to spend four hundred million dollars replacing substations over five years, and defending that to a regulator, is a different job. I don't think a crew-plus-AI bundle wins that."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Not today. But the data they collect, the condition of every asset they inspect, is exactly what feeds the bigger decision. Whoever owns that data has a strong position. Planning vendors either partner with these firms or end up competing with them."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the bit I agree with. Partner, or explain clearly why the planning layer should be separate."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. The source is mainly the company. Base case: these firms win inspection and operations budgets, mostly alongside planning software, little direct effect. Best case: better condition data makes planning models more valuable and opens partnerships. Worst case: bundled offers start capturing the prioritisation decision in operations-led deals and put pressure on price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch, Sofia?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Whether Savitar names customers or shows revenue, and whether any of the big incumbents, IBM's Maximo, Hexagon's spun-off software arm Octave, or Bentley, sign partnerships with field-services firms next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "My pleasure. Enjoy the break."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect more competitors that sell results rather than software. Sales and pricing teams should be ready to explain why the investment plan deserves its own system, and what that's worth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three takes us back to the motorways, but the planned kind. A few minutes ago we heard about projects utilities choose for themselves. This is the opposite: projects chosen in a central plan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And on both sides of the Atlantic in the same week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "First New York. The state's Public Service Commission advanced a set of transmission projects. It sent two big needs into a competitive planning process run by the state grid operator: a link bringing at least seven hundred and fifty megawatts more power into New York City, and an east-west link across the south of the state."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It also approved one National Grid upgrade, due in twenty thirty-four, and turned down six other utility proposals, for now. One in, six parked."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That ratio sounds familiar."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's been the pattern all month. Regulators are approving the plan but choosing the pieces."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Europe?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "ENTSO-E, the association of Europe's national grid operators, published a draft ten-year grid plan on Friday. The headline is neat: up to four billion euros a year of extra grid investment by twenty forty could cut system costs by up to eight billion a year. So roughly two euros saved for every euro spent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's quite a sales pitch."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is, and it gives grid companies a ready-made argument for capex. But it's a draft, consultation runs to the end of January, and then national regulators still have to approve the actual spending. Money moves slowly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence on this one?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. Reliable sources, but no cost figures from New York, and Europe's numbers are a long way out. Base case: grid spending in the north-east US and Europe keeps rising, approvals get choosier, and demand for tools that rank projects stays steady. Best case: \"show your ranking\" becomes standard, which raises the value of planning software. Worst case: parked projects and long consultations push some utility programmes, and the software that supports them, into twenty twenty-eight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the plain line for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Whether projects are picked by a utility or a central plan, regulators now want ranked, evidenced portfolios. That supports demand, even though approvals are getting slower and more selective."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse on markets. Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "America's ten-year borrowing rate closed Monday back above five percent, ahead of the Fed's preferred inflation measure tomorrow. That matters for utilities because their debt gets more expensive just as regulators squeeze their returns. Sterling is around one dollar twenty-eight, and the UK's final growth figures land at seven this morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the big grid auction?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "PJM, America's biggest grid region, publishes its capacity auction results tonight, about nine pm UK time. Analysts expect it to clear at or near the price cap again. On the software side, one analysis this week found that half of ninety public software and AI companies finished the year flat or down, and application software as a group lost about a third of its value."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us to takeaways for the business. Jordan, start with finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: the utility-chosen slice of US transmission spending is heading from about nineteen billion towards thirty-three billion dollars a year, but under growing review. Tag US transmission pipeline by region, especially PJM and New England, and add a scenario where reviews add a quarter to sales cycles."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's a timing check, not a demand worry."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, a talking point for US transmission owners: four in five of your transmission dollars are projects you choose yourselves, and from January New England will publish a view on each one. If your regulator asked tomorrow, could you show why each replacement beats the alternatives?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a good opener. For marketing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "An early-twenty-twenty-seven campaign built on the Berkeley Lab report, something like \"the nineteen billion dollar question\", aimed at transmission planning and regulatory affairs teams, before New England's reviewer goes live. Public figures only."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add the practical angle: a one-page summary of the report that sellers can actually send. People forward a chart; they don't forward a webinar."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. For partnerships: map the field-services-plus-AI firms active with target utilities, and decide whether a data partnership beats competing head-on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one more for finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With application software down about a third, investors are watching sales efficiency closely. Add the magic number, by region and with a sensible lag, to the twenty twenty-seven plan pack next to customer acquisition cost payback."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a neat bridge to SaaS School. Jordan, what is the magic number?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a sales efficiency test. For every pound you spend on sales and marketing, how much new annual recurring revenue do you add?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How do you work it out?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take the increase in quarterly revenue from last quarter to this one. Multiply by four to make it annual. Then divide by last quarter's sales and marketing spend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why last quarter's spend, not this quarter's?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because spending takes time to turn into revenue. The salesperson you hired in the spring closes deals in the autumn. Some companies use an ARR version instead: net new ARR in a period, divided by the previous period's sales and marketing spend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, Gridwise Software. Quarterly revenue goes from twenty million pounds in the third quarter to twenty-one and a half million in the fourth. That's an increase of one and a half million. Times four, six million a year. Third-quarter sales and marketing spend was eight million. Six divided by eight is nought point seven five."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So seventy-five pence of new annual revenue for every pound spent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Is that good? Scale Venture Partners, who popularised the metric, treat about nought point seven as a healthy baseline for most software companies, and they say the long-run median for private software firms has hovered around there but has been drifting down."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What if it's way above or below?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Well below, and the spend isn't converting. Well above, and the board might ask why you're not investing more to grow faster."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it answers the budget question: if we put another million into sales and marketing, will it pay off? It shapes hiring plans for the whole commercial team."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four. One, lag. Enterprise deals, like utility software, can take nine to eighteen months, so a one-quarter lag makes a good team look bad. Two, revenue versus ARR. Recognised revenue includes services and gets distorted by multi-year or ramped deals, so the ARR version is cleaner. Three, it's net, so churn drags it down. A weak number might be a retention problem, not a sales one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And four?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Cutting marketing makes it jump for a quarter or two. Then the pipeline dries up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The sugar-rush version."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Precisely. And the link to today: when regulators add review steps, like New England's, utility sales cycles get longer. That drags down a short-lag magic number even when the market is getting bigger. So measure it over a window that matches how long customers really take to buy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time to lift our heads from the grid for a couple of minutes. Here's what's happening in the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. Trane Technologies, the American heating and cooling group, agreed yesterday to buy Baltimore Aircoil, which makes cooling towers, for six point seven five billion dollars. Trane is paying about sixteen times next year's expected earnings, before interest, tax and the rest."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Another way to bet on AI data centres. If you can't sell the chips, sell the thing that stops them overheating."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Finance and markets. Company insolvencies in England and Wales rose to one thousand, nine hundred and twenty-nine in November, up ten percent on October and five percent on a year ago, according to the Insolvency Service."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worth knowing if you're watching customer and supplier credit risk into the new year, though the twelve-month rate is still slightly lower than last year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "World news. In Serbia, police arrested former Prime Minister Miloš Vučević and eight others on Monday on suspicion of abuse of office, money laundering and tax evasion, relating to his time as mayor of Novi Sad. Former President Aleksandar Vučić called it political persecution. The student-backed movement that won October's election on an anti-corruption platform hasn't yet formed a government."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A big test of the new administration's promises, and one to watch as the transfer of power continues."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And something lighter, sort of. Researchers at Stanford report in the journal Cell a natural molecule, called BRP3, that cut appetite and weight in mice, working partly like the new weight-loss drugs."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Mice only for now, and the researchers hold patents. So not one to add to the Christmas shopping list just yet."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Probably wise, with the mince pies already in. That's the brief for this Tuesday. Thanks to Priya and Sofia, and thank you, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks, Maya. And to everyone listening, look after yourselves this week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back tomorrow. Until then, take care."
+  }
+ ]
+}
