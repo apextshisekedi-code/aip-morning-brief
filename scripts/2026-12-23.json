@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-23",
+ "title": "AIP Morning Brief — 23 Dec — Sixteen gigawatts short",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Wednesday 23 December 2026\n\nGuests: Marcus (capital markets specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** America's biggest grid operator, PJM, held its auction to keep enough power stations available for 2029–30, and it came up more than 16 gigawatts short of what it needs, at the highest price allowed, for a total of about $16.2bn. The price cap that has held down bills ran out with this auction, so the fight over who pays, and the pressure on utilities to prove every dollar of grid spending is needed, gets sharper in 2027.\n\n## Jargon buster\n- **Capacity market / capacity auction:** the grid operator pays power stations (and customers who agree to cut use at peak times) to promise to be available years ahead, so there's enough supply on the hottest or coldest day. The cost ends up on bills. Today's Industry 101.\n- **Megawatt-day:** the unit capacity is priced in. $337.83 per megawatt-day means a 1,000-megawatt power station earns about $338,000 a day, roughly $123m a year, just for being available.\n- **Reserve margin:** how much spare supply there is above the expected peak demand, as a percentage. PJM's target is 20.4%. This auction secured about 8%.\n- **Take-or-pay:** a contract where the customer pays for an agreed amount whether or not it uses it. Texas now applies this to data centres' share of grid costs.\n- **Burn multiple:** how many pounds of cash a software company burns to add one pound of net new annual recurring revenue. Lower is better. Today's SaaS School.\n\n## Stories\n\n### 1. PJM's capacity auction comes up 16 gigawatts short at the price cap, and the cap now runs out\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 5 · Impact 4 = 4.5) · *Metrics touched: US pipeline timing, deal size, win rate, customer affordability pressure*\n\n**What happened and background.** On Tuesday 22 December PJM, which runs the grid and wholesale power markets for 13 US states plus Washington DC (about 67 million people), published the results of its \"base residual auction\" for June 2029 to May 2030. It cleared at the price cap of $337.83 per megawatt-day everywhere in the region and secured 142,399MW, including capacity utilities supply themselves. That is 16,313MW short of the reliability requirement, more than double the roughly 6,800MW shortfall in the previous auction, and the third auction in a row below target. The reserve margin is about 8% against a 20.4% target. The headline cost is $16.2bn (down from $16.4bn, because less was bought). PJM notes that not all of that reaches bills directly, because some load is covered by its own plants or contracts. The forecast peak rose about 6GW (3.6%), mainly from large new users such as data centres. Offered supply fell by about 6GW, demand response (customers paid to cut use at peaks) fell by about 850MW, and only about 1.3GW of new or upgraded generation cleared. PJM's CEO called the result \"an urgent call to action\". The background: prices jumped roughly tenfold in the 2024 auction, Pennsylvania's governor challenged the rules, and a cap and floor were agreed, later extended to four auctions. This was the last capped auction. PJM analysis cited by Maryland's governor says that without the cap this auction would have cost about $32.4bn. PJM has proposed delaying the next auction, due in May 2027, and redesigning the market as a \"prompt\", seasonal auction held closer to delivery (a FERC filing is expected in February). It is also seeking a \"reliability backstop\" procurement from around March, subject to approval by FERC, the federal energy regulator.\n\n**Reactions.** Maryland's consumer advocate (the Office of People's Counsel) estimates data-centre demand has added more than $30bn to capacity costs since June 2025, or $10–20 a month on Maryland household bills, and says residential customers shouldn't pay for it. Maryland's governor said the cap is working. PJM's market monitor has previously estimated data centres could add up to $10bn in capacity costs. Consumer advocates from several states are challenging PJM's approach in court.\n\n**Why it matters (opinion).** This is the clearest sign yet that the US \"AI demand meets affordability\" problem won't fix itself in 2027. Two things follow for utilities in the PJM states. First, bills are already rising from the *supply* side, so regulators will lean harder on the *wires* side: rate cases, transmission \"asset condition\" spending and grid plans will face tougher \"prove it's needed\" tests (see the Berkeley Lab findings we covered yesterday). Second, the region still needs more grid: to connect new generation, to let demand response and batteries work, and to serve new load. That combination, more need and less tolerance for waste, is the case for portfolio-level investment planning. The risk is timing: under political heat, utilities can slow discretionary spending, and software and digital projects are easy to defer.\n\n**Base case:** PJM-region utilities keep investing in the grid, but tougher scrutiny adds one to two quarters to some software buying decisions, while the need to justify spending raises win rates for evidence-based planning tools (illustrative). **Best case:** regulators start to require optimised, risk-based capital plans as a condition of approval, lifting both demand and deal size. **Worst case:** a political backlash on bills freezes discretionary utility spending, including software, and US pipeline in the region slips into the following year.\n\n**What to watch:** PJM's backstop procurement filing and FERC's response (target around March); PJM's February FERC filing to delay and redesign the May 2027 auction; any state moves to extend the cap; Maryland, New Jersey and Pennsylvania rate cases that cite capacity costs.\n\n**What this means for us:** expect US utility customers and prospects in these 13 states to face harder questions on every capital dollar in 2027, which raises the value of investment planning but may stretch deal timelines, so forecast pipeline timing cautiously.\n\nSources: [PJM results report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf) · [mGrid summary](https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/) · [Baltimore Sun via Yahoo](https://www.yahoo.com/news/us/articles/marylanders-face-years-high-electricity-005600689.html) · [Latitude Media](https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/) · [ZeroHedge on the cap and next auction](https://www.zerohedge.com/markets/26-billion-discount-pjms-last-price-capped-power-auction-reports-tomorrow-and-grid-wants)\n\n### 2. SAP agrees exclusive talks to buy AI planning start-up Pigment, reportedly for about $3bn (around 30 times ARR)\n**Confidence: HIGH** (Reliability 4 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.5) · *Metrics touched: win rate, pricing power, competitive bundling, valuation benchmarks*\n\n**What happened and background.** On 22 December SAP said it has entered exclusive negotiations to buy Pigment, a Paris-based company whose AI-native software does business planning: budgets, forecasts and scenario models across finance, sales, HR and supply chain. SAP didn't disclose the price. CNBC, citing a source, put it at about $3bn, roughly 30% above the $2.3bn valuation at which Pigment raised $250m in October. Pigment said in October its annual recurring revenue (ARR) had doubled in a year to more than $100m, so the reported price is about 30 times ARR. It would be SAP's biggest deal since Qualtrics ($8bn, 2018). SAP plans to make Pigment its \"enterprise planning platform of choice\", connected to its data platform and its Joule AI agents, while keeping SAP Analytics Cloud and Integrated Business Planning. Pigment's co-founders stay on as co-CEOs. Closing is expected in the first half of 2027, subject to a works council consultation and regulatory approvals. Pigment's main rivals are Anaplan, Workday Adaptive Planning and Planful (Constellation Research). SAP's shares were about 21% below their January high before the announcement.\n\n**Why it matters (opinion).** Two signals. First, the big platforms want to own the *plan*: analysts argue AI agents need the business plan as context to make good decisions, so planning is becoming strategic real estate, not a side tool. Capital and asset investment planning sits right next to financial planning, and SAP is also a major asset management vendor, so expect more \"doesn't our ERP already do this?\" questions in evaluations. Second, valuation: in a year when public application-software companies lost about a third of their value (Tomasz Tunguz), a fast-growing, AI-native planning company still commanded about 30 times ARR. Investors and acquirers are paying for growth plus an AI story, and punishing slow, seat-based models.\n\n**Base case:** little near-term effect on asset investment planning, which solves a different problem (trading off asset risk, cost and performance), but more ERP-bundling objections and slightly longer evaluations at SAP-centric utilities. **Best case:** the deal validates \"planning as AI context\", lifts the strategic value of specialist planning tools and opens integration conversations between financial and capital plans. **Worst case:** SAP bundles planning cheaply into large platform deals and squeezes adjacent capital-planning use cases, adding pricing pressure at renewal.\n\n**What to watch:** final terms and signing; how SAP packages Pigment with its cloud ERP deals in 2027; responses from Anaplan, Workday and Oracle; whether SAP extends Pigment towards capital and asset planning.\n\n**What this means for us:** expect sellers to hear \"our ERP vendor now does planning\" more often, and expect the board to compare growth and AI positioning against a market that pays a big premium for both.\n\nSources: [SAP announcement](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/) · [StockAnalysis, citing CNBC](https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/) · [CNBC](https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) · [Longbridge](https://longbridge.com/en/news/309529138) · [Constellation Research](https://www.constellationr.com/insights/news/sap-acquire-pigment-eyes-ai-first-enterprise-planning) · [Tomasz Tunguz](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/)\n\n### 3. Texas makes data centres pay for 85% of the grid capacity they reserve, for 15 years\n**Confidence: MEDIUM** (Reliability 5 · Scope 3 · Time sensitivity 2 · Impact 3 = 3.25) · *Metrics touched: US pipeline timing, deal scope (load forecasting and scenario planning)*\n\n**What happened and background.** On 17 December the Public Utility Commission of Texas voted 5–0 for a rule under the state's Senate Bill 6. Large users of 75MW or more, mostly data centres and crypto miners, must pay transmission charges on at least 85% of the peak demand they contract for, for 15 years (180 monthly payments), starting when the grid kit they need is switched on, whether or not they're using it. They must also pay for connection upgrades in cash and post financial security; forfeited deposits go back to other customers as a credit. The commission also changed how transmission costs are shared in ERCOT (the Texas grid) from \"4CP\", based on use in four summer peak moments, to \"12CP\", based on one peak moment in each month. That stops big users avoiding transmission costs by switching off on a handful of summer afternoons. The pressure behind this: ERCOT's queue holds more than 474GW of large-load requests, hyperscalers have asked for about 131GW by 2028, and an ERCOT audit found most planned Texas data centres have no end customer under contract. The commission rejected 100% of contracted peak as going too far, and the chairman called 85% a reasonable first attempt.\n\n**Why it matters (opinion).** This is a filter on speculative demand. When data-centre developers must commit to 15 years of payments, the phantom requests should drop out, and utilities' load forecasts (their predictions of future demand, which drive their capital plans) should get more realistic. That is likely to resequence Texas grid plans rather than shrink them. Critics say the rule could weaken the incentive for flexible, on-site solutions, and that it answers \"who pays\", not \"how much needs to be built\". Caveat: the effect will take time to show, and implementation details are still to come.\n\n**Base case:** speculative requests fall away, Texas utilities' forecasts become firmer and capital plans are resequenced rather than cut, so Texas pipeline holds steady. **Best case:** firmer commitments give utilities and regulators the confidence to approve large, well-evidenced build programmes, lifting demand for planning that can model them. **Worst case:** developers shift to on-site generation or other states, Texas utilities trim transmission plans and some projects slip.\n\n**What to watch:** how many large-load requests withdraw in early 2027; ERCOT's revised \"Batch Zero\" studies (now October 2027); whether other states (and PJM) copy the 85% take-or-pay model.\n\n**What this means for us:** the \"who pays for data-centre growth\" question is being answered state by state, and utilities everywhere will need to show how their capital plans change as uncertain load firms up or falls away, which is a scenario-planning conversation for sellers.\n\nSources: [Utility Dive](https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/) · [T&D World](https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge) · [NBC DFW](https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/)\n\n## Industry 101: capacity markets, paying power stations to be there\nElectricity can't easily be stored, so the grid needs enough power stations available on the single worst day of the year, such as a heatwave afternoon. Many of those plants sit idle most of the year, and selling power alone may not cover their costs. A capacity market fixes this by paying them a fee just for promising to be available. In PJM, an auction three years ahead sets one price per megawatt per day. Example: a 1,000MW gas plant clearing at $337.83 per megawatt-day earns about $123m a year before it sells a single unit of power. The cost is shared across customers' bills. Customers who agree to cut use at peak times (\"demand response\") can bid in too. Crucially, this is the *supply* side of the bill. It is separate from the *wires* (transmission and distribution), which utilities build and recover through rate cases. That's why a costly capacity auction matters for asset investment planning: when the supply part of the bill jumps, regulators push back harder on the wires part. Britain has a similar mechanism, the Capacity Market, run on behalf of the government.\n\n## Macro & SaaS pulse\n- **US borrowing costs stay above 5%:** the 10-year Treasury yield ended Tuesday at about 5.01% and the 30-year at about 5.41%. US Q3 GDP and November PCE inflation are due today. Higher long-term yields raise utilities' cost of capital and the allowed returns they ask for. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/)\n- **Oil up again:** Brent crude rose 3.7% to $93.90 on Tuesday after another tanker strike near Basra, part of a run of Gulf tanker attacks this month. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/)\n- **UK growth trimmed:** the ONS revised July–September GDP growth down to 0.6% (from 0.7%). Construction fell 1.3% on the quarter, but business investment rose 2.4%. Sterling is around $1.275. [Financial News](https://www.financial-news.co.uk/ons-cuts-uk-third-quarter-growth-to-0-6-as/)\n- **SaaS scorecard for 2026:** about half of 90 public SaaS and AI companies finished the year flat or down (median return −0.2%). Application software lost about 36% of its enterprise value, with seat-based names down 50–60%, while security gained about 116%. [Tomasz Tunguz](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** PJM's shortfall and the end of its price cap mean US utilities in 13 states face a tougher affordability fight in 2027. Ask: does the FY27 forecast include a downside scenario where PJM-region deals slip one to two quarters? Treat it as a flagged risk, not the base case, and show it separately in the board pack.\n2. **[Sales]** Talking point for US utility conversations: \"Your supply costs just went up again, so your regulator will question every wires dollar. Can you show, project by project, why each one is needed and what you'd defer?\" Lead with defensibility and audit trail, not efficiency.\n3. **[Marketing]** Campaign angle for Q1: \"Planning when the load is uncertain\". Use the Texas 85% rule and PJM's shortfall to show how a capital plan should change as data-centre demand firms up or falls away. Time it before the spring rate-case filing season.\n4. **[Pricing/Deal desk]** SAP plans to make Pigment its planning platform of choice. Prepare for \"our ERP vendor includes planning\" objections at SAP-centric accounts: a one-page view of what financial planning does versus asset investment planning (risk, asset condition, portfolio trade-offs) and the value evidence to defend price at renewal.\n5. **[CFO/Finance]** Valuation context for board conversations: the market paid about 30 times ARR for fast, AI-native growth while seat-based application software fell sharply. Make sure growth efficiency (see today's burn multiple) and the AI story are both visible in investor-facing metrics.\n\n## SaaS School: the burn multiple\n**What it is:** how much cash a software company burns to add each unit of net new annual recurring revenue (ARR). It answers \"how expensive is our growth?\"\n\n**How it's calculated (in words):** take net burn for a period (cash going out minus cash coming in, so negative operating cash flow) and divide it by net new ARR over the same period (new customers plus expansion, minus churn and downsell).\n\n**Worked example (illustrative, fictional company):** \"Northfield Analytics\" burns £12m of cash in a year and grows ARR from £40m to £48m, so net new ARR is £8m. Burn multiple = 12 ÷ 8 = 1.5. Next year it burns the same £12m but adds only £4m of net new ARR because a big customer churned: burn multiple = 3. Same spending, twice as expensive growth.\n\n**What good looks like:** the commonly cited bands, popularised by investor David Sacks: under 1 is exceptional, 1–1.5 great, 1.5–2 good, 2–3 suspect, above 3 a warning sign ([ChartMogul](https://chartmogul.com/saas-metrics/burn-multiple/)). Profitable companies with positive cash flow don't have a meaningful burn multiple, so it matters most for growth-stage businesses and investor conversations.\n\n**Why the CFO and board care, and common traps:** it connects growth to cash in one number, and investors use it to judge whether more funding will buy efficient growth. Traps: it uses net new ARR, so churn hurts it directly; one big multi-year prepayment can flatter cash burn for a quarter (use a trailing 12 months); ARR from ramped deals can be counted before the cash arrives; and it tells you *that* growth is expensive, not *why* (look at the magic number, CAC payback and gross margin for that).\n\n**Link to today:** Pigment doubled ARR to more than $100m in a year and raised $250m only two months before SAP's offer. Acquirers pay up for that kind of growth, but only when it isn't bought at any price, which is exactly what the burn multiple tests.\n\n## The wider world\n- **Business:** Brookfield agreed to sell Arc Infrastructure, its roughly 5,500km freight rail network in Western Australia, to the state government for an enterprise value of A$3.1bn (about US$2bn), with completion expected in early 2027. It's a notable case of a government buying back privatised infrastructure. [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/brookfield-sell-australian-rail-business-041544357.html)\n- **Finance & markets:** S&P Global cut Nvidia's credit rating to AA− from AA with a negative outlook, and the shares fell about 4.6%. The chip index dropped about 4.6% and the Nasdaq 1.1%, ending a run of gains. [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/)\n- **Politics & world:** the US Congress passed the Export Controls Modernization Act, which would tighten licensing of advanced AI chips and chipmaking equipment to countries of concern, limit remote cloud access to those chips and raise penalties. The Senate passed it by unanimous consent and the House by 331–0. It now goes to President Trump, and the White House hasn't said whether he will sign it. [Newsweek](https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240) · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/)\n- **Good to know:** if you're driving today, you're not alone. The RAC says today and Christmas Eve are the joint busiest getaway days, with about 4.2 million leisure trips each and about 34.9 million before Christmas Day. Diesel costs about 38p a litre more than a year ago. [RAC](https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/)\n\n## Sources\n- PJM: [results report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf) · [mGrid](https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/) · [Baltimore Sun via Yahoo](https://www.yahoo.com/news/us/articles/marylanders-face-years-high-electricity-005600689.html) · [Latitude Media](https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/) · [ZeroHedge](https://www.zerohedge.com/markets/26-billion-discount-pjms-last-price-capped-power-auction-reports-tomorrow-and-grid-wants)\n- SAP/Pigment: [SAP](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/) · [StockAnalysis](https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/) · [CNBC](https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) · [Longbridge](https://longbridge.com/en/news/309529138) · [Constellation Research](https://www.constellationr.com/insights/news/sap-acquire-pigment-eyes-ai-first-enterprise-planning)\n- Texas: [Utility Dive](https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/) · [T&D World](https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge) · [NBC DFW](https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/)\n- Pulse and wider world: [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/) · [Financial News](https://www.financial-news.co.uk/ons-cuts-uk-third-quarter-growth-to-0-6-as/) · [Tomasz Tunguz](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/) · [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/brookfield-sell-australian-rail-business-041544357.html) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/) · [Newsweek](https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240) · [RAC](https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/) · [ChartMogul](https://chartmogul.com/saas-metrics/burn-multiple/)\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's a shopping puzzle for two days before Christmas. You need a hundred and fifty-nine of something. You pay the highest price the rules allow for every single one. And you still come home with only a hundred and forty-two."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the something is power stations. That's roughly what happened yesterday to the grid that serves sixty-seven million Americans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Wednesday the twenty-third of December. I'm Maya, Jordan's with me, and this is the AIP Morning Brief, where we turn the day's news into something useful for anyone in asset investment planning."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Morning. And yes, I've had two coffees and a spreadsheet already."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up: that auction result from PJM, America's biggest grid operator, with Marcus, our capital markets specialist. Then Sofia, our enterprise software analyst, on why SAP wants to spend a reported three billion dollars on a planning start-up. And Texas tells data centres to pay up."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in SaaS School, the burn multiple: how much cash it costs to buy a pound of growth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start with PJM. Joining us is Marcus. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, both. Lively one to start with."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what actually happened yesterday?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "PJM runs the grid and the wholesale power market for thirteen states plus Washington DC. Once a year it holds an auction to make sure enough power stations will be available three years out. This one covers June twenty twenty-nine to May twenty thirty."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It cleared at the cap, about three hundred and thirty-eight dollars per megawatt per day, everywhere in the region. And it came up just over sixteen gigawatts short of what PJM says it needs to keep the lights on reliably."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sixteen gigawatts means nothing to me. Give me a feel for it."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Think of a big nuclear plant as about one gigawatt. So it's like being sixteen of those short. The previous auction was about seven gigawatts short. So the gap has more than doubled in a year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the bill for what they did buy is about sixteen point two billion dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Before we go further, I need the basics. What is this auction actually buying? It's not electricity, is it?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "No, and that's the key thing. It's buying a promise to be there."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is today's Industry 101, so let's do it properly. Marcus, from scratch."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Electricity is hard to store, so the grid needs enough plants ready for the single worst hour of the year: a heatwave afternoon, or a freezing January evening. But a lot of those plants sit idle most of the year, and selling power alone often won't pay their bills. So the grid operator pays them a fee just for being available. That's a capacity market."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's a retainer. Like paying a plumber to be on call."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Exactly that. And the numbers are big. Take a thousand-megawatt gas plant at yesterday's price. It earns about a hundred and twenty-three million dollars a year before it sells a single unit of power."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And who pays the retainer?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Everyone, through their bills. Households and businesses in all thirteen states. Customers who agree to cut their use at peak times can bid in too. That's called demand response."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And here's the bit that matters for us, Maya. This is the supply side of the bill. It's completely separate from the wires: the transmission and distribution networks that utilities build and recover through rate cases."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why would a software company selling to the wires side care about an auction for power stations?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's one bill. When the supply part jumps, regulators push back harder on the part they can control, which is the wires. Every grid project gets a tougher 'prove you need this' test."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And there's a twist. The price cap that's been holding all this down ran out with this auction."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Explain the cap."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Back in twenty twenty-four, prices jumped roughly tenfold in one auction. Pennsylvania's governor challenged the rules, and a ceiling and floor were agreed. It was extended to four auctions, and this was the last one. PJM's own analysis, cited by Maryland's governor, says that without the cap this auction would have cost about thirty-two billion dollars, roughly double."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the cap is doing a lot of work, and now it's gone."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "For the next auction, yes, unless something changes. PJM wants to delay that May auction and redesign the market, with auctions held much closer to the delivery year and split by season. It's expected to file that with the federal regulator, FERC, in February. It's also asking for an emergency top-up purchase, a reliability backstop, from around March."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's actually driving the shortfall?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Demand up and supply down. The forecast peak rose about six gigawatts, mostly from data centres. Offered supply fell about six gigawatts. And only about one point three gigawatts of new or upgraded plant cleared. New plants take years, and gas turbines are on long waiting lists."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the politics are getting louder. Maryland's consumer advocate says data-centre demand has added more than thirty billion dollars to capacity costs since mid twenty twenty-five, and ten to twenty dollars a month on household bills there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, your take. How confident are you, and what does it mean?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. This is PJM's own report, and it's the third shortfall in a row. My view is that twenty twenty-seven is the year affordability becomes the main lens on US utility spending in these states. Rate cases, transmission upgrades, grid plans, all of it gets a harder look."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd push back a little, though. Hard scrutiny doesn't mean less spending. This region still needs a lot more grid: to connect new plants, to let batteries and demand response do their job, and to serve those data centres. The money will be spent. It'll just be argued over more."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, and I agree on the direction. My worry is timing. When a utility is under political heat, the easiest things to defer are discretionary projects, and software is very easy to defer."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Whereas I'd say a utility that has to defend every dollar in front of a regulator needs the evidence more, not less."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So which is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Both, in sequence. Base case: utilities keep investing, but some software decisions take one or two quarters longer, while the need to justify spending lifts win rates for planning tools. That's illustrative, not a forecast."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Best case: regulators start asking for optimised, risk-based capital plans as a condition of approval. Worst case: a backlash on bills freezes discretionary spending, including software, and deals slip into the following year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what should we watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The backstop filing around March and what FERC says. PJM's February filing on delaying the next auction. Whether any state pushes to extend the cap. And rate cases in Maryland, New Jersey and Pennsylvania that start citing capacity costs."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure. Happy Christmas, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, for a finance team at a software company selling into this market?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect US utilities in these thirteen states to face harder questions on every capital dollar next year. That makes investment planning more valuable, but it can stretch deal timelines, so forecast pipeline timing cautiously."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two is closer to home for anyone in finance. SAP has gone into exclusive talks to buy Pigment, a French company that makes AI-powered business planning software. Joining us is Sofia. Morning."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does Pigment actually do?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It's planning software. Budgets, forecasts, headcount plans, sales targets, scenario models. The kind of thing an FP and A team builds every year, but connected across finance, sales, HR and supply chain, with AI agents that can build models, spot anomalies and write up the results."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the price?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "SAP didn't say. CNBC, citing a source, put it at about three billion dollars. That's around thirty percent above the valuation Pigment raised money at just two months ago, in October."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And Pigment said then that its annual recurring revenue had doubled in a year to more than a hundred million dollars. So that's roughly thirty times recurring revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thirty times. In a year when software has supposedly been out of favour."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the striking part. One analysis this week found public application software lost about a third of its value this year, and some seat-priced names halved. Yet a fast-growing, AI-native planning company still gets thirty times."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does SAP want it so badly?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Two reasons. Its own planning tools haven't had the momentum, and its shares are about a fifth below their January high, so it needs an AI story. But the bigger idea is this: if you want AI agents to make sensible business decisions, they need to know the plan. The budget, the targets, the constraints. Whoever owns the plan owns the context."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the plan becomes, what, the instruction manual for the AI?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That's a good way to put it. SAP says Pigment will be its planning platform of choice, plugged into its data platform and its AI assistant, Joule."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why should anyone in asset investment planning care? This is financial planning."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because capital planning sits right next door. A utility's financial plan and its asset investment plan have to agree. And SAP also sells asset management software to utilities. So you'll hear more of: doesn't our ERP vendor already do this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence on the facts, but I'm more relaxed than Sofia on the threat."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Go on."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Asset investment planning solves a different problem. It's about trading off asset risk, condition, cost and performance across thousands of projects, and defending that to a regulator. A spreadsheet-style planning tool doesn't do that, however good its AI is."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Today, no. But the risk is bundling, not capability. If SAP folds planning cheaply into a big cloud deal, the buyer may decide 'good enough' is good enough for some of the adjacent work."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair. So, base case: little near-term effect, a few more ERP objections and slightly longer evaluations at SAP-heavy utilities. Best case: it validates planning as strategic, and opens conversations about linking financial and capital plans. Worst case: cheap bundling and pricing pressure at renewal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What do we watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Final terms and signing, closing in the first half of next year. How SAP packages it in twenty twenty-seven deals. And what Anaplan, Workday and Oracle do in response."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Sellers will hear 'our ERP does planning' more often, and the board will compare your growth and AI story against a market that pays a big premium for both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, and back to data centres. Texas regulators voted five to nil last week on who pays for the grid that big new users need."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Any user of seventy-five megawatts or more, so mostly data centres and crypto miners, now pays transmission charges on at least eighty-five percent of the capacity it reserves, for fifteen years. Whether it uses it or not."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's take-or-pay. Book the table, pay for the meal."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Pretty much. They also have to pay for their connection upgrades in cash up front, and post a deposit. If they walk away, that money goes back to other customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why now?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the Texas grid's queue of big-user requests is more than four hundred and seventy gigawatts. That's several times the state's entire peak demand. And an audit found most planned data centres don't have an end customer signed up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a lot of those requests are, let's say, optimistic."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the polite word. There's a second change too. Transmission costs used to be shared based on use in four summer peak moments. Big users could switch off on a few hot afternoons and dodge a lot of the cost. Now it's based on one peak in every month."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does that matter for planning software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because utilities build their capital plans off their load forecast, their prediction of future demand. If phantom requests drop out, the forecast gets more realistic, and the plan gets resequenced. Some projects move up, some move back."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. The facts are solid, but it was decided last Thursday and the effect will take a year to show. Critics say it answers who pays, not how much needs building. Base case: Texas plans get resequenced, not cut. Best case: firmer commitments give regulators confidence to approve big, well-evidenced programmes. Worst case: developers build their own generation or go to other states, and some grid projects slip."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Watch for?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "How many requests withdraw early next year, and whether other states, or PJM, copy the eighty-five percent rule."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities everywhere will need to show how their capital plans change as uncertain demand firms up or disappears, and that's a scenario-planning conversation worth having."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. US ten-year borrowing costs ended yesterday just above five percent, with growth and inflation data due today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And five percent matters for us because it feeds straight into what utilities pay to borrow, and the returns they ask regulators for."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Oil rose almost four percent to nearly ninety-four dollars a barrel after another tanker strike near Basra in Iraq. In the UK, third-quarter growth was revised down to point six percent, with construction weak. Sterling is around a dollar twenty-seven."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the SaaS scorecard for the year: about half of public software and AI companies ended flat or down. Security was the big winner. Seat-priced application software was the big loser."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the CFO and finance: PJM's shortfall and the end of its price cap mean a tougher affordability fight in thirteen US states next year. Check the forecast has a downside scenario where deals in that region slip a quarter or two. Flag it as a risk, not the base case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And show it separately in the board pack, so nobody's surprised if it happens."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales, a talking point: your supply costs just went up again, so your regulator will question every wires dollar. Can you show, project by project, why each one is needed and what you'd defer?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Lead with defensibility, not efficiency. That's the word that lands this year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, a first-quarter campaign: planning when the load is uncertain. Use Texas and PJM to show how a capital plan should change as data-centre demand firms up or falls away. Get it out before the spring rate-case season."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And pricing and the deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Prepare for 'our ERP vendor includes planning' at SAP-heavy accounts. A one-page comparison of financial planning versus asset investment planning, and the value evidence to defend price at renewal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one more for the CFO."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Valuation context. The market paid about thirty times recurring revenue for fast, AI-native growth. Make sure growth efficiency and the AI story are both visible in the metrics you show investors. Which brings us neatly to SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The burn multiple. Go on then, what is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's how much cash you burn to add one pound of net new annual recurring revenue. It answers a simple question: how expensive is our growth?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How do you work it out?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take your net burn for a period, cash going out minus cash coming in. Divide it by your net new recurring revenue over the same period. That's new customers plus expansion, minus anything you lost to churn or downsell."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, Northfield Analytics. It burns twelve million pounds of cash in a year. Its recurring revenue grows from forty million to forty-eight million, so eight million of net new. Twelve divided by eight: a burn multiple of one point five."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is that good?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The commonly quoted bands, popularised by the investor David Sacks: under one is exceptional, one to one and a half is great, up to two is good, two to three is suspect, and above three is a warning sign."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So Northfield's doing well."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This year. Now say next year it burns the same twelve million, but a big customer churns, and net new recurring revenue is only four million. Twelve divided by four is three."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Same spending, twice as expensive growth."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. And that's why it's useful. It links growth and cash in one number, and it punishes churn directly, because churn comes straight off the bottom of the fraction."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a CFO care, if the company's not burning cash at all?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "If you're profitable and cash-generative, it doesn't really apply. It matters most for growth-stage businesses and for investor conversations about whether more funding will buy efficient growth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three big ones. A large multi-year prepayment can make cash burn look tiny for a quarter, so use a trailing twelve months. Ramped deals can count recurring revenue before the cash arrives. And it tells you growth is expensive, not why. For the why, go back to the magic number and CAC payback from our last few lessons."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And today's link?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Pigment. It doubled its recurring revenue to over a hundred million in a year, and raised two hundred and fifty million dollars only two months before SAP came knocking. Buyers pay up for growth like that, but only if it wasn't bought at any price. That's exactly what the burn multiple tests."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's step away from grids and spreadsheets for a few minutes. Here's what else is going on in the world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business: Brookfield has agreed to sell its freight rail network in Western Australia, about five and a half thousand kilometres of track, back to the state government, for an enterprise value of about three point one billion Australian dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Interesting, because it's a government buying back privatised infrastructure. Brookfield had owned all of it since twenty ten."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets: S and P Global cut Nvidia's credit rating a notch, to double A minus, with a negative outlook. Nvidia shares fell about four and a half percent, and chip stocks fell about the same."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Still a very strong rating, to be clear. But a downgrade for the poster child of the AI boom is a small, telling moment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In politics: the US Congress has passed a bill tightening exports of advanced AI chips and chipmaking equipment to countries of concern, with the House voting three hundred and thirty-one to nil. It now goes to President Trump, and the White House hasn't said whether he'll sign it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Unanimity is rare in Washington these days, so that's worth noting, whatever happens next."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, good to know: if you're on the road today, you've got company. The RAC says today and Christmas Eve are the joint busiest getaway days, with around four point two million leisure trips on each."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And diesel's about thirty-eight pence a litre dearer than last year, which connects nicely back to that oil price. I'd take the train, personally."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "With a flask of coffee and a spreadsheet, no doubt."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "You know me too well."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's it for today. Thanks to Marcus and Sofia, and thanks for listening. Safe travels if you're heading off, and we'll see you tomorrow."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take care, everyone."
+  }
+ ]
+}
