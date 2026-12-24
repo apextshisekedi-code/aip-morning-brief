@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-24",
+ "title": "AIP Morning Brief — 24 Dec — Dark for Christmas, dearer in January",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Thursday 24 December 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** A heavy, wet snowstorm cut power to nearly 300,000 Puget Sound Energy customers around Seattle this week, and tens of thousands may still be in the dark on Christmas Day. It lands weeks before Washington's regulator rules on PSE's request to raise electricity rates about 30% over three years, so the next round of grid spending will be judged on reliability and affordability together.\n\n## Jargon buster\n- **Rate case:** a utility's formal request to its regulator to change what customers pay, backed by its costs and investment plans.\n- **Deferred accounting (for storms):** permission to park the cost of a big storm on the balance sheet as a \"regulatory asset\" and recover it from customers over several years, rather than taking the hit in one year.\n- **Distribution system:** the local poles, wires and transformers that carry power down streets to homes, as opposed to the high-voltage transmission \"motorways\".\n- **Core PCE:** the US Federal Reserve's preferred inflation gauge, which strips out volatile food and energy prices.\n- **State revolving fund (SRF):** a pot of mostly federal money, run by each US state, that lends cheaply to local water and wastewater systems and is topped up as loans are repaid.\n\n## Stories\n\n### 1. A Christmas blackout near Seattle lands just before PSE's 30% rate decision\n**Confidence: HIGH** (Reliability 4 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.5) · **Metrics touched:** pipeline timing, win rate, deal size, pricing power\n\n**What happened.** Heavy, wet snow, strong winds and waterlogged ground brought down trees and branches across western Washington from Sunday night. At the peak, outage trackers showed more than 500,000 customers without power across the Pacific Northwest. Puget Sound Energy (PSE), the region's largest investor-owned utility, peaked at nearly 300,000 customers out, and Seattle City Light at about 60,000. PSE says most of the damage is on the **local distribution system**, where repairs are slower. By Wednesday morning about 45,000 PSE customers were still without power, with many estimated restoration times set at 11:59pm on 26 December. PSE says 114 crews are working around the clock. Local commentators are already asking why outages keep happening when bills keep rising. It's the second huge event in about two years: the November 2024 \"bomb cyclone\" left 474,032 PSE customers without power at its peak.\n\n**The background.** PSE filed a **rate case** on 2 January 2026 for a three-year plan starting in 2027. If approved as filed, residential electricity rates would rise 16.75% in 2027, 3.76% in 2028 and 8.81% in 2029 (about 30% in total; gas about 20%). That's roughly +$28 a month on a typical electric bill in early 2027. PSE says it needs to invest more than $3.2bn in its gas and electric systems over three years, plus more than $3.6bn in new generation. Opposition has been fierce: of 4,686 processed public comments from an October hearing, 4,617 opposed the increase. The Washington Utilities and Transportation Commission (UTC) is expected to decide in January. The same regulator cut Avista's request and allowed return earlier this month.\n\n**Why it matters (opinion).** Storms cut both ways for a utility's spending case. They strengthen the argument for resilience work: tree trimming, stronger poles, covered or underground lines in the worst areas, smarter sectionalising so fewer homes lose power when one line fails. But they also harden public anger at \"paying more for the same result\", and regulators under pressure tend to approve the money while demanding much better evidence that it buys fewer, shorter outages. Our view: the likeliest result is that resilience spending survives, but it gets ring-fenced and tied to reporting on outage numbers. The second-order effect is that utilities need to show which project cuts which risk, at what cost. That's an evidence and prioritisation problem, which is what asset investment planning tools exist to solve. Other western utilities facing similar scrutiny (and wildfire or storm exposure) will be watching the January order.\n\n- **Base:** the UTC approves a reduced increase with resilience spending largely intact but conditioned on reporting; US utility buyers keep prioritising risk-based planning, with steady pipeline timing (no change in win rate).\n- **Best:** two big storms in two years push regulators and utilities to fund targeted resilience programmes with clear evidence requirements, pulling forward demand for planning and risk tools (illustrative: a modest lift in deal size where resilience modules are included).\n- **Worst:** affordability backlash wins out, the rate rise is cut deeply, and utilities freeze discretionary spending (software included) for a cycle, so deals slip by a quarter or two.\n\n**What to watch:** the UTC's order on PSE's rate case (expected January); any PSE request to defer storm costs; whether the UTC or state lawmakers open a review of storm response.\n\n**What this means for us:** after big outages, utilities have to prove which upgrades actually reduce outages and what they cost, and that makes evidence-based investment planning more valuable, but it can also stretch out buying decisions while rate cases are decided.\n\nSources: [Newsweek](https://newsweek.com/washington-power-outage-utilities-energy-updates-storm-12844916) · [KOMO News](https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island) · [FOX 13 Seattle](https://www.fox13seattle.com/news/wa-outages-dark-christmas) · [MyNorthwest](https://mynorthwest.com/kiro-opinion/pse-power-outage-christmas/4315532) · [PSE 2026 general rate case](https://www.pse.com/en/pages/rates/pending-utc-filings/2026-general-rate-case) · [The Olympian via Yahoo](https://www.yahoo.com/news/us/articles/puget-sound-energy-wants-raise-180000056.html) · [UTC docket UE-260005](https://www.utc.wa.gov/casedocket/2026/260005) · [Kent Reporter, 2024 storm](https://www.kentreporter.com/northwest/pse-says-windstorm-comparable-to-a-hurricane-with-unprecedented-damage/)\n\n### 2. US core inflation hits a three-year high, a January Fed hike looks likely, and the 10-year stays above 5%\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 3 = 4.0) · **Metrics touched:** cost, pricing power, deal timing, valuation\n\n**What happened.** The Fed's preferred inflation gauge came in hot on Wednesday. **Core PCE** rose to 3.4% a year in November, the highest since late 2023, up from 3.3%. Headline PCE was 3.8% (October revised up to 3.9%). The final estimate of third-quarter US growth was 4.3% annualised. The Fed raised rates on 9 December to 4.00–4.25%, and futures now price roughly an 85% chance of another rise at the 26–27 January meeting. The 10-year Treasury yield closed at about 5.03%, with the 30-year near 5.4%. Oil swung on Gulf tanker attacks: Brent traded around $93 earlier in the week before crude fell about 3.6% on Wednesday.\n\n**The background.** A year ago markets expected cuts. Instead, sticky inflation, strong growth and energy shocks have pushed the Fed into raising rates again, and long-term borrowing costs have risen above 5%.\n\n**Why it matters (opinion).** For utilities, money is a raw material. They fund huge capital programmes with long-term debt and equity, and regulators set allowed returns partly by looking at bond yields. Higher yields mean higher financing costs, which are passed into customer bills. That makes the affordability problem in Story 1 worse, and regulators respond by trimming what they see as optional spending. For software companies, higher rates lower the value investors put on future profits, which keeps SaaS valuation multiples under pressure (see SaaS School). Second-order: utilities get stricter about ranking projects, more \"do we really need this now?\". Our view: this is a headwind to budget growth, not a stop. Spending already approved by regulators continues; new or discretionary items face tougher questions.\n\n- **Base:** the Fed hikes once more in January and yields stay around 5%. Utility capex plans hold, but procurement gets more scrutiny and deal cycles lengthen slightly (illustrative: a few weeks).\n- **Best:** inflation cools in early 2027, yields fall back below 4.75%, and pressure on bills and software multiples eases.\n- **Worst:** inflation keeps rising and yields head toward 5.5%. Regulators push harder on affordability, discretionary IT spend is deferred, and churn risk rises at smaller, cash-strapped customers.\n\n**What to watch:** the Fed decision on 27 January; US December CPI in mid-January; utility bond issuance and allowed-return decisions in early 2027.\n\n**What this means for us:** dearer money makes every utility dollar work harder, so expect tougher business cases and slightly longer deal cycles, and keep an eye on how rates feed into valuation and planning assumptions.\n\nSources: [StockAnalysis — PCE](https://stockanalysis.com/news/us-pce-inflation-november-2026/) · [Startup Fortune — January hike odds](https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/) · [StockAnalysis — Fed December hike](https://stockanalysis.com/news/fed-raises-rates-december-2026/) · [Federal Reserve statement](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [ABC (Australia) markets](https://abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044) · [Vistap Global market summary](https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/)\n\n### 3. Congress sends the water bill to the President: $30bn of cheap-loan headroom for US water systems\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.25) · **Metrics touched:** pipeline timing (US water), deal size\n\n**What happened.** The Senate passed the Water Resources Development Act of 2026 by unanimous consent on Saturday 19 December, three days after the House voted 416–4. It now needs only President Trump's signature. For utilities, the key part reauthorises the two **state revolving funds** for 2027–2030: $16.5bn for drinking water (starting at $3.75bn a year and rising to $4.5bn by 2030) and $14bn for wastewater ($3.5bn a year). It also renews the WIFIA federal loan programme ($65m a year in authorised funding), authorises $150m a year in lead-pipe grants and keeps a resilience grant programme ($45m a year). The American Water Works Association puts US drinking water investment needs at more than $2 trillion by 2050.\n\n**The background.** We covered this bill when the deal was agreed and when it passed the House. Final passage is the new step. Timing matters because the extra water money from the 2021 Infrastructure Investment and Jobs Act covered five fiscal years ending with 2026. Without a reauthorisation, the core loan programmes would have gone into 2027 without an updated ceiling.\n\n**Why it matters (opinion).** An \"authorisation\" is a ceiling, not a cheque. Actual money arrives only when Congress passes annual spending bills, and the funds then flow through state agencies as low-cost loans to local utilities. So this is a medium-confidence positive: it supports water utilities' multi-year capital plans and their ability to borrow cheaply, but the real test is appropriations. Second-order: cheaper funding makes it easier for municipal water systems to commit to multi-year programmes, and programmes that use SRF or WIFIA money usually need solid asset inventories and condition data. That suits planning software. Smaller systems may remain constrained by staff and matching funds.\n\n- **Base:** the President signs; FY2027 appropriations come in below the new ceilings but steady; US water pipeline holds, with deal timing linked to state loan cycles.\n- **Best:** appropriations move toward the higher ceilings and states push asset-management requirements, lifting demand from mid-size water utilities (illustrative).\n- **Worst:** spending fights or a stopgap budget keep the money flat or lower, and municipal buyers delay new programmes, so US water deals slip.\n\n**What to watch:** the President's signature; FY2027 appropriations for the funds; state \"intended use plans\" listing which projects get loans.\n\n**What this means for us:** US water utilities have a clearer funding runway for the next four years, but the cash depends on annual budgets, so expect water deals to follow funding cycles rather than urgency.\n\nSources: [Smart Water Magazine](https://smartwatermagazine.com/news/smart-water-magazine/us-congress-passes-a-bill-authorising-us16-5bn-for-drinking-water-loans-over-four-years) · [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/water-resources-army-corps-bill-passes-congress-heads-to-trump) · [AMWA](https://www.amwa.net/article/win-water-congress-poised-pass-water-resources-development-act-2026-including-many-amwa) · [Construction Dive](https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/)\n\n## Industry 101: how utilities pay for storms\nNormal rates already include an allowance for routine bad weather: an average year's worth of tree clearing and repairs. A truly big storm costs far more than that. Many US regulators let utilities use **deferred accounting**: instead of booking the whole cost in one year, the utility records it as a \"regulatory asset\" and asks to recover it from customers over several years, usually with a carrying charge for interest. Example: a storm costs $50m against a $10m allowance. The utility defers the extra $40m and, after the regulator checks the money was spent prudently, recovers it over five years, about $8m a year plus interest. New poles and wires that replace destroyed ones are different: they're capital investment, added to the utility's asset base, earning a return for decades. That's why a big storm can shape the next rate case: the repair bill, the replacement assets and the argument for \"hardening\" the network all land on the regulator's desk together.\n\n## Macro & SaaS pulse\n- **Texas growth plan:** CenterPoint Energy raised its 10-year capital plan to about $70.7bn (including $4.0bn of new investment) and expects about 14 GW of new demand by 2030, about 65% above its 2026 peak. [PR Newswire](https://www.prnewswire.com/news-releases/centerpoint-energy-advances-houston-electric-growth-and-potential-for-5-billion-in-customer-savings-over-the-next-decade-302972550.html)\n- **German grid credit:** S&P (to BBB+) and Moody's (to Baa1) upgraded Eurogrid, owner of transmission operator 50Hertz, as its roughly €21bn 2026–29 grid programme advances, helped by Elia's €1.625bn equity raise. Better ratings mean cheaper debt for grid build-out. [EuropaWire](https://news.europawire.eu/sp-and-moodys-upgrade-eurogrid-ratings-as-e21-billion-grid-investment-programme-advances/2026/12/23/22/18/03/196983/)\n- **Thames Water:** creditors have signed up enough support for the interim debt restructuring. The court sanction hearing is 13 January and the deal could take effect around early February. [Thames Water](https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-tsa-support-threshold)\n- **Data-centre tariffs:** Colorado's regulator adopted a large-load tariff framework for Xcel, rejecting its proposed rates as \"significantly too low\". Detailed terms come back within 90 days. [Colorado Newsline](https://coloradonewsline.com/2026/12/15/regulators-data-center-electricity-use/)\n- **Software:** UiPath hit a 52-week low of $8.84 (high $18.83) this week, another sign of pressure on automation and seat-priced software. [Everhint](https://www.everhint.com/global-business-news-december-23-2026-morning-update-last-8-hours-pacific-time/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Plan for \"higher for longer\": the 10-year is above 5% and a January Fed hike is about 85% priced. Ask: do our 2027 plan assumptions (discount rates, FX, customer budget growth) still hold if yields stay at 5% or go higher? A quick sensitivity on pipeline timing (deals slipping one quarter) is worth having before the January board pack.\n2. **[Sales]** After storms, lead with evidence rather than urgency. Talking point for sellers: \"Regulators are approving resilience money but asking for proof it cuts outages. We help you show which project reduces which risk, at what cost.\" Stay respectful: no messaging that looks like profiting from customers' hardship while people are still without power.\n3. **[Marketing]** Build an \"affordability and resilience\" content theme for Q1: how utilities can defend capital plans when bills are under fire (rate decisions in Washington and elsewhere in January give a timely hook). Add a US water angle on making the most of state revolving fund loans.\n4. **[Pricing/Deal desk]** For US water and municipal deals, expect buying to follow state loan and budget cycles. Consider phased or ramped structures that match funding releases, so deals don't stall waiting for the full amount.\n\n## SaaS School: EV/revenue multiples, and how SaaS companies are valued\n**What it is.** The most common shorthand for what a software company is worth: enterprise value divided by revenue. **Enterprise value** is what it would cost to buy the whole business: the market value of its shares, plus its debt, minus its cash.\n\n**How it's calculated (in words).** Add up the equity value and net debt to get enterprise value, then divide by revenue: usually the next twelve months' forecast (\"forward\") or the last twelve months (\"trailing\").\n\n**Worked example (illustrative, fictional company).** \"GridLedger\" has shares worth $900m, $150m of debt and $50m of cash, so enterprise value is $900m + $150m − $50m = $1bn. It expects $200m of revenue over the next twelve months, so it trades at 5x forward revenue. Why do rates matter? A valuation is the value today of profits in the future. $100 of profit ten years from now is worth about $61 today if you discount at 5% a year, but only about $51 at 7%. Fast-growing software companies earn much of their value far in the future, so rising rates hit their multiples hardest.\n\n**What good looks like.** It depends on growth, margins, retention and the rate environment. The median public SaaS company traded at about 4.6x EV/revenue at the end of August 2026, against a peak of 19.3x in December 2020 ([Aventis Advisors, using S&P Capital IQ](https://aventis-advisors.com/saas-valuation-multiples/)). Companies with faster growth, high gross margins and net revenue retention above 100% earn premiums. Heavy professional services revenue earns a discount.\n\n**Why the CFO and board care, and the traps.** For a company with private-equity owners, the multiple decides what the business is worth at the next transaction, so finance teams spend a lot of time on the metrics that move it: growth, retention, margin and the quality of recurring revenue. Traps: mixing forward and trailing revenue; treating ARR as if it were revenue; valuing services revenue like subscription revenue; comparing multiples from different interest-rate periods (2020's 19x was a zero-rate world); and forgetting that private companies usually trade at a discount to public ones.\n\n**Link to today's news.** This week's hot inflation data and 5% bond yields are exactly why software multiples haven't bounced back: the \"discount rate\" for future profits is higher.\n\n## The wider world\n- **Business:** Australia's biggest supermarket chain, Woolworths, says its websites and apps will stay down into 2027 after cyber attacks, with about A$180m of lost sales so far. Rival Coles withdrew its earnings guidance after sales jumped about A$320m in two weeks, and chicken supplier Inghams pulled its outlook. One cyber attack can redraw a whole industry's numbers. [ABC](https://abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044) · [BleepingComputer](https://bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks)\n- **Finance & markets:** the Dow Jones closed above 50,000 for the first time on Wednesday (50,106), and the S&P 500 (7,378) is up about 7.8% this year, despite the hot inflation figures. [ABC News](https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854)\n- **Politics & world:** a three-day Christmas ceasefire between Russia and Ukraine began at 21:01 GMT on Wednesday, after Russian strikes killed at least 14 people in Ukraine hours earlier. Two more pauses are planned for New Year and Orthodox Christmas (6–8 January). Both sides pledged to observe them after separate calls with President Trump. [Al Jazeera](https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire)\n- **Good to know:** no white Christmas for Britain. The Met Office says it will be exceptionally mild, with 14–15C possible on Christmas Eve and Christmas Day. That could challenge the 25 December record of 15.6C, set in Devon in 1920. [LBC](https://www.lbc.co.uk/article/white-christmas-ruled-out-5Hjdphs_2/)\n\n## Sources\n- Storm and PSE: [Newsweek](https://newsweek.com/washington-power-outage-utilities-energy-updates-storm-12844916) · [KOMO](https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island) · [FOX 13](https://www.fox13seattle.com/news/wa-outages-dark-christmas) · [MyNorthwest](https://mynorthwest.com/kiro-opinion/pse-power-outage-christmas/4315532) · [PSE rate case](https://www.pse.com/en/pages/rates/pending-utc-filings/2026-general-rate-case) · [The Olympian/Yahoo](https://www.yahoo.com/news/us/articles/puget-sound-energy-wants-raise-180000056.html) · [UTC docket](https://www.utc.wa.gov/casedocket/2026/260005) · [Kent Reporter](https://www.kentreporter.com/northwest/pse-says-windstorm-comparable-to-a-hurricane-with-unprecedented-damage/)\n- Macro: [StockAnalysis PCE](https://stockanalysis.com/news/us-pce-inflation-november-2026/) · [Startup Fortune](https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/) · [StockAnalysis Fed](https://stockanalysis.com/news/fed-raises-rates-december-2026/) · [Federal Reserve](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [ABC markets](https://abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044) · [Vistap Global](https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/)\n- Water: [Smart Water Magazine](https://smartwatermagazine.com/news/smart-water-magazine/us-congress-passes-a-bill-authorising-us16-5bn-for-drinking-water-loans-over-four-years) · [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/water-resources-army-corps-bill-passes-congress-heads-to-trump) · [AMWA](https://www.amwa.net/article/win-water-congress-poised-pass-water-resources-development-act-2026-including-many-amwa) · [Construction Dive](https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/)\n- Pulse, SaaS School and wider world: links inline above.\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "If you live just outside Seattle, there's a fair chance you're wrapping presents by torchlight this morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "While here in Britain, the Met Office reckons it could be one of the warmest Christmases on record. Fifteen degrees, possibly."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One storm, two very different Christmas Eves."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And that storm is our lead. Nearly three hundred thousand homes lost power around Seattle this week, weeks before the regulator decides whether the same utility can raise electricity bills by about thirty percent. Happy Christmas Eve. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. This is the AIP Morning Brief, a little shorter on tinsel than usual."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up: Priya, our regulation specialist, joins us on the storm and the rate case. Marcus, our capital markets specialist, is here for this week's hot American inflation figures. Then there's the bill sending billions in cheap loans to US water systems. And in SaaS School, Jordan explains how software companies get valued, and why interest rates matter so much."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which turns out to be the same story as the inflation one. But we'll get there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Seattle. Sunday night, heavy wet snow, strong winds, ground already soaked. Trees and branches came down onto lines all over western Washington. At the peak, more than half a million customers across the Pacific Northwest had no power. Puget Sound Energy, the biggest utility there, peaked at nearly three hundred thousand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And by Wednesday morning, about forty-five thousand of its customers were still out. Many were being told to expect power back by one minute to midnight on Boxing Day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us is Priya, our regulation specialist. Morning, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. And it's worth saying first: this is a hard week for a lot of families, and for the line crews out in it too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Agreed. So why has it taken so long to get the power back?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The utility says most of the damage is on the distribution system. That's the local network: the poles, wires and transformers running down streets to people's homes. The transmission system is the other part, the high-voltage motorways that carry power across the region. Distribution damage is scattered over thousands of small locations, often under fallen trees, on blocked roads."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So you fix one span of wire, drive down the road, and find three more."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly what their spokesperson said. Fix one bit, find more damage further down the line."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this isn't the first time."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "No. In November twenty twenty-four a so-called bomb cyclone knocked out power to about four hundred and seventy-four thousand of the same utility's customers. So two huge events in about two years. And it lands right in the middle of a rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, newcomer question. What actually is a rate case?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A regulated utility can't just set its own prices. When it wants to change what customers pay, it files a rate case with the state regulator: its costs, its investment plans, the return it wants to earn. Then consumer groups and the regulator's own staff pick it apart, and the commission decides."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what's Puget Sound Energy asking for?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A three-year plan starting in twenty twenty-seven. Residential electricity rates would go up about seventeen percent in the first year, then smaller rises after that. Roughly thirty percent over the three years. It says it needs more than three billion dollars for its gas and electric networks, plus more than three and a half billion for new power generation. The decision is expected in January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the public mood is not warm. At one online hearing, more than four thousand six hundred people commented, and all but about seventy were against it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So does the storm help the utility's case or hurt it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Both, honestly. It strengthens the argument for resilience spending, things like tree trimming, stronger poles, burying lines in the worst spots. But it also feeds the 'I pay more and still sit in the dark' anger. You can already hear it on local radio."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And regulators hear that too. This same commission cut another utility's request and its allowed profit earlier this month. My read is that they'll approve less than was asked for, and attach strings to whatever resilience money they do approve."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Strings meaning what?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Report your outage numbers. Show us the money went where you said it would. Prove each programme actually cuts how often and how long people lose power."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's where I'd push a bit further than Priya, though. I think the strings are the real story. Regulators aren't saying no to resilience. They're saying show me the evidence. And that means a utility has to know which project reduces which risk, at what cost. That's basically the job description of asset investment planning. I'd put this at high confidence."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd be a bit more cautious there, Jordan. When a rate case gets squeezed, the first things to go are often the items that look optional to the public, and that can include software and consultants. The evidence argument wins in the long run, but the next budget meeting could be tight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. That's really the difference between my base case and my worst case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we get to scenarios, I have to ask about the money for the storm itself. Who pays for all those crews?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "This is a good one to understand. Normal rates already include an allowance for an ordinary year of bad weather. A truly big storm costs far more than that. So in many US states the utility asks the regulator for what's called deferred accounting. Instead of taking the whole cost in one year, it parks it on the balance sheet as a regulatory asset and recovers it from customers over several years, usually with an interest charge."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me numbers."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Say the storm costs fifty million dollars and the allowance in rates is ten million. The utility defers the extra forty million. Once the regulator has checked it was spent sensibly, the utility recovers it over, say, five years. That's about eight million a year, plus interest."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the new poles and wires that replace the broken ones are different again."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Right. Those are capital investment. They go into the utility's asset base and earn a return for decades. So the repair bill, the replacement kit and the argument for hardening the network all land on the regulator's desk together. That's why a storm can shape the next rate case."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, the scenarios."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: the commission approves a smaller increase, keeps most resilience spending but ties it to reporting, and US utilities keep putting risk-based planning first. No real change in deal timing. Best case: two huge storms in two years push regulators to fund targeted resilience programmes with clear evidence rules, and that pulls planning tools forward. Worst case, Priya's point: the affordability backlash wins, the rise is cut hard, and discretionary spending freezes for a cycle, so deals slip a quarter or two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what are we watching?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The commission's order in January. Whether the utility files to defer its storm costs. And whether lawmakers or the regulator open a review of how the storm was handled. That happens more often than you'd think."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "After big outages, utilities have to prove which upgrades actually reduce outages and what they cost. That makes good investment planning more valuable, but buying decisions can stall while rate cases are decided. Build both into the forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you, and happy Christmas."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "You too. Stay warm, Seattle."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to money. On Wednesday America got its last big inflation number of the year, and it was not a festive one. Joining us is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning. Sorry to be the Grinch."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on then."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Core PCE, which is the Federal Reserve's favourite inflation measure, came in at three point four percent for November. That's the highest in about three years. Core just means it strips out food and energy, which jump around a lot. Growth is strong as well: the economy grew at a four point three percent annual pace in the third quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the Fed has already been raising rates."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It raised them on the ninth of December, to between four and four and a quarter percent. After Wednesday's numbers, markets put roughly an eighty-five percent chance on another rise at the end of January. And the ten-year US government bond yield is sitting just above five percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a utility in, say, Ohio care what a ten-year Treasury yields?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because money is a raw material for a utility. They build huge, long-lived things, substations, pipes, power lines, and pay for them with long-term borrowing and shareholders' money. When bond yields rise, new debt costs more. And regulators often look at bond yields when they set the return a utility is allowed to earn."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And all of that ends up in the bill. Which takes us straight back to Seattle. Dearer money makes the affordability fight harder everywhere."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Exactly. So regulators push back on anything that looks optional. Spending they've already approved, mostly carries on. New ideas get a tougher grilling."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for software companies?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two effects. Customers become more careful buyers: more sign-offs, more 'do we need this now?'. And investors value software companies less generously, because higher interest rates make future profits worth less today. Jordan's going to unpack that in SaaS School."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I am. And I'll say plainly, I'd put this at high confidence as a headwind, but not a stop sign. Base case: one more hike in January, yields stay around five percent, capital plans hold, and deal cycles stretch a little. Illustratively, a few weeks."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Best case, inflation cools in the new year and yields slip back. Worst case, they head towards five and a half percent, regulators really lean on affordability, and smaller customers with tight budgets start deferring IT spend. That's when churn risk goes up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And oil's been jumping around too."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Tanker attacks in the Gulf pushed Brent to around ninety-three dollars earlier in the week, and then crude fell more than three percent on Wednesday. Energy prices feed straight into that inflation picture, so it's one to watch."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's the date to circle?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The twenty-seventh of January for the Fed's decision, and the December inflation figures in mid-January before that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And what does it mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Every utility dollar has to work harder, so expect tougher business cases and slightly longer deal cycles. And check whether your own planning assumptions still hold if rates stay this high."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you. Merry Christmas."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And to you both. I'll be watching the bond market from the sofa."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three is good news, with a big asterisk. On Saturday the US Senate passed the Water Resources Development Act without a single objection, three days after the House voted four hundred and sixteen to four. It now just needs the President's signature."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "We've mentioned this bill a couple of times as it worked its way through. Final passage is the new step, and it matters."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does it do for water utilities?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It renews two big federal-state loan pots for four years. Sixteen and a half billion dollars for drinking water, and fourteen billion for wastewater. So roughly thirty billion of authorised headroom."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's a state revolving fund, though?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Think of it as a cheap-loan bank for local water systems, run by each state and mostly funded from Washington. A town borrows to replace its pipes at a low rate, pays it back over years, and the repayments get lent out again. That's the revolving part."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the asterisk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is an authorisation, not a cheque. It sets the ceiling. The actual cash only arrives when Congress passes yearly spending bills. And the timing matters, because the extra water money from the twenty twenty-one infrastructure law covered five years ending this fiscal year. So this sets the ceiling for what comes next, but it doesn't guarantee the amount."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So how confident are you?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. It's clearly positive. The water industry's own trade body talks about more than two trillion dollars of drinking water needs by twenty fifty, so the money is badly needed. But the real test is next year's budget. Base case: it's signed, the money comes in below the ceiling but steady, and US water deals follow the state loan cycles. Best case, spending moves towards the ceiling and states push asset-management requirements. Worst case, budget fights keep it flat and municipal buyers wait."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why would asset management come into it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because to borrow from these funds you usually need a decent picture of what you own and what state it's in. Good asset data helps your application. It's a quiet tailwind for planning tools, especially at mid-sized water utilities."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "US water utilities have a clearer funding runway, but the cash depends on yearly budgets. So expect water deals to follow funding cycles rather than urgency, and forecast them that way."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse before the takeaways. CenterPoint Energy in Texas has raised its ten-year capital plan to about seventy point seven billion dollars, expecting a sixty-five percent jump in peak demand by twenty thirty."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In Germany, both big rating agencies upgraded Eurogrid, which owns grid operator Fifty Hertz, as its twenty-one billion euro grid programme moves ahead. Better credit rating, cheaper borrowing for the build-out."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thames Water has enough creditor support for its interim debt deal. The court hearing is on the thirteenth of January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in software, UiPath hit a fifty-two-week low this week, less than half its high. Another sign of pressure on seat-priced and automation software."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: plan for higher for longer. The ten-year is above five percent and a January hike is mostly priced in. The question to ask is whether the twenty twenty-seven plan still holds if yields stay here or rise, covering discount rates, FX and customers' budget growth. A quick test of what happens if deals slip a quarter is worth having before the January board pack."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And practically, that's a one-page sensitivity, not a whole new model."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales: after storms, lead with evidence, not urgency. The talking point is, 'Regulators are approving resilience money but asking for proof it cuts outages. We help you show which project reduces which risk, at what cost.'"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add, tone matters. People are still in the dark. Nothing that looks like cashing in on a bad week."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Completely agree. For marketing: an affordability-and-resilience theme for the first quarter. How do utilities defend capital plans when bills are under fire? January's rate decisions give you a timely hook, and there's a US water angle on making the most of the revolving fund loans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for the deal desk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For pricing and the deal desk: US water and municipal buyers follow state loan and budget cycles. Consider phased or ramped deals that match when the money arrives, so deals don't stall waiting for the full amount."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Today: how software companies get valued. Jordan, where do we start?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "With one ratio you'll see everywhere: enterprise value to revenue. Enterprise value is roughly what it would cost to buy the whole business. Take the value of all the shares, add the debt, subtract the cash."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why add the debt?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because if you buy the company, you take on its debts. And you get its cash, so that comes off. Then you divide by revenue, usually the next twelve months' forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Example, please. With a made-up company."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Let's call it GridLedger, entirely fictional. Its shares are worth nine hundred million dollars. It has a hundred and fifty million of debt and fifty million of cash. So enterprise value is nine hundred plus a hundred and fifty minus fifty, which is one billion. Next year's revenue is forecast at two hundred million. One billion divided by two hundred million: it trades at five times revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So investors pay five dollars for every dollar of sales. Why would anyone pay that?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because they're buying future profits, not this year's sales. Which is where interest rates come in. A hundred dollars of profit in ten years is worth about sixty-one dollars today if you discount at five percent a year. At seven percent, it's only about fifty-one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So when rates go up, the same future profit is worth less today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. And software companies earn a lot of their value far in the future, so they feel it most. At the end of twenty twenty, when rates were near zero, the median public SaaS company traded at about nineteen times revenue. By August this year, one adviser's data put it at about four point six times."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a massive fall. So what earns a higher multiple?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Faster growth, high gross margins, customers who stay and spend more each year, and revenue that's genuinely recurring. Lots of consulting or services revenue gets marked down, because it's lumpier and less profitable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care, if a company isn't listed?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because private-equity-backed companies are valued on exactly these metrics when they're bought, sold or refinanced. So finance teams obsess over what moves the multiple: growth, retention, margin, quality of revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Mixing up last year's revenue with next year's. Treating ARR as if it were revenue. Valuing services like subscriptions. And comparing multiples from different interest-rate eras: nineteen times in a zero-rate world tells you very little about today."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And today's link is obvious."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This week's inflation number and five percent bond yields are exactly why software multiples haven't bounced back."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Mince pie in hand, let's look up from the spreadsheet. Here's the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Australia, the biggest supermarket chain, Woolworths, says its websites and apps will stay down into twenty twenty-seven after cyber attacks, with about a hundred and eighty million Australian dollars of lost sales so far. Rival Coles has withdrawn its earnings guidance because sales jumped by about three hundred and twenty million in two weeks."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which may be the first time a company has pulled guidance because things were going too well. And a chicken supplier pulled its outlook too. One attack, and an entire industry's numbers get redrawn."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, the Dow Jones closed above fifty thousand for the first time on Wednesday, and the S and P five hundred is up about eight percent this year, despite that inflation number."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Markets seem to have decided strong growth outweighs dearer money, at least for Christmas week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Ukraine, a three-day Christmas ceasefire began on Wednesday evening, after Russian strikes killed at least fourteen people hours earlier. Two more pauses are planned, at New Year and for Orthodox Christmas in early January. Both sides pledged to observe them after separate calls with President Trump."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The next few days will show whether it holds. That's what to watch."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, no white Christmas for Britain. The Met Office says it will be exceptionally mild, perhaps fourteen or fifteen degrees, close to the Christmas Day record of fifteen point six, set in Devon in nineteen twenty."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So shorts for the Boxing Day walk. Possibly."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for Christmas Eve. Thanks to Priya and Marcus, and to you for listening. Wherever you are, I hope the lights stay on."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Have a good Christmas, everyone. We'll be back soon."
+  }
+ ]
+}
