@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-25",
+ "title": "AIP Morning Brief — 25 Dec — Trimming the trees",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Friday 25 December 2026\n\nGuests: Priya (regulation specialist), Sofia (enterprise software analyst)\n\n**Top line:** Arkansas regulators gave Entergy Arkansas no base rate increase (it asked for $44.6m a year) and cut almost $8m from its tree-trimming budget. What Entergy got instead was five more years of automatic annual price adjustments. It's a clear sign that regulators are questioning every line of utility spending, in the same week falling trees and snow blacked out hundreds of thousands of homes around Seattle.\n\n## Jargon buster\n- **Rate case settlement:** a deal negotiated between the utility and some other parties (usually the regulator's staff), which the commissioners then approve, change or reject. Most US rate cases end this way rather than with a full verdict.\n- **Formula rate plan (FRP):** an \"autopilot\" for prices. The utility files actual results each year and rates adjust automatically towards its allowed return, within a cap (4% a year in Arkansas), without a full rate case.\n- **Allowed return on equity (ROE):** the profit rate the regulator lets a utility earn on the money shareholders have invested in its network.\n- **Vegetation management:** trimming and clearing trees near power lines. It's an operating cost that is easy to cut and slow to bite, because trees regrow over a cycle of several years.\n- **Go-shop:** a period after a takeover is signed when the target can look for a better offer.\n\n## Stories\n\n### 1. Arkansas gives Entergy a zero increase and trims its tree budget, but renews its five-year price \"autopilot\"\n**Confidence: HIGH** (Reliability 4 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.5) · **Metrics touched:** pipeline timing, sales cycle length, win rate\n\n**What happened.** On 23 December the Arkansas Public Service Commission voted 2–1 to conditionally approve a settlement giving Entergy Arkansas (EAL) a **zero base rate increase**, against a February request for $44.6m a year. The settlement was agreed in October between EAL and the commission's General Staff, after other parties had argued the request down to about $29m and then to nothing. The commission changed it by cutting almost **$8m of vegetation management** (tree trimming). In return EAL gets an **allowed ROE of 9.70%** and a **five-year renewal of its formula rate plan**, which allows annual adjustments of up to 4%. Dissenting Commissioner Justin Tate said only two of twelve parties signed the deal, none representing ratepayers, and that 9.70% is a rise on EAL's current 9.65%. The Attorney General's office argues Entergy already over-collects about $60m a year and said a zero increase was unjustified. Local reporting says formula adjustments and other charges have added a cumulative 52% to residential bills over the past decade. Entergy plans about $55bn of group capex through 2030 and has 7–12 GW of data-centre demand queued. Meanwhile, near Seattle, Puget Sound Energy (PSE) had nearly 300,000 customers out after Sunday's snowstorm. About 18,000 were still waiting on Christmas Eve morning, downed trees were a major cause, and Governor Ferguson issued an emergency proclamation on 23 December.\n\n**Why it matters (opinion).** \"Zero\" is the headline, but the five-year formula plan is the real prize for Entergy: predictable annual increases are worth more to a company spending tens of billions than one year's $44.6m. The more telling detail is *what* got cut. Tree trimming is the classic budget line that can be deferred without immediate consequences, until a storm shows the risk. That trade-off (lower bill now against higher outage risk later) is exactly what asset investment planning quantifies. Second-order effects: regulators under affordability pressure will keep approving investment while cutting O&M and nudging returns, so utilities will need stronger evidence of risk reduction in filings. Consumer advocates are getting louder, which slows decisions. Washington's January decision on PSE's three-year plan will now be argued with the storm in mind.\n\n- **Base:** more regulators approve capex but squeeze maintenance and returns. Utility buying cycles lengthen by a quarter in squeezed states, but demand for tools that justify spending rises (pipeline timing slips, win rate steady or up).\n- **Best:** utilities answer the squeeze by investing in risk-based planning to defend budgets, so deals close faster and expansion opportunities grow.\n- **Worst:** squeezed utilities freeze discretionary spending, software included, and sales cycles stretch by one to two quarters (illustrative).\n\n**What to watch:** EAL and Staff must accept the modified settlement by 4pm on Monday 28 December or it is void and the case restarts. The new rate schedules are due on 4 January. The commission rules on Google's amended West Memphis data-centre contract in mid-January. Washington's UTC decides on PSE's three-year rate plan in January.\n\n**What this means for us:** When regulators squeeze, utility buying gets slower but more evidence-driven, so allow for longer cycles in those states and make the case that planning software helps utilities defend their budgets.\n\nSources: [Arkansas Times](https://arktimes.com/arkansas-blog/2026/12/23/public-service-commission-orders-modest-entergy-rate-cut-but-monthly-bills-may-still-climb) · [The Inference](https://theinference.org/article/arkansas-regulators-zero-out-entergy-s-44-6-million-rate-request) · [APSC docket 26-001-U](https://apps.apsc.arkansas.gov/pdf/26/26-001-U_199_1.pdf) · [KOMO](https://komonews.com/news/local/power-outage-winter-storm-puget-sound-energy-around-18000-still-without-power-on-christmas-eve-as-pse-continues-restoration-work) · [TLDR Daily News](https://tldrdailynews.com/news/business/weather/washington-gov-ferguson-declares-emergency-as-power-restoration-stalls-amid-forecasted-storm-csgfquysj) · [Shoreline Area News](https://www.shorelineareanews.com/2026/12/puget-sound-energy-proposes-rate.html)\n\n### 2. Ares pays double to take XPLR Infrastructure private as infrastructure keeps changing hands\n**Confidence: MEDIUM** (Reliability 5 · Scope 3 · Time sensitivity 3 · Impact 2 = 3.25) · **Metrics touched:** pipeline mix, customer segmentation, deal size\n\n**What happened.** On 24 December an Ares fund agreed to buy the publicly held units of **XPLR Infrastructure** (formerly NextEra Energy Partners) for **$11.00 per unit in cash**, about a **100% premium** to the $5.51 close on 23 December and 79% to the 30-day average. XPLR has partial interests in about **10 GW** of contracted US wind, solar and battery assets across 28 states. Ares will invest about **$1.5bn of equity**, XPLR OpCo will raise about **$1.9bn of new term-loan debt**, and about $400m will come from selling surplus interconnection rights to NextEra. Together these retire about **$3.3bn of convertible equity portfolio financings**. After closing, Ares will own about 70% of the operating company and NextEra about 30%, and NextEra Energy Resources stays as operator. The units rose about 96% on the day. There is a 45-day go-shop. Closing needs a unitholder vote, HSR clearance, FERC Section 203 approval and New York PSC approval, and is expected in Q2 2027. **Background:** \"yieldcos\" like this were built to pay rising dividends with cheap money. Higher rates broke the model, and XPLR stopped distributions in early 2025 to pay down expensive financing.\n\n**Why it matters (opinion).** Public markets had written XPLR off, but private capital will pay up for contracted, real-asset cash flows. It's the same pattern as Brookfield selling its Western Australian freight rail network (covered on 23 December) and the pending Emera–ATCO–Canadian Utilities combination. Private owners judge each asset on its return (repower, refurbish, replace or sell), which is an AIP-style question. But they often buy through operators (here NextEra), so the software decision may sit with the operator, not the owner.\n\n- **Base:** private infrastructure owners grow steadily as a buyer group, mostly buying through the operators they appoint (little near-term pipeline effect).\n- **Best:** owners standardise planning across portfolios and buy at portfolio level, which means larger deals.\n- **Worst:** heavier debt loads push owners to cut costs hard, and software budgets are trimmed along with everything else.\n\n**What to watch:** the go-shop (about 45 days from 24 December), the FERC and NY PSC filings, and the Emera/ATCO/Canadian Utilities shareholder meetings on 26 January 2027.\n\n**What this means for us:** Private infrastructure owners are a growing, return-focused buyer group, so track them as their own segment in the pipeline rather than lumping them in with regulated utilities.\n\nSources: [XPLR press release](https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446) · [PR Newswire](https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html) · [Stock Titan market wrap](https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026) · [Emera/ATCO circular release](https://finance.yahoo.com/energy/articles/emera-atco-canadian-utilities-announce-110000844.html)\n\n### 3. One times revenue: Commerce.com's take-private shows how sharply software valuations have split\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.5) · **Metrics touched:** NRR/GRR, pricing power, valuation narrative\n\n**What happened.** On 23 December Commerce.com (parent of BigCommerce) agreed to be acquired by **Haveli Investments** for **$4.15 a share** in cash, a 28% premium, at an **enterprise value of about $380m**. With ARR of $357.6m and FY2026 revenue guidance of $339–342m, that's about **1.06x ARR / 1.1x revenue**. In Q3, revenue fell 2.1% year on year, ARR slipped $2.9m quarter on quarter and **NRR was 94.7%**. Its 2020 IPO valued BigCommerce at around $6.75bn. Compare SAP's exclusive talks to buy AI planning start-up Pigment for a reported ~30x ARR (covered 23 December). Private equity also has its own problem: Axios reports PE investment in business software is heading for its lowest deal count since 2020, and the FT reported Hg is weighing sales of divisions (Access Group's construction business, Visma's public-sector unit) rather than whole companies.\n\n**Why it matters (opinion).** Valuations now sit at two extremes: flat or shrinking, seat-priced software trades near 1x revenue, while fast-growing, sticky, \"AI-winner\" software can command 30x. Growth and retention decide which end a company sits at. Jordan's view is that the absence of growth, not the lack of an AI story, is what sank Commerce.com. Sofia argues the AI narrative decides who gets the benefit of the doubt. Second-order effects: PE owners, facing harder exits, will push portfolio companies harder on growth, NRR and efficiency. Buyers will also use these comparisons in negotiations.\n\n- **Base:** valuations keep splitting, and boards and owners demand evidence of growth and retention in every plan.\n- **Best:** software with durable NRR above 100% and visible expansion keeps a premium, and buyers keep paying for quality.\n- **Worst:** buyers lump all application software in with the shrinking names, and pricing pressure spreads into renewals (risk to price realisation).\n\n**What to watch:** the Haveli tender offer (expected to close in Q1 2027). Q4 software results from late January will show whether sector retention is stabilising.\n\n**What this means for us:** Investors pay for growth and retention, not just for having recurring revenue, so put retention and expansion at the front of every board pack.\n\nSources: [Commerce.com 8-K press release](https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm) · [Acquiry deal analysis](https://www.acquiry.com/deal-intelligence/haveli-to-acquire-commerce-for-380-million/) · [Earnings Whispers via Finviz (Q3)](https://finviz.com/news/417155/commercecom-beats-on-cost-cuts-but-slipping-arr-and-retention-leave-growth-unanswered) · [Built In Austin (IPO valuation)](https://www.builtinaustin.com/articles/bigcommerce-valued-7b-ipo) · [Axios Pro](https://www.axios.com/pro/enterprise-software-deals/2026/12/21/private-equity-saas-software) · [LPGP Connect on FT/Hg](https://www.lpgpconnect.com/insights/private-equity-s-software-exit-challenge-what-hg-s-potential-asset-sales-signal-for-2027) · [PYMNTS on SAP–Pigment](https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/)\n\n## Industry 101: Rate case settlements and formula rate plans\nMost US rate cases don't end with a judge-style ruling. The utility and some of the other parties (typically the regulator's own staff, sometimes consumer or industrial groups) negotiate a **settlement**, and the commissioners approve it, change it or reject it. It works like settling a lawsuit out of court: each side gives up what it wants less to secure what it wants more. A **formula rate plan** often comes out of these deals. Instead of a full rate case every few years, the utility files its actual results annually, and rates move automatically back towards the allowed return, within a cap. *Example:* a utility with a 9.7% allowed ROE builds new substations, and its earned return falls to 9.2%. Under an FRP, next year's rates rise just enough to close the gap, up to the cap (4% a year in Arkansas), with no full trial. For utilities this means steadier cash flow and faster recovery of investment. Consumer advocates worry it means less scrutiny of spending.\n\n## Macro & SaaS pulse\n- **Grid spending could double:** Bernstein estimates global grid investment rising from about $300bn a year to about $600bn by 2030. Large-transformer capacity grows only ~25% against ~40% demand growth, and some extra-high-voltage delivery slots run past 2030. [Gulf News/ANI](https://gulfnews.com/business/energy/global-power-grid-investment-may-double-to-usd-600-billion-annually-by-2030-bernstein-1.500794593) · [Investing.com](https://ca.investing.com/news/economy-news/is-the-global-power-gridlock-easing-4996957)\n- **Canadian utility mega-merger on track:** Emera, ATCO and Canadian Utilities hold shareholder meetings on 26 January 2027. The combined group would have 12 regulated utilities and a C$33.5bn capital plan, and closing is expected no earlier than 30 April 2027. [Yahoo Finance](https://finance.yahoo.com/energy/articles/emera-atco-canadian-utilities-announce-110000844.html)\n- **Water rates:** Kentucky's PSC granted Kentucky American Water about $8m a year in new revenue to support about $108m of pipe and treatment upgrades (about +$5/month for a typical home). [PR Newswire](https://www.prnewswire.com/news-releases/kentucky-american-water-granted-new-rates-by-kentucky-public-service-commission-302973961.html)\n- **Markets:** the S&P 500 rose 0.71% in Christmas Eve's half-day session. Sterling is around $1.277 / €1.195, and Brent is about $90, up ~49% in 2026. US markets are closed today and reopen on Monday 28 December. [Stock Titan](https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026) · [CPA roundup](https://cpa.co.uk/uk-business-news-today-24-december-2026-economy-markets-insolvencies/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** This week's deals (Commerce.com at ~1x revenue, Pigment at a reported ~30x ARR) show investors pay for growth plus profitability and punish standing still. *Ask:* how does the plan score on the Rule of 40 (stating which growth and margin measures), and is growth or margin the side we'd lead with for the board?\n2. **[Sales]** Regulators are challenging utility budgets right down to tree trimming. *Talking point for sellers:* \"When every dollar is questioned, you need evidence of the risk each dollar buys down. That's what AIP provides.\" *Ask:* where a regulator has just squeezed a utility, are close dates realistic?\n3. **[Marketing]** Storm season plus rate pressure is a natural content hook. *Ask:* an educational piece for early January on how utilities can show regulators the value of resilience and maintenance spending, using public examples. Keep it non-opportunistic while customers are still restoring power.\n4. **[Partnerships]** Private infrastructure owners (Ares, Brookfield and peers) are a growing, return-focused buyer group that often acts through operators. *Ask:* map which owners and their appointed operators sit in our territories, and whether the CRM tracks them as a distinct segment.\n5. **[Pricing/Deal desk]** Seat-priced software is being valued near 1x revenue. *Ask:* in upcoming renewals, lead with measurable customer outcomes so price conversations centre on value delivered, not user counts.\n\n## SaaS School: The Rule of 40\n**What it is:** a quick health check that adds a software company's **revenue growth rate** to its **profit margin**. A total of 40 or more is taken to mean the company is balancing growth and profitability well.\n\n**How it's calculated (in words):** year-on-year growth (in revenue or ARR) plus a margin (often EBITDA margin; free cash flow margin is increasingly preferred and is what the SaaS Metrics Standards Board recommends). Use the same revenue base for both, and say which measures you used.\n\n**Worked example (fictional, illustrative):** *Lantern Software*'s revenue grows from $100m to $120m (**20% growth**). Free cash flow is $12m (**10% margin**). Score = **30**. If Lantern cuts marketing so free cash flow reaches $30m (25% margin) but growth slows to 15%, the score is **40**. It passes, but many investors would value the first version more, because growth usually earns a higher multiple than margin. That's why some now use a growth-weighted \"Rule of X\".\n\n**What good looks like (sourced):** one analysis of 58 public SaaS companies found a median score of about **28**, with only about **20%** clearing 40 (cited by [CRV](https://www.crv.com/content/saas-rule-of-40)). PitchBook's Q2 2026 data showed companies at or above 40 trading at a median **~6.6x** trailing revenue versus **~2.3x** for those below (cited by [CRV](https://www.crv.com/content/saas-rule-of-40)). Among private B2B SaaS companies, only about **26%** of those with more than $80m revenue beat it ([BCG](https://www.bcg.com/publications/2025/rule-of-40-lessons-from-top-performers-software)).\n\n**Why the CFO and board care, and the traps:** it lets boards, investors and acquirers compare companies with very different shapes on one number. Traps: mixing measures (ARR growth with GAAP margin), one-off items or capitalised costs flattering the margin, and multi-year or annual-upfront billing inflating free cash flow in one year so the score flatters the underlying business.\n\n**Link to today:** Commerce.com's revenue is shrinking about 2%, and its adjusted operating margin is about 10% on its own guidance ($35.3m low-end non-GAAP operating income on ~$340m revenue). That gives a rough score of about **8** (our calculation), and it sold for about 1x revenue.\n\n## The wider world\n- **Business:** after rejecting four approaches, Imperial Brands' board says it would be \"minded to recommend\" Altria and Japan Tobacco's best-and-final £40-a-share cash proposal (about £30.2bn) if a firm offer is made. The deadline has been extended to 5pm on 15 January 2027. [Stock Analysis](https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/) · [Altria/Business Wire](https://www.financialcontent.com/article/bizwire-2026-12-24-altria-update-regarding-best-and-final-proposal-for-imperial-brands-plc)\n- **Finance & markets:** the US and China agreed to extend their trade truce by six months, from 10 January to 10 July 2027, keeping current tariff levels. China's suspension of its October 2025 rare earth export controls is expected to be extended in formal notices. [Stock Titan](https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026) · [GlobeTV](https://globetv.app/news/world-news-24-hours-december-24-2026)\n- **Politics & world:** with the Security Council unable to agree a permanent successor to António Guterres, it recommended Catherine Pollard, a senior UN official from Guyana, as caretaker secretary-general from 1 January to 28 February. She is the first woman to lead the UN in its 81-year history. [Al Jazeera](https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next) · [GlobeTV](https://globetv.app/news/world-news-24-hours-december-24-2026)\n- **Good to know:** the Christmas Eve \"Cold Moon\" was the closest full moon since 2 January 2018, about 7–8% wider and 15–16% brighter than an average full moon. Nothing closer comes until 2028. [Farmers' Almanac](https://www.farmersalmanac.com/super-cold-moon-2026)\n\n## Sources\n- Arkansas Times: https://arktimes.com/arkansas-blog/2026/12/23/public-service-commission-orders-modest-entergy-rate-cut-but-monthly-bills-may-still-climb\n- The Inference: https://theinference.org/article/arkansas-regulators-zero-out-entergy-s-44-6-million-rate-request\n- KOMO News: https://komonews.com/news/local/power-outage-winter-storm-puget-sound-energy-around-18000-still-without-power-on-christmas-eve-as-pse-continues-restoration-work\n- XPLR Infrastructure: https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446\n- Commerce.com 8-K: https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm\n- Acquiry: https://www.acquiry.com/deal-intelligence/haveli-to-acquire-commerce-for-380-million/\n- CRV (Rule of 40): https://www.crv.com/content/saas-rule-of-40\n- Gulf News (Bernstein): https://gulfnews.com/business/energy/global-power-grid-investment-may-double-to-usd-600-billion-annually-by-2030-bernstein-1.500794593\n- Stock Titan: https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Christmas Day, so naturally we're going to start with trees."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Not the ones with lights on, sadly. The ones that grow into power lines."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Arkansas, regulators have just told the state's biggest utility it gets no base rate increase at all, and they've cut almost eight million dollars from its tree-trimming budget. Meanwhile, near Seattle, snow and falling trees left hundreds of thousands of homes in the dark this week."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two stories, one message. Regulators are challenging every dollar, just as the weather shows what happens when the grid isn't ready."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Happy Christmas, and welcome to the AIP Morning Brief. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Thanks for giving us a few minutes of your Christmas morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, joins us on that Arkansas decision. Later, Sofia, our enterprise software analyst, on a software company that just sold for roughly one year's revenue."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which sets up SaaS School nicely, because today it's the Rule of Forty, the single number a lot of boards use to decide whether a software company deserves a premium."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in between, a private equity fund doubling the price of a renewable energy company overnight. Let's get going."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Arkansas. On Wednesday the Arkansas Public Service Commission ruled on Entergy Arkansas's rate case. Entergy had asked for forty-four point six million dollars a year in extra revenue. Jordan, remind us what a rate case is, in one breath."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a utility asking its regulator for permission to charge customers more, laying out its costs and investments, and the regulator deciding how much it can actually collect. Today's twist is how this one ended."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is, they got zero."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Zero increase in base rates, conditionally approved, two votes to one. And the commission went further, cutting almost eight million dollars from what the industry calls vegetation management. Tree trimming, in plain English."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's bring in Priya, our regulation specialist. Priya, good morning, and thanks for working on Christmas Day."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Happy to. I'd only be arguing about board games otherwise."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Zero sounds dramatic. Is it?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Less than it sounds. The commission didn't invent zero on its own. It approved a settlement that Entergy itself agreed in October with the commission's own staff. Other parties had argued the request down to about twenty-nine million dollars, and then to nothing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, what's a settlement? I'd assumed a regulator just decides."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "That's really today's Industry 101. Most American rate cases never reach a full verdict. Instead the utility and some of the other parties, usually the regulator's staff and sometimes consumer groups, negotiate a deal and hand it to the commissioners to approve, change or reject. It's like settling a court case out of court."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what did Entergy give up, and what did it get?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It gave up the immediate increase. In return it got an allowed return on equity of nine point seven percent. That's the profit rate the regulator lets it earn on the money shareholders have invested in the network. And, crucially, it got a five-year renewal of what's called a formula rate plan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Formula rate plan. What does that actually mean?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Think of it as autopilot for prices. Instead of a big, expensive rate case every few years, the utility files its actual numbers every year, and rates adjust automatically back towards the allowed return, within a cap. In Arkansas the cap is four percent a year. So, simple example: if the utility builds new substations and its earned return slips below target, next year's bills nudge up to close the gap, without a full trial."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So zero is the headline, but the formula plan is the story. Entergy plans about fifty-five billion dollars of capital spending across the group through twenty thirty. Five years of predictable annual adjustments is worth far more to it than forty-odd million dollars this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So bills can still go up?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "They can. Local reporting says those annual adjustments and other add-on charges have raised residential bills by a cumulative fifty-two percent over the past decade. That's why the state attorney general's office objected. It argues Entergy already collects about sixty million dollars a year too much, and told the hearing that even a zero increase wasn't justified."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one commissioner dissented."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "He did, and his points were pointed. He said only two of the twelve parties signed the settlement, with nobody representing ratepayers. And he argued the nine point seven percent return is actually a small increase on the nine point six five percent Entergy is currently allowed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Now let me bring the trees back in. The commission's way of giving customers something was to cut tree trimming."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why that line?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's easy to cut and slow to bite, because trees grow back over a cycle of several years. Skip a year and nothing happens. Skip three, and the next ice storm brings branches down on your lines. And this week in Washington state we saw what a bad storm does to a distribution network."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "To be fair, Jordan, I wouldn't pin Washington's outages on anyone's trimming budget. That was a heavy, wet snowstorm. But downed trees were a big part of it. Puget Sound Energy had nearly three hundred thousand customers out at the peak, about eighteen thousand were still waiting on Christmas Eve morning, and the governor issued an emergency proclamation on Wednesday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, I'm not saying one caused the other. I'm saying one regulator is trimming maintenance while customers two thousand miles away are asking why the grid is so fragile."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does this matter for a company that sells planning software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the trade-off Arkansas just made, a bit less tree trimming for a slightly lower bill, is exactly the decision asset investment planning is built for. What's the risk if we defer this work? What does it cost? What else could that money do? When regulators push back, utilities need evidence, not instinct."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And regulators increasingly expect that evidence in the filing itself. If a utility can't show the risk a budget line buys down, that line is the first one cut."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High. The decision is public and the direction is clear. Base case: regulators keep approving investment but squeezing maintenance budgets and returns, which slows utility decisions but raises demand for tools that justify spending. Best case: utilities respond by investing in risk-based planning to defend their budgets, and deals come faster. Worst case: squeezed utilities freeze discretionary spending, software included, and sales cycles stretch by a quarter or two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what do we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Monday, four in the afternoon Arkansas time. Entergy and the staff must accept the modified deal, or it's void and the case starts again. In mid-January the commission rules on Google's amended data-centre contract in West Memphis. And in Washington, the decision on Puget Sound Energy's three-year rate plan is due in January, with this storm fresh in everyone's mind."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you, and happy Christmas."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And to you both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, for a finance team at a software company in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When regulators squeeze, utility buying gets slower but more evidence-driven, so allow for longer cycles in those states and make the case that the software helps defend the budget."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two. On Christmas Eve, the units of a company called XPLR Infrastructure almost doubled in a few hours."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Up about ninety-six percent. Not a normal Christmas Eve for a sleepy, utility-like stock."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What is it, and what happened?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "XPLR used to be called NextEra Energy Partners. It holds stakes in about ten gigawatts of wind, solar and battery projects across twenty-eight American states, mostly with long-term contracts to sell the power. A fund run by Ares, the big private capital firm, has agreed to buy the publicly held units for eleven dollars each, in cash. That's roughly a hundred percent premium to Wednesday's closing price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why would anyone pay double?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the public market had given up on it. Vehicles like this were built in the cheap-money years to pay ever-rising dividends. When interest rates rose, that model broke. It stopped paying distributions in early twenty twenty-five to pay down expensive financing, and the units drifted down to about five and a half dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the public market saw a broken dividend story, and private capital sees..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...long-term contracted cash flows from real assets, at a discount. Ares puts in about one point five billion dollars of equity, there's about one point nine billion of new debt, and together they retire about three point three billion of awkward financing. NextEra keeps about thirty percent and carries on running the assets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why should anyone in asset investment planning care about a renewables financing deal?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two reasons. First, it's another sign that private capital will pay up for infrastructure. Emera's merger with Canadian Utilities goes to shareholder votes on the twenty-sixth of January. A lot of infrastructure is changing hands."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the second?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The owner's mindset. A private fund lives and dies by the return on each asset. That's a different conversation from a regulated utility earning a set return on its network. They want to know which wind farms to repower, which batteries to replace, and how to get more out of what they already own."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is that a sure thing for software buying?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No, and I'd keep this at medium confidence. Here, NextEra stays the operator, with its own systems. Base case: private infrastructure owners grow steadily as a buyer group, mostly buying through the operators they hire. Best case: owners like this standardise planning across whole portfolios and buy at portfolio level. Worst case: these deals carry more debt, owners cut costs hard, and software gets trimmed along with everything else."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's next?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A forty-five-day go-shop, when a rival bidder can step in. Then approvals, including from the Federal Energy Regulatory Commission and New York's regulator, ahead of closing in the second quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Private infrastructure owners are a growing, return-focused buyer group, so track them as their own segment in the pipeline rather than lumping them in with regulated utilities."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story is about what software is worth. Joining us is Sofia, our enterprise software analyst. Happy Christmas, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Happy Christmas. I've brought valuation multiples, which I'm told is the worst possible present."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What happened?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "On Wednesday, Commerce dot com, the company behind the BigCommerce online-shop platform, agreed to be bought by the private equity firm Haveli Investments for four dollars fifteen a share. That's an enterprise value of about three hundred and eighty million dollars."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds like a lot of money."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Until you set it against revenue. Its annual recurring revenue, or ARR, is about three hundred and fifty-eight million dollars. So it sold for roughly one times its recurring revenue. When BigCommerce floated in twenty twenty, the listing valued it at around six point seven five billion."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And last week SAP was reportedly paying about thirty times ARR for the planning start-up Pigment."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. One times and thirty times, in the same week. That's the barbell investors are drawing across software."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So what decides which end you sit on?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Growth and retention, mostly. Commerce dot com's revenue fell about two percent last quarter, its recurring revenue slipped, and its net revenue retention was about ninety-five percent. That means its existing customers, taken together, are spending less each year. Pigment, rightly or wrongly, is seen as a fast-growing, AI-native planning tool."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's not that all software is cheap?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "No. Flat or shrinking software, especially priced per user, is cheap. Software that's growing, sticky and seen as an AI winner is still expensive."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd push back a little. I think people overstate the AI label. Commerce dot com was profitable on an adjusted basis, and it talked up AI too. What really sank the multiple was no growth. Investors will forgive a lot, but not standing still."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Fair, but the AI story decides who gets the benefit of the doubt. It's why incumbents like Bentley keep reworking how they package and price AI."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And there's a private equity angle too."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "There is. Private equity is happily buying cheap public software, but it's struggling to sell what it already owns. Axios reports private equity investment in business software is heading for its lowest deal count since twenty twenty. And the Financial Times reported that Hg, one of the biggest software investors, is considering selling off divisions of portfolio companies rather than whole businesses."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which matters because so much of this industry is owned by private equity. When exits are harder, owners lean on their companies even harder for growth and efficiency."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High that the split is real. The deal terms are public. Base case: valuations keep diverging, and boards demand proof of growth and retention in every plan. Best case: software that shows durable retention and expansion keeps its premium, and buyers keep paying for quality. Worst case: buyers lump all application software in with the shrinking names, and that pressure leaks into renewal pricing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, what's next?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Haveli's tender offer should complete in the first quarter. And from late January, fourth-quarter results will tell us whether retention across the sector is stabilising."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks both. Now go and eat something."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Investors pay for growth and retention, not just for having recurring revenue, so put retention and expansion at the front of every board pack."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Grid spending first. Analysts at Bernstein reckon global grid investment could roughly double, from about three hundred billion dollars a year to six hundred billion by twenty thirty. But factory capacity for large transformers only grows about twenty-five percent while demand grows about forty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the money's there and the kit isn't."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which makes choosing the right projects even more important. In water, Kentucky American Water got about eight million dollars a year in new rates to support about a hundred and eight million dollars of upgrades."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And markets?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Wall Street closed up about seven tenths of a percent in Christmas Eve's half-day session. Sterling's around a dollar twenty-eight and just under one euro twenty. Brent crude is about ninety dollars, up almost half this year. US markets are shut today and reopen on Monday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: this week's deals show investors pay for growth plus profitability and punish standing still. Ask how the plan scores on the Rule of Forty, and whether growth or margin is the side we'd lead with in front of the board."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The practical point being: have that number ready before someone else works it out for you."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales: regulators are challenging utility budgets right down to tree trimming. The talking point is simple. When every dollar is questioned, you need evidence of the risk each dollar buys down, and that's what planning software provides."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add timing for sellers. Where a regulator has just squeezed a utility, expect slower decisions, and set close dates with that in mind."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing: storm season is a natural hook. A short, practical piece on how utilities can show regulators the value of resilience and maintenance spending, using public examples like this week's."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Keep it educational, though. Nobody wants a sales pitch while people are still waiting for their power back. Early January feels right."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. For partnerships and sales together: private infrastructure owners like the Ares fund are a growing buyer group. Map which of them, and which operators run assets for them, sit in our territories."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And pricing and the deal desk?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Per-user software is being valued at about one times revenue. In renewals, lead with outcomes the customer can measure, so the price conversation is about value delivered, not user counts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Today, the Rule of Forty. Jordan, what is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a quick health check for a software company. Take the revenue growth rate and add the profit margin. If the total is forty or more, the company is seen as balancing growth and profitability well."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which growth, and which margin?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good question, because that's the first trap. Growth is usually year-on-year growth in revenue or in ARR. Margin is often EBITDA margin, that's earnings before interest, tax, depreciation and amortisation, but many people prefer free cash flow margin, and the standard-setters lean that way. Whichever you use, be consistent and say which it is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take a fictional company, Lantern Software. Revenue goes from a hundred million dollars last year to a hundred and twenty million this year. That's twenty percent growth. Free cash flow this year is twelve million, so a ten percent margin. Twenty plus ten gives a score of thirty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Below forty. So Lantern's failing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Not failing, just not earning the premium. Now say Lantern cuts marketing hard. Free cash flow jumps to thirty million, a twenty-five percent margin, but growth slows to fifteen percent. Score of forty. It passes, but plenty of investors would prefer the first version, because growth usually counts for more than margin in valuations."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like in the real world?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One analysis of public software companies put the median score at about twenty-eight, with only around one in five clearing forty. And PitchBook data from mid-twenty twenty-six showed companies at or above forty trading at a median of about six point six times revenue, against about two point three times for those below."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Link it to today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Commerce dot com. Revenue shrinking about two percent, an adjusted operating margin of roughly ten percent on its own guidance. That's a score of about eight, on my rough sums. And it sold for about one times revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's how boards, investors and buyers compare software companies of very different shapes. The traps: mixing measures, one-off items flattering the margin, and multi-year deals paid upfront, which can swell free cash flow in one year and make the score look better than the business really is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So always check what's under the number."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Always."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's put the spreadsheets down and look at the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. After rejecting four approaches, Imperial Brands' board says it would be minded to recommend a final offer of forty pounds a share from Altria and Japan Tobacco, valuing the company at about thirty billion pounds. The bidders now have until the fifteenth of January to make a firm offer."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Persistence pays. Five proposals in about two weeks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, the US and China have agreed to extend their trade truce by six months, to the tenth of July, keeping tariffs where they are. China's pause on its rare earth export controls is expected to be extended too."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Helpful for supply chains, including the ones that build grid equipment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, the United Nations will have a caretaker leader from the first of January. The Security Council couldn't agree on a permanent successor to António Guterres, so it has recommended Catherine Pollard, a senior UN official from Guyana, to run the organisation until the end of February. She'll be the first woman to lead the UN in its eighty-one-year history."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A notable first, even if it's meant to be temporary."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, if you looked up on Christmas Eve and thought the moon looked enormous, you weren't imagining it. It was the closest full moon since January twenty eighteen, about seven or eight percent wider than an average one, and there won't be a closer one until twenty twenty-eight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the Christmas lights had some competition this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for Christmas Day. Thanks to Priya and Sofia, and to you for listening."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Enjoy the day, however you're spending it. We'll be back soon."
+  }
+ ]
+}
