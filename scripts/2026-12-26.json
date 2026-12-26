@@ -1,0 +1,511 @@
+{
+ "date": "2026-12-26",
+ "title": "AIP Morning Brief — 26 Dec — Approved, but not finished",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Saturday 26 December 2026\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** Arizona's regulators approved an 11% rise for the state's biggest utility, APS, on 17 December. Nine days later, one of the three commissioners who voted yes has asked to reopen the case, and the other two yes votes leave office in January. A US rate decision isn't fully settled until the windows to challenge it close, and that matters for anyone forecasting when utilities will spend.\n\n## Jargon buster\n- **Rehearing / reconsideration:** the formal ways to reopen a regulator's decision after the vote. A party to the case can ask, or the commissioners can act themselves.\n- **Elected commission:** in Arizona, and a minority of other US states, voters elect the people who set utility prices. An election can therefore change the majority partway through a case.\n- **Storm reserve:** money collected through normal bills each year to pay for storm repairs. Costs from big storms that exceed it are recovered separately, often with interest.\n- **Secondary buyout:** one private equity firm selling a company (or a stake in it) to another.\n- **EBITDA multiple:** the price paid divided by annual earnings before interest, tax, depreciation and amortisation. It's a common yardstick for mature, profitable software businesses.\n\n## Stories\n\n### 1. An Arizona commissioner asks to reopen the APS rate decision he voted for, as the commission's majority changes in January\n**Confidence: HIGH on the facts, MEDIUM on the outcome** (Reliability 5, Scope 3, Time sensitivity 4, Impact 3) · *Metrics touched: pipeline timing, deal size, win rate*\n\n**What happened and background.** On 17 December the Arizona Corporation Commission voted 3–2 to raise rates at Arizona Public Service (APS), the state's largest electric utility, by about 11%. APS had asked for 14.7%. The commission set the allowed return on equity at 9.5% (APS asked for 10.7%) and approved a mechanism that lets rates adjust every year. We covered that decision on 19 December. On Tuesday 22 December, Commissioner René Lopez, one of the three yes votes, wrote to his colleagues asking them to reopen the case and possibly send it back to the commission's hearing judges. He cited a \"disproportional impact to residential ratepayers\". He also questioned whether a meeting of about 15 hours, with more than 30 amendments, let commissioners properly weigh the effects. Whether it goes on an agenda is up to Chair Nick Myers. The new rates are still due to start on 1 January, and consumer groups estimate about $20 a month for a typical household. Myers and Kevin Thompson, the other two yes votes, lost their re-election bids in November. In January, Democrats Clara Pratte and Jonathon Hill replace them. Lopez is the only member of the majority who stays. The two no votes, Rachel Walden and Lea Márquez Peterson, remain.\n\n**How a decision can be reopened.** Under Arizona law, a party has 20 days from the final order to apply for a rehearing. If the commission doesn't grant it within 20 days, it counts as refused, and applying doesn't pause the order. Separately, the commission can change or withdraw any of its own orders at any time, as long as it gives the utility notice and a chance to be heard.\n\n**Why it matters (opinion).** The likeliest outcome is that the 1 January rates stand, but the decision now goes into 2027 with an asterisk. The new majority includes no one besides Lopez who voted for the deal, and it could revisit details such as how costs fall on households or how the annual adjustment works. When a utility's rate order is unsettled, management tends to hold back discretionary spending, software and IT included, until the cash flow is clear. Second-order effects: investors build regulatory risk into a utility's cost of capital, and Arizona has just shown that a decision can wobble after the vote. Other states with elected commissions and post-election turnover could see similar attempts to revisit decisions.\n\n- **Base case:** the rates stand and any revisit in 2027 is narrow. Arizona utilities' core capex continues, and discretionary IT decisions slip by about a quarter *(illustrative)*.\n- **Best case:** the commission declines to reopen. The annual adjustment gives APS steadier, more predictable cash flow, which supports multi-year planning investments.\n- **Worst case:** the case is reopened and the annual adjustment or the rate level is cut back. APS pauses non-essential spending, deals at similar utilities slip by two quarters or more *(illustrative)*, and other regulators follow suit.\n\n**What to watch:** whether Chair Myers puts the request on an agenda before the new commissioners are sworn in (early January); any rehearing applications within the 20-day window (roughly the first week of January); APS's first annual adjustment filing; and the full-year results and capital plan from Pinnacle West (APS's parent) in February.\n\n**What this means for us:** when a utility's rate decision can still be challenged, treat the timing of any deal with it as provisional and forecast it that way.\n\nSources: [KTAR](https://ktar.com/arizona-news/aps-rate-hike-lopez-reopen-case) · [Arizona Mirror](https://azmirror.com/2026/12/22/commissioner-who-voted-for-aps-rate-hike-wants-to-reconsider/) · [KJZZ](https://www.kjzz.org/politics/2026-12-23/arizona-regulators-just-approved-aps-rate-hike-one-commissioner-is-asking-to-reconsider-the-vote) · [KJZZ (judge's recommendation)](https://www.kjzz.org/business/2026-12-01/judge-recommends-11-increase-in-aps-rate-case-not-15-commissioners-vote-in-2-weeks) · [A.R.S. 40-253](https://www.azleg.gov/ars/40/00253.htm) · [A.R.S. 40-252](https://www.azleg.gov/ars/40/00252.htm)\n\n### 2. Christmas storms on both coasts: about 260,000 US customers lose power at the peak, Maine is hit hardest, and the Seattle area braces for another storm\n**Confidence: MEDIUM** (Reliability 4, Scope 3, Time sensitivity 4, Impact 2) · *Metrics touched: pipeline timing, deal size, win rate*\n\n**What happened.** A storm crossed the eastern US on Christmas Eve, and early on Christmas Day about 260,000 customers were without power at the peak (Electric Choice tracker). Maine was hit hardest. More than 120,000 Mainers had no power on Christmas morning (Central Maine Power about 76,600, Versant about 43,400). Coastal gusts reached 72 mph, some towns had more than 5 inches of rain, and a bridge washed away. By Christmas evening Versant still had about 16% of its customers off supply. Central Maine Power (CMP) had 350 crews out and warned that restoration would run into the weekend. In the north-west, Puget Sound Energy (PSE) has restored most of the customers hit by the storm of 20 December, which left more than 427,000 Washington customers without power at its peak. It warns that another powerful storm arrives early today.\n\n**Background.** Maine had the most outages per customer of any US state in 2023 and 2024, and its electricity prices rose 64% from 2019 to 2025, against 38% nationally. CMP reports more than $600m of storm recovery costs over 2021–2025. Customers pay $14.1m a year into its storm reserve, and CMP has proposed raising that to $53.1m. Its rate case (a one-year request of $189m, about $18 a month on an average bill) is due for a decision in April 2027. An expert witness in that case argued its allowed return could be cut by a third or more.\n\n**Why it matters (opinion).** Storms create two opposing pressures at the same time: demand for resilience spending (tree trimming, stronger poles, undergrounding, automation) and political pressure on bills. Regulators usually resolve this by approving the spending but asking utilities to prove which projects cut the most outage risk per dollar. That favours structured, risk-based investment planning. Second-order effects: storm repairs drain cash in the short term and can crowd out discretionary spending. In Maine, the CMP rate case decision sets the spending envelope.\n\n- **Base case:** storm-hit utilities keep their resilience programmes but face tighter scrutiny, and buying decisions linked to their rate cases (e.g. Maine, April 2027) don't come before those decisions.\n- **Best case:** regulators fund multi-year resilience plans with clear evidence requirements, which brings forward demand for planning tools.\n- **Worst case:** an affordability backlash leads regulators to cut allowed returns and capex together, and utilities freeze non-essential spending for a year.\n\n**What to watch:** PSE's weekend storm; Maine storm-cost filings in the new year; the Maine PUC's CMP decision in April 2027.\n\n**What this means for us:** storms increase the need for risk-based investment planning, but the money usually follows the regulator's decision months later, so pipeline timing should track the rate case, not the headlines.\n\nSources: [Karmactive (outage trackers)](https://www.karmactive.com/christmas-day-power-outages-maine-2026) · [Bangor Daily News](https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/) · [CNN via Yahoo](https://www.yahoo.com/news/weather-news/articles/winter-storm-wallops-northeast-wiping-215613651.html) · [Inside Climate News](https://insideclimatenews.org/news/25112026/maine-storms-power-bill-costs/) · [PSE](https://www.pse.com/en/press-release/details/Puget-Sound-Energy-preparing-for-more-storms-during-the-holidays) · [Watchers](https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/)\n\n### 3. GTCR buys a majority stake in Applied Systems from Hellman & Friedman, in a deal reported to value the insurance-software leader at up to $10bn\n**Confidence: MEDIUM** (Reliability 4, Scope 3, Time sensitivity 3, Impact 3) · *Metrics touched: valuation benchmarks, pricing power, churn risk*\n\n**What happened and background.** On 23 December, Applied Systems agreed to sell a majority stake to private equity firm GTCR. Applied makes Applied Epic and EZLynx, the core agency management software for insurance brokers in the US and Canada, and employs more than 3,000 people. The seller is Hellman & Friedman (H&F). Terms weren't disclosed. Reuters reported in September that a sale could value the company at up to $10bn, with annual EBITDA above $550m. The deal is expected to close in Q1 2027. H&F, JMI Equity, CapitalG and Stone Point keep minority stakes. H&F bought Applied from Bain Capital in 2014 for about $1.8bn, and revenue has roughly quadrupled since. Applied has bought AI companies (Planck, Cytora, Tailwind), and GTCR says it will speed up AI investment and acquisitions.\n\n**Why it matters (opinion).** Application software lost about a third of its value this year, and seat-priced names lost half or more (covered 23 December). Even so, a buyer is still paying a full price for a vertical \"system of record\", the core software an industry runs its regulated daily work on. If the $10bn figure holds, that's roughly 18 times EBITDA *(our arithmetic, illustrative)*. The market is splitting. Horizontal tools are seen as replaceable by AI. Vertical platforms with deep data, high switching costs and high retention are where AI looks like an upsell rather than a threat. Sponsor-to-sponsor deals like this are also how private equity owners recycle capital: sell a majority, keep a stake. Second-order effects: the deal sets a reference point for other sponsor-backed vertical software companies, asset management included, and for owners weighing partial sales. Buyers will push hard on retention, AI revenue and margins. The risk sits with the customers: Business Insurance notes investor worries that AI could squeeze insurance brokers themselves.\n\n- **Base case:** vertical SaaS valuations stay well above horizontal ones, with buyers' due diligence focused on GRR/NRR and on evidence that AI features earn money.\n- **Best case:** a run of 2027 sponsor deals at similar multiples lifts valuations across vertical software, improving funding for R&D and M&A.\n- **Worst case:** the price comes in well below the reported $10bn, or AI disrupts end customers, and the premium for vertical software narrows.\n\n**What to watch:** whether a price is confirmed at closing (Q1 2027); other sponsor stake sales in vertical software; Q4 results from listed vertical software companies in February.\n\n**What this means for us:** buyers pay for retention and proven AI revenue, so those are the numbers worth keeping clean and easy to evidence.\n\nSources: [Applied Systems press release](https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr/) · [Business Insurance](https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/) · [Hellman & Friedman](https://hf.com/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr/) · [PiQ Markets (citing Reuters)](https://piqmarkets.com/story/gtcr-nears-deal-to-buy-applied-systems-from-hellman-friedman-sources-say) · [Tomasz Tunguz (2026 SaaS returns)](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/)\n\n## Industry 101: how a utility decision gets reopened\nA US rate decision is final on paper the day the order is issued, but it can still change in three ways. First, **rehearing**: any party to the case (the utility, consumer advocates, big customers) can ask the commission to look again within a short window, 20 days in Arizona. If the commission doesn't act in time, the request counts as refused. Second, **reconsideration by the commission itself**: in Arizona, commissioners can change or withdraw an order at any time, as long as they give the utility notice and a hearing. Third, **appeal to the courts**, which usually only comes after a rehearing request has been refused. Meanwhile the new rates normally take effect unless the commission says otherwise. *Example:* a regulator approves a 10% rise in December. A consumer group asks for a rehearing; the commission doesn't act within 20 days, so the request lapses; the group then appeals in court, and the case runs for a year while the new rates apply. If the court sends it back, the utility may later owe customers refunds. For a supplier, an \"approved\" budget can therefore stay uncertain for months after the vote.\n\n## Macro & SaaS pulse\n- **Rates and FX:** the US 10-year Treasury yield edged up to about 5.03% on Christmas Eve. The S&P 500 closed at 7,431 (+0.71%) and the Dow at 50,544. Sterling was around $1.28 and the euro around $1.07 at the London fix. Long-term US yields above 5% keep utilities' borrowing costs high. [Global View](https://global-view.com/market-desk/christmas-eve-market-wrap-santa-rally/)\n- **Australia:** the energy regulator (AER) finalised its 2026 Rate of Return Instrument, the formula that sets network returns. It gives an overall return of about 6.48% and a return on equity of 8.95%, and cuts the equity risk premium from 3.72% to 3.60%. All else equal, regulated network revenues come out about A$382m lower. [AER](https://www.aer.gov.au/system/files/2026-12/AER%20-%20Final%202026%20RORI%20-%20Overview%20for%20consumers%20-%2018%20December%202026.pdf)\n- **Montana:** regulators voted 4–1 to let NorthWestern Energy recover about $20m more for its Yellowstone County gas plant ($265.9m in total against $289m requested). Bills rise about 1% from 1 February 2027, even though regulatory staff had questioned whether the plant was a prudent investment. [Daily Montanan](https://dailymontanan.com/2026/12/23/psc-approves-rate-increase-for-northwestern-energy/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Arizona shows that \"approved\" can still move. Ask: can we add a simple regulatory-status field to the forecast (final / open to challenge / pending decision) for utility deals that depend on a rate order, so timing risk shows up in the board pack before it becomes slippage?\n2. **[Sales]** Talking point for sellers working with storm-hit or rate-case utilities: \"Regulators are approving resilience spending, but they want you to prove each dollar cuts the most risk. We help you show your working.\" Ask: which open opportunities depend on a pending rate decision, and when is it due?\n3. **[Marketing]** Q1 campaign angle: \"resilience you can defend\", meaning content on balancing storm hardening against affordability. Time it to regulatory filing and decision dates (e.g. Maine's April 2027 decision) rather than to storm headlines.\n4. **[Pricing/Deal desk]** The Applied Systems deal shows that valuations reward retention and AI that customers pay for. Check: are AI features priced and tracked so that attach rates and price uplift can be reported separately from the core subscription?\n5. **[CFO/Finance]** Before the January forecast, recalculate Q1 pipeline coverage against a required level based on our own win rate and slippage (see SaaS School), after re-dating any deals tied to regulatory milestones.\n\n## SaaS School: pipeline coverage\n**What it is.** Pipeline coverage compares the qualified sales pipeline you have for a period with the target for that period. It's the simplest early warning of whether a bookings or new-ARR target is reachable.\n\n**How it's calculated.** Add up the value of qualified opportunities expected to close in the period, and divide by the period's target (bookings or new ARR). The coverage you *need* is roughly one divided by your historical win rate by value, adjusted for the share of deals that usually slip into a later quarter.\n\n**Worked example (illustrative, fictional company).** \"Northwind Grid Software\" has a Q1 new-ARR target of $2m. Its qualified opportunities with Q1 close dates total $6m, so coverage is 3x. But it historically wins 25% of pipeline by value, so expected bookings are $1.5m, $0.5m short. At a 25% win rate it needs 4x ($8m). And if a fifth of pipeline usually slips to the next quarter, the required coverage is 1 ÷ (25% × 80%) = 5x, or $10m.\n\n**What good looks like.** The rule of thumb often quoted is about 3x for new business. The right number is your own, though, worked out from your win rate and slippage. Enterprise sales with long cycles and lower win rates need more cover. A business that wins most of what it qualifies needs less.\n\n**Why the CFO and board care, and common traps.** Coverage is a leading indicator of bookings one to three quarters out, and it drives decisions on hiring and spending. Common traps:\n- Counting total multi-year contract value (TCV) against an annual ARR target, which inflates coverage.\n- Stale deals whose close dates never move.\n- Mixing renewals into new-business pipeline.\n- A flurry of late-quarter \"pipeline creation\" that's there to hit the ratio.\n- Comparing coverage at the start of a quarter with coverage at the end, as if they were the same thing.\n\n**Link to today's news.** If a customer's rate decision is reopened, as in Arizona, close dates move. Coverage that looked like 3x can quietly become 2x, which is why deal dates should follow regulatory milestones.\n\n## The wider world\n- **Business:** Canada published a checklist telling households to keep 72 hours of cash in small notes, plus basic supplies, in case of a cyber attack or outage. Some bank branches then ran short of small notes in their cash machines. The Bank of Canada says it has enough cash. Notes in circulation rose 1.5% between early November and 16 December. [BNN Bloomberg](https://www.bnnbloomberg.ca/business/economics/2026/12/23/warnings-of-cyber-disruptions-spur-demand-for-small-bills-at-canadian-atms/)\n- **Finance & markets:** UK fixed-rate mortgages end the year about a point dearer than a year ago. Rightmove's average 2-year fix is 5.42% and its 5-year fix 5.38%, with Bank Rate at 4% after November's rise. Moneyfacts' average new mortgage rate hit its highest since November 2023. [Rightmove](https://www.rightmove.co.uk/mortgages/guides/mortgage-rates/current-uk-mortgage-rates/) · [Mortgage Solutions](https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/03/mortgage-choice-rebounds-as-average-rates-hit-three-year-high-moneyfacts/)\n- **Politics & world:** President Trump signed the first full five-year US farm bill since 2018, which had passed the Senate 88–9. It permanently allows year-round sales of petrol with up to 15% ethanol. It delays for two years a rule that would make states share food-aid (SNAP) costs if their error rates are 6% or higher, and it restores country-of-origin labelling for beef. [OPB/NPR](https://www.opb.org/article/2026/12/23/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-becomes-law/)\n- **Good to know:** one of the International Space Station's two main cooling loops shut down on 21 December after an ammonia pump failed. NASA's Anil Menon and Canada's Joshua Kutryk began the repair on a Christmas Eve spacewalk, and a second spacewalk to swap the pump is planned for today. Previous pump swaps took three spacewalks in 2010 and two in 2013. [NASA](https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module) · [CBS News](https://cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair)\n\n## Sources\n- Arizona/APS: [KTAR](https://ktar.com/arizona-news/aps-rate-hike-lopez-reopen-case) · [Arizona Mirror](https://azmirror.com/2026/12/22/commissioner-who-voted-for-aps-rate-hike-wants-to-reconsider/) · [KJZZ](https://www.kjzz.org/politics/2026-12-23/arizona-regulators-just-approved-aps-rate-hike-one-commissioner-is-asking-to-reconsider-the-vote) · [A.R.S. 40-253](https://www.azleg.gov/ars/40/00253.htm) · [A.R.S. 40-252](https://www.azleg.gov/ars/40/00252.htm)\n- Storms: [Karmactive](https://www.karmactive.com/christmas-day-power-outages-maine-2026) · [Bangor Daily News](https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/) · [CNN via Yahoo](https://www.yahoo.com/news/weather-news/articles/winter-storm-wallops-northeast-wiping-215613651.html) · [Inside Climate News](https://insideclimatenews.org/news/25112026/maine-storms-power-bill-costs/) · [PSE](https://www.pse.com/en/press-release/details/Puget-Sound-Energy-preparing-for-more-storms-during-the-holidays) · [Watchers](https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/)\n- Applied Systems: [Press release](https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr/) · [Business Insurance](https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/) · [PiQ Markets](https://piqmarkets.com/story/gtcr-nears-deal-to-buy-applied-systems-from-hellman-friedman-sources-say)\n- Pulse and wider world: as linked above.\n\n*Hosts and guests are AI-generated characters.*",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Boxing Day. Traditionally the day people queue up to take things back."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in Arizona, one utility regulator would quite like to take back a vote."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Nine days after approving an eleven per cent rise in power bills, one of the commissioners who voted yes has asked to reopen the whole case. And the other two yes votes leave office in a fortnight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which tells you something useful. In American utility regulation, approved doesn't always mean finished."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'm Maya, that's Jordan, and you've found the AIP Morning Brief on a quiet Saturday after Christmas. Priya, our regulation specialist, joins us on Arizona, and later Marcus from capital markets is here on a ten-billion-dollar software deal."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in SaaS School, pipeline coverage. The number that tells you whether next quarter's target is real or just hopeful."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in Phoenix. Priya, morning."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. Lovely to be dragged out of the leftovers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick recap first. On the seventeenth of December, the Arizona Corporation Commission voted three to two to raise rates at Arizona Public Service, A P S, the state's biggest electric utility. About eleven per cent. A P S had asked for nearly fifteen."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And they lowered the profit rate it's allowed to earn for shareholders, nine and a half per cent against the ten point seven it wanted. In exchange they gave it a mechanism to adjust its rates every year, rather than every few years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Then on Tuesday a letter."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "From René Lopez, one of the three yes votes. He's asked his colleagues to reopen the case, and possibly send it back to the commission's judges. His words were a disproportional impact on residential customers, and he questions whether a fifteen-hour meeting with more than thirty amendments really let anyone weigh the effects."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Can he actually do that? The vote's happened."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "He can ask. Whether it goes on an agenda is up to the chair, Nick Myers. And here's the twist. Myers and the other yes vote, Kevin Thompson, both lost their re-election bids in November. In January two new commissioners arrive. So Lopez is the only member of that majority who's staying."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, I need the basics. A commission that's elected?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "In Arizona, yes. In most American states the governor appoints the regulators, but in a handful, including Arizona, voters pick them. So an election can change the majority while a case is still alive."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings me to the question I suspect half our listeners have. What does reopening a decision actually mean? I thought a ruling was a ruling."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's a good question, and it's our Industry one-oh-one today. There are really three doors back into a decision. The first is rehearing. Anyone who was a party to the case, the utility, consumer groups, big customers, can ask the commission to look again. In Arizona that window is twenty days from the final order."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if the commission just ignores it?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Then after twenty days it counts as refused. Importantly, asking for a rehearing doesn't pause anything. The new rates still go in."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the bit people miss. The bills change on the first of January either way."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. The second door is the commission reconsidering on its own. Arizona's law lets it change or withdraw any of its own orders at any time, provided it gives the utility notice and a proper hearing. That's the route Lopez is pointing at."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the third?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The courts. Usually you can only appeal once a rehearing request has been turned down. Then it can run for a year or more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me a simple example."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Say a regulator approves a ten per cent rise in December. A consumer group asks for a rehearing, nobody acts, it lapses in January. The group appeals. A year later a judge says the regulator got part of it wrong and sends it back. Meanwhile the utility has been charging the new rates, so it might end up refunding customers. For the whole of that year, the utility's finance team can't be fully sure what its income will be."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does that matter for a software company selling to a utility?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because uncertainty about income is exactly when a utility gets careful about anything discretionary. Core reliability work carries on. New systems, new tools, those are the things a finance director says, let's wait until the order's settled."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how worried should we be?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put the facts at high confidence and the outcome at medium. My base case is the rates stand. The chair who'd have to schedule this is leaving, and it's hard to see him rushing to undo his own vote in his last fortnight."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little there. The new majority is the bigger story. Four of the five commissioners in January either voted no or weren't there. They don't have to tear up the decision to change it. They could revisit how the costs land on households, or tighten how that annual adjustment works."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. So, base case, rates stand and any revisit in twenty twenty-seven is narrow. Arizona utilities keep up their core spending, and discretionary software decisions slip by maybe a quarter. That's illustrative, not a forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nobody reopens it, and that annual adjustment gives A P S steadier cash every year, which is actually good for multi-year planning investments. Worst case, the case is reopened, the annual mechanism or the rate level gets cut back, the utility pauses anything non-essential, and other states with fresh commissioners try the same thing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, what's the second-order effect beyond Arizona?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Investors price regulatory risk into what it costs a utility to borrow and raise equity. Every time a decision wobbles after the vote, that risk premium creeps up a little. And there are other elected commissions with new members arriving in January, so it's worth watching."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are you watching, specifically?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Whether the chair puts this on an agenda before the handover in early January. Any formal rehearing requests inside that twenty-day window, so roughly the first week of January. And Pinnacle West, the parent company, gives its full-year results and capital plan in February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you. Go and enjoy what's left of the turkey."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "There's always more turkey. Thanks, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, what does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When a customer's rate decision can still be challenged, treat the timing of any deal with them as provisional, and put that in the forecast rather than in your head."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "From a political storm to actual storms. Christmas Eve into Christmas Day, a big system crossed the eastern United States."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "At the peak, early on Christmas morning, around two hundred and sixty thousand customers were without power."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Maine got the worst of it. More than a hundred and twenty thousand Mainers woke up on Christmas Day with no electricity. Gusts up to seventy-two miles an hour on the coast, more than five inches of rain in places, and a bridge washed away."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it's not just the east. Near Seattle, Puget Sound Energy has only just got most people back after last Sunday's storm, which at its peak left more than four hundred thousand customers in Washington State in the dark. Another powerful storm is due there this morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We talked on Christmas Eve about how utilities pay for storms. What's new here?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Maine is the cleanest example of the squeeze. It had the most outages per customer of any state in twenty twenty-three and twenty twenty-four. And its electricity prices rose about sixty-four per cent between twenty nineteen and twenty twenty-five, against thirty-eight per cent nationally."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So customers are paying more and still losing power."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the politics in one sentence. The biggest utility there, Central Maine Power, has had more than six hundred million dollars of storm costs in five years. It wants to almost quadruple what customers pay into its storm fund each year. And its main rate case gets decided in April. One expert witness has argued its profit rate should be cut by a third or more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does that matter to anyone selling planning software?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because storms create two opposite pressures at once. You need to spend more on resilience, things like tree trimming, stronger poles, burying lines. And you're under huge pressure to keep bills down. Regulators usually square that circle by saying, fine, spend it, but prove each dollar buys the most reduction in outage risk."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a planning problem."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's precisely a planning problem. I'd call this medium confidence. Base case, storm-hit utilities keep their resilience programmes but face tougher questions, and the buying decisions follow the rate case, not the storm. Best case, regulators fund multi-year resilience plans with clear evidence rules. Worst case, an affordability backlash cuts returns and capex together, and spending freezes for a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the watch list?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Today's storm near Seattle, Maine's storm-cost filings in the new year, and that April decision on Central Maine Power."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The plain version for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Storms raise the need for this kind of planning, but the money usually follows the regulator months later. So time the pipeline to the rate case, not the headlines."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story is about how investors value software. On Wednesday, private equity firm GTCR agreed to buy a majority stake in Applied Systems, which makes the core software insurance brokers run their business on. Marcus is here. Morning."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, the headline number?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Officially undisclosed. But Reuters reported back in September that a sale could value Applied at up to ten billion dollars, with annual earnings before interest, tax, depreciation and amortisation, E B I T D A for short, of more than five hundred and fifty million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Put that into plain English for me."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "If that ten billion holds, it's roughly eighteen times a year's operating profit. That's my arithmetic, so treat it as illustrative. For context, Hellman and Friedman, the seller, bought the business in twenty fourteen for about one point eight billion, and revenue has roughly quadrupled since."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And they're not leaving entirely?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "No. They keep a minority stake, as do three other investors. That's very typical of what we call a secondary buyout, one private equity firm selling to another. The seller takes most of its money off the table, but keeps a slice of the upside."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's why it caught my eye. Application software has had a rotten year. Roughly a third of its value gone, and the companies that charge per user seat have lost half or more, because investors fear AI agents will replace the seats."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why pay up for this one?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because it's what's called a vertical system of record. It's not a general tool anyone could swap out. It's the core platform a whole industry runs its regulated daily work on. The data's deep, switching is painful, and customers stay for years. In that kind of business, AI looks like something you can sell on top, not something that replaces you."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd add a note of caution, though. The risk here isn't really the software. It's the customer. Some investors worry AI could squeeze insurance brokers themselves. If your customers' business model shrinks, your sticky software is sticky to a smaller pie."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "That's fair, and it's the strongest bear case. But I'd still say the deal's a reference point. Anyone owning or valuing sponsor-backed vertical software, and asset management software sits squarely in that bucket, will look at this."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium, mainly because we don't have a confirmed price. Base case, vertical software keeps its premium over horizontal, and buyers focus hard on retention and on proof that AI features earn money. Best case, a run of deals like this in twenty twenty-seven lifts the whole group. Worst case, the price turns out well below ten billion, and the premium narrows."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, what's next?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Whether a price gets confirmed when it closes, in the first quarter. Whether other owners follow with partial sales. And the February results from listed vertical software companies."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thanks for coming in."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Pleasure. Happy Boxing Day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, what does it mean for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Buyers pay for retention and for AI revenue you can prove. So those are the numbers to keep clean and easy to evidence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse. Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The American ten-year government bond yield edged up to about five point oh three per cent on Christmas Eve. That keeps utilities' borrowing costs high. Sterling's around a dollar twenty-eight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Australia, the energy regulator has finalised its formula for how much network companies can earn. The overall return comes out at about six and a half per cent, and it trims the extra return allowed to shareholders. Network revenues come in about three hundred and eighty million Australian dollars lower, all else equal."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in Montana, regulators let NorthWestern Energy recover about twenty million dollars more for a gas plant, even though their own staff had questioned whether it was a prudent investment. Bills go up about one per cent from February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, lead us off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "First, for finance and the CFO. Arizona shows that approved can still move. So add a simple regulatory status to the forecast for utility deals that depend on a rate order: final, open to challenge, or pending. Then timing risk shows up in the board pack before it turns into slippage."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Practically, that's one extra column in the pipeline report, not a new system."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Second, for sales. A talking point for anyone working with a storm-hit or rate-case utility: regulators are approving resilience spending, but they want proof that each dollar cuts the most risk, and we help you show your working."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And I'd add the question for sellers: which of your open deals depend on a pending rate decision, and when is it due?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Third, for marketing. A campaign angle for the first quarter: resilience you can defend. Content on balancing storm hardening against affordability, timed to filing and decision dates rather than to the storm headlines."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the April decision in Maine, rather than this week's weather."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. Fourth, for pricing and the deal desk. The Applied deal says valuations reward retention and AI that customers actually pay for. So check that AI features are priced and tracked, so attach rates and price uplift can be reported on their own."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the fifth one's back with finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Before the January forecast, recalculate first-quarter pipeline coverage against a required level built from your own win rate and slippage. Which is a neat bridge to SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on then. Pipeline coverage. What is it, in plain words?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's how much qualified pipeline you have for a period compared with the target for that period. If you need two million of new business next quarter and you've got six million of real opportunities due to close in it, that's three times coverage."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And three times is good?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It depends, and that's the whole lesson. The number you need is roughly one divided by your win rate."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take a made-up company, Northwind Grid Software. Its target for new annual recurring revenue next quarter is two million dollars. It has six million of qualified pipeline with close dates in the quarter. Three times. But historically it wins a quarter of its pipeline by value."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a quarter of six million is one and a half million."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Half a million short. At a twenty-five per cent win rate you need four times, eight million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And slippage?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Say a fifth of deals usually slide into the next quarter. Now only eighty per cent of the pipeline really belongs to this quarter. One divided by a quarter times eighty per cent is five. So Northwind actually needs ten million to feel comfortable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a big gap from the three times you hear quoted."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three times is the rule of thumb people repeat. But it only works if you win about a third of what you qualify and nothing slips. Long enterprise sales, with lower win rates and regulators moving dates around, usually need more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because it's the earliest honest signal of bookings one to three quarters out, and hiring and spending decisions hang off it. The board asks for it every quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four big ones. Counting the whole value of a multi-year contract against an annual target, which flatters the ratio. Stale deals whose close dates never move. Renewals mixed in with new business. And a burst of pipeline created in the last week of the quarter that's there to make the number look right."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Arizona. If a customer's rate decision gets reopened, close dates move. Coverage that looked like three times can quietly become two. That's why deal dates should follow the regulatory calendar."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's look up from the spreadsheets. A few things from the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Canada, the government published a checklist telling households to keep three days of cash in small notes, plus basic supplies, in case of a cyber attack or outage. Some bank branches then ran short of small notes in their cash machines."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The Bank of Canada says it has plenty, and holiday demand plays a part. But it's a reminder that advice like that can change behaviour overnight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here, fixed-rate mortgages end the year about a point dearer than a year ago. Rightmove's average two-year fix is about five point four per cent, with Bank Rate at four per cent after November's rise."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worth knowing if your fix ends in the spring. The rates on offer now are a lot higher than they were a year ago."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Washington, President Trump has signed the first full five-year farm bill since twenty eighteen. It passed the Senate eighty-eight to nine. It permanently allows year-round sales of petrol with up to fifteen per cent ethanol, and it delays for two years a rule that would have made states share the cost of food aid if their error rates were high."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Farm bills matter well beyond farming. Fuel, food aid and rural broadband are all bundled in."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, if you think Boxing Day maintenance is a chore. One of the International Space Station's two main cooling loops shut down a few days before Christmas after an ammonia pump failed. Two astronauts, NASA's Anil Menon and Canada's Joshua Kutryk, began the repair on a Christmas Eve spacewalk."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And today there's a second spacewalk to swap the pump. Last time this happened, in twenty thirteen, it took two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which makes fixing the fairy lights look rather manageable."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Speak for yourself."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for today. Thanks to Priya and Marcus, and to you for spending part of your Boxing Day with us."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Enjoy the quiet days. Back tomorrow."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Take care."
+  }
+ ]
+}
