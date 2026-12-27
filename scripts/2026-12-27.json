@@ -1,0 +1,567 @@
+{
+ "date": "2026-12-27",
+ "title": "AIP Morning Brief — 27 Dec — Show us the receipts",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Sunday 27 December 2026\n\nGuests: Priya (regulation specialist) and Sofia (enterprise software and AI analyst)\n\n**Top line:** Britain's energy regulator, Ofgem, is setting up an Asset Health Inspectorate. Auditors will go into the big electricity and gas network companies and check how they actually manage the condition of their equipment: their policies, their data and systems, and what's on site. Feedback closes on 11 January, pilot audits run this winter and spring, and ISO 55001 certification becomes a licence duty from 1 September 2027, so in GB \"prove your asset management works\" is becoming a legal requirement.\n\n*It's a quiet holiday week, so today has fewer fresh headlines and more depth on three stories that will shape 2027.*\n\n## Jargon buster\n- **Network licensee:** a company licensed by Ofgem to own and run part of the energy grid, such as a regional electricity distribution company or the gas transmission network. The licence is its rulebook, and breaking it can bring fines.\n- **ISO 55001:** the international standard for an asset management *system*: how an organisation decides what to build, maintain, refurbish or replace, and shows its working. Companies get certified against it by outside assessors.\n- **Asset health / NARM:** how worn-out and risky equipment is. NARM (Network Asset Risk Metric) is Ofgem's way of turning the condition and importance of network assets into one risk number that companies promise to manage over a price control.\n- **Bulk power system:** the high-voltage part of the US grid (power stations and transmission lines, here 69 kilovolts and above), as opposed to the local distribution wires that run down your street.\n- **Hybrid bond:** a bond that rating agencies treat as partly equity. Utilities use them to raise money without hurting their credit rating as much as ordinary debt would.\n\n## Stories\n\n### 1. Ofgem will send auditors in to check how networks manage asset health\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 4 = 4.25) · *Metrics touched: UK pipeline timing, win rate, services demand, retention*\n\n**What happened and background.** On 26 November Ofgem opened a consultation on a new **Asset Health Inspectorate (AHI)**, and a law-firm briefing on 23 December has brought it back into view. It would cover the incumbent electricity transmission and distribution companies and the gas transmission and distribution companies. Smaller independent networks, offshore transmission owners and interconnectors are excluded. Ofgem's case is that price controls, reporting and ISO certificates don't show how asset management works *in practice*. It cites ageing equipment, climate risk, net zero and the **North Hyde substation fire** (March 2025, which shut Heathrow for a day). After that fire the government asked Ofgem to consider independent audits. The draft rules:\n- **Certification:** licensees must hold ISO 55001 (or an approved equivalent) from **1 September 2027**, and report any lapse within 7 working days.\n- **Licence duties:** accurate asset records, a compliant asset management system, asset data consistent with what they report to Ofgem (including NARM), and maintenance in line with \"good industry practice\".\n- **Audits:** at least one per licensee every price control period, done first by contracted auditors and later with Ofgem's own inspectors. Each audit rests on three pillars: **policies and standards, data and systems, and onsite condition** (visual inspection only).\n- **Findings:** the company has 30 working days to submit an action plan. Audit letters, action plans and close-out letters are published, along with an annual report naming the companies audited. Companies can challenge only factual errors (within 10 working days). Failing to support an audit or to deliver an approved action plan is itself a licence breach.\n- **Limits:** audits won't reopen price controls or change NARM targets. Ofgem also won't schedule around ED3, the next electricity distribution price control that companies are planning for now.\n- **Timeline:** consultation closes **11 January 2027**; pilot audits with volunteer companies run from winter 2026 to spring 2027; a statutory consultation on the licence conditions and the final audit methodology follows in Q1 2027. Ofgem's draft 2027–28 work programme (out 8 December, comments by 5 February) promises a \"full\" AHI audit programme in 2027–28, aligned with NARM.\n\n**Why it matters (opinion).** This is a shift from \"trust our reports\" to \"show us the receipts\". A network company's spending plans already have to be justified to win funding. Now the *machinery* behind those plans (asset registers, condition data, risk models, decision records) will be inspected, and the results published by name. Second-order effects: (1) asset data quality and \"single source of truth\" projects move up the to-do list in 2027; (2) a published finding is a reputational hit, so boards will fund fixes quickly; (3) ISO 55001 readiness creates consulting and implementation work; (4) other regulators (water, and other countries) may copy it. The risk is that companies treat it as a compliance exercise and spend on consultants and paperwork rather than systems.\n\n- **Base case:** GB networks build audit readiness into 2027 budgets, and asset-data and decision-evidence work gets priority alongside ED3 business-plan work. Modestly positive for UK pipeline in H2 2027 (judgement).\n- **Best case:** early pilot findings expose data gaps publicly, prompting faster platform upgrades and bigger scopes across most GB networks.\n- **Worst case:** the regime is watered down after consultation, or budgets go to compliance consultants instead of software, so there's little pipeline effect.\n\n**What to watch:** consultation close (11 Jan); which companies volunteer for pilots; the Q1 2027 statutory consultation and final audit methodology; the first published audit letters.\n\n**What this means for us:** In the UK, proving that an asset plan is built on good data and a sound process is about to become a licence duty, which strengthens the case for planning software that leaves an audit trail.\n\nSources: [CMS briefing](https://cms.law/en/gbr/legal-updates/ofgem-consults-on-a-new-asset-health-inspectorate-for-energy-networks) · [Ofgem consultation](https://www.ofgem.gov.uk/consultation/consultation-asset-health-inspectorate-regulatory-arrangements) · [Ofgem draft audit methodology](https://www.ofgem.gov.uk/sites/default/files/2026-11/Asset-health-inspectorate-audit-methodology-DRAFT-2026.pdf) · [Ofgem draft Forward Work Programme 2027–28](https://www.ofgem.gov.uk/sites/default/files/2026-12/draft-forward-work-programme-2027-2028_1.pdf)\n\n### 2. Washington proposes a review process that could block foreign-made grid equipment\n**Confidence: HIGH on the facts, MEDIUM on the impact** (Reliability 5 · Scope 4 · Time sensitivity 3 · Impact 3 = 3.75) · *Metrics touched: US deal timing, client capex phasing, competitive landscape for grid software*\n\n**What happened and background.** On 23 December the US Department of Energy (DOE) proposed a 105-page rule (Reuters) to carry out an executive order signed on 26 August. It lets DOE review, block, or approve with conditions, deals for foreign-made equipment on the **bulk power system** (69 kV and above; local distribution is excluded) where a \"covered foreign entity\" poses an undue risk. Covered kit includes **transformers, generators, batteries, inverters, high-voltage breakers and grid-control software**. Key points:\n- It applies to deals signed after 26 August 2026. Nothing already installed has to be ripped out.\n- It bans no specific product and doesn't single out China or any other country.\n- DOE can prohibit a deal, clear it, or license it with conditions such as limits on remote access and controlled firmware updates.\n- There's no mandatory pre-filing. DOE aims to decide within 120 days of opening a review, and choosing not to review a deal gives no safe harbour.\n- Civil penalties go up to twice the deal's value; wilful breaches carry criminal penalties.\n- It's due in the Federal Register on **29 December**, followed by a 60-day comment period (to about late February) and a public webinar on **27 January 2027**.\n\nContext: about **80% of US large power transformers were imported** in 2024–25 (top suppliers in 2025: South Korea 17%, Mexico 16%, Brazil 16%), and US imports of medium and large transformers from China rose from about 1,500 in 2022 to over 8,000 in 2025. Lead times for large transformers have stretched from 12–18 months to 30–36 months (figures as compiled by Energy News Beat).\n\n**Why it matters (opinion).** Most utility grid spending is physical equipment, so anything that adds review risk or narrows the supplier list can push up costs or slow schedules. The rule is deliberately moderate. DOE says it rejected broader limits because they would raise costs and worsen shortages. But \"no safe harbour\" means procurement teams will price in uncertainty, and large-load customers such as data centres that were buying faster Chinese kit may face delays. Second-order effects: (1) utilities need better visibility of where each major piece of kit comes from and how long it takes to arrive, and they'll re-sequence projects around it; (2) grid-control software and anything with remote access or firmware updates will face tougher security questions in procurement, from US vendors too; (3) non-Chinese transformer makers (who've committed about $2bn to new US capacity since 2023) gain pricing power.\n\n- **Base case:** a mild headwind to the speed of US transmission projects in 2027–28, with more re-phasing of programmes and more buyers asking for supply-chain and cyber assurances. Little direct effect on software budgets.\n- **Best case:** utilities buy better tools to plan and re-plan the order of projects as equipment availability and cost change, so scenario planning becomes more valuable.\n- **Worst case:** reviews and uncertainty delay big projects, utilities hold back discretionary spend (including software) while capital plans are reworked, and security questionnaires lengthen sales cycles.\n\n**What to watch:** Federal Register publication (29 Dec); the DOE webinar (27 Jan); comments from utilities, equipment makers and data-centre developers; the first reviews DOE actually opens.\n\n**What this means for us:** If key grid equipment gets slower or costlier to buy, US utilities will re-sequence their projects more often, which can delay some deals but makes good scenario planning more valuable. Expect more security questions in software procurement too.\n\nSources: [Reuters via Investing.com](https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082) · [mGrid rule summary](https://mgrid.org/2026/12/24/doe-proposes-a-rule-to-block-risky-foreign-grid-equipment-with-penalties-of-up-to-twice-the-deals-value/) · [Energy News Beat](https://energynewsbeat.co/grid/energy-department-proposes-reviews-that-could-bar-foreign-grid-equipment-while-about-80-of-large-transformers-are-imported/)\n\n### 3. 2027's setup: record utility building plans, but more expensive money and louder bill politics\n**Confidence: MEDIUM** (Reliability 4 · Scope 4 · Time sensitivity 2 · Impact 3 = 3.25) · *Metrics touched: pipeline volume, deal timing, pricing pressure*\n\n**What happened and background.** Bank outlooks published this month all point the same way. **ING** expects European utilities to invest more than **€200bn in 2027**, up about 5% on 2026 and roughly double five years ago, mostly in grids. For regulated network companies, spending is more than three times its level of five years ago. TenneT Germany alone plans €67bn over 2026–30, about €14bn of it in 2027. Funding that takes about **€75bn of new euro bonds** in 2027 (after €83bn in 2026), with hybrids making up about a quarter, plus share sales by Elia, TenneT, Amprion and Engie. In the US, **BTIG** says nearly all utilities it covers have five-year capital plans, with AEP at about $100bn and Duke at $103bn through 2030. It expects more than **$100bn of new utility shares** to be issued through 2030. It also notes the 10-year Treasury yield rose about 0.8 percentage points this year, and New Jersey rates rose 16% year on year. **RBC** flags affordability as a growing political issue, noting that government control changed hands in six states after November's elections (Arizona, Michigan, Minnesota, Nevada, Pennsylvania and Wisconsin), and warns that regulator-friendly tools such as formula rates could be partly reversed in places. In Italy it expects the allowed cost of capital to fall about 0.3 percentage points just as borrowing costs rise.\n\n**Why it matters (opinion).** Utilities will spend more in 2027 than ever, but on tougher terms: dearer debt, more share sales, and regulators and politicians watching bills more closely. That combination favours spending that can be justified and phased, and penalises \"nice to have\" spending. Second-order effects: more prioritisation and value-for-money analysis; more minority stake sales to infrastructure funds; and in some US states slower or smaller rate increases, which push utilities to cut operating costs (software included) to protect earnings.\n\n- **Base case:** capex volumes keep growing in 2027, so the pipeline is healthy, but approval cycles lengthen and procurement pushes harder on price.\n- **Best case:** affordability pressure makes \"spend smarter\" the main message, and decision-support tools win budget as the way to defend plans.\n- **Worst case:** a few big US states turn sharply against rate increases, utilities freeze discretionary opex, and deals slip a quarter or two (illustrative).\n\n**What to watch:** LG&E and KU's Kentucky rate filings (30 Dec); Fed minutes (30 Dec) and the Fed's 26–27 January meeting; early-2027 actions by state commissions where control has changed.\n\n**What this means for us:** Expect plenty of utility spending in 2027 but tougher buyers, so forecast longer approval cycles and more pressure on price than the headline capex numbers suggest.\n\nSources: [ING via Yahoo Finance](https://finance.yahoo.com/energy/articles/european-utilities-invest-more-200bn-115113382.html) · [BTIG via Investing.com](https://ca.investing.com/news/stock-market-news/btigs-names-its-top-10-themes-to-watch-in-the-utility-sector-for-2027-5012667) · [RBC Capital Markets](https://www.rbccm.com/en/insights/2026/12/2027-outlook-global-power-utilities-and-infrastructure)\n\n## Industry 101: how regulators measure \"asset health\"\nA utility owns millions of assets (cables, transformers, poles, pipes, valves), and they wear out at different speeds. Regulators want to know two things about each one: **how likely it is to fail** (its *condition*, or \"health\") and **how bad a failure would be** (the *consequence*). A rusty transformer in a field that feeds ten farms is a lower risk than a slightly tired one feeding a hospital and an airport. Multiply likelihood by consequence and add it up across the network, and you get a total risk figure. Ofgem's **NARM (Network Asset Risk Metric)** does this in money terms. In each price control a company agrees to bring its risk down by a set amount for the money it's given, and it's rewarded or penalised on whether it delivers. **ISO 55001** is the \"how\": a standard for the management system that decides which assets to fix, when and why. Ofgem's new inspectorate checks the bit in between: whether the data feeding those risk scores is accurate, and whether the condition on site matches what's on the spreadsheet. Example: a company reports that 500 old circuit breakers are in \"good health\". An auditor samples 20 on site, finds six visibly corroded, and asks how the scores were set. That's the kind of gap the inspectorate is designed to find.\n\n## Macro & SaaS pulse\n- **US rates:** the 10-year Treasury yield is about 5.03% and the 2-year about 4.86% (24 Dec close). Futures put roughly 80–85% odds on another Fed hike on 26–27 January. Minutes of the December meeting come on Wednesday, and about $183bn of Treasury auctions this week will test demand for US debt. [Kalkine](https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes)\n- **UK:** the Bank of England held Bank Rate at 4% on 17 December by 5–4, with four members voting to raise it, and markets see a possible move in February. [Bank of England](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026) · The household energy price cap rises 26% on Thursday, 1 January. [Enerdata](https://www.enerdata.net/publications/daily-energy-news/ofgem-plans-increase-uk-energy-price-cap-26-starting-2027.html)\n- **Software valuations:** PitchBook counts 474 private-equity software buyouts in 2026 to 14 December, down about 27%, worth about $35.9bn. Companies that pass the Rule of 40, which used to fetch about 10x revenue, may now trade at mid-single-digit multiples, and weaker ones at 2–3x. Cybersecurity is the expected bright spot in 2027. [PitchBook](https://pitchbook.com/news/articles/cybersecurity-rare-bright-spot-software-investing-2027)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Build two 2027 sensitivities into the forecast: (a) US deals tied to transmission programmes slipping one or two quarters as equipment review risk and costlier money force re-phasing; (b) GB demand for audit-readiness work arriving from H2 2027 as AHI pilots finish. *Ask:* \"Which US opportunities depend on transmission projects with long equipment lead times, and are their close dates still realistic?\"\n2. **[Sales]** Talking point for GB network accounts: \"Ofgem will audit your asset management across three pillars (policies, data and systems, site condition), publish the results, and require ISO 55001 from September 2027. How audit-ready is the evidence behind your investment decisions?\" For US accounts: \"How are you re-sequencing projects if transformer deliveries slip or face DOE review?\"\n3. **[Marketing]** Plan a Q1 \"Audit-ready asset decisions\" campaign: a plain-English explainer of the Asset Health Inspectorate and ISO 55001, and a webinar timed to the statutory consultation. For North America, run a companion piece on planning capital programmes when supply chains are uncertain.\n4. **[Customer Success]** Offer GB network customers an \"evidence trail\" health check: are investment decisions, risk scores and approvals traceable from data to decision? This protects renewals and opens expansion.\n5. **[Pricing/Deal desk]** Expect requests for compliance and data-readiness services alongside software. Scope and price them separately so services margin doesn't erode overall gross margin (see SaaS School).\n\n## SaaS School: SaaS gross margin and professional services margin\n**What it is.** Gross margin is the share of revenue left after paying the direct costs of *delivering* the product. SaaS companies usually report it in two parts: **subscription gross margin** (the software itself) and **professional services margin** (implementation, configuration, training, consulting).\n\n**How it's calculated, in words.** Subscription gross margin = (subscription revenue − cost of delivering the subscription) ÷ subscription revenue. Delivery costs include cloud hosting, third-party software inside the product, customer support and the teams that keep the service running. Services margin = (services revenue − cost of the people and contractors delivering services) ÷ services revenue. Blended gross margin combines the two.\n\n**Worked example (illustrative, fictional company \"GridWise Cloud\").** Subscription revenue $40m, delivery costs $8m, so subscription gross margin is 80%. Services revenue $10m, delivery costs $9m, so services margin is 10%. Blended: ($50m − $17m) ÷ $50m = 66%. If GridWise wins a big compliance-readiness project and services grow to $20m at the same 10% margin, blended margin falls to about 59%, even though nothing is wrong with the software.\n\n**What good looks like.** Benchmarkit's 2025 report put median SaaS software (subscription) gross margin at about 77%, down 4 points on the year, and mature companies are often expected to reach 75–85% (as summarised by [CloudZero](https://www.cloudzero.com/blog/saas-gross-margin-benchmarks/)). Services margins are typically far lower, often near break-even, because many vendors deliberately price implementation low to speed up adoption.\n\n**Why the CFO and board care, and common traps.** Investors value subscription gross profit far more highly than services revenue, because it recurs and scales. Gross margin also feeds CAC payback and lifetime value calculations. Traps: (1) growing services makes the blended margin look like it's deteriorating, so always show the two separately; (2) hosting cost creep, especially with AI features that use a lot of compute, quietly erodes subscription margin; (3) putting support or customer-success costs in operating expenses rather than cost of revenue flatters gross margin, and buyers in due diligence will reclassify them; (4) discounting services to win a deal can push services margin negative.\n\n**Link to today's news.** Ofgem's inspectorate and the US equipment rule both create demand for data clean-up, process and configuration work. That's good for revenue, but a finance team should check that it arrives at a sensible services margin and leads to subscription expansion.\n\n## The wider world\n- **Business:** Boxing Day footfall across UK shopping destinations was 0.2% below last year up to midday (MRI Software), but shopping centres were up 6% and market towns up 10.5%. Several big chains kept stores shut, and total Boxing Day spending was projected at about £3bn, down from £3.6bn last year, with much of it expected online. [Express Gazette / BBC](https://www.express-gazette.com/business-markets/boxing-day-footfall-across-uk-retail-destinations-0-2-below-last-year-early-data-shows-327696)\n- **Finance & markets:** going into the final trading week of 2026, the S&P 500 is up about 8.6% for the year and the Dow about 5%. Brent crude, which was around $72 before the Iran war, peaked above $126 in April. [Kalkine](https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes) · [Irish Times](https://irishtimes.com/business/2026/12/26/anthropic-irish-buyouts-and-michael-olearys-mega-stock-options-a-z-of-markets-in-2026)\n- **Politics & world:** within about an hour of the 48-hour Christmas ceasefire ending on Friday night, Russia struck Kyiv with missiles and drones, hitting a power plant and substations. Ukrainian officials reported one person killed and 13 wounded. Moscow said it hit military sites and rejected extending the truce to 8 January; further short truces are scheduled for 31 December to 2 January and 6–8 January. [Reuters via Dawn](https://dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires)\n- **Good to know:** the Irish Times' A–Z of 2026 markets is a reminder of how strange the year was. Nvidia's chief executive was ousted in November and reinstated 11 days later, and Ryanair's Michael O'Leary signed an extension to 2032 with stock options that could be worth up to €153m. [Irish Times](https://irishtimes.com/business/2026/12/26/anthropic-irish-buyouts-and-michael-olearys-mega-stock-options-a-z-of-markets-in-2026)\n\n## Sources\n- CMS, Ofgem Asset Health Inspectorate consultation: https://cms.law/en/gbr/legal-updates/ofgem-consults-on-a-new-asset-health-inspectorate-for-energy-networks\n- Ofgem, AHI consultation: https://www.ofgem.gov.uk/consultation/consultation-asset-health-inspectorate-regulatory-arrangements\n- Ofgem, draft AHI audit methodology: https://www.ofgem.gov.uk/sites/default/files/2026-11/Asset-health-inspectorate-audit-methodology-DRAFT-2026.pdf\n- Ofgem, draft Forward Work Programme 2027–28: https://www.ofgem.gov.uk/sites/default/files/2026-12/draft-forward-work-programme-2027-2028_1.pdf\n- Reuters via Investing.com, DOE grid equipment rule: https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082\n- mGrid, DOE rule details: https://mgrid.org/2026/12/24/doe-proposes-a-rule-to-block-risky-foreign-grid-equipment-with-penalties-of-up-to-twice-the-deals-value/\n- Energy News Beat, transformer imports and lead times: https://energynewsbeat.co/grid/energy-department-proposes-reviews-that-could-bar-foreign-grid-equipment-while-about-80-of-large-transformers-are-imported/\n- ING Energy Outlook 2027 via Yahoo Finance: https://finance.yahoo.com/energy/articles/european-utilities-invest-more-200bn-115113382.html\n- BTIG 2027 utility themes via Investing.com: https://ca.investing.com/news/stock-market-news/btigs-names-its-top-10-themes-to-watch-in-the-utility-sector-for-2027-5012667\n- RBC Capital Markets 2027 outlook: https://www.rbccm.com/en/insights/2026/12/2027-outlook-global-power-utilities-and-infrastructure\n- Kalkine, week ahead: https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes\n- Bank of England, December 2026 decision: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\n- Enerdata, price cap: https://www.enerdata.net/publications/daily-energy-news/ofgem-plans-increase-uk-energy-price-cap-26-starting-2027.html\n- PitchBook, software investing 2027: https://pitchbook.com/news/articles/cybersecurity-rare-bright-spot-software-investing-2027\n- CloudZero, SaaS gross margin benchmarks: https://www.cloudzero.com/blog/saas-gross-margin-benchmarks/\n- Express Gazette (BBC/MRI), Boxing Day footfall: https://www.express-gazette.com/business-markets/boxing-day-footfall-across-uk-retail-destinations-0-2-below-last-year-early-data-shows-327696\n- Reuters via Dawn, Kyiv strikes: https://dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires\n- Irish Times, A–Z of markets in 2026: https://irishtimes.com/business/2026/12/26/anthropic-irish-buyouts-and-michael-olearys-mega-stock-options-a-z-of-markets-in-2026\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's a question for anyone who's ever filed an expense claim. What changes when the auditor stops reading your summary and asks to see the receipts?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Everything, usually. Suddenly the receipts matter more than the summary."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And from next year, that's roughly what Britain's energy networks face. Ofgem wants to send auditors in to check how they actually look after their equipment, and publish what they find."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Sunday the twenty-seventh of December, the quiet week between Christmas and New Year. I'm Maya, Jordan's here as ever, and this is the AIP Morning Brief, a daily look at what the news means for anyone in asset investment planning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, joins us for that audit story. Later Sofia, our enterprise software analyst, helps us unpick a new American rule on foreign-made grid equipment. Then we look ahead to how utilities will pay for 2027. And in SaaS School, Jordan explains gross margin, and why services can quietly drag it down."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in Britain. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Good to be here."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what exactly is Ofgem proposing?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's called the Asset Health Inspectorate. Ofgem opened a consultation on it in late November, and a law-firm briefing just before Christmas put it back in the spotlight. Auditors would go into the big electricity and gas network companies and check how they actually manage the condition of their kit. That means transformers, cables, pipes, substations."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Don't they already report all that to Ofgem?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "They report a lot. Ofgem's point is that reports and certificates don't show whether asset management really works on the ground. In the regulator's words, nothing currently examines how it works \"in practice\"."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why now?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A few reasons. Ageing equipment, climate risk, the push to net zero. But the one people remember is the North Hyde substation fire in March twenty twenty-five, which shut Heathrow for a day. After that, the government asked Ofgem to consider independent audits. This is the answer."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it's not a light-touch version, either."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "No. There are three parts. First, from the first of September twenty twenty-seven, every one of these companies has to hold an ISO fifty-five thousand and one certificate, or an approved equivalent, and report any lapse within seven working days."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, ISO fifty-five thousand and one. What does that actually mean?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's an international standard for an asset management system. Not the assets themselves, but the way an organisation decides what to build, fix, refurbish or replace, and how it shows its working. Outside assessors check you against it, rather like a financial audit checks your accounting processes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay. And the second part?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "New licence duties. Accurate asset records, a compliant asset management system, and asset data that's consistent with what they already report to Ofgem. And maintenance that meets good industry practice."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the licence is what, the company's rulebook?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Break it and Ofgem can take enforcement action, including fines. The third part is the audits themselves. At least one per company in every price control period, built on three pillars: policies and standards, data and systems, and the condition of assets on site."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So someone actually walks round a substation?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Visual inspection only, no testing. But yes. Then the company has thirty working days to produce an action plan, and failing to deliver it is itself a licence breach."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And here's the bit I'd underline. The audit letters, the action plans and the close-out letters get published, plus an annual report naming who was audited."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Naming and shaming, then."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Ofgem wouldn't put it that way, but publication certainly concentrates minds. And companies can only challenge factual errors, within ten working days."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Before we go further, I need help with one thing. People keep saying \"asset health\". How does a regulator actually measure the health of a transformer?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Good question, and it's really the foundation of all this. Think of every asset as having two scores. One is how likely it is to fail, which is mostly about condition: age, corrosion, how hard it's been worked. The other is how bad a failure would be, which is about what it feeds."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a rusty transformer in a field..."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "...feeding ten farms is a smaller risk than a slightly tired one feeding a hospital and an airport. Multiply likelihood by consequence, add it up across the whole network, and you get a total risk figure. In Britain that's called NARM, the Network Asset Risk Metric, and it's expressed in money."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it's tied to the funding deal."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Right. In each price control, which is the five-year settlement where Ofgem decides what a company can spend and charge, the company promises to bring its risk down by an agreed amount for the money it gets. Miss it and there are penalties."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So where does the inspectorate fit in?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It checks the bit in between. Is the data feeding those risk scores right, and does what's on site match what's on the spreadsheet? Say a company reports five hundred old circuit breakers in good health. An auditor checks twenty, finds six visibly corroded, and asks how the scores were set."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a very uncomfortable meeting."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is the point. Until now, the scrutiny was on what companies plan to spend. Now it's also on the machinery behind the plan: registers, condition data, risk models, decision records."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "When does this actually start?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The consultation closes on the eleventh of January. Pilot audits with volunteer companies are running from this winter into spring. Then a formal consultation on the licence wording, plus the final audit method, in the first quarter of twenty twenty-seven. Ofgem's draft work plan for next year promises a full audit programme in twenty twenty-seven and twenty-eight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, does this reopen anyone's funding settlement?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "No, and Ofgem's explicit about that. It won't reopen price controls or change the risk targets. And it won't schedule audits around the next electricity distribution settlement, ED3, even though companies are deep in planning for it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's quite a pointed line. \"We know you're busy. We're coming anyway.\""
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, how confident are you that this matters?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts. And I think it's a genuine shift from \"trust our reports\" to \"show us the receipts\". My base case is that GB networks build audit readiness into next year's budgets, and asset data clean-up and decision records move up the list alongside ED3 work."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Early pilot findings publicly expose data gaps, and boards fund proper platform upgrades rather than patching spreadsheets. Worst case, the regime gets watered down, or the money goes on consultants writing compliance documents instead of fixing systems."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little on the worst case, Jordan. The licence conditions are the hard part, and those are much harder to water down once the certification date is set. I think the bigger risk is that companies treat it as a box-ticking exercise in year one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Which is really my consultant scenario under another name."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Anything else to watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Which companies volunteer for pilots, and whether other regulators copy it. Water is the obvious one, given how much scrutiny that sector is under."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you. That was really clear."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure. Happy New Year to you both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So Jordan, in one line. What does this mean for a finance team at a software company in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the UK, showing that an asset plan rests on good data and a sound process is about to become a licence duty. That strengthens the case for planning software that leaves an audit trail, and it's worth reflecting in second-half twenty twenty-seven pipeline assumptions, carefully."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's cross the Atlantic. Joining us now is Sofia, our enterprise software and AI analyst. Hello, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Hi, Maya. Hi, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, on the twenty-third, the US Department of Energy proposed a rule about foreign-made equipment on the power grid. Sofia, what does it do?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It gives the department a process to review, block, or approve with conditions, deals for foreign-made equipment on the high-voltage part of the grid. That's sixty-nine thousand volts and above, so not your local street wires. And the list goes beyond hardware. Transformers, generators, batteries, inverters, high-voltage breakers, and grid-control software."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is this a ban on Chinese equipment?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "No, and that's the most misreported part. It bans no specific product, and it doesn't name any country. Nothing already installed has to come out. It covers deals signed after the twenty-sixth of August, when the President signed the executive order behind it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "But there's a sting in it."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "There is. There's no requirement to file in advance, but there's also no safe harbour. Just because the department hasn't looked at your deal doesn't mean it won't. Reviews aim to finish within a hundred and twenty days, and civil penalties go up to twice the value of the deal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does this matter so much for the grid?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because America doesn't make enough of its own big transformers. By one compilation of industry data, about eighty percent of large power transformers were imported in the last two years, mostly from South Korea, Mexico and Brazil."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And lead times for the big ones have stretched from a year or eighteen months to around two and a half to three years."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So if you add review risk on top of a three-year wait..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...projects get re-sequenced. A utility can't connect the new substation without the transformer, so it moves other work forward and pushes that one back. That flows straight through to its capital plan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, you're our software person. Why is software on this list?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Anything with remote access or firmware updates is a way in. The rule lets the department approve deals on condition that remote access is limited and firmware updates are controlled. My read is that even American vendors will face tougher security questions, because buyers will want to show they've thought about it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So longer security questionnaires, in plain English."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Longer questionnaires, more data-residency questions, more \"who can touch this system from where\". It adds a few weeks to some deals."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, your take, and how sure are you?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on what the rule says, medium on how much it bites. The department clearly tried to be moderate. It says it rejected broader limits because they'd raise costs and worsen shortages. Base case, a mild headwind to the speed of US transmission projects in the next two years, and more re-phasing."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd be a bit more bullish on the planning side. If equipment availability becomes a live constraint, utilities need to re-plan constantly. That's a scenario-planning problem, and that's where good software earns its keep."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's my best case, but I'm not ready to call it the base case yet. Worst case, uncertainty makes utilities hold back discretionary spending, software included, while they rework capital plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "It's published in the Federal Register on the twenty-ninth, then there's sixty days for comments and a public webinar on the twenty-seventh of January. The real signal is the first reviews the department actually opens."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks for having me."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the one-liner for finance teams?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "If key equipment gets slower or dearer to buy, US utilities will reshuffle projects more often. That can delay some deals, but it makes good scenario planning more valuable. And budget a little extra time for security reviews."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three is more of a look ahead. Several banks have published their outlooks for utilities in twenty twenty-seven, and Jordan, you've been reading them over the turkey leftovers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The short version is record building plans, but more expensive money and louder politics about bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Start with the building plans."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "ING expects European utilities to invest more than two hundred billion euros next year, up about five percent and roughly double five years ago. Most of it goes on grids. In the US, BTIG says almost every utility it covers has a five-year plan, with the biggest over a hundred billion dollars each."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the expensive money?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "America's ten-year borrowing rate rose about eight-tenths of a point this year and sits just above five percent. BTIG expects more than a hundred billion dollars of new utility shares to be sold by twenty thirty. ING expects about seventy-five billion euros of new utility bonds in Europe next year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does selling shares matter? Isn't that just how you raise money?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is, but new shares dilute existing owners, so utilities only do it when they must. If they're doing it at that scale, the building programme has outrun what they can borrow. That makes boards pickier about what goes in the plan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the politics?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "RBC flags affordability as the big theme. After November's elections, control of state government changed in six states, including Arizona, Michigan and Pennsylvania. RBC thinks some of the regulator-friendly tools of the last fifteen years, like formula rates, could be partly rolled back in places."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Remind me, a formula rate is..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...a pre-agreed formula that lets a utility adjust prices every year, instead of a big contested review every few years. Utilities like them because they recover costs faster."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what's your confidence here?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium. These are forecasts, not decisions. My base case is that the volume of spending grows, so pipelines stay healthy, but approvals take longer and procurement pushes harder on price. Best case, \"spend smarter\" becomes the main message and decision-support tools win budget. Worst case, a few big states turn hard against rate rises, utilities freeze discretionary spending, and some deals slip a quarter or two. That's illustrative, not a forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the immediate thing to watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In Kentucky, LG&E and KU file new rate requests on Wednesday. Plus the Fed's minutes the same day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There'll be plenty of utility spending in twenty twenty-seven, but the buyers will be tougher. Forecast longer approval cycles and more price pressure than the big capex numbers suggest."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. American ten-year yields are around five percent, and markets put about an eighty percent chance on another Fed rise in late January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In the UK, the Bank of England held at four percent this month, but four of the nine voted to raise. And the household energy price cap goes up twenty-six percent on Thursday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And software deals?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "PitchBook counts private equity software buyouts down about twenty-seven percent this year. Companies that used to fetch ten times revenue now often get mid-single digits. Cybersecurity is the exception."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance and the CFO first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance, build two sensitivities into the twenty twenty-seven forecast. One, US deals linked to transmission programmes slipping a quarter or two as equipment and money get tighter. Two, UK demand for audit-readiness work arriving in the second half as the pilots finish."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the practical question for the CFO is: which US deals depend on projects with long equipment lead times, and are their close dates still realistic?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, a talking point for UK network accounts. Ofgem will audit your asset management on policies, data and site condition, publish the results, and require ISO fifty-five thousand and one from September twenty twenty-seven. How audit-ready is the evidence behind your investment decisions?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for US accounts: how are you re-sequencing projects if transformer deliveries slip?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, a first-quarter campaign on audit-ready asset decisions. A plain-English explainer of the inspectorate, and a webinar timed to the formal consultation. Plus a North American piece on planning when supply chains are uncertain."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For customer success, offer UK customers an evidence-trail health check. Can they trace a decision from the data to the approval? That protects renewals."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And for pricing and the deal desk, expect more requests for data and compliance services. Scope and price them separately, which brings us neatly to SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on then. Gross margin."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Gross margin is what's left from revenue after the direct costs of delivering what you sold. SaaS companies usually split it in two. Subscription gross margin, for the software itself, and professional services margin, for implementation, training and consulting."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What counts as a direct cost for software? There's no factory."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Cloud hosting, third-party software built into the product, customer support, and the people who keep the service running. For services, it's mainly the consultants' time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, GridWise Cloud. Forty million dollars of subscription revenue, eight million of delivery costs. So subscription gross margin is eighty percent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Now add ten million of services revenue that costs nine million to deliver. That's a ten percent services margin. Put them together: fifty million of revenue, seventeen million of cost, a blended margin of sixty-six percent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if they win a big compliance project?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Say services double to twenty million, still at ten percent. The blended margin drops to about fifty-nine percent. Nothing's wrong with the software, but the headline number looks worse."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One benchmark survey put the median software gross margin at about seventy-seven percent last year, and mature companies are often expected to hit seventy-five to eighty-five. Services margins are usually much lower, often near break-even, because many vendors price implementation cheaply to get customers live."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because investors value recurring subscription profit far more than one-off services. It also feeds payback and lifetime-value maths. The traps: always show the two margins separately, watch hosting costs, especially with compute-heavy AI features, and check where support costs sit. Buyers doing due diligence will move them into cost of revenue if they belong there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Both the Ofgem inspectorate and the American rule create demand for data clean-up and configuration work. That's welcome revenue, as long as it comes at a sensible margin and leads to more subscription."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's look up from the substations. Here's what else happened while we were eating leftovers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. Early figures from MRI Software show Boxing Day footfall in UK shopping areas about flat on last year, down just point two percent by midday. Shopping centres were up six percent and market towns up more than ten."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Even though several big chains kept their doors shut. Market towns quietly winning is a nice little story."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Finance and markets. Going into the last trading week of the year, the S&P five hundred is up about eight and a half percent for twenty twenty-six. And Brent crude, which was about seventy-two dollars before the Iran war, peaked above a hundred and twenty-six in April."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That oil spike explains a lot of this year's inflation and interest-rate story, including that energy price cap."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "World news. Within about an hour of the forty-eight-hour Christmas ceasefire ending on Friday night, Russia struck Kyiv with missiles and drones, hitting a power plant and substations. Ukrainian officials reported one person killed and thirteen wounded. Moscow said it hit military targets and rejected extending the truce, though further short pauses are planned over New Year and Orthodox Christmas."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A sombre reminder that grid infrastructure is also a target in war."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something lighter. The Irish Times has published an A to Z of the year in markets, and it's a reminder of how odd twenty twenty-six was. Nvidia's chief executive was ousted in November and back in the job eleven days later."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Eleven days. Most of us take longer to clear our inbox."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Ryanair's boss signed an extension to twenty thirty-two with share options that could be worth up to a hundred and fifty-three million euros."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's a lot of priority boarding."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for this Sunday. Thanks to Priya and Sofia, and to Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Enjoy the rest of the break, everyone."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We're back tomorrow as the year's final week gets going."
+  }
+ ]
+}
