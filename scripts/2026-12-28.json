@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-28",
+ "title": "AIP Morning Brief — 28 Dec — Prove it",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Monday 28 December 2026\n\nGuests: Priya (regulation specialist) and Marcus (capital markets specialist)\n\n**Top line:** England's Environment Agency will prosecute Wessex Water, the first charge from its largest-ever criminal investigation into sewage works (10 companies, more than 2,200 sites, about 2 billion data points). It comes a week after Ofwat named four companies whose investment delivery is slipping, so England's water companies are now being judged on proof of what they actually built and how their assets actually performed, not on plans.\n\n*A quiet holiday news week, so today we go deeper on fewer items. Most of the news is from the past week rather than the past 24 hours.*\n\n## Jargon buster\n- **Environmental permit:** the licence from the Environment Agency that sets what a sewage works may release into rivers and the sea, and when. Breaching it can be a criminal offence.\n- **Price control deliverable (PCD):** a specific project or output Ofwat has paid for in a water company's five-year budget (say, 50km of new mains). If it isn't delivered, the money goes back to customers.\n- **Alternative ratemaking / performance-based regulation (PBR):** any way of setting a utility's prices other than the classic \"add up your costs, add a return\" rate case, usually a multi-year price path plus rewards and penalties linked to performance.\n- **Allowed return on equity (ROE):** the profit rate a regulator lets a utility earn on the shareholders' money invested in its network.\n- **Price realisation:** the share of your list price you actually get paid once discounts are taken off.\n\n## Stories\n\n### 1. England's sewage crackdown reaches the courts: Wessex Water is the first to be prosecuted, as Ofwat flags four companies for slipping delivery\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 4; average 4.25) · Metrics touched: pipeline timing, deal size, win rate, churn risk\n\n**What happened.** On 22 December the Environment Agency (EA), England's environmental regulator, said it will prosecute Wessex Water over alleged breaches of its environmental permit. It is the first case to come out of the EA's largest-ever criminal investigation, which covers 10 water companies and more than 2,200 wastewater treatment works. Investigators have analysed about 2 billion pieces of information. They carried out more than 10,000 inspections in the past year and issued around 3,000 demands for improvement. The EA has not named the sites, dates or offences. Fines can only follow a guilty plea or a conviction, and decisions on the other nine companies will come one by one \"over the coming months\". Since 2015 the EA has won 77 prosecutions against water companies, with more than £175m in fines. In July it began proceedings against Southern Water and former staff, including its ex-chief executive. Wessex, owned by Malaysia's YTL Power and serving about 2.9m customers, said it was \"disappointed\" and plans to invest £2.8bn in wastewater by 2030.\n\n**The backdrop.** A week earlier (16 December), Ofwat's first delivery report on the 2025–30 investment period (AMP8) put four companies into a formal \"Delivery Capability Assessment\" with six-monthly monitoring. Thames Water delivered 16% less output value than targeted in year one. Southern Water was 45% short and South East Water 54% short (it renewed 16km of water mains against a 58km target). Welsh Water warned that up to 20 storm overflow schemes may slip to 2031. Across the sector, the industry still forecasts delivering more than 95% of the £38bn programme of specific projects on time. On 17 December the government also set out plans to move failing water companies into public or not-for-profit ownership and to replace Ofwat.\n\n**Why it matters (opinion).** The common thread is evidence. The EA's case is built on operational data: flow monitors, permit limits and site records. Ofwat's report counts kilometres of pipe actually laid against what was paid for. For a water company, being able to show *why* it chose each investment and *that* it delivered it is turning from good practice into legal and financial self-defence. Second-order effects: (1) boards at the four flagged companies will want tighter control of their capital programme, which favours planning and asset-data tools. (2) The same pressure can freeze discretionary spend at companies whose finances are stretched (Thames, Southern). (3) Rivals selling asset health, monitoring and work management will pitch \"compliance\" hard in 2027. (4) More prosecutions are likely as the other nine decisions land.\n\n- **Base:** UK water deals keep moving but with more scrutiny and longer approvals; demand tilts to evidence and audit-trail features (pipeline timing flat to slightly slower, win rate steady).\n- **Best:** the flagged companies and those facing charges treat investment planning as urgent and bring forward projects in H1 2027 (illustrative: one or two UK water opportunities pulled forward a quarter).\n- **Worst:** financial stress at the weakest companies, plus ownership uncertainty under the new reforms, freezes new software buying and stretches renewals (pipeline slips, churn risk up at stressed accounts).\n\n**What to watch:** further EA charging decisions (rolling, \"coming months\"); Ofwat's six-monthly delivery checks; Thames Water's court sanction hearing on 13 January; the water reform bill.\n\n**What this means for us:** In UK water, the sales story is shifting from \"plan better\" to \"prove what you planned and delivered\", and finance should expect some deals to speed up and others to stall depending on each company's financial health.\n\nSources: [Environment Agency](https://gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase) · [ESG News](https://esgnews.com/wessex-water-prosecution-sewage-investigation/) · [Water Magazine: Ofwat delivery report](https://www.watermagazine.co.uk/2026/12/16/ofwat-expects-intervention-at-three-water-companies-over-investment-delays/) · [Water Magazine: sector progress](https://www.watermagazine.co.uk/2026/12/15/ofwat-reports-early-progress-on-38bn-water-industry-investment-programme/) · [GOV.UK: water overhaul](https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202)\n\n### 2. Rewriting how utilities get paid: NV Energy will propose \"alternative ratemaking\" in February, and Ohio ties AES's profit rate to performance\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3; average 3.25) · Metrics touched: pipeline timing, deal size, pricing power\n\n**What happened.** At a stakeholder meeting on Friday (26 December), Nevada's main utility, NV Energy, said it will file an \"alternative ratemaking\" proposal for its northern Nevada customers on 12 February, alongside its regular rate case (a rate case is a utility's formal request to its regulator to change prices). Its regulatory affairs head described a \"forward-looking\" design to capture growth from large customers such as data centres at the Tahoe-Reno Industrial Center. The utility says it will mean lower rates for existing customers than a traditional case, but gave no numbers and says it is not seeking a \"formula rate\". Watchdogs were wary: a former chair of the federal energy regulator (FERC) who attended said the utility will pick whatever suits its shareholders. Nevada has allowed alternative ratemaking for electric utilities since 2019 and extended it to gas in 2025, and Southwest Gas is also interested.\n\nOhio shows what one version looks like. On 16 December the state regulator (PUCO) approved a settlement for AES Ohio that cuts its allowed return on equity from 9.999% to 9.5%. That return can now rise or fall with performance metrics covering operating costs, capital spending, reliability and billing efficiency. Typical home bills rise by about $2–3 a month a year through 2029, against an original request the consumer advocate put at about $143m over three years. AES and FirstEnergy must also create separate data-centre customer classes. Data centres will pay for at least 85% of their forecast demand even if they use less, with 10-year contracts and exit fees.\n\n**Why it matters (opinion).** Two trends are converging. Regulators want utilities to be paid for results, not just for spending, and they want large new customers to carry the cost of the grid built for them. Both need better data: a utility can only earn a performance reward it can measure, and it can only charge data centres \"actual costs\" if it can trace which assets serve them. That raises the value of tools that link investment decisions to outcomes. The risk: performance regimes squeeze returns (AES lost half a point), and some utilities answer by cutting discretionary spend.\n\n- **Base:** more US states pilot performance-linked returns over 2027–28; utilities filing them want planning and reporting tools, but buying follows the regulatory calendar (little change to near-term pipeline).\n- **Best:** performance metrics become explicit spending categories, and utilities budget for the systems to measure them (larger deal sizes where metrics are tied to capital planning).\n- **Worst:** lower allowed returns plus bill politics lead utilities to trim \"non-essential\" opex, including software (longer cycles, more discount pressure).\n\n**What to watch:** NV Energy's filing on 12 February; Duke Energy's pending Ohio data-centre tariff; other states' data-centre tariff filings due under Ohio's new law.\n\n**What this means for us:** When a utility's profit depends on proving performance, software that connects spending to measurable outcomes becomes easier to justify, but expect buyers to time purchases around their regulatory filings.\n\nSources: [Nevada Independent via Carson Now](https://www.carsonnow.org/12/27/2026/indy-explains-nv-energy-seeks-to-overhaul-how-it-recoups-costs-from-customers-but-its-mum-on-details) · [Grid/AES Ohio settlement](https://gcn.com/puco-approves-aes-ohio-rate-plan/24152/) · [Ohio Capital Journal via News From The States](https://www.newsfromthestates.com/node/443662)\n\n### 3. Bills are shifting from \"pay for what you use\" to \"pay to be connected\"\n**Confidence: MEDIUM** (Reliability 3 · Scope 3 · Time sensitivity 2 · Impact 3; average 2.75) · Metrics touched: pricing power, churn risk\n\n**What happened.** New Mexico Gas Company has asked regulators for $94.4m of extra annual revenue, a 25.5% increase, from January 2028. Within that, the fixed monthly customer charge would rise from $12.40 to $17.30 (about 40%), and the average bill would go up about $12.31 a month. It cites pipeline safety, reliability and IT costs. In Nevada, NV Energy's plan to add a daily \"demand charge\" (billing households for their highest 15-minute power draw each day) was pushed back to 1 July 2027 after opposition, including from the governor-elect. In Britain, the government has asked Ofgem for options to remove gas standing charges.\n\n**Why it matters (opinion).** A utility's costs are mostly fixed: pipes and wires cost the same whether you use them or not. So utilities want more fixed income, and customers and politicians push back because fixed charges hit low users hardest. Software vendors face the same trade-off between predictable platform fees and pay-as-you-go pricing. For an AIP vendor's customers, the lesson is that predictable revenue funds predictable investment plans.\n\n- **Base:** fixed-charge requests keep coming but get trimmed; little direct effect on software buying.\n- **Best:** more stable utility revenue supports steadier multi-year capital plans (steadier pipeline).\n- **Worst:** a political backlash on bills spills over into closer scrutiny of every utility cost line, including IT (pricing pressure at renewal).\n\n**What to watch:** New Mexico regulators' schedule for the case; whether Nevada delays the demand charge again; Ofgem's standing-charge options in 2027.\n\n**What this means for us:** Our customers are fighting the same \"fixed versus usage\" pricing battle we face, so a pricing story built on predictability will resonate, provided we can show value they can defend to their own regulators.\n\nSources: [Yahoo/The Cool Down](https://www.yahoo.com/news/us/articles/mexico-gas-company-seeks-12-202600664.html) · [FOX5 Las Vegas](https://www.fox5vegas.com/2026/12/14/ford-announces-delay-nv-energy-demand-charge/) · [Enerdata](https://www.enerdata.net/publications/daily-energy-news/ofgem-plans-increase-uk-energy-price-cap-26-starting-2027.html)\n\n## Industry 101: performance-based regulation\nIn a traditional US rate case, the regulator adds up a utility's reasonable costs, adds an allowed profit on the money invested, and sets prices to cover the total. The snag is that the utility earns more by spending more, whether or not customers get better service. Performance-based regulation (PBR) changes the deal. Prices follow a pre-agreed path for several years, and the utility gains or loses money depending on how it scores against targets such as outage minutes, cost control or connection times. Britain's RIIO price controls for energy networks and Ofwat's water price reviews work this way, and US states are adopting pieces of it. A simple example: a utility has an allowed return of 9.5%. Hit its reliability and cost targets and it might earn, say, 9.7%. Miss them and it drops to 9.3% (illustrative). On a $5bn equity base, each 0.2 points is $10m a year of profit, which is why utilities suddenly care a lot about measuring, and proving, performance.\n\n## Macro & SaaS pulse\n- **Rates and FX:** going into the last week of 2026, the US 10-year yield is about 5.03% and the UK 10-year gilt about 5.04% (24 Dec). GBP/USD is about 1.279, EUR/USD 1.070 and Brent about $90.80. Fed minutes are out on Wednesday 30 December. [Trading Economics](https://tradingeconomics.com/articles/12242026175241.htm)\n- **US consumers wobble:** the Conference Board's confidence index fell 10.2 points to 92.2 in December, on inflation and rate worries. [Conference Board](https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026)\n- **Software valuations:** PitchBook says even strong Rule of 40 companies may now trade at mid-single-digit revenue multiples, and weaker ones at 2–3x. It adds that buyers find growth harder to forecast as vendors move from per-seat to usage- or outcome-based pricing. [PitchBook](https://pitchbook.com/news/articles/cybersecurity-rare-bright-spot-software-investing-2027)\n- **Ofgem looks at generator profits:** Britain's energy regulator launched a study of whether electricity generators' returns are justified by costs and competition, with no timetable yet. [Ofgem](https://www.ofgem.gov.uk/news/ofgem-launches-study-electricity-generation-profits-and-prices)\n\n## Takeaways for the business\n1. **[CFO/Finance]** UK water is splitting into \"urgent buyers\" and \"frozen buyers\". Ask for the UK water pipeline to be tagged by each prospect's regulatory status (under Ofwat delivery review, facing enforcement, or neither). Run the Q1 forecast with a scenario where stressed accounts slip a quarter.\n2. **[Sales]** Talking point for UK water: \"Prosecutors and Ofwat are now checking the data behind your decisions. Can you show why each project was chosen, and prove it was delivered?\" Lead with audit trail and traceability, not just optimisation.\n3. **[Marketing]** Build a short \"paid for performance\" content series for US utilities (performance-based regulation explained, with how investment planning supports metric-linked returns) and time it before Nevada's 12 February filing and similar state processes.\n4. **[Pricing/Deal desk]** Start tracking price realisation (signed price as a share of list) by segment and by deal type, monthly. Utilities' own fixed-versus-usage fights are a reminder to protect a predictable platform fee rather than discount it away.\n5. **[Customer Success]** For water customers under regulatory pressure, offer a pre-renewal \"evidence check\": how well their asset and investment data would stand up to an Ofwat or EA review.\n\n## SaaS School: price realisation and discounting\n**What it is.** Price realisation is how much of your list price you actually get once discounts are taken off. Its mirror image is the average discount.\n\n**How it's calculated.** Add up the signed annual value of the deals, divide by what the same deals would have cost at list price, and express it as a percentage. Average discount = 100% minus realisation. Do it on a like-for-like basis (same products, same quantities) and separately for new business and renewals.\n\n**Worked example (fictional company, illustrative numbers).** \"Gridwise\", a fictional asset software vendor, closes 10 new deals in a quarter. At list price they would total £2.0m of annual recurring revenue (ARR). They are actually signed at £1.5m, so price realisation is 75% and the average discount is 25%. Look closer: seven deals were signed at 10–15% off, but three large deals were signed at 40% off, and those three account for most of the \"missing\" £0.5m. If the three big deals had been signed at 20% off, realisation would have been close to 85%, worth about £0.2m more ARR a year, recurring and compounding at every renewal uplift.\n\n**What good looks like.** There is no reliable public benchmark that applies across enterprise software, because list prices are set differently everywhere. What matters is the trend and the spread: stable or rising realisation, a narrow band of discounts with clear approval rules, and renewals that recover price over time (for example, annual uplifts that actually stick).\n\n**Why the CFO and board care, and common traps.** Discounting goes straight to ARR, gross margin and valuation, and it is sticky: a deep year-one discount usually anchors every renewal. Traps: (1) multi-year and ramped deals make year one look heavily discounted even when the total contract is fine, so measure on total contract value and year-one ARR separately; (2) free services or extra modules \"thrown in\" are hidden discounts; (3) raising list prices can make realisation look worse while revenue actually improves; (4) averages hide outliers, so look at the distribution by deal size and by salesperson.\n\n**Link to today's news.** Rate cases are a utility's version of price realisation: the regulator is the discount desk. AES Ohio's request was cut to a settlement \"far below\" what it asked for, and New Mexico Gas has asked for 25.5% and will probably get less. Utilities that build a better evidence base tend to realise more of what they ask for, and the same is true of sellers who can prove value.\n\n## The wider world\n- **Business:** BYD has gone to the High Court in London to try to cancel the design rights protecting Jaguar Land Rover's Defender, after JLR objected to plans to sell BYD's seven-seat Ti7 SUV (from £47,995) in the UK from January. A Dutch court has already provisionally banned the Ti7 across the EU, finding it infringes one Defender design; BYD says it will appeal. [Fleet News](https://www.fleetnews.co.uk/news/byd-challenges-jlr-s-defender-design-rights-in-high-court)\n- **Finance & markets:** Britain's energy price cap rises 26% on Friday, 1 January, for households on standard variable tariffs, driven by higher wholesale gas prices. Fixed deals are unaffected until they end, VAT on electricity is removed until June, and about 20 million households get £100 off their energy bills. The April cap will be announced by 23 February. [Enerdata](https://www.enerdata.net/publications/daily-energy-news/ofgem-plans-increase-uk-energy-price-cap-26-starting-2027.html)\n- **Politics & world:** Serbia held a snap presidential election on Sunday after Aleksandar Vučić resigned in September. Unofficial counts put Radomir Saičić, a chemistry professor backed by the student movement that won October's parliamentary election, on about 84% (CRTA estimate), on turnout of about 33%. Vučić's party boycotted the vote; he congratulated Saičić but questioned the result's legitimacy given the low turnout. Official results are still to come. [TRT World](https://trtworld.com/article/e54ecfdac2a9) · [Euronews](https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election)\n- **Good to know:** Egyptian archaeologists at Saqqara have found a tomb linked to the family of Ramesses II, with pink granite sarcophagi naming Queen Isetnofret and their son Prince Khaemwaset, sometimes called the first Egyptologist for his restoration of older monuments. [Archaeology Magazine](https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/)\n\n## Sources\n- Environment Agency, \"Environment Agency to prosecute Wessex Water as largest ever sewage investigation enters final phase\" (22 Dec 2026): https://gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase\n- ESG News, Wessex Water prosecution (27 Dec 2026): https://esgnews.com/wessex-water-prosecution-sewage-investigation/\n- Water Magazine, Ofwat delivery report (16 Dec 2026): https://www.watermagazine.co.uk/2026/12/16/ofwat-expects-intervention-at-three-water-companies-over-investment-delays/\n- Water Magazine, sector progress (15 Dec 2026): https://www.watermagazine.co.uk/2026/12/15/ofwat-reports-early-progress-on-38bn-water-industry-investment-programme/\n- GOV.UK, water overhaul (17 Dec 2026): https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202\n- Nevada Independent via Carson Now, NV Energy alternative ratemaking (27 Dec 2026): https://www.carsonnow.org/12/27/2026/indy-explains-nv-energy-seeks-to-overhaul-how-it-recoups-costs-from-customers-but-its-mum-on-details\n- AES Ohio rate plan approval: https://gcn.com/puco-approves-aes-ohio-rate-plan/24152/\n- Ohio Capital Journal, data-centre tariffs (23 Dec 2026): https://www.newsfromthestates.com/node/443662\n- New Mexico Gas rate request (27 Dec 2026): https://www.yahoo.com/news/us/articles/mexico-gas-company-seeks-12-202600664.html\n- FOX5, NV Energy demand charge delay (14 Dec 2026): https://www.fox5vegas.com/2026/12/14/ford-announces-delay-nv-energy-demand-charge/\n- Enerdata, price cap January 2027: https://www.enerdata.net/publications/daily-energy-news/ofgem-plans-increase-uk-energy-price-cap-26-starting-2027.html\n- Trading Economics, week ahead (24 Dec 2026): https://tradingeconomics.com/articles/12242026175241.htm\n- Conference Board, December consumer confidence: https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026\n- PitchBook, software investing outlook (23 Dec 2026): https://pitchbook.com/news/articles/cybersecurity-rare-bright-spot-software-investing-2027\n- Ofgem, generation profits study (18 Dec 2026): https://www.ofgem.gov.uk/news/ofgem-launches-study-electricity-generation-profits-and-prices\n- Fleet News, BYD v JLR: https://www.fleetnews.co.uk/news/byd-challenges-jlr-s-defender-design-rights-in-high-court\n- TRT World, Serbia election (27 Dec 2026): https://trtworld.com/article/e54ecfdac2a9\n- Euronews, Serbia election (27 Dec 2026): https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election\n- Archaeology Magazine, Saqqara (22 Dec 2026): https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/\n\nHosts and guests are AI-generated characters.",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "...which is why I never fully trust a maintenance log until someone's checked it against what the equipment actually did."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, we haven't even said good morning yet."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Sorry. Good morning. But it's relevant, I promise."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It is, annoyingly. Two billion pieces of data. That's how much England's Environment Agency says it has combed through in its biggest-ever criminal investigation into sewage works. And just before Christmas, it named the first company it will take to court: Wessex Water."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which tells you the evidence now comes from the equipment, not from the company's own report."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's Monday the twenty-eighth of December, the quiet week between Christmas and New Year. I'm Maya, Jordan's here with his slightly suspicious view of maintenance logs, and this is the AIP Morning Brief."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Healthy scepticism, Maya. That's all it is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Coming up: Priya, our regulation specialist, joins us on the water story. Marcus from capital markets helps us with a quiet but important shift in how American utilities get paid. And in SaaS School, Jordan takes on discounting, or how much of your list price you actually keep."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A topic that makes every finance team wince."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's a slow news week, so we're doing fewer things, more slowly. Let's start with water. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Happy almost new year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, what exactly has happened to Wessex Water?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "On the twenty-second of December, the Environment Agency, which polices pollution in England, said it will prosecute Wessex for alleged breaches of its environmental permit. It's the first charge out of an investigation covering ten water companies and more than two thousand two hundred sewage treatment works."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And an environmental permit is what, exactly?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's the licence that says what a sewage works may release into a river or the sea, and under what conditions. Treated water out, within limits. Untreated sewage only in genuine emergencies, like extreme storms. Breach it and it can be a criminal offence, not just a regulatory slap on the wrist."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Do we know what Wessex is accused of?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Not yet. The agency hasn't named the sites, dates or offences. Fines only follow a guilty plea or a conviction. And the other nine companies will get their decisions one at a time over the coming months. Wessex says it's disappointed, that it cooperated, and that it plans to invest about two point eight billion pounds in wastewater by 2030."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And this isn't happening in isolation. The week before, the water regulator Ofwat published its first report on how companies are delivering their five-year investment plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, give me the five-year plan bit in plain English."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Water companies in England and Wales work in five-year cycles. The current one, called AMP8, runs from April 2025 to March 2030. Ofwat agrees a budget for each company, and a lot of that money is tied to specific projects, like renewing so many kilometres of mains. If a project isn't delivered, the money goes back to customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So Ofwat has now checked year one."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Most of the sector is broadly on track. The industry says it will deliver more than ninety-five per cent of its thirty-eight billion pounds of specific projects on time. But four companies have been put into a formal review of whether they can deliver at all. South East Water delivered about half of what it was meant to in year one, and Southern Water was forty-five per cent short. Thames Water and Welsh Water are the other two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does a formal review actually involve? Is it just a sternly worded letter?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's more than that. Each company has to assess its own ability to deliver, find the weak spots, and produce an improvement plan, and Ofwat checks progress every six months. Add in the government's plan, announced the same week, to move failing companies into public or not-for-profit ownership, and you've got three different pressures landing within a week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, why should a software company care about any of this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the common thread is evidence. The prosecution rests on operational data: flow monitors, permit limits, site records. Ofwat's report literally counts the pipe that was laid against the pipe that was paid for. So 'show me why you chose this project, and prove you delivered it' has gone from good practice to legal and financial self-defence."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a bit, though. A prosecution is about how a site was operated, not how capital was planned. The board of a water company reading this won't automatically think 'we need better investment planning'. Their first thought is lawyers and site operations."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. But the second thought, a month later, is usually: why didn't our systems tell us this site was at risk? That's where asset health and planning tools come in."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'll give you the second thought. Just don't expect it in January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So how confident are you, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the direction. This is official, it's a trend, and more charges are coming. In the base case, UK water deals keep moving but with more scrutiny and longer approvals, and buyers ask much more about audit trails and evidence."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The companies under pressure treat planning as urgent and bring projects forward into the first half of 2027. Illustratively, a deal or two pulled forward by a quarter."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And the worst case is real. Thames and Southern are financially stretched, and with ownership reform hanging over the sector, some boards may simply freeze anything new. A frozen company doesn't buy software, however good the argument."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should people watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Further charging decisions from the Environment Agency. Ofwat's six-monthly checks. Thames Water's court hearing on its debt restructuring on the thirteenth of January. And the water reform bill itself."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the leftovers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Jordan, what does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In UK water, the pitch is shifting from 'plan better' to 'prove it'. And finance should expect some deals to speed up while others stall, depending on how healthy each customer's balance sheet is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to Nevada, where the main utility, NV Energy, has said it will propose something called alternative ratemaking. Joining us for this one is Marcus, our capital markets specialist. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning both. Nice to be on a story that isn't about bond yields for once."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Give it five minutes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, what did NV Energy actually say?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "At a meeting on Boxing Day, of all days, it said it'll file on the twelfth of February to change how it recovers costs in northern Nevada. The pitch is a forward-looking design built around growth from big customers like data centres. It says existing customers will pay less than under a normal rate case, but it hasn't given numbers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And a normal rate case is the one where the utility asks the regulator for higher prices?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Right. It goes to the regulator with its costs and its investment plans and asks for prices that cover them, plus a profit. Watchdogs are wary of alternatives. A former head of the federal energy regulator who was at the meeting said, more or less, that the utility will pick whichever option suits its shareholders."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "OK, I'll be the newcomer. What does 'alternative' mean here?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "This is today's Industry 101, so let me do it from scratch. The traditional model is cost of service. The regulator adds up a utility's reasonable costs, adds an allowed profit on the money invested, and sets prices to cover the total."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sounds sensible."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is, but there's a snag. The more a utility invests, the more profit it earns, whether or not customers get better service. Performance-based regulation, one of the main alternatives, changes the deal. Prices follow an agreed path for several years, and the utility earns more or less depending on how it scores against targets like outage minutes, costs or connection times."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's a report card with money attached."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Britain already works this way. Ofgem's price controls for energy networks and Ofwat's water reviews both pay rewards and impose penalties. America is adopting it piece by piece."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And Ohio has just given us a live example. On the sixteenth of December, its regulator approved a settlement for AES Ohio that cuts the allowed return on equity, the profit rate on shareholders' money, from just under ten per cent to nine and a half. That return can now go up or down with performance on operating costs, capital spending, reliability and billing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me a number to hang that on."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Illustratively: say the allowed return is nine point five per cent. Hit your targets and you might earn nine point seven. Miss them and you might drop to nine point three. On five billion dollars of shareholders' money, every fifth of a percentage point is ten million dollars of profit a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So suddenly measuring performance is worth real money."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And proving it is too. From an investor's side, that's the uncomfortable part. Performance regimes usually come with a lower starting return, as AES just found, and investors price that as extra risk. The utilities that do well are the ones with the data to show they hit the targets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And where do the data centres come in?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Ohio is also making data centres pay for at least eighty-five per cent of the power they say they'll need, even if they use less, on ten-year contracts with exit fees. So regulators are tracing which assets serve which customers and charging accordingly."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is an asset-data question again. You can't charge a data centre the 'actual cost' of the grid built for it unless you can show which assets that was."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd add a caution, Jordan. Lower returns and political pressure on bills can make utilities cut what they see as non-essential spending, and software often falls into that bucket."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Agreed. So I'd call this medium confidence. In the base case, more states try performance-linked returns over the next two years, but buying follows the regulatory calendar, so the near-term pipeline barely changes. In the best case, measuring the metrics becomes its own budget line. In the worst case, squeezed returns mean longer sales cycles and more pressure to discount."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And to watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "NV Energy's filing on the twelfth of February, Duke Energy's pending data-centre tariff in Ohio, and other Ohio utilities filing theirs under the new state law."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thanks. And Jordan, I'll take that five minutes on bond yields another day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When a utility's profit depends on proving performance, software that links spending to outcomes is easier to justify. Just expect customers to time their purchases around their regulatory filings."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story stays on bills, but from the customer's side. New Mexico Gas Company has asked for a twenty-five and a half per cent increase, starting in 2028."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the interesting bit is the shape of the bill, not just its size."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The fixed monthly charge, what you pay just for being connected, would go from twelve dollars forty to seventeen dollars thirty. That's up about forty per cent, before you've used any gas at all. In Nevada, NV Energy wanted a daily demand charge that bills households for their peak power use each day. After a lot of opposition, that's been pushed back to July. And here, the government has asked Ofgem for options to remove gas standing charges."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why do utilities want more of the bill to be fixed?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because most of their costs are fixed. A pipe costs the same whether you use it or not. Fixed income matches fixed costs, which means steadier revenue and steadier investment plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But fixed charges hit people who use very little the hardest."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly, and that's the political fight. This is medium confidence, and on the lower side, because the evidence is thin and early. But it rhymes with software. Every software company argues about platform fees versus pay-as-you-go, and the investors Marcus talks about say usage pricing makes growth harder to forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Our customers are fighting the same predictability battle we are. A pricing story built on predictable, defensible value will make sense to them, as long as they can justify it to their own regulators."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse before the takeaways. American and British ten-year government bond yields are both a shade above five per cent as the year ends. Sterling is around a dollar twenty-eight. The minutes of the Federal Reserve's latest meeting come out on Wednesday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Five per cent in both places is a big deal for anyone financing long-lived assets. Utilities borrow a lot, so their funding costs keep rising."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "American consumer confidence dropped ten points in December, on inflation and rate worries. PitchBook says even well-run software companies now often trade at mid-single-digit multiples of revenue. And Ofgem has launched a study into whether electricity generators' profits are fair."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That last one is about power stations, not networks. Worth knowing, but it doesn't change the investment story yet."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, takeaways. Jordan, who's first?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Finance and the CFO. UK water is splitting into urgent buyers and frozen buyers. Tag the UK water pipeline by each prospect's regulatory status: under Ofwat review, facing enforcement, or neither. Then run the first-quarter forecast with a case where the stressed accounts slip a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the forecast reflects the customer's situation, not just the deal stage. Sales?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales, one line for water conversations: prosecutors and Ofwat are now checking the data behind your decisions, so can you show why each project was chosen and prove it was delivered? Lead with audit trail, not just optimisation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And marketing."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, a short 'paid for performance' series aimed at US utilities. Explain performance-based regulation and how investment planning supports metric-linked returns, and get it out before Nevada's February filing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'd add customer success. For water customers under pressure, offer a check before renewal on how well their asset data would stand up to a regulator's review. It's useful, and it keeps the relationship warm."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good one. And for pricing and the deal desk: start tracking how much of list price you actually realise, by segment and deal type, every month. Which takes us neatly to SaaS School."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It does. Price realisation and discounting. Start simple."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Price realisation is how much of your list price you actually get once discounts come off. The average discount is just the other side of it. If you realise eighty per cent, your average discount is twenty."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how do you work it out?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Add up what your deals were actually signed for, divide by what the same deals would have cost at list price, and turn it into a percentage. Like for like, same products and quantities. And do new business and renewals separately."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Example, please. Round numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company called Gridwise closes ten new deals in a quarter. At list price they'd be worth two million pounds of annual recurring revenue. They actually sign for one and a half million. So price realisation is seventy-five per cent, and the average discount is twenty-five."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Twenty-five per cent sounds like a lot."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The average hides the story. Seven deals went at ten to fifteen per cent off. Three big ones went at forty per cent off, and those three explain most of the missing half million. If those three had been held at twenty per cent off, realisation would be close to eighty-five per cent. That's about two hundred thousand pounds more revenue every single year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Every year, because the discount carries into the renewal."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the point the board cares about. A deep first-year discount usually anchors every renewal after it. It flows straight into recurring revenue, margin and, in the end, valuation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no reliable public benchmark across enterprise software, because companies set list prices so differently. So watch the trend and the spread. You want stable or rising realisation, a narrow range of discounts with clear approval rules, and renewals that win price back over time."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four. Multi-year and ramped deals make the first year look heavily discounted even when the whole contract is fine, so measure both. Free services or extra modules thrown in are hidden discounts. Raising list prices can make realisation look worse while revenue actually improves. And averages hide outliers, so look by deal size and by salesperson."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And today's link?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A rate case is a utility's own price realisation. The regulator is their discount desk. AES Ohio asked for about a hundred and forty-three million dollars over three years and settled far below that. New Mexico Gas will probably get less than it asked. The utilities that realise more are usually the ones with the best evidence, and the same is true of salespeople."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Time to look beyond utilities and software for a few minutes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, the Chinese carmaker BYD has gone to the High Court in London to try to cancel the design rights on Jaguar Land Rover's Defender. JLR objected to BYD selling its Ti7 SUV here from January, at around forty-eight thousand pounds. A Dutch court has already provisionally banned it across the EU, and BYD says it will appeal."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Car design rights don't usually make the news. It's a test of how far European design protection will stretch against much cheaper rivals."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In money news closer to home, Britain's energy price cap rises twenty-six per cent on Friday for households on standard variable tariffs. Fixed deals aren't affected until they end, VAT on electricity has been removed until June, and about twenty million households get a hundred pounds off."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "If your fixed deal ends soon, it's worth checking the date. And it's another reason bill politics won't go away in 2027."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, Serbia held a snap presidential election yesterday after Aleksandar Vučić resigned in September. Unofficial counts put Radomir Saičić, a chemistry professor backed by the student movement, on around eighty-four per cent, on a turnout of about a third. Vučić's party boycotted the vote. He congratulated the winner but questioned the result's legitimacy given the turnout. Official results are still to come."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It comes two months after the student movement won the parliamentary election. Next comes forming a government."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something much older. Archaeologists at Saqqara in Egypt have found a tomb linked to the family of Ramesses the Second, with pink granite coffins naming Queen Isetnofret and their son, Prince Khaemwaset."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Khaemwaset is sometimes called the first Egyptologist, because he went around restoring monuments that were already ancient in his own day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a man who spent his life checking old records has finally been found himself."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three thousand years on. He'd have appreciated an audit trail."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's us for today. Thanks to Priya and Marcus, and thanks for spending part of a quiet week with us."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Back tomorrow, with slightly less scepticism about maintenance logs."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll see. Bye for now."
+  }
+ ]
+}
