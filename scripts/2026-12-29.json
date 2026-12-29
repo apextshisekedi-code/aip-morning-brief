@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-29",
+ "title": "AIP Morning Brief — 29 Dec — Show us Plan B",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Tuesday 29 December 2026\n\nGuests: Priya (regulation specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** National Grid has filed for higher electricity and gas rates across New York from April 2028. It's one of the first big filings under a new state law that makes utilities submit a second, \"budget-constrained\" plan in which revenue grows no faster than inflation. Regulators are no longer just checking the price of a utility's capital plan. They're asking for an inflation-only alternative and making utilities explain the gap.\n\n## Jargon buster\n- **Rate case:** a utility's formal request to its regulator to change what customers pay. It's usually justified by the investment and running costs the utility expects.\n- **Revenue requirement:** the total a utility needs to collect in a year: running costs, plus depreciation, plus taxes, plus an allowed profit on the money invested in its network.\n- **Budget-constrained proposal:** under New York's 2026 law, a second version of a rate request that holds revenue growth to recent inflation. If regulators approve more than that, they have to explain why.\n- **Performance incentive mechanism (PIM):** a rule that ties some of a utility's earnings, or its ability to recover costs, to hitting set targets.\n- **cRPO (current remaining performance obligations):** contracted revenue a software company expects to recognise over the next 12 months. Investors watch it as a forward indicator.\n\n## Stories\n\n**1. New York's utilities now have to show \"Plan B\": National Grid files under the new rules**\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 4 = 4.25) · *Metrics touched: pipeline timing, sales cycle length, win rate, deal size*\n\n**What happened and background.** On 28 December National Grid filed electricity and gas rate proposals with the New York Public Service Commission (PSC) for all its New York service areas, with new rates from 1 April 2028. In upstate New York, the one-year option would raise average total bills by **5.1% for electricity and 7.8% for gas**, about **$13.66 a month** more on a typical residential electric bill and **$11.71** on gas. A four-year \"levelised\" option spreads the rises out. The company says the filings support **more than $2bn** of infrastructure investment for demand growth, reliability, resilience, gas-pipe replacement (21–27 miles a year), cybersecurity and a new customer platform. It has left out the costs of proposed data centres, and it is taking executive variable pay, lobbying and PR costs out of customer rates. These are among the first big filings under New York's 2026 utility reforms, passed with the state budget. Those reforms require utilities to justify capital spending more strictly and to file an **alternative budget-constrained proposal** that limits total revenue growth to average inflation (CPI) over the previous three years. If the PSC approves more than that, it must say why. The reforms also let the PSC suspend new rates for up to 14 months while it reviews them (the company describes a 15-month review). Litigated cases can now set rates for three years, and a new **energy affordability index** aims to keep energy bills below **6% of household income** (3% electric, 3% gas). Utilities' first affordability filings are due on **1 February 2027**, and the first annual report by **1 July 2027**. The political backdrop: in January the PSC cut Con Edison's rate request by nearly 90%.\n\n**Why it matters (opinion).** This changes the question a utility has to answer. It's no longer \"is this plan reasonable?\" but \"what would you do with inflation-only money, and why is the difference worth it?\" Answering that takes portfolio trade-off analysis: rank every project by risk reduced per dollar, show what drops out under the constrained budget, and quantify the risk of deferring it. That is the core of asset investment planning (AIP). Second-order effects: other affordability-focused states may copy the \"show us Plan B\" model; utility finance and regulatory teams become stronger buyers alongside asset managers; and longer, more formal reviews push spending decisions later.\n\n- **Base case:** New York utilities buy or expand planning tools to build defensible constrained and unconstrained scenarios, but purchases follow the rate-case calendar. Sales cycles stretch by about a quarter *(illustrative)*, while win rates improve where vendors can show regulator-ready outputs.\n- **Best case:** the budget-constrained requirement makes scenario optimisation effectively mandatory. Two or three more states adopt similar rules in 2027, pulling demand forward and supporting larger, multi-department deals.\n- **Worst case:** affordability politics squeezes every cost line, IT included. Utilities freeze discretionary software spend until the PSC rules in 2028, and renewals face harder price negotiations.\n\n**What to watch:** PSC schedule and public hearings on the National Grid filings; the first affordability index filings (1 Feb 2027); any utility that publishes its budget-constrained alternative in detail; copycat bills in other states' 2027 sessions.\n\n**What this means for us:** when regulators make utilities show an inflation-only plan alongside the one they want, the ability to rank and defend investments becomes a compliance need, but expect deal timing to follow the regulatory calendar.\n\nSources: [Oswego County News Now](https://www.oswegocountynewsnow.com/news/national-grid-files-rate-proposal-to-meet-future-energy-needs-of-upstate-new-york-communities/article_022cb337-9b3e-499a-9b2c-80df4d834bfe.html) · [NewzJunky (company release)](https://www.newzjunky.com/national-grid-files-rate-proposal-to-meet-future-energy-needs-of-upstate-new-york-communities/) · [Spectrum News](https://spectrumlocalnews.com/nys/central-ny/news/2026/12/28/national-grid-proposes-new-rate-hikes-in-n-y--state) · [NY Assembly summary of 2026 utility reforms](https://assembly.ny.gov/mem/Sarahana-Shrestha/story/119183) · [Governor's office: affordability index](https://www.governor.ny.gov/news/governor-hochul-announces-psc-takes-action-her-plan-measure-affordability-new-yorks-electric) · [NY DPS: Con Edison decision](https://dps.ny.gov/news/psc-dramatically-reduces-con-edisons-rate-request-nearly-90-percent)\n\n**2. Xcel takes Colorado's regulator to court over a cap on gas pipe spending**\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.25) · *Metrics touched: pipeline timing, deal scope (gas networks), pricing power*\n\n**What happened and background.** On 17 December Public Service Company of Colorado, Xcel Energy's local utility, sued the Colorado Public Utilities Commission (PUC) in Denver District Court (reported 22 December). It is challenging one part of September's gas rate decision, which adopted a settlement raising base revenue by **$122.6m**: a performance incentive mechanism for gas capital spending that Xcel calls \"arbitrary\" and says would \"effectively cap\" recovery of future gas investment \"regardless of need or prudence\". The PUC had warned that Xcel's five-year plan could push base rates up **almost 10% a year** from 2024 to 2030, and that this level of spending was likely not in the public interest given **declining gas sales**. The decision doesn't limit spending immediately. Instead it sets up a stakeholder process from 2027 to review the mechanism and \"non-pipeline alternatives\" (for example, moving customers to electric heating instead of replacing an old gas main). It also adds a revenue stability mechanism (annual adjustments capped at +3.5%/−5%) and, from 1 January 2027, a **$1,000 hook-up fee** for new residential gas customers. Background: in June the PUC declined much of Xcel's **$2.9bn** 2025–2030 gas infrastructure plan and told it to justify its load forecasts and weigh cheaper alternatives.\n\n**Why it matters (opinion).** Gas networks are where \"replace like for like\" is being questioned hardest. If demand may fall, every pipe replacement has to be weighed against repairing, retiring or electrifying instead. That makes long-horizon, risk-based investment decisions harder and more valuable. The risk is that a utility in a legal fight over cost recovery pauses discretionary spending until it knows the rules.\n\n- **Base case:** the case drags through 2027. Colorado gas capex is re-prioritised rather than cut, and demand grows for tools that compare replacement against non-pipe options, with slower decisions.\n- **Best case:** the 2027 stakeholder process turns non-pipeline analysis into a required, recurring part of planning, a new and lasting reason to invest in AIP.\n- **Worst case:** the cap sticks and spreads to other states with climate targets. Gas utilities shrink capital programmes and planning budgets, and software deals at gas-only networks shrink or slip.\n\n**What to watch:** the PUC's response in court; the 2027 stakeholder process; Xcel's Clean Heat Plan; whether other gas regulators (e.g. in states with climate laws) adopt similar spending caps.\n\n**What this means for us:** gas networks are moving from \"replace on schedule\" to \"prove each replacement beats the alternatives\", which helps the AIP case but makes gas-only deals more exposed to regulatory delay.\n\nSources: [Denver Gazette](https://www.denvergazette.com/2026/12/22/xcel-sues-colorado-puc-over-gas-rate-decision/) · [Earthjustice on June gas plan decision (advocacy group)](https://earthjustice.org/press/2026/citing-cleaner-cheaper-alternatives-colorado-regulators-deny-xcel-energys-2-9-billion-gas-system-plan) · [Colorado PUC gas rate cases](https://puc.colorado.gov/gas-rate-cases)\n\n**3. ServiceNow sued over early renewals that flattered its forward revenue metric**\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.25) · *Metrics touched: renewal timing, cRPO/RPO reporting, forecast credibility, valuation*\n\n**What happened and background.** A securities class action filed on 11 December in the Northern District of California, now being promoted by several law firms, alleges that ServiceNow didn't disclose how much of its Q3 2026 growth in cRPO came from customers **renewing early**, renewals that would otherwise have landed in Q4. The background: in April ServiceNow moved its portfolio to new AI-native pricing tiers, and some customers renewed early to switch. On 28 October the company guided Q4 cRPO growth to **18.5%**, down from **21%** in Q3. Management said early renewals would hurt Q4 \"because we pulled those deals out of Q4 and into Q3\". The shares fell **27%** the next day, wiping out about **$42bn** of market value. The class period runs from 22 July to 28 October 2026, and the lead-plaintiff deadline is **9 February 2027**. These are allegations, not findings. A leading securities-litigation commentator (D&O Diary) calls it a \"plain vanilla\" disclosure case and expects the court to look hard at whether intent has been adequately alleged.\n\n**Why it matters (opinion).** Whatever happens in court, the lesson is the mechanics: renewal timing can move forward-looking SaaS metrics a lot, and investors punish surprises more than bad news. Any vendor moving customers onto new packaging (AI tiers, usage meters, platform bundles) will see renewals bunch up, and cRPO, billings and net new ARR swing with them. Second-order: boards and investors will ask more often for \"underlying versus timing\" splits, and PE owners will want them in diligence.\n\n- **Base case:** the case takes years. In the meantime, investors push SaaS companies to disclose early-renewal and pull-forward effects, and finance teams add timing bridges to board packs.\n- **Best case:** vendors that already separate timing from underlying growth gain credibility and a lower \"surprise discount\" on their valuations.\n- **Worst case:** more suits follow other guidance misses linked to repackaging, and companies become reluctant to offer early-renewal incentives, slowing migrations to new pricing.\n\n**What to watch:** the lead-plaintiff appointment (after 9 Feb 2027); ServiceNow's Q4 results in late January and how it presents cRPO; whether other vendors moving to AI tiers flag renewal timing in guidance.\n\n**What this means for us:** when pricing or packaging changes move renewal dates, report the timing effect separately so forward metrics don't surprise the CFO or the board.\n\nSources: [D&O Diary](https://www.dandodiary.com/2026/12/articles/securities-litigation/cloud-based-ai-platform-hit-with-ai-risk-related-securities-suit/) · [Hagens Berman release via GlobeNewswire (law-firm advertising)](https://www.globenewswire.com/news-release/2026/12/21/3425612/0/en/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased.html) · [Complaint (PDF)](https://www.dandodiary.com/wp-content/uploads/sites/893/2026/12/ServiceNow-Complaint.pdf)\n\n## Industry 101: the revenue requirement, and what a \"budget-constrained\" plan does to it\nA US utility's rate request starts with one number, the **revenue requirement**: what it needs to collect from customers in a year. It's built from four blocks: day-to-day running costs, depreciation (spreading the cost of past investments over their lives), taxes, and an allowed profit on its \"rate base\", the value of its network not yet depreciated. Take an illustrative utility with a **$10bn** rate base and a **7%** allowed return. That's $700m of return, plus $1bn of running costs, $400m of depreciation and $150m of taxes: a revenue requirement of **$2.25bn**. Every new substation or pipe adds to the rate base and so raises the return and depreciation blocks for decades. New York's budget-constrained proposal caps growth in that total at recent inflation. At 3% inflation, the illustrative utility could grow its revenue requirement by only about **$67m**. Anything above that must be justified project by project. That is why ranking projects by value, and showing what drops out, becomes central to the filing.\n\n## Macro & SaaS pulse\n- **Rates:** the US 10-year Treasury yield was about 5.04% at Monday's close, with stocks slightly lower (S&P 500 7,419, −0.16%; Nasdaq −0.38%). Fed minutes are out on Wednesday at 19:00 GMT. Long yields around 5% keep utilities' borrowing costs, and the cost of every capital plan, high. [Investrade](https://investrade.com/market-review-december-28-2026/) · [Newsquawk](https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est)\n- **Infrastructure capital:** Ares agreed to buy XPLR Infrastructure's public units for $11 each in cash (about $1.04bn), taking control of roughly 10GW of wind, solar and storage. NextEra keeps 30%, and closing is expected in Q2 2027. [Motley Fool](https://www.fool.com/investing/2026/12/24/why-xplr-infrastructure-stock-nearly-doubled-today/)\n- **Annual rate tweaks spread:** Dominion Energy South Carolina became the second utility to apply under South Carolina's new five-year annual adjustment programme, which raises rates without reopening the allowed profit margin. Its cost filing is due on 15 March 2027. [SC Daily Gazette](https://scdailygazette.com/2026/12/28/dominion-becomes-second-sc-utility-to-seek-rate-hike-under-new-program/)\n- **Pricing model shift:** Salesforce has priced AI agent actions at $0.01 (standard) and $0.10 (advanced) in Flex Credits, with enterprise agents due in February 2027. Bain's review of about 200 SaaS price lists found about four in five vendors adding AI pricing choose capacity (commit-up-front) models. [Futurum](https://futurumgroup.com/insights/salesforce-agent-pricing-meters-outside-ai/) · [Bain](https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/)\n- **Capex plans keep rising:** Otter Tail Corporation lifted its 2027–31 capital plan 18% to $2.4bn, mostly transmission, with about 10% annual rate-base growth. [Briefs](https://www.briefs.co/news/otter-tail-unveils-2-4-billion-plan-to-beef-up-grid-2027-203/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Regulated US deals now ride on longer, more formal rate reviews. Ask for a pipeline view that tags each utility opportunity with its next regulatory milestone, and run a scenario in which New York-style deals slip one quarter. Do they fall out of the 2027 plan?\n2. **[Sales]** Talking point for sellers calling on New York utilities and similar: \"You now have to show regulators an inflation-only plan as well as the one you want. We help you build both from the same data and defend the difference, project by project.\"\n3. **[Marketing]** Messaging angle: \"Plan B is now mandatory.\" Build a short explainer or webinar on budget-constrained scenarios and affordability evidence, timed before New York's first affordability filings on 1 February.\n4. **[CFO/Finance]** After ServiceNow: if any packaging or pricing change is pulling renewals forward or back, report the timing effect as a separate line in the ARR/RPO bridge so the board sees underlying growth and timing apart.\n5. **[Product]** Gas regulators (Colorado for now) want each pipe replacement compared with non-pipe alternatives. Check whether \"repair, replace, retire or electrify\" trade-offs can be shown clearly in a regulator-ready output.\n\n## SaaS School: win rate and sales cycle length\n**What it is.** Win rate is the share of decided deals you win. Sales cycle length is how long a deal takes from when it is qualified to when it is signed. Together they tell you how much pipeline you need and when bookings will arrive.\n\n**How it's calculated, in words.** Win rate = deals won ÷ deals decided (won plus lost, *including* deals lost to \"no decision\") in a period, by count or by value. Sales cycle length = average (or median) days from qualification to signature for deals won in the period.\n\n**Worked example (illustrative, fictional company \"Brightline Asset Cloud\").** In a year, 40 qualified deals reach a decision. Brightline wins 10, so its win rate by count is 25%. By value, it wins $8m of $40m decided, or 20%, because it loses more of the big ones. Its average cycle is 270 days. Now suppose new regulatory reviews add 90 days. A deal qualified in January that used to close in October now closes in late December, or slips into next year. The win rate hasn't changed, but bookings move a quarter later and the pipeline needed to hit this year's number goes up.\n\n**What good looks like.** There's no reliable public benchmark that fits enterprise infrastructure software. Win rates and cycles vary hugely by deal size, segment and whether you count \"no decision\". What matters is your own trend, measured consistently, and cuts by segment, deal size and new versus expansion business. Expansion deals usually win more often and close faster than new logos.\n\n**Why the CFO cares, and common traps.** These two numbers drive the bookings forecast, pipeline-coverage targets, hiring plans and cash timing. Common traps: (1) leaving \"no decision\" or stalled deals out, which flatters the win rate; (2) mixing count and value; (3) measuring cycle length only on won deals, which hides long, stuck opportunities still open; (4) starting the clock at different points (first meeting vs qualification); (5) ignoring seasonality and fiscal-year-end bunching at customers.\n\n**Link to today's news.** New York's longer, more formal rate reviews and Colorado's gas spending fight both lengthen the time between \"we need this\" and \"we can sign\", so cycle-length assumptions for regulated utilities deserve a fresh look.\n\n## The wider world\n- **Business:** global mergers and acquisitions hit a record of about **$5.1 trillion** in 2026, up 16% (LSEG data to 21 December). It was driven by megadeals such as SpaceX's $250bn purchase of xAI and NextEra's $67bn deal for Dominion Energy, and bankers expect another strong year in 2027. [Reuters via Khaleej Times](https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say)\n- **Finance & markets:** markets end the year expecting dearer money. Futures put the odds of a US Federal Reserve rate *rise* at its 26–27 January meeting at about 88%, and gold fell 1.2% on Monday. [Investrade](https://investrade.com/market-review-december-28-2026/)\n- **Politics & world:** the US carried out what President Trump called a limited \"precision strike\" on military facilities at the Port of Havana early on Monday, saying they housed drones and missiles. Cuba denies having such a programme, has cut diplomatic ties with Washington and has requested emergency UN sessions. It is the most direct US military action against Cuba since the 1961 Bay of Pigs invasion. [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba) · [WLRN](https://www.wlrn.org/americas/2026-12-28/trump-says-u-s-bombs-struck-cuba-military-facilities-housing-offensive-threat)\n- **Good to know:** year-end science round-ups highlight the **tilcayo**, a small wild cat from Bolivia's Yungas forests and the first new wild cat species identified in more than a century. [Smithsonian](https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/)\n\n## Sources\n- National Grid NY filing: [Oswego County News Now](https://www.oswegocountynewsnow.com/news/national-grid-files-rate-proposal-to-meet-future-energy-needs-of-upstate-new-york-communities/article_022cb337-9b3e-499a-9b2c-80df4d834bfe.html) · [NewzJunky](https://www.newzjunky.com/national-grid-files-rate-proposal-to-meet-future-energy-needs-of-upstate-new-york-communities/) · [Spectrum News](https://spectrumlocalnews.com/nys/central-ny/news/2026/12/28/national-grid-proposes-new-rate-hikes-in-n-y--state)\n- NY reforms: [NY Assembly](https://assembly.ny.gov/mem/Sarahana-Shrestha/story/119183) · [Governor's office (affordability index)](https://www.governor.ny.gov/news/governor-hochul-announces-psc-takes-action-her-plan-measure-affordability-new-yorks-electric) · [Governor's office (Ratepayer Protection Plan)](https://www.governor.ny.gov/news/governor-hochul-unveils-ratepayer-protection-plan-hold-energy-companies-accountable-and-ensure) · [NY DPS](https://dps.ny.gov/news/psc-dramatically-reduces-con-edisons-rate-request-nearly-90-percent)\n- Xcel/Colorado: [Denver Gazette](https://www.denvergazette.com/2026/12/22/xcel-sues-colorado-puc-over-gas-rate-decision/) · [Earthjustice](https://earthjustice.org/press/2026/citing-cleaner-cheaper-alternatives-colorado-regulators-deny-xcel-energys-2-9-billion-gas-system-plan)\n- ServiceNow: [D&O Diary](https://www.dandodiary.com/2026/12/articles/securities-litigation/cloud-based-ai-platform-hit-with-ai-risk-related-securities-suit/) · [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/21/3425612/0/en/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased.html)\n- Pulse and wider world: links inline above.\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Imagine handing your finance director next year's budget, and being told: thanks, now hand in a second one. Same business, but nothing grows faster than inflation."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Anyone in a finance planning team has lived through that conversation. Usually in a meeting room with bad coffee."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Well, from now on New York's utilities live through it every time they ask for a rate rise. And yesterday National Grid became one of the first big companies to file under those new rules."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a small procedural change that could matter a lot for anyone in asset investment planning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Good morning. This is the AIP Morning Brief for Tuesday the twenty-ninth of December. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Coming up: Priya, our regulation specialist, joins us on New York's \"Plan B\" rule and on a gas fight in Colorado, and later Sofia, our enterprise software analyst, on ServiceNow and the lawsuit over early renewals."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in SaaS School, two numbers every sales forecast secretly depends on: win rate and sales cycle length."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, the lead story. National Grid has filed to raise electricity and gas delivery rates across New York, starting in April twenty twenty-eight. In upstate New York, the one-year option means average bills up about five per cent for electricity and nearly eight per cent for gas. On a typical home, that's roughly thirteen or fourteen dollars a month more on electricity, and about twelve on gas."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the company says it's all to fund more than two billion dollars of investment. New substations, gas pipe replacement, cyber security, a new customer system."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya joins us now. Priya, good morning. Before anything else, can you explain what a utility is actually asking for when it files one of these?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, Maya. A rate case is a utility's formal request to its regulator to change what customers pay. In the US, utilities are local monopolies, so a state commission, here the New York Public Service Commission, decides the price. The utility turns up with its spending plans and says, this is what we need to collect to pay for them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how does it work out that number?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It starts with something called the revenue requirement, which is our Industry 101 today. Think of it as four building blocks. Running costs, like crews and call centres. Depreciation, which spreads the cost of past investments over their lives. Taxes. And an allowed profit on the network the utility has built and not yet depreciated, what's called the rate base."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Put some numbers on it, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Take an imaginary utility with a ten billion dollar network and a seven per cent allowed return. That's seven hundred million dollars of profit. Add a billion of running costs, four hundred million of depreciation and a hundred and fifty million of tax, and the revenue requirement is about two and a quarter billion dollars a year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So every new substation makes that number bigger."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "For decades. Each one adds to the rate base, so it adds to the return and the depreciation every year it's in service. That's why regulators look so hard at capital plans."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what's new in New York?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A law passed with this year's state budget. A utility asking for more now has to file a second version, a budget-constrained proposal, where total revenue grows no faster than average inflation over the previous three years. If the commission approves anything above that, it has to explain why in writing."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the bit I find fascinating. In our imaginary example, three per cent inflation lets you grow that two and a quarter billion by about sixty-seven million dollars. Everything above that has to be argued for, project by project."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. Doesn't every regulator already challenge spending?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "They challenge it, yes. But usually the burden is: here's my plan, show me what's wrong with it. This flips it. The utility has to show what it would do on an inflation-only budget, what drops out, and what risk that creates. And there's more. The commission can now take up to fourteen months to review a case, litigated cases can set rates for three years, and there's a new affordability index. The state wants energy bills below six per cent of household income."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And when does that bite?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The first affordability filings are due on the first of February. The first annual report, with every utility's score, comes by the first of July. And remember the mood. In January the commission cut Con Edison's request by nearly ninety per cent."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So here's my take, and I'd put this at high confidence. This is about as close as a regulator gets to writing asset investment planning into law. \"Show me two plans and justify the gap\" is exactly the problem portfolio optimisation solves. Rank projects by the risk they reduce per dollar, show what falls below the line, and put a number on deferring it."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little, Jordan. A lot of utilities will answer this with spreadsheets and consultants first. And the new review timelines are longer. More process doesn't automatically mean more software."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Which is why the base case for me is more demand, but slower decisions. Sales cycles at New York-style utilities stretch by maybe a quarter. That's illustrative, not a forecast. But where a vendor can produce regulator-ready scenarios, win rates should improve."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two or three other affordability-minded states copy the \"show us Plan B\" idea in their twenty twenty-seven sessions, and scenario planning becomes standard. That supports bigger deals that reach the regulatory and finance teams, not just asset managers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Worst case?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Affordability politics squeezes every cost line, including information technology. Utilities freeze discretionary spending until the commission rules in twenty twenty-eight, and renewals get tougher on price."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, for a finance team at a software company in this space, what does it mean?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When regulators make utilities show an inflation-only plan alongside the one they want, being able to rank and defend investments becomes a compliance need. But deal timing will follow the regulatory calendar, so forecast it that way."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, stay with us, because story two is a cousin of this one. In Colorado, Xcel Energy's local utility has taken the state regulator to court."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Yes, filed on the seventeenth of December. It's over a gas rate decision from September. The headline was a hundred and twenty-two million dollar revenue increase, but Xcel is challenging one specific piece, a performance incentive mechanism on gas capital spending."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Performance incentive mechanism. What does that actually mean?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's a rule that ties some of a utility's earnings, or its ability to recover costs, to hitting targets. Here, Xcel says it would effectively cap how much future gas investment it can recover from customers, whatever the need. It calls the rule arbitrary."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the regulator's side?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The commission said Xcel's five-year gas plan could push base rates up almost ten per cent a year, and that this didn't look like it was in the public interest when gas sales are declining. Back in June it had already declined much of a two point nine billion dollar gas infrastructure plan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why would gas sales be declining?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Efficiency, warmer winters, and state climate policy pushing homes towards electric heating. And that changes the maths of a pipe. If you replace an old gas main today, customers pay for it over forty or fifty years. If half those customers have switched to heat pumps by twenty forty, who pays?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the regulator wants each replacement compared with the alternatives."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. They call them non-pipeline alternatives. Repair instead of replace, or move a street onto electric heat and retire the pipe. There's a stakeholder process on all this starting in twenty twenty-seven. And from the first of January, new homes pay a thousand dollar fee to connect to gas."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd call this medium confidence on the commercial impact. Directionally, it's good for decision tools. Gas networks are going from \"replace on a schedule\" to \"prove each replacement beats the alternatives\", and that's a hard, long-horizon trade-off."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "But a utility in a legal fight over cost recovery tends to pause anything discretionary until it knows the rules. So, base case: the case drags through twenty twenty-seven, and Colorado gas capital is reprioritised rather than slashed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Best case, that twenty twenty-seven process makes non-pipeline analysis a required, recurring part of planning. Worst case, caps like this spread to other climate-focused states, and gas-only networks shrink their capital programmes and the budgets for planning them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the plain-English line?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Gas networks now have to prove each pipe is the best option, which helps the case for investment planning. But gas-only deals are more exposed to regulatory delay."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Pleasure. Enjoy the last few days of the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three, and a change of scene. Joining us is Sofia, our enterprise software and AI analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "ServiceNow, one of the biggest names in enterprise software, is facing a shareholder lawsuit. Set it up for us."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Back in April, ServiceNow moved its products onto new AI-based pricing tiers. Some customers renewed early to switch. Then in late October it guided that a key forward metric would grow more slowly, eighteen and a half per cent in the fourth quarter against twenty-one in the third. Management said early renewals had pulled deals out of the fourth quarter and into the third. The shares fell twenty-seven per cent the next day, about forty-two billion dollars of value."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the lawsuit says what?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "That the company didn't tell investors enough about how much of the third quarter's growth was just timing. It was filed on the eleventh of December in California. And I should be clear, these are allegations. Nothing has been proven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Okay, the metric. Current R P O. What is it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Remaining performance obligations is all the revenue a company has under signed contracts but hasn't yet recognised. The \"current\" bit is just the slice it expects to recognise in the next twelve months. Investors treat it as a window into next year's revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why would an early renewal move it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Picture a customer whose contract ends in November. Normally they renew in the fourth quarter, and that new year of revenue lands in the metric then. If they renew in August instead, to get onto the new tier, the same money lands a quarter early. The third quarter looks great, and the fourth has a hole in it."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "And nothing about the customer changed. Same customer, same spending, different date. That's why one commentator who tracks these cases called it a \"plain vanilla\" disclosure suit, despite the AI angle."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why should anyone outside ServiceNow care?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Because everyone is repackaging right now. AI tiers, usage meters, platform bundles. Salesforce has just started pricing individual AI agent actions at a cent or ten cents each. Every migration like that makes renewals bunch up, and the forward metrics swing with them."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at medium confidence on wider impact. The court case itself will take years. The lesson for finance teams is immediate: investors forgive bad news far more readily than surprises. Base case, boards and private equity owners start asking for \"underlying versus timing\" splits as a matter of course."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'd go further. Best case, the companies that already show that split get a credibility premium. Worst case, more suits follow, and vendors get nervous about early-renewal incentives, which slows the move to new pricing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What would you watch?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "ServiceNow's results in late January and how it presents the number. And whether other vendors moving to AI tiers start flagging renewal timing in their guidance."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "If a pricing or packaging change moves renewal dates, report the timing effect separately, so forward metrics never surprise the CFO or the board."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Thanks both. Happy new year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Quick pulse. Jordan, rates first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The US ten-year Treasury yield ended Monday around five per cent, with stocks a touch lower. Federal Reserve minutes are out tomorrow evening, UK time. Long yields that high keep utilities' borrowing costs, and the cost of every capital plan, elevated."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Infrastructure money is still moving, though."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. Ares agreed to buy the public units of XPLR Infrastructure, about ten gigawatts of wind, solar and storage, for roughly a billion dollars in cash. Dominion has become the second South Carolina utility to use a new annual rate adjustment. And Otter Tail lifted its five-year capital plan by eighteen per cent to two point four billion, mostly transmission."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And on pricing, the consultancy Bain found about four in five software vendors adding AI pricing choose commit-up-front capacity models rather than pure pay-as-you-go."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which matters for metrics, because committed capacity shows up in remaining performance obligations. Pure usage doesn't."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, finance first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: regulated US deals now ride on longer, more formal rate reviews. Ask for a pipeline view that tags each utility opportunity with its next regulatory milestone, and run a scenario where New York-style deals slip one quarter. Do they fall out of next year's plan?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The practical version being, the milestone date goes into the sales system, not into someone's head."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales, a talking point for anyone calling on New York utilities: \"You now have to show regulators an inflation-only plan alongside the one you want. We help you build both from the same data and defend the difference, project by project.\""
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for marketing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The angle is \"Plan B is now mandatory\". A short explainer or webinar on budget-constrained scenarios and affordability evidence, timed before New York's first affordability filings on the first of February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There's a second one for finance, from Sofia's story."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Yes. If any packaging or pricing change is pulling renewals forward or back, show the timing effect as its own line in the recurring revenue bridge, so the board sees underlying growth and timing separately."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And one for product, from Colorado."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the product team: gas regulators want each pipe replacement compared with the alternatives. Check that \"repair, replace, retire or electrify\" can be shown clearly in something you could hand to a regulator."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Jordan, win rate and sales cycle length. Start simple."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Win rate is the share of decided deals you win. Sales cycle length is how long a deal takes from the point it's qualified, meaning a real opportunity with a real budget, to the point it's signed."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Decided deals. Why that word?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the denominator matters. You count deals won plus deals lost, and that includes deals lost to \"no decision\", where the customer just doesn't buy. Leave those out and your win rate looks far better than it is."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, Brightline Asset Cloud. In a year, forty qualified deals reach a decision. Brightline wins ten. Win rate by count is twenty-five per cent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds fine."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Now do it by value. Those forty deals were worth forty million dollars, and Brightline won eight million of it. Twenty per cent. It's losing more of the big ones, which is a different conversation with the sales director."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And cycle length?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Say Brightline's average deal takes two hundred and seventy days. Now a customer's regulator adds a ninety-day review. A deal qualified in January that used to close in October now closes in late December, or slips into next year. The win rate hasn't moved at all, but this year's bookings drop and you need more pipeline to hit the same number."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a longer cycle can look like a sales problem when it's really a calendar problem."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Nicely put. That's why the CFO cares. These two numbers drive the bookings forecast, pipeline coverage targets, hiring plans and when cash arrives."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Honestly, there's no reliable public benchmark that fits enterprise infrastructure software. Deal sizes and buying processes vary too much. What matters is your own trend, measured the same way every time, and split by segment, deal size and new versus expansion. Expansion deals usually win more often and close faster than new customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four big ones. Leaving out the no-decisions. Mixing count and value. Measuring cycle length only on deals you won, which hides the long, stuck ones still sitting in the pipeline. And starting the clock in different places, first meeting for one team and qualification for another."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And today's link is obvious."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It is. New York's longer reviews and Colorado's gas fight both stretch the time between \"we need this\" and \"we can sign\". So for regulated utilities, cycle-length assumptions deserve a fresh look."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's step outside our world for a couple of minutes. The wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. Global mergers and acquisitions hit a record of about five point one trillion dollars this year, up sixteen per cent, according to data reported by Reuters. Megadeals did most of the work, including SpaceX buying xAI and NextEra's sixty-seven billion dollar deal for Dominion Energy."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the bankers are saying twenty twenty-seven will be another big year. They usually do, but this time the pipeline backs them up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Finance and markets. Futures now put the chance of the US Federal Reserve raising interest rates at its late-January meeting at around eighty-eight per cent. Gold fell more than one per cent on Monday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A year ago most people were arguing about how many cuts were coming. That's quite a turnaround."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Politics and world. Early on Monday the United States carried out what President Trump called a limited precision strike on military facilities at the port of Havana, saying they housed drones and missiles. Cuba denies having such a programme. It has cut diplomatic ties with Washington and asked for emergency sessions at the United Nations."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's the most direct US military action against Cuba since the Bay of Pigs in nineteen sixty-one. The UN sessions are the next thing to watch."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something gentler. The year-end science round-ups include the tilcayo, a small wild cat from the forests of Bolivia. It's the first new species of wild cat identified in more than a century."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A hundred years of looking, and it was there all along. There's an asset register joke in there somewhere."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "There always is with you. That's the brief for this Tuesday. Thanks to Priya and Sofia."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two plans, one budget. Good luck to everyone doing that this week, utilities included."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back tomorrow. Take care."
+  }
+ ]
+}
