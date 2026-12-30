@@ -1,0 +1,502 @@
+{
+ "date": "2026-12-30",
+ "title": "AIP Morning Brief — 30 Dec — Ten point four or seven point three",
+ "guests": [
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Wednesday 30 December 2026\n\nGuests: Marcus (capital markets specialist)\n\n**Top line:** Maryland's consumer advocate now says Baltimore Gas and Electric (BGE) should *cut* electricity rates by $68.4m, not raise them by the $156m it asked for, and that its allowed profit rate should be 7.3%, not the 10.4% it wants. The regulator rules in January. Across the US, every line of a utility's capital and IT spending is now being challenged, so being able to show the evidence behind each investment matters more and more.\n\n## Jargon buster\n- **Intervenor:** any party, other than the utility and the regulator, that formally joins a rate case to argue its side. Examples are a consumer advocate, big industrial customers, cities and environmental groups.\n- **Consumer advocate (here, Maryland's Office of People's Counsel):** a state agency whose job is to represent household customers in utility cases.\n- **Allowed return on equity (ROE):** the profit rate a regulator lets a utility earn on the shareholders' share of the money invested in its network.\n- **Historic test year:** setting rates from a utility's actual past costs rather than its forecasts.\n- **Bomb cyclone:** a storm whose central pressure falls very fast, by at least 24 millibars in 24 hours. The name describes how quickly it forms, not that it's unusually destructive.\n\n## Stories\n\n**1. Maryland's consumer advocate wants BGE's rates cut, not raised, and goes line by line through its capital and IT costs**\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.75) · *Metrics touched: pipeline timing, deal size, win rate, pricing power*\n\n**What happened and background.** In July BGE filed for a **$156.1m** electric distribution increase, about **$8 a month** for a typical home across **1.3m** customers. Part of the request is an allowed ROE of **10.4%**, up from the **9.5%** the Public Service Commission (PSC) granted last time. On 29 December the Office of People's Counsel (OPC) said the PSC should instead *cut* rates by **$68.4m**. That's deeper than the $43.9m cut it proposed in September, and it says the change reflects evidence from November's hearings. The PSC's own technical staff agree BGE is over-recovering, but suggest only a **$5.8m** decrease. OPC's earlier testimony put the fair ROE at **7.3%**, which it says would save about **$82m a year**. It also targets about **$80.5m** tied to a 2023 conduit deal with Baltimore City, capital projects it calls \"unnecessary, premature, or not cost-effective\", some IT, parent-company and executive costs, a rise in the fixed monthly charge (from $10 to $11), and a new storm-cost rider. Seventy-two current and incoming elected officials have urged the PSC to reject the increase. BGE says there are \"no extras\" in the request and that it has already cut investment to \"bare-bones maintenance\". This is a **historic test year** case under Maryland's 2026 overhaul. The PSC ended its multi-year rate plan pilot after finding it \"did not make customer rates more predictable or stable\". A decision is expected in **January 2027**.\n\n**Why it matters (opinion).** Two things are happening at once. Utilities want higher returns because money is dearer (see story 3), while advocates are pushing returns and spending down, project by project. That pushes utilities towards *rationing* capital and *defending* each item. Portfolio prioritisation and evidence of value per project are the core of asset investment planning (AIP). Second-order effects: IT and software costs are now named targets in rate cases, so vendors whose value is easy to show to a regulator are better placed. Other affordability-focused states (New York, covered yesterday, and Colorado) are moving the same way. Expect utilities to time purchases around their rate orders.\n\n- **Base case:** the PSC lands between staff's small cut and a modest increase, with ROE close to 9.5%. Utilities in similar states keep facing line-by-line challenges, and software deals need tighter business cases, adding about a quarter to sales cycles *(illustrative)*.\n- **Best case:** the scrutiny itself drives demand. Utilities buy tools that document the risk and value of each project, which lifts win rates for regulator-ready planning software.\n- **Worst case:** the PSC cuts rates and disallows some IT costs. Utility IT budgets tighten and renewal price negotiations get harder.\n\n**What to watch:** the PSC order (January 2027), specifically the ROE it sets and any IT or capital disallowances; whether other Maryland utilities face similar cuts.\n\n**What this means for us:** when advocates challenge every line of capital and IT spending, software that helps a utility defend each investment is worth more, but deals will tend to wait for the regulator's ruling.\n\nSources: [CBS Baltimore](https://www.cbsnews.com/baltimore/news/maryland-people-councel-bge-rate-reduce-68-4-million/) · [OPC September testimony summary](https://content.govdelivery.com/accounts/MDOPC/bulletins/42c56f5) · [GCN on BGE filing](https://gcn.com/electric-rate-case-bge-files-156/20218/) · [WYPR on multi-year plans](https://www.wypr.org/wypr-news/2026-10-30/whats-keeping-bge-from-returning-28m-to-customers-reducing-profit-level-under-new-state-law)\n\n**2. A bomb cyclone cuts power to 700,000+ on the East Coast, with Virginia and West Virginia worst hit**\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 4 · Impact 2 = 3.25) · *Metrics touched: pipeline timing, deal scope (resilience), customer success capacity*\n\n**What happened and background.** On Monday 28 December a nor'easter deepened into a bomb cyclone. More than **700,000** customers lost power across the East Coast (Washington Post figure, via Yahoo). At least three people died, all from falling trees. Gusts hit 75mph in Atlantic City. Parts of West Virginia had more than **20 inches** of snow, against forecasts of a few inches. In Virginia, Appalachian Power had about **140,000** customer outages and Dominion more than **120,000** on Monday morning. Virginia and West Virginia (15 counties) declared states of emergency. By Tuesday evening about **56,500** Appalachian Power customers were still out, and it is aiming to restore 90% by 11pm on 30 December. Local reports name trees and branches on lines as the main cause, with heavy wet snow, destroyed poles and blocked roads slowing repairs. It comes a week after the Christmas storms (peak about 260,000 out).\n\n**Why it matters (opinion).** Storms affect utility finances in three ways. (1) Big repair bills, usually deferred and recovered from customers later. In New Jersey, for example, JCP&L is seeking **$476m** of deferred storm costs. (2) A fresh debate over prevention (tree trimming, stronger poles, undergrounding), which competes for the same capital as everything else. (3) A test of what regulators will allow. In Maryland, OPC wants BGE's proposed storm rider denied. The pattern is \"resilience matters, but prove each dollar\".\n\n- **Base case:** costs are deferred and recovered over several years. Resilience stays in capital plans, and interest in risk-based planning for vegetation and hardening grows steadily.\n- **Best case:** states ask utilities for resilience plans that quantify the benefit, which creates new planning projects.\n- **Worst case:** repair bills squeeze near-term budgets, and software decisions at the worst-hit utilities slip by a quarter *(illustrative)*.\n\n**What to watch:** restoration progress this week; storm-cost deferral filings in early 2027; whether Virginia's regulator (SCC) asks about tree trimming.\n\n**What this means for us:** storms strengthen the case for planning resilience investment, but the worst-hit utilities are busy and spending on repairs now, so expect patience on deal timing there.\n\nSources: [Yahoo/Washington Post](https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html) · [Virginia Mercury](https://virginiamercury.com/2026/12/28/noreaster-slams-virginia-with-heaps-of-snow-and-strong-winds-leaves-over-250000-without-power/) · [29News](https://www.29news.com/2026/12/28/power-restoration-could-take-days-across-central-virginia-shenandoah-valley/) · [Azat TV](https://azat.tv/en/virginia-west-virginia-storm-emergency-power-restoration) · [The Inference (JCP&L)](https://theinference.org/article/utilities-asked-regulators-for-a-record-23-1-billion-in-rate-hikes-this-year-to-fund-the-ai-power-buildout)\n\n**3. Dearer money into 2027: Fed minutes tonight, the 10-year Treasury above 5%, the dollar at its 2026 high**\n**Confidence: HIGH on direction, MEDIUM on size** (Reliability 4 · Scope 4 · Time sensitivity 4 · Impact 3 = 3.75) · *Metrics touched: deal timing, valuation, FX translation, cost of capital*\n\n**What happened and background.** The Federal Reserve publishes the minutes of its 8–9 December meeting **today at 19:00 GMT**. At that meeting it raised rates by 0.25 points to **4.00–4.25%** (12–0), its second rise of 2026. Core PCE inflation is **3.4%**, and the median \"dot\" for end-2027 rose to **4.6%**. Markets price roughly an **85%** chance of another rise on **27 January**. The 10-year Treasury yield ended Tuesday at about **5.07%**, and the S&P 500 fell 0.34% (Nasdaq −0.61%). The dollar index rose to **106.80**, with **GBP/USD at 1.2728** and **EUR/USD at 1.0621**, both 2026 lows. In the UK, the Bank of England held Bank Rate at **4%** on 17 December by just **5–4**, and said a rise is possible \"as soon as February\" (4 Feb). UK CPI was 3.6% in November and is projected to peak near 4% in mid-2027.\n\n**Why it matters (opinion).** Long yields set the borrowing costs of utilities, whose assets last for decades. That is why BGE is asking for a higher ROE and why advocates are pushing back. Dearer money doesn't stop utility investment (load growth and reliability still require it), but it makes utilities choosier, and longer approval chains stretch software sales cycles. Higher long yields also weigh on software valuations. FX cuts both ways depending on a company's mix of revenue and cost currencies. A strong dollar helps companies that sell in USD and pay costs in GBP or CAD, and hurts USD reporters that sell in GBP or EUR. *Counterpoint (Marcus):* when capital is scarce, prioritisation tools pay for themselves.\n\n- **Base case:** rates stay high through H1 2027. Utilities keep their plans but scrutinise them harder, and software deals lengthen modestly.\n- **Best case:** the minutes suggest January is the last rise. Yields ease, capital plans get easier to fund and SaaS multiples get some relief.\n- **Worst case:** the 10-year heads towards 5.5%. Utilities defer projects, and discretionary software spend gets pushed into 2028.\n\n**What to watch:** Fed minutes (today, 19:00 GMT); US jobs (8 Jan); US CPI (13 Jan); Fed decision (27 Jan); BoE (4 Feb).\n\n**What this means for us:** dearer money makes utilities choosier rather than stopping them, so plan for longer approvals and check currency exposure in the 2027 plan now.\n\nSources: [investingLive Fed minutes preview](https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/) · [Prime Terminal](https://prime-terminal.com/news/2026/12/fed-minutes-december-2026) · [StockTitan market close](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026) · [FinScans FX](https://finscans.com/news/2026/12/29/us-dollar-index-rallies-to-10680-as-eur-and-gbp-hit-2026) · [Bank of England December MPC](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content)\n\n## Industry 101: who argues against the utility (consumer advocates and intervenors)\nA rate case works more like a court case than a private negotiation. The utility files its request and its evidence. Other parties, called **intervenors**, can then join to challenge it. Typically these are a **consumer advocate** representing households (in Maryland, the Office of People's Counsel), large industrial customers, cities and environmental groups. The regulator's own **technical staff** also analyse the case and make recommendations, but the **commissioners** decide. *Simple example:* a utility asks for $100m. The advocate argues for −$10m, staff recommend +$20m, and an industrial group accepts $40m as long as less of it lands on industrial bills. The commission weighs the evidence and usually lands below the ask, rarely at the advocate's number. Challenges are made line by line: the allowed return, specific capital projects (\"imprudent\" or \"premature\"), accounting treatments and particular cost categories, including IT. That's why utilities need defensible evidence for each investment.\n\n## Macro & SaaS pulse\n- **Bills can fall too:** Pacific Power customers in Oregon get a 3.5% cut (about $4.99 a month) on 1 January, mainly from lower power costs. Commercial and industrial customers get an average 9.1% cut. [KQEN](https://kqennewsradio.com/2026/12/29/pacific-power-customers-in-oregon-to-see-lower-rates-january-1st/)\n- **Texas 765kV build:** after the November election, the Texas regulator declined to rehear its approvals of the northern and southern STEP-Permian lines, finalising them. Some lawmakers want a pause until after the 2027 session, and a landowner group has sued. [Texas Scorecard](https://texasscorecard.com/year-in-review/texas-controversial-transmission-saga/)\n- **Bond demand softening:** Tuesday's $44bn sale of US seven-year notes drew below-average demand, a reminder that long-term borrowing costs are being set by investors as well as the Fed. [StockTitan](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026)\n- **Software:** cybersecurity names rallied again on Tuesday (Okta +5%, the BUG cybersecurity ETF +2.3%) on worries that AI is speeding up attacks, while chip stocks fell. [StockTitan](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Before the Fed meets on 27 January, refresh the 2027 plan's sensitivity to (a) a stronger dollar and (b) regulated-utility deals slipping one quarter. Put the revenue-versus-cost currency mix on one page so the CFO can see which way a strong dollar cuts.\n2. **[Sales]** Talking point for sellers: \"Your regulator and consumer advocates now challenge projects line by line. We help you show the evidence behind every one.\" Tag opportunities where the customer has a rate decision pending, because those deals often wait for the order.\n3. **[Marketing]** Campaign angle: *resilience with evidence*. Tree trimming, pole hardening and undergrounding compete for the same capital, so content should show how utilities rank them by risk reduced per dollar. Keep the tone respectful, because people have died in these storms.\n4. **[Pricing/Deal desk]** IT costs are named targets in Maryland. Give customers material they can take to their regulator: a clear benefit case, and price escalators they can justify against inflation.\n5. **[Customer Success]** Pause routine renewal and upsell outreach to storm-hit utilities this week. Check in, offer help, and come back when restoration is done.\n\n## SaaS School: the SaaS quick ratio\n**What it is.** A measure of growth efficiency: how many dollars of recurring revenue you add for every dollar you lose. (It's unrelated to the accounting quick ratio of liquid assets to current liabilities.)\n\n**How it's calculated, in words.** (New ARR + expansion ARR) ÷ (churned ARR + contraction/downsell ARR), over the same period.\n\n**Worked example (illustrative, fictional \"Ridgeline Software\").** It starts the year with $50m ARR. It adds $8m from new customers and $4m from expansion, $12m in total. It loses $2m to churn and $1m to downsell, $3m in total. Quick ratio = 12 ÷ 3 = **4.0**, and net new ARR = $9m, or 18% growth. Its twin also grows by $9m, but it adds $21m and loses $12m, so its quick ratio is **1.75**. Same growth, much weaker quality: the twin is constantly buying new revenue to replace what leaks out.\n\n**What good looks like.** About **4** is the widely quoted target for fast-growing SaaS companies. The metric was devised by investor Mamoon Hamid ([Tomasz Tunguz](https://tomtunguz.com/what-is-quick-ratio-hiding/), [ChartMogul](https://chartmogul.com/blog/saas-quick-ratio/)). Below 1 means ARR is shrinking. Between 1 and 2 means heavy effort just to stand still.\n\n**Why the CFO cares, and common traps.** It separates the *quality* of growth from the *amount*, and links sales efficiency to retention. Traps: mature companies naturally score lower because the base (and therefore churn in dollars) is bigger, so compare like with like. Multi-year and ramped deals can make the top line lumpy in one quarter. Definitions vary (monthly, quarterly or annual figures, and whether downsell is included), so state yours.\n\n**Link to today's news.** Tight utility budgets, rate cuts and storm repair bills mostly show up on the *leak* side: trimmed modules and delayed expansions. In 2027, watch contraction as closely as new wins.\n\n## The wider world\n- **Business:** AdExchanger calls 2026 ad tech's \"everything must go\" year for deals. There were megadeals (Fox–Roku, $22bn), but many targets sold far below their peaks. LUMA estimates DoubleVerify (bought by Nielsen for $2.15bn) went about 71% below its high. [AdExchanger](https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/)\n- **Finance & markets:** Nationwide says UK house price growth had almost stalled by November and forecasts only about a 1% rise in 2027. Mortgage approvals in October were about 16% lower than a year earlier, as the energy shock pushed up market rates. [Nationwide](https://www.nationwide.co.uk/media/hpi/reports/nationwide-house-price-review-and-outlook-for-2027-housing-market-recovery-delayed-not-derailed)\n- **Politics & world:** President Trump said he will not sign a bill restricting exports of advanced AI chips to China, Cuba, Iran, Russia and North Korea, which Congress passed unanimously, but will let it become law without his signature. China's foreign ministry urged the US not to implement it and vowed countermeasures. [CNN via Local News 8](https://localnews8.com/politics/cnn-us-politics/2026/12/27/trump-says-he-wont-sign-chip-export-bill-but-will-allow-it-to-take-effect/)\n- **Good to know:** this month the European Space Agency's Gaia mission released a catalogue of about 2.8 billion objects in the Milky Way, based on five and a half years of observations. It includes 23 previously unknown dormant black holes. [Anadolu Agency](https://www.aa.com.tr/en/science-technology/year-ender-8-scientific-milestones-that-pushed-boundaries-in-2026/4174816)\n\n## Sources\n- CBS Baltimore — OPC recommends $68.4m BGE cut: https://www.cbsnews.com/baltimore/news/maryland-people-councel-bge-rate-reduce-68-4-million/\n- Maryland OPC — September testimony summary: https://content.govdelivery.com/accounts/MDOPC/bulletins/42c56f5\n- GCN — BGE files $156m case: https://gcn.com/electric-rate-case-bge-files-156/20218/\n- WYPR — Maryland multi-year plans and the RELIEF Act: https://www.wypr.org/wypr-news/2026-10-30/whats-keeping-bge-from-returning-28m-to-customers-reducing-profit-level-under-new-state-law\n- Yahoo/Washington Post — bomb cyclone: https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html\n- Virginia Mercury: https://virginiamercury.com/2026/12/28/noreaster-slams-virginia-with-heaps-of-snow-and-strong-winds-leaves-over-250000-without-power/\n- 29News: https://www.29news.com/2026/12/28/power-restoration-could-take-days-across-central-virginia-shenandoah-valley/\n- Azat TV — Virginia/West Virginia restoration: https://azat.tv/en/virginia-west-virginia-storm-emergency-power-restoration\n- The Inference — 2026 rate requests (JCP&L storm costs): https://theinference.org/article/utilities-asked-regulators-for-a-record-23-1-billion-in-rate-hikes-this-year-to-fund-the-ai-power-buildout\n- investingLive — Fed minutes preview: https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/\n- Prime Terminal — Fed minutes: https://prime-terminal.com/news/2026/12/fed-minutes-december-2026\n- StockTitan — 29 Dec market close: https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026\n- FinScans — dollar index: https://finscans.com/news/2026/12/29/us-dollar-index-rallies-to-10680-as-eur-and-gbp-hit-2026\n- Bank of England — December 2026 MPC: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content\n- KQEN — Pacific Power Oregon: https://kqennewsradio.com/2026/12/29/pacific-power-customers-in-oregon-to-see-lower-rates-january-1st/\n- Texas Scorecard — 765kV year in review: https://texasscorecard.com/year-in-review/texas-controversial-transmission-saga/\n- Tomasz Tunguz — quick ratio: https://tomtunguz.com/what-is-quick-ratio-hiding/\n- ChartMogul — SaaS quick ratio: https://chartmogul.com/blog/saas-quick-ratio/\n- AdExchanger: https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/\n- Nationwide — 2027 outlook: https://www.nationwide.co.uk/media/hpi/reports/nationwide-house-price-review-and-outlook-for-2027-housing-market-recovery-delayed-not-derailed\n- CNN via Local News 8 — chip export bill: https://localnews8.com/politics/cnn-us-politics/2026/12/27/trump-says-he-wont-sign-chip-export-bill-but-will-allow-it-to-take-effect/\n- Anadolu Agency — 2026 science milestones: https://www.aa.com.tr/en/science-technology/year-ender-8-scientific-milestones-that-pushed-boundaries-in-2026/4174816\n\n*Hosts and guests are AI-generated characters.*\n",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "Ten point four. Seven point three. Two numbers for the same utility, and the gap between them is worth roughly eighty million dollars a year to households in Maryland."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And they're both answers to the same question. How much profit should a utility be allowed to earn on the money it invests?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The first is what Baltimore Gas and Electric wants. The second is what the state's consumer watchdog thinks is fair. Good morning. I'm Maya, it's Wednesday the thirtieth of December, and this is the AIP Morning Brief."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm Jordan. And it turns out the argument about who pays for the grid doesn't take a holiday between Christmas and New Year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It doesn't. Coming up: that fight in Maryland, a bomb cyclone that cut power to more than seven hundred thousand homes and businesses on the East Coast, and why money keeps getting dearer going into twenty twenty-seven. Marcus, our capital markets specialist, joins us twice today."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in SaaS School, the quick ratio. One number that tells you whether a software company is filling its bucket faster than it leaks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in Baltimore. Back in July, Baltimore Gas and Electric, usually called BGE, asked Maryland's regulator for an extra hundred and fifty-six million dollars a year from electricity customers. That's about eight dollars a month on a typical home bill, across one point three million customers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the opening bid."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Then on Monday, Maryland's Office of People's Counsel, the state agency that represents households, said the regulator shouldn't raise rates at all. It should cut them, by sixty-eight point four million dollars. That's an even deeper cut than it proposed in September."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the regulator's own staff sit in between. They agree BGE is collecting more than it needs, but they'd only cut by about six million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. I need the newcomer version. Who are all these people? I thought a rate case was just the utility and the regulator."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good question, and it's today's Industry 101. A rate case, the formal process where a utility asks to change its prices, works more like a court case than a private negotiation. The utility files its request with evidence. Then other parties, called intervenors, can join and argue against it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Who gets to intervene?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Usually a consumer advocate, like Maryland's People's Counsel, whose job is to speak for households. Often big industrial customers, cities and environmental groups. And the commission's own technical staff, who analyse the case and make recommendations. But the commissioners make the final call."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's a bit like a planning appeal. The neighbours, the council and the developer all have their say, and then the inspector decides."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's a nice way to put it. Simple example. A utility asks for a hundred million dollars. The consumer advocate says it should be minus ten. Staff say plus twenty. The commission weighs the evidence and lands somewhere, usually below the ask and rarely at the advocate's number."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how do they challenge the ask? Do they just say it's too much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "No, they go line by line. Here the advocate is going after the profit rate, specific capital projects it calls unnecessary, premature or not cost-effective, some tax accounting, and particular costs, including some IT, parent-company and executive costs. And a proposed storm charge, which we'll come back to."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The profit rate is where our two numbers come in. Joining us is Marcus, our capital markets specialist. Marcus, ten point four versus seven point three. What's actually being argued about?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, Maya. It's the allowed return on equity. Utilities fund their networks with a mix of borrowing and shareholders' money, and the regulator sets the return shareholders may earn on their part. BGE's current figure is nine and a half per cent. It wants ten point four."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why ask for more now?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because money costs more. The ten-year US government bond yield closed above five per cent last night. If a Treasury pays you five per cent with almost no risk, you want a decent margin on top before you'll own a utility. That's the utility's argument."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the advocate's expert says seven point three, arguing that's closer to what competitive firms earn. I think both are positioning. Maryland granted nine and a half last time."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd mostly agree, Jordan, but don't underestimate how much is at stake. The advocate reckons the return gap alone is worth about eighty-two million dollars a year. The return request is roughly a quarter of BGE's whole increase."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why should anyone in asset investment planning care about the return? We don't sell to shareholders."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Because the return decides how attractive it is to invest at all. A generous return encourages a utility to build. A thin return, at a time when its own borrowing costs are rising, makes the finance team ration capital. And rationing is exactly when you need to show which projects matter most."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's a second layer, and it's even more direct. This is one of Maryland's first big cases under a new approach. The state wound down multi-year rate plans, where a utility set prices three years ahead based on forecast spending. The regulator found they didn't make bills more predictable or stable. So BGE is back on what's called a historic test year, meaning prices are based on what it actually spent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So you prove what you spent, rather than promise what you'll spend."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. BGE's chief executive says the company has already cut investment back to bare-bones maintenance. The advocate says some of what's left is still imprudent. And seventy-two current and incoming elected officials have signed a letter asking the regulator to reject the increase."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a lot of pressure on one decision. When does it come?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The regulator is expected to rule in January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd put this at high confidence, both on the facts and on what it tells us about where utility regulation is heading."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me the cases."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: the regulator lands somewhere between its staff's small cut and a modest increase, with the return near nine and a half. Utilities in similar states keep facing line-by-line challenges to capital and IT, so software deals need a tighter business case and could take a quarter longer. That's an illustrative figure."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Best case, the scrutiny itself becomes the reason to buy. If every project gets challenged, the utility that can show its working on each one wins more of its case."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And worst case, the regulator cuts rates and disallows some IT costs outright. Utility IT budgets get squeezed and renewals get harder."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, don't go far, we need you again shortly. Jordan, what does this mean for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When advocates go line by line through capital and IT spending, software that helps a utility defend each investment becomes more valuable. But expect deals to wait for the ruling."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now to the weather. On Monday a nor'easter, the kind of big storm that tracks up America's East Coast, deepened so fast that it qualified as a bomb cyclone."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's meteorologists' language for a storm whose pressure drops very quickly. Nothing actually explodes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Thank you. More than seven hundred thousand customers lost power across the East Coast, with Virginia and West Virginia hit hardest. At least three people died, all from falling trees."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Virginia, Appalachian Power had about a hundred and forty thousand customers out at one point, and Dominion Energy more than a hundred and twenty thousand. Parts of West Virginia got more than twenty inches of snow, when the forecast had been a few. Both states declared emergencies."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And this comes only a week after the Christmas storms we covered, which cut power to about a quarter of a million customers on both coasts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does it take days to fix? Can't they just reconnect the wires?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Falling trees and branches were the leading cause. Heavy, wet snow clung to trees and lines. Some poles were destroyed and need replacing, not repairing. And crews can't reach damage when roads are blocked. By Tuesday evening Appalachian Power still had about fifty-six thousand customers out, and was aiming to restore ninety per cent by late tonight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what does a storm like this do to a utility's finances?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three things. First, a big repair bill. Utilities usually can't absorb that in one year, so they defer the cost and ask regulators to let them recover it from customers later, often over several years. In New Jersey, one utility is currently asking to recover more than four hundred million dollars of deferred storm costs."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And second?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Second, it reopens the argument about prevention. Tree trimming, stronger poles, burying lines underground. They all cost money now to avoid damage later. And third, here's the link back to Baltimore, it shapes what regulators will allow. BGE asked for a storm charge in its case, and the advocate wants it denied."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the storm makes the case for resilience spending, but every resilience dollar still has to win its own argument."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. I'd put this one at medium confidence. The damage is clearly real, but how much new investment it triggers is much less certain."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Cases?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: costs are deferred and recovered over several years, resilience stays in capital plans, and interest in risk-based planning for tree trimming and hardening grows steadily. Best case: states push utilities for resilience plans that prove their value, which creates new planning projects. Worst case: repair bills squeeze near-term budgets, and software decisions at the hardest-hit utilities slip by a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Restoration over the next day or so. Then the storm-cost filings in the new year, and whether Virginia's regulators start asking pointed questions about tree trimming."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team at a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Storms strengthen the case for planning resilience investment. But the utilities hit hardest are busy, and spending on repairs, so be patient with deal timing there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus is back for our third story, which is that money keeps getting dearer. Marcus, set the scene."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "At seven o'clock tonight UK time, the US Federal Reserve publishes the minutes of its December meeting. That's when it raised rates by a quarter point, to between four and four and a quarter per cent. Its second rise this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And markets think there's more to come?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Very much so. They're pricing roughly an eighty-five per cent chance of another rise on the twenty-seventh of January. The Fed's preferred measure of core inflation is running at three point four per cent, well above its two per cent target."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the bond market is tightening without waiting for the Fed. The ten-year Treasury yield closed at about five point oh seven per cent on Tuesday."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a ten-year yield matter so much? It's not the rate the Fed sets."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It's the rate that matters for things that last a long time. A utility builds assets that last forty years and borrows for decades, so its borrowing costs track long-term yields, not the overnight rate. The same goes for valuing companies. A higher long-term yield means future profits are worth less today."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And here in Britain?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Bank of England held at four per cent this month, but only by five votes to four. Four members wanted a rise, and the Bank said one could come as soon as the fourth of February."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Then there's the currency. The dollar had its strongest day of the year on Tuesday. The pound fell to about one dollar twenty-seven, its lowest of twenty twenty-six, and the euro to about one dollar six."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's do the mechanics. How does all that reach a planning software company?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Through the customer first. Higher borrowing costs make every capital plan more expensive to fund, which is why BGE is asking for a higher return. Utilities don't stop investing, because demand and reliability still need it. But they get choosier."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Then through valuations, because higher long yields reduce what investors will pay for software revenue. And then through currency. If you sell in dollars and pay most of your people in pounds or Canadian dollars, a strong dollar flatters you. If you report in dollars but sell in pounds, it hurts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it depends which way round your business is."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Right. Know your mix."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd push back on the gloom a little, though. Higher rates alongside record utility capital plans aren't all bad for planning tools. When money is cheap, you can fund everything. When it's dear, prioritisation pays for itself."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point, Marcus, up to a point. Long sales cycles get longer when every budget gets reviewed twice. I'd say high confidence on the direction, medium on the size."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Cases, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case: rates stay high through the first half of twenty twenty-seven. Utilities keep their plans but scrutinise them harder, and software deals take a little longer. Best case: the minutes hint that January is the last rise, yields ease, and capital gets easier to fund. Worst case: the ten-year heads towards five and a half per cent, utilities defer projects, and discretionary software spending gets pushed out."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What to watch, Marcus?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The minutes tonight. Then US jobs on the eighth of January, US inflation on the thirteenth, the Fed on the twenty-seventh, and the Bank of England on the fourth of February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you, as always."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "My pleasure. Happy new year to you both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the line for finance?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Dearer money makes utilities choosier rather than stopping them. So plan for longer approvals and check your currency exposure now."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before the takeaways. Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three things. Bills can go down as well as up. Pacific Power customers in Oregon get a three and a half per cent cut on the first of January, mostly because power costs fell. In Texas, regulators declined to rehear approvals for parts of their huge new high-voltage transmission build, which finalises them, although some lawmakers want a pause and a landowner group has sued. And cybersecurity software stocks rallied again on Tuesday, on worries that AI is speeding up cyber attacks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business. Jordan, start with finance."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: before the Fed meets on the twenty-seventh of January, refresh the twenty twenty-seven plan's sensitivity to a stronger dollar and to regulated utility deals each slipping a quarter."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And put the currency mix on one page, so the CFO can see at a glance which way a strong dollar cuts."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good addition. For sales, a talking point: your regulator and consumer advocates now challenge projects line by line, and we help you show the evidence behind every one. Also tag the opportunities where a customer has a rate decision pending, because those deals often wait for the ruling."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marketing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, a campaign angle: resilience with evidence. Tree trimming, stronger poles and undergrounding all compete for the same money, so show how utilities can rank them by risk reduced per dollar."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And keep the tone respectful. People have died in these storms."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Absolutely. For the pricing and deal desk: Maryland's advocate is targeting some IT costs. Make it easy for customers to explain our cost and value to their regulator, with a clear benefit case and price increases they can justify against inflation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And customer success?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Hold back routine renewal outreach to storm-hit utilities this week. Check in, offer help, and come back once the crews are home."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Today, the quick ratio. Now Jordan, I know a quick ratio from accounting. Cash and receivables over short-term liabilities."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Same name, completely different animal, unfortunately. The SaaS quick ratio measures growth efficiency. For every dollar of recurring revenue you lose, how many dollars do you add?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Back to the bucket."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The bucket. What you pour in at the top is annual recurring revenue from new customers, plus expansion from existing customers. What leaks out is revenue lost to customers who leave, which is churn, plus contraction, which is customers who stay but spend less. The quick ratio is what you pour in, divided by what leaks out."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Walk me through some numbers."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take a fictional company, Ridgeline Software. It starts the year with fifty million dollars of annual recurring revenue. During the year it wins eight million from new customers and four million from expansion. That's twelve million in. It loses two million to churn and one million to downsell. Three million out."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So twelve divided by three. Four."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four. For every dollar that leaks out, four come in. Net new revenue is nine million, so it grows eighteen per cent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is four good?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four is the widely quoted target for fast-growing software companies. The investor Mamoon Hamid came up with the metric. Below one, you're shrinking. Between one and two, you're working very hard just to stand still."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why wouldn't the CFO just look at growth, though?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because two companies can grow eighteen per cent in very different ways. Ridgeline's twin brings in twenty-one million and loses twelve. Same nine million of net growth. But its quick ratio is under two. It's buying new revenue just to replace what's leaking out, and that's expensive and fragile."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the ratio tells you about the quality of the growth, not just the amount."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Now, the traps. Mature companies naturally score lower, because the base is bigger and churn is a bigger number in dollars. So compare like with like. Multi-year and ramped deals can make the top of the bucket lumpy in a single quarter. And definitions vary, so always say whether you're using quarterly or annual figures, and whether downsell is included."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the link to today?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Tight budgets, rate cuts and storm repair bills mostly show up on the leak side. Customers trim modules or put off expansion. So in a year like twenty twenty-seven, watch contraction as closely as you watch new wins."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's put the regulatory filings down for a few minutes and take a look at the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. The trade site AdExchanger calls this year ad tech's \"everything must go\" year for deals. There were giants, like Fox buying Roku for twenty-two billion dollars, but plenty of companies sold far below their peaks. One analyst estimates DoubleVerify, bought by Nielsen, went for around seventy per cent below its high."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A reminder that a deal at a premium to today's price can still be a long way below yesterday's."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Finance next. Nationwide says UK house price growth had almost stalled by November, and it expects prices to rise by only about one per cent in twenty twenty-seven. Mortgage approvals in October were about sixteen per cent lower than a year earlier."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Higher energy prices pushed up market interest rates, and fixed mortgage deals follow those. Nationwide calls it a pause rather than a collapse."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Politics and the world. President Trump says he won't sign a bill restricting exports of advanced AI chips to China and several other countries, but he'll let it become law without his signature. Congress passed it unanimously. China's foreign ministry urged Washington not to implement it and promised countermeasures."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "One to watch for anyone with technology supply chains. China's response is the next step."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And something good to know. This month the European Space Agency's Gaia mission released a catalogue of about two point eight billion objects in our galaxy, built from five and a half years of observations. It includes twenty-three previously unknown dormant black holes."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Dormant black holes. Sounds like most inboxes this week."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Very good. That's it from us for today. Thanks to Marcus for joining us twice."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Tomorrow's New Year's Eve. Even the bond market takes the evening off."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. See you tomorrow."
+  }
+ ]
+}
