@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-31",
+ "title": "AIP Morning Brief — 31 Dec — Half a point",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_TECH"
+ ],
+ "show_notes": "# AIP Morning Brief — Thursday 31 December 2026\n\nGuests: Priya (regulation specialist), Sofia (enterprise software and AI analyst)\n\n**Top line:** New Jersey has asked the US federal energy regulator (FERC) to remove a half-percentage-point \"bonus\" from the profit rate its biggest utilities earn on their high-voltage power lines. State officials say that could save customers up to $60m a year. It's the latest sign that the pressure on utility bills is moving past headline price rises and onto the returns utilities earn on the money they invest.\n\n## Jargon buster\n- **Transmission vs distribution:** transmission lines are the grid's high-voltage motorways. Distribution lines are the local roads into homes and businesses. In the US, FERC regulates transmission and state commissions regulate distribution.\n- **RTO (regional transmission organisation):** an independent body that runs the high-voltage grid and wholesale power market across several states. PJM, which covers 13 states and Washington DC, is the largest.\n- **ROE adder:** an extra slice of allowed profit (return on equity) that FERC grants for certain behaviour. The \"RTO adder\" adds 0.5 percentage points (50 basis points) for utilities that *voluntarily* join an RTO.\n- **Section 202(c):** part of a 1935 US law, the Federal Power Act, that lets the Energy Secretary order a power plant to keep running in an emergency.\n- **Outcome-based pricing:** software billed per verified result (for example, per resolved customer query), rather than per user (\"seat\") or per unit of usage.\n\n## Stories\n\n### 1. New Jersey asks FERC to strip the \"join the grid club\" bonus from its utilities' transmission returns\n**Confidence: HIGH** (Reliability 5 · Scope 3 · Time sensitivity 4 · Impact 3 = 3.75) · **Metrics touched:** pipeline timing, win rate, deal size (PJM-region utilities)\n\n**What happened.** New Jersey's Attorney General and its utility regulator, the Board of Public Utilities (BPU), have filed a complaint at FERC against PJM and four transmission owners: Public Service Electric and Gas (PSE&G), Jersey Central Power & Light, Atlantic City Electric and Mid-Atlantic Offshore Development. NJ.com reported it on 30 December. The target is the 50-basis-point \"RTO adder\", which FERC grants to utilities that voluntarily join a regional grid operator. A state law signed on 7 July (S1673) *requires* New Jersey transmission owners to be PJM members from 1 January 2027. So the state argues membership is no longer voluntary and the bonus has no basis. It asks FERC to remove the adder and to refund, with interest, anything collected after the law takes effect. Officials estimate savings of **up to $60m a year**. When the law was signed, Utility Dive estimated that PSE&G alone could lose about **$40m a year** of net income.\n\n**Background.** This is the third state to make this argument. In Ohio, which requires RTO membership, a federal appeals court (the Sixth Circuit) ruled in January 2025 that FERC was wrong to let Duke and FirstEnergy keep the adder. The US Supreme Court then declined to hear the utilities' appeal. Ohio's consumer advocate puts the savings at about **$445m through 2031** across AEP, FirstEnergy and Duke. Maryland copied the approach: it passed a membership law that took effect on 1 July 2026 and filed its own FERC complaint the next day. Exelon's Maryland utilities have fought back. They argue that the state law is pre-empted by federal law and that their total ROE of 10.5% is already near the middle of the reasonable range. New Jersey's step also follows a 16 December complaint by 13 states and DC asking FERC to give states a formal say over PJM decisions. The same July package also requires state approval (within 180 days) for \"supplemental\" transmission projects. Governor Sherrill's office says these made up $14.7bn, or 79%, of the transmission costs customers paid from 2008 to 2025.\n\n**Why it matters (opinion).** Half a point sounds small, but it's pure profit. The same law that removes the bonus also puts a state check on the projects that make up most of the transmission spending. The direction of travel is clear. Regulators aren't blocking grid investment, but they're paying less for it and asking for more evidence before they approve it. The second-order effects follow from that. Utilities in PJM states will defend their remaining return by showing they pick the right projects, and other PJM states (Pennsylvania, Delaware, Illinois and others) can copy the playbook at low cost. Utilities will argue in reply that lower returns make it harder to raise the capital the grid needs.\n\n- **Base:** FERC sides with the states, as the Ohio precedent suggests. Transmission returns at affected utilities fall by around half a point, capex plans broadly hold, and project-justification work rises. That's neutral for pipeline volume and mildly positive for win rate where evidence-based planning is the pitch.\n- **Best:** state project reviews make \"show your workings\" mandatory, and utilities buy planning tools to meet the 180-day clock. Deal cycles at PJM utilities shorten because the business case writes itself (illustrative).\n- **Worst:** the fight drags into federal courts on pre-emption grounds, utilities trim discretionary spending (including IT) to protect earnings, and deals in PJM states slip by a quarter (illustrative).\n\n**What to watch:** FERC's ruling on Maryland's complaint (docket EL26-87), the likely template for New Jersey. The utilities' formal answers to the New Jersey complaint. The first supplemental-project applications under the new 180-day state review in 2027.\n\n**What this means for us:** utilities in the eastern US grid will have to justify every transmission project in more detail while earning slightly less on it. That raises the value of evidence-based investment planning, but it can also squeeze discretionary budgets.\n\nSources: [NJ.com via Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/ending-electric-utility-incentive-could-233447882.html) · [NJ Attorney General](https://www.njoag.gov/new-jersey-sues-pjm-electric-transmission-owners-to-end-incentive-payments-that-increase-customers-bills/) · [Utility Dive on the July laws](https://www.utilitydive.com/news/new-jersey-transmission-oversight-data-center-affordability-sherrill/824681/) · [Utility Dive on the Sixth Circuit](https://utilitydive.com/news/appeals-court-ferc-roe-transmission-adder-aep-duke-firstenergy/737791) · [Ohio Consumers' Counsel](https://www.occ.ohio.gov/content/occ-us-supreme-court-victory-secures-445m-savings-ohio-consumers) · [Exelon answer to Maryland complaint](https://opc.maryland.gov/Portals/0/Files/Publications/Others/20260805-5221_Exelon%20-%20RTO%20Adder%20Answer.pdf) · [NJ Governor, PJM governance complaint](https://nj.gov/governor/news/2026/approved/20261216b.shtml)\n\n### 2. Washington keeps six coal plants on standby, including one that was due to close tonight\n**Confidence: MEDIUM** (Reliability 4 · Scope 3 · Time sensitivity 3 · Impact 3 = 3.25) · **Metrics touched:** pipeline timing, deal size, churn risk (low)\n\n**What happened.** The US Department of Energy (DOE) has issued emergency orders keeping six coal plants in five states available this winter instead of retiring, The Next Web reported on 30 December. They include Xcel Energy's Sherco Unit 1 in Minnesota, which Xcel agreed back in 2015 to close by the end of 2026, and two plants in Indiana (Schahfer and Culley), plus plants in Colorado, Tennessee and Washington state. Each order lasts up to 90 days and can be renewed. The current orders expire between 11 and 31 March. Most of these plants run only when the grid operator calls on them. DOE cites winter reliability and demand growth (the Minnesota order mentions data centres). Owner CenterPoint has asked DOE *not* to renew the Culley order, calling the unit \"inefficient\" and \"increasingly unreliable\".\n\n**Background.** DOE has used this power (Section 202(c) of the Federal Power Act) repeatedly since May 2025. The owner of the first plant kept open this way, Consumers Energy's Campbell plant in Michigan, reported **$303m** of net costs through September. Regulators approved sharing those costs across much of the Midwest. In September a federal appeals court vacated the Campbell order, saying the law is for sudden emergencies and long-term planning belongs to the states. This month the court refused to rehear the case. DOE disagrees with the ruling but says the new orders comply with it. Environmental groups are challenging the orders. Meanwhile PJM, the biggest US grid operator, has warned of possible controlled outages as early as summer 2027.\n\n**Why it matters (opinion).** Retirement dates used to be fixed points in a utility's long-term plan. Now they can be overridden at short notice, with costs that land on customers across whole regions. That makes utility planning harder in three ways. Old assets need maintenance money nobody budgeted for. Replacement projects (batteries, solar, gas) may be re-sequenced. And every unplanned dollar competes with grid upgrades for limited room on customers' bills. Expect regulators to scrutinise who pays, and more utilities to ask for scenario-based plans rather than single forecasts.\n\n- **Base:** orders keep rolling over each winter. Affected utilities re-plan maintenance and replacement capex, and demand for scenario planning grows gradually. No material effect on deal timing.\n- **Best:** utilities facing uncertain retirement dates invest in planning tools that model \"what if this plant runs two more years\", which helps pipeline in the Midwest and West (illustrative).\n- **Worst:** unbudgeted running costs squeeze utilities' operating budgets in affected states and non-essential software purchases are deferred by a quarter or two (illustrative).\n\n**What to watch:** renewal decisions before the March expiry dates. The court challenges, including over Sherco. Cost-sharing decisions at FERC and in the regional markets. PJM's summer 2027 reliability outlook.\n\n**What this means for us:** when the government can override a utility's retirement plans, the value of planning shifts from producing one \"right\" plan to quickly re-running several. Expect more of that question in sales conversations, and some budget pressure in affected states.\n\nSources: [The Next Web](https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe) · [Minnesota Reformer](https://minnesotareformer.com/2026/12/21/trump-administration-orders-xcel-to-keep-coal-plant-open/) · [DOE, Sherco order](https://www.energy.gov/node/4861989) · [Utility Dive, earlier Indiana orders](https://www.utilitydive.com/news/doe-extends-emergency-operations-at-2-indiana-coal-plants/815511/)\n\n### 3. The software \"seat\" loses its crown, and the fight moves to defining what a result is\n**Confidence: MEDIUM** (Reliability 4 · Scope 4 · Time sensitivity 2 · Impact 3 = 3.25) · **Metrics touched:** pricing power, deal size, renewals, forecast accuracy\n\n**What happened.** As 2026 closes, the year's software scorecard is stark. Tomasz Tunguz of Theory Ventures calculates that **application software lost about $392bn of value (-35.7%)** across 38 public companies, which he puts down to pressure on seat-based SaaS. Security stocks more than doubled in value. On Wednesday, cybersecurity names rose again (Okta +4.8%, CrowdStrike +3.4%) while the S&P 500 fell 0.84%. A Fortune analysis (27 December) sets out how pricing is changing. Fin (formerly Intercom, now owned by Salesforce) charges **$0.99 per conversation its AI agent resolves**. Since November, Zendesk lets customers pay per verified resolved issue. ServiceNow kept seats but says about half its net new business now comes from models not priced per seat. Microsoft raised Microsoft 365 list prices by up to 23% in July, citing AI features. Bain reviewed around 200 business software price lists in June. Among companies that added an AI meter, about **55% charge for outputs, 35% for effort (tokens, agent hours) and 10% for outcomes**.\n\n**Why it matters (opinion).** The seat isn't dying, but it's no longer the only unit, and the new units have a catch. Someone has to define and verify the \"result\". Fortune notes that in some outcome deals the vendor writes the success definition and its own AI model marks it. That works for a cheap support ticket. It works far less well for a utility, which must defend every cost to its regulator. Our second-order view is that enterprise buyers will push for hybrid pricing: a committed platform fee plus a usage layer they can audit. Vendors will compete on how *verifiable* their value is, not only how big it is. Pure outcome pricing will stay niche in regulated industries.\n\n- **Base:** hybrid models spread at renewal, not mid-contract. ARR becomes slightly harder to forecast but net revenue retention benefits where usage grows.\n- **Best:** vendors with clear, auditable value units win price increases, as ServiceNow's 20–30% AI bundle uplift shows is possible.\n- **Worst:** buyers use the pricing debate to push down seat prices at renewal before new meters are proven, compressing deal size (illustrative).\n\n**What to watch:** Q4 results season from late January, for how many vendors report usage or \"AI credits\" separately. Whether public software multiples recover in early 2027 or the split between security and applications persists.\n\n**What this means for us:** the pricing question for 2027 renewals isn't \"seats or outcomes?\". It's \"what unit can a utility customer verify, budget for and defend to its regulator?\". Finance should be ready to model that.\n\nSources: [Fortune](https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/) · [Tomasz Tunguz](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/) · [Motley Fool, 30 Dec market wrap](https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/) · [Stocktwits, SaaS in 2026](https://stocktwits.com/news-articles/markets/equity/cybersecurity-cloud-software-shine-in-a-mixed-2026-for-saas/cNdKOUHRaIv)\n\n## Industry 101: how US transmission returns are built, and what an \"adder\" is\nHigh-voltage transmission lines in the US are regulated by FERC, not by state commissions. FERC sets a **base return on equity** (ROE): the profit rate a utility may earn on the shareholders' share of the money tied up in its lines. It then allows **adders**, extra slices of return for behaviour it wants to encourage. Examples are joining a regional grid operator (the 0.5-point \"RTO adder\") or taking on risky new projects. The utility's annual transmission charge is then worked out by formula from its costs, its asset base and that total return. **Simple example (illustrative):** a utility has $10bn of transmission assets, half funded by shareholders. That's $5bn of equity. Half a percentage point on $5bn is $25m a year of extra profit, recovered from customers, before tax effects. That's why a state can save tens of millions by removing what sounds like a rounding error, and why utilities fight so hard to keep it.\n\n## Macro & SaaS pulse\n- **Fed minutes point to a hike:** minutes of the Fed's 8–9 December meeting showed nearly all officials saw inflation risks tilted upwards. Markets put the chance of a January rate *rise* at about 85%. The 10-year Treasury yield sits around 5.07% and the dollar index touched a 22-month high on Wednesday. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/)\n- **Sterling near a 20-month low:** the pound was around $1.27 last week after the Bank of England held at 4% (four of nine members voted to raise). That's a reminder to check how dollar strength affects 2027 plans. [VT Markets](https://www.vtmarkets.com/en-ca/live-updates/sterling-nears-20-month-low-as-us-data-bolster-fed-rate-rise-bets/)\n- **Nevada shelves its demand charge:** regulators delayed NV Energy's daily \"peak use\" charge until at least the next rate case in 2028, citing affordability and poor customer education. [Nevada Current](https://nevadacurrent.com/2026/12/30/utilities-regulators-delay-nvenergys-peak-demand-charge-until-2028-2/)\n- **Grid queues in Europe:** Orrön Energy accepted 4GW of German grid connection offers for data centres and batteries, with connection dates from 2030 to 2035. Its UK projects wait on grid offers the government paused on 18 December. [Trend & Ticker](https://trendandticker.com/news/markets/energy/2026-12-30/orron-energy-accepts-4-gw-german-grid-raises-capex)\n- **Water capex continues:** California approved new rates for California American Water from 1 January, supporting about $660m of investment from 2025 to 2028. [Securities.io](https://www.securities.io/california-american-water-details-new-rates-and-660-million-plan/)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Utility returns are being squeezed from several sides at once: bonuses removed, profit rates challenged, unplanned costs added. Ask for a 2027 sensitivity in which deals at utilities in PJM states slip by one quarter. Run it alongside a stronger-dollar case before the Fed meets on 26–27 January.\n2. **[Sales]** Talking point for sellers: \"From 2027, New Jersey utilities need state sign-off within 180 days for most new transmission projects. We help you build the evidence behind each one.\" Tag opportunities at utilities in states with similar laws (New Jersey, Maryland, Ohio).\n3. **[Marketing]** Campaign angle: *prove the project*. Short content on how utilities justify transmission and replacement projects to state reviewers, plus a piece on planning when retirement dates can be overridden (the coal orders). Keep it factual and politically neutral.\n4. **[Pricing/Deal desk]** Before 2027 renewals, prepare a view of how our pricing unit looks to a utility buyer: predictable, verifiable and defensible to a regulator. Test hybrid options (a committed platform fee plus a verifiable usage layer) rather than pure outcome pricing.\n\n## SaaS School: seat vs usage vs outcome-based pricing\n**What it is.** The \"unit\" a software company charges for. **Seat-based** means per named user. **Usage-based** means per unit consumed (assets analysed, transactions, compute). **Outcome-based** means per verified result. **Hybrid** combines a committed base fee with one of the others.\n\n**How it's calculated, in words.** Seat revenue = users × price per user. Usage revenue = units consumed × price per unit, often with a committed minimum. Outcome revenue = verified results × price per result. For ARR, only the *committed, recurring* part is clean. Usage above the commitment is usually tracked separately (sometimes as a run-rate) because it can go down as well as up.\n\n**Worked example (illustrative, fictional company \"Pylon Analytics\", which sells inspection software).**\n- *Seats:* a customer with 50 users at $2,000 each = **$100k ARR**, predictable but capped by headcount.\n- *Usage:* $1 per asset inspected. The customer inspects 80,000 assets = **$80k**, but it could be $60k next year if the inspection programme is cut.\n- *Outcome:* $500 per verified failure prevented. 150 verified = **$75k**, and arguments about what counts as \"prevented\".\n- *Hybrid:* a $60k committed platform fee plus $1 per asset above 50,000. At 80,000 assets that's $60k + $30k = **$90k**. ARR is $60k committed plus $30k of usage that's tracked separately.\n\n**What good looks like.** There's no single \"right\" model. Bain's review of around 200 price lists (June 2026, via Fortune) found that among vendors adding an AI meter, about 55% charge for outputs, 35% for effort and 10% for outcomes. Qualitatively, good means: (1) the unit grows with the value the customer gets; (2) the customer can budget for it; (3) both sides can verify it without arguing.\n\n**Why the CFO and board care, and common traps.** Pricing determines how predictable revenue is, how net revenue retention behaves and how investors value the business. Traps: counting expected usage as ARR; recognising usage revenue before it's consumed (it's recognised as used, not when billed); NRR swinging with customers' activity rather than satisfaction; outcome definitions written by the vendor and disputed later; and, in regulated industries, customers needing costs they can forecast and defend to their regulator.\n\n**Link to today's news.** Story 3 is this debate playing out across the industry. Story 1 shows why utility buyers value predictability: every pound or dollar they spend is open to challenge.\n\n## The wider world\n- **Business:** the FTSE 100 is ending a record year. It broke 11,000 for the first time in December, helped by takeovers and AI-related demand. Computacenter was the top performer (up about 70% by mid-December) and silver miner Fresnillo the worst (down about 33%). [City AM](https://cityam.com/the-winners-and-losers-behind-the-ftse-100s-record-year)\n- **Finance & markets:** despite a 2.6% drop on Wednesday to about $87 a barrel, after an unexpected rise in US crude stocks, Brent crude is on track for its biggest annual gain since 2021 (roughly 43%), driven by this year's Middle East war. [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/)\n- **Politics & world:** a US-brokered New Year ceasefire between Russia and Ukraine began at 11:01pm Kyiv time on 30 December and runs to the same time on 1 January. A further pause is planned for Orthodox Christmas (5–7 January). Ukraine reported a large Russian missile and drone attack in the hours before it began, and says earlier truces were broken. [Ukrinform](https://www.ukrinform.net/rubric-ato/4200474-second-ceasefire-period-to-take-effect-at-1101-pm-today-general-staff.html) · [Rio Times](https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-30-2026/)\n- **Good to know:** one of Smithsonian's top science stories of 2026 is a 59,000-year-old Neanderthal tooth from Siberia with a deliberately drilled hole, the oldest known evidence of dental treatment. [Smithsonian](https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/)\n\n## Sources\n- [NJ.com via Yahoo Finance: New Jersey RTO adder complaint](https://finance.yahoo.com/economy/policy/articles/ending-electric-utility-incentive-could-233447882.html)\n- [NJ Attorney General press release](https://www.njoag.gov/new-jersey-sues-pjm-electric-transmission-owners-to-end-incentive-payments-that-increase-customers-bills/)\n- [Utility Dive: New Jersey July 2026 laws](https://www.utilitydive.com/news/new-jersey-transmission-oversight-data-center-affordability-sherrill/824681/)\n- [Utility Dive: Sixth Circuit on RTO adder](https://utilitydive.com/news/appeals-court-ferc-roe-transmission-adder-aep-duke-firstenergy/737791)\n- [Ohio Consumers' Counsel](https://www.occ.ohio.gov/content/occ-us-supreme-court-victory-secures-445m-savings-ohio-consumers)\n- [Exelon utilities' answer, FERC EL26-87](https://opc.maryland.gov/Portals/0/Files/Publications/Others/20260805-5221_Exelon%20-%20RTO%20Adder%20Answer.pdf)\n- [NJ Governor: PJM governance complaint](https://nj.gov/governor/news/2026/approved/20261216b.shtml)\n- [The Next Web: DOE coal orders](https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe)\n- [Minnesota Reformer: Sherco order](https://minnesotareformer.com/2026/12/21/trump-administration-orders-xcel-to-keep-coal-plant-open/)\n- [DOE: Sherco order](https://www.energy.gov/node/4861989)\n- [Utility Dive: Indiana coal orders](https://www.utilitydive.com/news/doe-extends-emergency-operations-at-2-indiana-coal-plants/815511/)\n- [Fortune: AI agents and seat pricing](https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/)\n- [Tomasz Tunguz: half of software gained no value in 2026](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/)\n- [Motley Fool: 30 Dec market wrap](https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/)\n- [Stocktwits: SaaS in 2026](https://stocktwits.com/news-articles/markets/equity/cybersecurity-cloud-software-shine-in-a-mixed-2026-for-saas/cNdKOUHRaIv)\n- [Eurasia Business News: Fed minutes and markets](https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/)\n- [VT Markets: sterling](https://www.vtmarkets.com/en-ca/live-updates/sterling-nears-20-month-low-as-us-data-bolster-fed-rate-rise-bets/)\n- [Nevada Current: NV Energy demand charge](https://nevadacurrent.com/2026/12/30/utilities-regulators-delay-nvenergys-peak-demand-charge-until-2028-2/)\n- [Trend & Ticker: Orrön Energy](https://trendandticker.com/news/markets/energy/2026-12-30/orron-energy-accepts-4-gw-german-grid-raises-capex)\n- [Securities.io: California American Water](https://www.securities.io/california-american-water-details-new-rates-and-660-million-plan/)\n- [City AM: FTSE 100 year](https://cityam.com/the-winners-and-losers-behind-the-ftse-100s-record-year)\n- [Ukrinform: ceasefire](https://www.ukrinform.net/rubric-ato/4200474-second-ceasefire-period-to-take-effect-at-1101-pm-today-general-staff.html)\n- [Rio Times: Europe brief, 30 Dec](https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-30-2026/)\n- [Smithsonian: top science stories of 2026](https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/)\n\nHosts and guests are AI-generated characters.",
+ "dialogue": [
+  {
+   "speaker": "ANCHOR",
+   "text": "At one minute past midnight tonight, while most of us are watching fireworks, a new law quietly switches on in New Jersey. And it's already started a fight over half a percentage point."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Half a point that's worth up to sixty million dollars a year, according to the state. Not bad for a rounding error."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Happy New Year's Eve, and welcome to the AIP Morning Brief. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan, for the last episode of the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It hasn't. Priya, our regulation specialist, is here to unpick New Jersey's challenge to its utilities' profits. Later, Sofia, our enterprise software analyst, joins us on the slow decline of the software seat."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In between, Washington keeps six coal plants on standby. And SaaS School today is about pricing models: seats, usage and outcomes, and what each one does to your numbers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in New Jersey. Joining us is Priya. Good morning."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Morning, both. A regulatory complaint on New Year's Eve. Lovely."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what's happened?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "New Jersey's Attorney General and its utility regulator have filed a complaint with the Federal Energy Regulatory Commission, usually called FERC. It names PJM, the regional grid operator, and four companies that own high-voltage lines in the state. The biggest is Public Service Electric and Gas, known as PSE and G."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And they're complaining about what, exactly?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A bonus. FERC lets a utility add half a percentage point to its allowed profit rate if it voluntarily joins a regional grid operator. It's called the RTO adder, RTO standing for regional transmission organisation."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Before we go further, I need the basics. What's the difference between transmission and the rest of the grid, and why is it FERC and not the state?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Think of the grid as a road network. Transmission is the motorways: big high-voltage lines carrying power long distances, often across state borders. Distribution is the local roads into your street. In the US, the motorways are regulated federally, by FERC, and the local roads by each state's commission."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is why New Jersey has to go to Washington to change this. It can't just order it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Got it. So why does the state think the bonus should go?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because of that law switching on tonight. In July, New Jersey passed a law requiring its transmission owners to be members of PJM from the first of January. The state's argument is simple: the bonus rewards joining voluntarily, and from tomorrow it isn't voluntary. So no reason to pay it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds almost too neat."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's neat because it's been tested. Ohio also requires membership, and in January last year a federal appeals court ruled that FERC was wrong to let two Ohio utilities keep the bonus. The US Supreme Court then declined to hear the appeal. Ohio's consumer advocate reckons customers there save about four hundred and forty-five million dollars through twenty thirty-one."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And Maryland ran the same play in July."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, this is where I need the Industry 101. How is a utility's profit on power lines actually built, and how can half a point matter so much?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Start with the base. FERC sets a base return on equity, the profit rate a utility can earn on the money its shareholders have put into its lines. On top of that it allows adders, extra slices of return for behaviour it wants to encourage. Joining a grid operator is one, and taking on risky new projects is another."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the total profit rate is a base plus some optional extras."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Then each year the utility's transmission charge is worked out by formula from its costs, the size of its asset base and that total return. Now a simple, purely illustrative example. Say a utility has ten billion dollars of transmission lines, and half of that was funded by shareholders. That's five billion of equity. Half a percent of five billion is twenty-five million dollars a year of extra profit, every year, paid by customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So a rounding error to a regulator is twenty-five million to a utility."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Every year. When the law was signed, one trade publication estimated PSE and G alone could lose about forty million dollars a year of net income."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, will they fight?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "They already are, in Maryland. The Exelon utilities there argue that the state law is overridden by federal law, so a state can't effectively rewrite a federal rate. They also say their overall return, ten and a half per cent, is already about the middle of the reasonable range, so cutting it would make it too low."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's a decent argument, to be fair. The bonus has become part of what investors expect to earn."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back on that a little. Regulators are allowed to say the reason for a payment has gone away. And the courts have now agreed with them once."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. I'm not saying the utilities win. I'm saying a lower return isn't free. It feeds into how cheaply they can raise money for all the building they've promised."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's my newcomer question. Why does any of this matter to a company that sells planning software to utilities?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the bonus is only half the package. The July laws also give the state a new power over supplemental transmission projects: upgrades a utility decides on itself, rather than ones planned for the whole region."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And those are a big deal?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The governor's office says they made up fourteen point seven billion dollars, or seventy-nine per cent, of the transmission costs New Jersey customers paid between two thousand and eight and twenty twenty-five. From next year, most of them will need a state certificate, and the regulator has to decide within a hundred and eighty days."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the bit I'd underline. A hundred and eighty days to make your case, project by project. That's a utility that suddenly needs its investment evidence organised, ranked and ready to defend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the regulator isn't stopping the spending. It's paying a bit less for it and asking for more proof."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's my read, and I'd put this at high confidence. My base case is that FERC follows the Ohio precedent and the bonus goes. Returns at those utilities dip by around half a point, capital plans broadly hold, and the work of justifying projects goes up. That's roughly neutral for the volume of deals and mildly positive for win rates, if your pitch is evidence-based planning."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "The best case for planning vendors is that this kind of state review spreads. There are thirteen states in PJM, and the playbook is now cheap to copy. A coalition of thirteen states and Washington DC also filed a separate complaint this month asking for a formal say over PJM's decisions."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the worst case is that it ends up as a long legal fight over who's in charge, utilities protect earnings by trimming discretionary spend, which includes IT, and deals in those states slip a quarter. That one's illustrative, but it's the risk to watch."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's the signal to look for?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "FERC's ruling on Maryland's complaint, which is the template. Then the first projects through New Jersey's new state review."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in one line, for a finance team at a software company in this space?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities in the eastern US will have to justify every transmission project in more detail while earning slightly less on it. That's good for evidence-based planning, but it can squeeze budgets."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you, and happy New Year."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Happy New Year, both."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story two: a Minnesota coal unit that was supposed to close by tonight. It won't."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Sherco Unit 1, owned by Xcel Energy. Xcel agreed back in twenty fifteen to retire it by the end of twenty twenty-six."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "The US Department of Energy has now issued emergency orders keeping six coal plants in five states available this winter, including Sherco, two in Indiana, and plants in Colorado, Tennessee and Washington state. Each order lasts up to ninety days and can be renewed. The current ones run out in March."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What's the legal power here? It sounds unusual."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a nineteen thirty-five law, the Federal Power Act. One section lets the Energy Secretary order a plant to keep running in an emergency. It's been used repeatedly since May last year. The government points to winter reliability and fast-growing demand, and the Minnesota order mentions data centres specifically."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Who pays for keeping a plant open that was meant to close?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Customers, mostly, and often across a whole region. The first plant kept open this way, Consumers Energy's Campbell plant in Michigan, ran up about three hundred and three million dollars of net costs by September. Regulators approved spreading that across much of the Midwest."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a lot of money for a plant nobody planned to run."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And the legal ground is shifting. In September, a federal appeals court threw out the Campbell order, saying this power is for sudden emergencies and long-term planning belongs to the states. The Department disagrees, but says the new orders follow that ruling."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Do the owners even want this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Not all of them. CenterPoint has asked the Department not to renew its Indiana order, calling its own unit inefficient and increasingly unreliable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why should anyone in asset investment planning care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because retirement dates used to be fixed points in a utility's long-term plan, and now they can be overridden at short notice. That hits planning three ways. Old plants need maintenance money nobody budgeted for. Replacement projects, like batteries or solar, may be pushed back or reordered. And every unplanned dollar competes with grid upgrades for the same limited room on customers' bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it isn't one plan any more. It's several."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. The question becomes how quickly you can re-run the plan when Washington changes an assumption. I'd call this medium confidence for us. The base case is that orders roll over each winter and demand for scenario planning grows gradually. The best case is that utilities in affected states invest in tools that model a plant running two more years. The worst case, illustrative, is that unbudgeted running costs squeeze operating budgets and software purchases slip a quarter or two."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What to watch?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Renewal decisions before the March expiry dates, the court challenges, and PJM's outlook for summer twenty twenty-seven. It has already warned that controlled outages are possible."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And in plain terms for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When the government can override a utility's retirement plans, planning is about re-running scenarios quickly, not producing one perfect forecast. Expect that question in sales conversations, and some budget pressure in the affected states."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story leaves the power station for the software price list. Joining us is Sofia, our enterprise software and AI analyst. Morning, Sofia."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Morning. Happy to be the cheerful end of the show."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "As twenty twenty-six closes, the software scorecard is stark. One venture investor, Tomasz Tunguz, calculates that application software, the classic business apps, lost about three hundred and ninety-two billion dollars of value this year. That's down roughly thirty-six per cent. Security software more than doubled."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why have the apps fallen so hard?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Largely because of the seat. Most business software charges per user, per seat. If AI agents do work that people used to do, a customer might need fewer seats, so investors worry revenue shrinks even when the customer is happy."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what replaces the seat?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "A Fortune analysis this week lays out the options. Fin, the customer service AI that used to be called Intercom and now belongs to Salesforce, charges ninety-nine cents for every conversation its AI agent resolves. Zendesk lets customers pay per verified resolved issue. ServiceNow kept seats but says about half its net new business now comes from models that aren't priced per seat."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That sounds like progress. You pay for results."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "In theory. The catch is who decides what a result is. In some deals the vendor writes the definition and its own AI model marks the homework. A customer who gave up can look a lot like one who was helped."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is fine for a ninety-nine-cent support ticket. Try that with a utility that has to defend every cost to its regulator."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Exactly. And the market's already voting. Bain looked at about two hundred software price lists in June. Among companies that added an AI charge, about fifty-five per cent bill for outputs, like a document produced. About thirty-five per cent bill for effort, like computing time. Only about ten per cent bill for genuine outcomes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So outcome pricing gets the headlines, but it's the smallest group."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "By far. My view is that enterprise buyers will push for hybrids: a committed platform fee they can budget for, plus a usage layer they can check."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd go slightly further. I think the winners will compete on how verifiable their value is, not just how big it is. If a customer can audit your unit, you can charge more for it."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "I'm more cautious. Buyers will use this debate as leverage: \"seats are dead, so cut my seat price.\""
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's my worst case. Buyers push seat prices down before the new pricing units have proved themselves, and deal sizes shrink. That's illustrative, but real."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the base case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium confidence. Hybrid models spread at renewal time, not mid-contract. ARR gets a little harder to forecast, but net revenue retention benefits where usage grows. The best case is that vendors with clear, checkable value win real price rises. ServiceNow expects its AI bundles to lift prices by twenty to thirty per cent on average."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch, Sofia?"
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Fourth-quarter results from late January, and how many vendors start reporting usage or AI credits separately."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the plain line for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The pricing question for twenty twenty-seven renewals isn't seats or outcomes. It's what a utility customer can verify, budget for and defend to its regulator. Finance should be ready to model that."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sofia, thank you."
+  },
+  {
+   "speaker": "GUEST_TECH",
+   "text": "Pleasure. Happy New Year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before the takeaways. Jordan, the Fed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The minutes from the Federal Reserve's December meeting showed nearly all officials worried that inflation risks are tilted upwards. Markets now put the chance of a rate rise in January at about eighty-five per cent. The ten-year Treasury yield is around five per cent and the dollar hit a twenty-two-month high."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Sterling's been near a twenty-month low, around a dollar twenty-seven. In Nevada, regulators have shelved a controversial daily peak-use charge on household bills until at least twenty twenty-eight. And in California, new water rates from tomorrow support about six hundred and sixty million dollars of investment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, takeaways for the business. Jordan, start with finance and the CFO."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance: utility returns are being squeezed from several sides at once, with bonuses removed, profit rates challenged and unplanned costs added. Ask for a twenty twenty-seven sensitivity in which deals at utilities in the eastern grid states slip by one quarter, and run it alongside a stronger-dollar case before the Fed meets in late January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "On one page. Sales?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales, a talking point: \"From next year, New Jersey utilities need state sign-off within a hundred and eighty days for most new transmission projects. We help you build the evidence behind each one.\" And tag opportunities in states with similar laws: New Jersey, Maryland and Ohio."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marketing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For marketing, a campaign angle: prove the project. Short pieces on how utilities justify transmission and replacement projects to state reviewers, plus one on planning when retirement dates can be overridden."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Keeping it factual and politically neutral, given the coal story. And one for pricing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the pricing and deal desk team: before twenty twenty-seven renewals, look at our pricing unit through a utility buyer's eyes. Is it predictable, verifiable and defensible to a regulator? Test hybrid options rather than pure outcome pricing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us neatly to SaaS School. Today it's seat versus usage versus outcome pricing."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's about the unit a software company charges for. Seat-based means per named user. Usage-based means per unit consumed, like assets analysed or transactions processed. Outcome-based means per verified result. And hybrid is a committed base fee plus one of the others."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's make it concrete."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A fictional company, Pylon Analytics, sells inspection software. Under seats, a customer with fifty users at two thousand dollars each pays a hundred thousand dollars a year. Very predictable, but capped by how many people they employ."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And under usage?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Say a dollar per asset inspected. If the customer inspects eighty thousand assets, that's eighty thousand dollars. But if their inspection programme gets cut next year, it might be sixty thousand."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Outcome is, say, five hundred dollars per verified failure prevented. A hundred and fifty of those makes seventy-five thousand, plus a lot of arguments about what \"prevented\" means."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And hybrid?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A sixty thousand dollar committed platform fee, plus a dollar per asset above fifty thousand. At eighty thousand assets, that's sixty thousand plus thirty thousand, so ninety thousand in total."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's the finance question. How much of that ninety thousand is ARR?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "The clean answer is the sixty thousand committed. The thirty thousand of usage is real revenue, but it can go down as well as up, so most companies track it separately, sometimes as a run-rate. Counting expected usage as ARR is one of the classic traps."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are the others?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Booking usage revenue before it's consumed, when it should be recognised as used. Retention swinging with the customer's activity rather than their satisfaction. And outcome definitions one side wrote and the other later disputes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There's no single right model. Good means three things: the unit grows with the value the customer gets, the customer can budget for it, and both sides can check it without a row."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because pricing decides how predictable revenue is and how investors value the business. And regulated customers like utilities have to forecast and defend every cost, exactly as we heard in story one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, change of gear. Time to look up from the grid and see what else is going on in the world."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Go on."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Business first. The FTSE 100 is ending a record year. It broke eleven thousand for the first time in December, helped by takeovers and demand linked to AI. Computacenter was the top performer, up about seventy per cent, and the silver miner Fresnillo the worst, down about a third."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "An index known for oil and banks, led by an IT reseller. Says something about the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, oil fell more than two per cent on Wednesday to about eighty-seven dollars a barrel, after US crude stocks unexpectedly rose. But Brent is still on track for its biggest annual gain since twenty twenty-one, roughly forty-three per cent, largely because of this year's war in the Middle East."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is why energy keeps turning up in the Fed's inflation worries."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, a US-brokered New Year ceasefire between Russia and Ukraine began late on Wednesday, Kyiv time, and runs until late on New Year's Day, with another pause planned for Orthodox Christmas. Ukraine reported a large Russian attack in the hours before it started, and says earlier truces were broken."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the first test is simply whether it holds for the next forty-eight hours."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something lighter. One of the Smithsonian's top science stories of the year is a fifty-nine-thousand-year-old Neanderthal tooth from Siberia with a deliberately drilled hole. It's the oldest known evidence of dental treatment."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And still nobody looks forward to the dentist."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "On that note, that's our last episode of twenty twenty-six. Thanks to Priya and Sofia, and to everyone who's listened this year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Enjoy tonight. See you in twenty twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Happy New Year from both of us."
+  }
+ ]
+}
