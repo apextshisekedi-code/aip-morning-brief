@@ -1,0 +1,551 @@
+{
+ "date": "2027-01-01",
+ "title": "AIP Morning Brief — 1 Jan — Same budget, dearer kit",
+ "guests": [
+  "GUEST_MARKETS",
+  "GUEST_REG"
+ ],
+ "show_notes": "# AIP Morning Brief — Friday 1 January 2027\n\nGuests: Marcus (capital markets specialist), Priya (regulation specialist)\n\n**Top line:** From today, refined copper imported into the US carries a 15% tariff, doubling to 30% in January 2028. Copper is in nearly every cable and transformer a utility buys, so the same approved capital budget now buys less grid. That makes choosing the *right* projects matter more.\n\n*A quiet holiday news day, so today goes deeper on fewer items.*\n\n## Jargon buster\n- **Refined copper:** pure copper metal (cathodes, wire bars, billets) that factories turn into wire, cable and transformer windings. It's different from copper ore (rock from the mine) and scrap.\n- **Transformer:** equipment that steps electricity's voltage up or down so it can travel long distances and then be used safely. Large ones now take about three years to arrive.\n- **10-year Treasury yield:** the interest rate the US government pays to borrow for ten years. Most long-term borrowing, utilities' included, is priced off it.\n- **Rate design:** how a utility turns the total revenue its regulator allows into the prices on a bill (fixed, per-unit and demand charges).\n- **Demand charge:** a charge based on your *highest* burst of electricity use in a period, not the total you use.\n\n## Stories\n\n**1. A 15% US tariff on refined copper starts today, and grid kit gets dearer**\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 5 · Impact 4 = 4.5) · *Metrics touched: pipeline timing, deal size, win rate*\n\n**What happened and background.** On New Year's Eve the White House announced a 15% tariff on imported refined copper and some alloys (brass, bronze), starting 1 January 2027 and rising to **30% on 1 January 2028**. Ore, concentrates and scrap are exempt. Partners that strike trade deals by January 2028 may get the duty suspended or changed, and Commerce will propose widening the list of covered products \"in the coming weeks\". New York copper futures jumped as much as **18%** after the announcement. The US produces only about half the refined copper it uses (850,000 tonnes in 2025) and has just two primary smelters, so it imports the rest, mostly from Chile (~40% of October imports) and the DR Congo (~31%). Since August 2025 a 50% tariff has applied to copper *in semi-finished products* such as pipe and wire, but the raw metal was spared until now. Traders stockpiled ahead of the move: CRU estimates US inventories at about **1.7 million tonnes**, roughly a year's consumption. This lands on an already stretched equipment market. Carnegie Endowment research (8 Dec) found US-made transformer prices up **87%** from early 2021 to July 2026, lead times for large power transformers up from under a year to about three, and the US importing ~80% of its large power transformers.\n\n**Why it matters (opinion).** A utility's spending plan is usually approved by its regulator as a budget. When each transformer or kilometre of cable costs more, that budget buys less. Utilities can ask for more money (hard, given bill pressure), build less, or choose more carefully. All three make the *ranking* of projects more valuable, which is what asset investment planning does. Second-order: US wire and cable makers now pay more for their raw input, so \"buy domestic\" isn't a cheap escape. The stockpile softens 2027, but the 2028 doubling coincides with when many of today's projects will buy equipment. Expect utilities to re-cost 2027–28 plans on Q4 earnings calls, and regulators to question whether all planned projects still make sense.\n\n- **Base:** US utilities keep headline capex plans but reprioritise within them. Demand for planning tools holds up, with some deals slipping a quarter while budgets are redone.\n- **Best:** \"Same budget, dearer kit\" becomes a reason to buy now. Higher cost per asset raises the value of deferring the wrong project, which helps win rate and deal size.\n- **Worst:** Utilities freeze discretionary spending while they re-cost, and software gets treated as discretionary. Pipeline timing slips one to two quarters (illustrative).\n\n**What to watch:** Commerce's proposed expansion of covered products (weeks); any trade deals that suspend the duty; US utility Q4 earnings calls (late Jan–Feb) for re-costed capex plans; the Fed's next move (story 2).\n\n**What this means for us:** expect US customers to re-cost their capital plans this quarter, which can slow some deals but strengthens the case for software that helps decide what to build when every asset costs more.\n\nSources: [Yahoo Finance/Washington Post](https://finance.yahoo.com/economy/policy/articles/trump-slaps-15-tariff-copper-145619263.html) · [Reuters via BOE Report](https://boereport.com/2026/12/31/what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1) · [Carnegie Endowment](https://carnegieendowment.org/research/2026/12/transformer-shortage-demand-electricity-power-renewable)\n\n**2. Dearer money into 2027: the US 10-year ends the year above 5% for the first time since 2001, and oil jumps on Iran fears**\n**Confidence: HIGH** (Reliability 4 · Scope 4 · Time sensitivity 4 · Impact 3 = 3.75) · *Metrics touched: pipeline timing, sales cycle, valuation, FX-reported growth*\n\n**What happened and background.** The US 10-year Treasury yield settled at about **5.20%** on 31 December, up roughly one percentage point over 2026. It's the first year-end above 5% since 2001. On the same day Brent crude jumped about **7% to ~$90** (up ~48% for the year) after the New York Times and Axios reported that President Trump is \"seriously weighing\" new strikes on Iran. The war that began in late February took oil from ~$72 to over $120 at its April peak, and tankers around the Strait of Hormuz are still being hit. The Fed raised rates to 4.00–4.25% on 9 December, and markets price a high chance (over 80%) of another rise at its **26–27 January** meeting. The Bank of England held at 4% by 5–4 on 17 December (four wanted a rise). Its next decision is **4 February** and the minutes say a rise \"as soon as February is possible\". The dollar ended at a 22-month high, and sterling fell about 5.5% in 2026. US stocks fell on the last day (S&P 500 −0.9%) but the S&P still finished 2026 up about 6%.\n\n**Why it matters (opinion).** Utilities build 40-year assets with long-term debt and equity, so the 10-year rate is the floor their borrowing is priced from. They then ask regulators for higher allowed returns, and regulators under bill pressure resist. Money gets dearer for the utility faster than the regulator makes up for it. Combined with story 1, utilities start 2027 facing dearer equipment *and* dearer money. For software companies, higher long-term rates weigh on valuations (future profits are worth less today), and currency swings distort reported growth for anyone who reports in one currency and sells in another.\n\n- **Base:** one more Fed rise (and possibly a BoE rise) and long rates near 5%. Utilities keep spending but argue harder for returns, and approval cycles lengthen.\n- **Best:** Iran de-escalation pulls oil and yields back by spring, and buying conditions ease.\n- **Worst:** new strikes push oil back above $100, and utilities and regulators delay anything that can wait. Deal slippage and pressure on software multiples.\n\n**What to watch:** any US decision on Iran and shipping in the Strait of Hormuz; the US December jobs report (expected next week); the Fed (27 January); the BoE (4 February).\n\n**What this means for us:** dearer money makes utilities more cautious and pickier about every investment, so plan for longer approval cycles and show the board growth in constant currency as well as reported.\n\nSources: [Investrade market review 31 Dec](https://investrade.com/market-review-december-31-2026/) · [Quartz](https://qz.com/treasury-10-year-yield-end-2026-above-5-123126) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/) · [Admiral Markets/Reuters on GBP and BoE](https://admiralmarkets.com/analytics/traders-blog/gbp-usd-2026-low-pound-worst-year-since-2022)\n\n**3. Bill day politics: Nevada shelves a demand charge until 2028, and Arizona's rise lands amid a push to reconsider**\n**Confidence: MEDIUM** (Reliability 5 · Scope 3 · Time sensitivity 3 · Impact 2 = 3.25) · *Metrics touched: pipeline timing, sales cycle length, deal scope*\n\n**What happened and background.** On 29 December Nevada's Public Utilities Commission voted to delay NV Energy's daily demand charge (billing homes on their highest 15-minute period of use each day) until at least NV Energy's next general rate case, expected in late 2028. The charge was approved in 2025, pushed from April 2026 to today, and then suspended by the company to July 2027 after Governor-elect Aaron Ford urged lawmakers to ban it. Regulators cited low-income and affordability impacts, called NV Energy's customer education \"beyond disappointing\", and ordered more data collection. Meanwhile Arizona Public Service's rise takes effect today: about 9% more revenue and just under 10% on residential bills (about $20 a month), approved 3–2 on 17 December. One commissioner who voted yes has asked to reconsider, and two newly elected commissioners join in January, replacing two who lost re-election. Whether to reopen is the chair's call. (We covered the APS decision on 26 December. The new points are the start date and the change in commission membership.)\n\n**Why it matters (opinion).** Rate design decides which investments pay back. A demand charge gives customers a reason to shave their peaks, which can reduce the need for new wires and transformers. Without it, the utility must plan for whatever peak arrives. More broadly, affordability is now driving elected officials to revisit \"settled\" decisions, which makes utility revenue, and therefore spending plans, less predictable. Second-order: utilities will want more scenarios in their plans and more evidence for regulators. That helps planning software but stretches decision cycles.\n\n- **Base:** messier, slower rate decisions in election-affected states. More demand for scenario planning, longer sales cycles.\n- **Best:** regulators require evidence of each investment's affordability impact, and planning tools become the evidence.\n- **Worst:** political reversals freeze spending decisions until new commissioners settle in, and deals in those states slip.\n\n**What to watch:** whether Arizona's chair schedules reconsideration at a January open meeting; Nevada's 2027 legislative session (from February) and any demand-charge ban.\n\n**What this means for us:** when politics can reopen a utility's rates, its spending plans become less predictable, so weight forecast deals with US utilities in election-affected states more cautiously.\n\nSources: [Nevada Current](https://nevadacurrent.com/2026/12/30/utilities-regulators-delay-nvenergys-peak-demand-charge-until-2028-2/) · [MLQ](https://mlq.ai/news/arizona-public-service-9-rate-hike-starts-jan-1-amid-review-push/) · [AZFamily](https://www.azfamily.com/2026/12/22/commissioner-seeks-reopen-aps-rate-case-after-increase-approved/)\n\n## Industry 101: rate design, or how a utility bill is built\nA regulator first decides how much money a utility may collect in a year (its revenue requirement). Rate design is the next step: turning that total into prices. There are three building blocks. A **fixed charge** is a set amount per day or month just for being connected, like line rental. A **volumetric charge** is a price per kilowatt-hour used, the part most people know. A **demand charge** is based on your highest burst of use. Why charge for peaks? Because the grid is built for its busiest moment. Two homes might each use 30 kWh a day. One spreads it out. The other runs the oven, air-con and dryer and charges a car all at 6pm. The second needs a bigger wire and transformer behind it. A demand charge makes the peaky home pay for that. Economists like it because it reflects costs. Customers often dislike it because they can't see their peak. For planners it matters because the design changes customer behaviour, which changes how much grid must be built.\n\n## Macro & SaaS pulse\n- **Software spend:** Gartner expects worldwide software spending to grow 14.6% to $1.68tn in 2027, with price increases doing much of the work, not just more volume. [SaaStr on Gartner](https://saastr.com/gartner-sees-software-growing-14-6-to-1-68-trillion-in-2027-models-at-117-ai-app-platforms-at-39-and-price-increases-doing-a-lot-of-the-work) · [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion)\n- **Making big users pay:** FERC approved (18 Dec) American Transmission Co.'s \"minimum transmission charge\" and termination fee for Microsoft's Wisconsin data-centre campus, which is expected to need $138m of grid work in 2027 alone. Microsoft can still seek rehearing. [Wisconsin Watch](https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades/)\n- **Stocks' year:** the S&P 500 rose about 6% in 2026 despite four straight monthly declines from September, its longest losing run since 2011. [TechFlow](https://techflowpost.com/en-US/newsletter/151971/us-stocks-2026-three-major-indexes-worst-year-since-2022)\n- **UK diary:** the BoE decides on 4 February. Markets see a real chance of a rise. [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/gbp-usd-2026-low-pound-worst-year-since-2022)\n\n## Takeaways for the business\n1. **[CFO/Finance]** US utility budgets will be re-costed for copper and equipment this quarter, and the dollar is at a 22-month high. *Ask:* a short list of forecast US deals that depend on capex budgets likely to be reworked, with a cautious-case close date, plus a currency sensitivity showing constant-currency vs reported ARR growth, by end of January.\n2. **[Sales]** *Talking point:* \"Same budget, dearer kit. When every transformer and cable costs more, getting the ranking right is worth more.\" Lead with the value of deferring or resequencing the wrong projects, and ask prospects whether their 2027–28 plan has been re-costed yet.\n3. **[Marketing]** *Campaign angle:* a January piece or webinar on re-planning capital under cost shocks (tariffs, equipment inflation, dearer debt), with a simple worked example of reprioritising a fixed budget.\n4. **[Pricing/Deal desk]** With money dearer, expect more requests for ramped deals and longer payment terms. Agree guardrails (maximum ramp, minimum year-one value, payment terms) now rather than deal by deal.\n5. **[Customer Success]** Customers facing bill fights (e.g. Arizona, Nevada) will need evidence for regulators. Offer scenario reviews that show what each investment does for reliability and affordability.\n\n## SaaS School: cohort analysis\n**What it is.** A *cohort* is a group of customers who started in the same period (usually a quarter or year). Cohort analysis tracks each group separately over time instead of blending everyone into one average.\n\n**How it's calculated.** Take the recurring revenue a cohort had when it started. Each later period, measure what *that same group* pays now, including expansion, downsell and churn, and divide by the starting figure. That's the cohort's net revenue retention over time. Do the same with customer counts for logo retention.\n\n**Worked example (illustrative, fictional company \"Gridwise\").** The 2024 cohort starts with $10m ARR. After one year it pays $11m (110%), after two years $12m (120%). The 2025 cohort also starts at $10m but after one year pays $9m (90%). Blended together, the two cohorts look flat to slightly up. Split out, you can see the 2025 customers are shrinking, a sign of a problem with who was sold to, how they were onboarded, or product fit.\n\n**What good looks like.** Described qualitatively (no sourced benchmark used here): in enterprise SaaS, healthy cohort lines rise over time (expansion outweighs churn), and newer cohorts perform at least as well as older ones. A \"staircase\" where each new cohort starts lower or declines faster is a warning sign.\n\n**Why the CFO and board care, and common traps.** Lifetime value, forecasting and valuation all rest on how customers behave after signing, and cohort charts are hard to dress up, so investors ask for them. Traps: (1) small cohorts, where one large customer swings the line; (2) ramped deals, where \"growth\" was contracted at signing, not earned, so flag or strip them out; (3) mixing currencies, so exchange-rate moves masquerade as expansion or churn; (4) ARR vs recognised revenue, so be consistent about which you track.\n\n**Link to today.** The 2026 cohort closed last night, and today's dollar story is a reminder to build cohort charts in constant currency.\n\n## The wider world\n- **Business:** Palo Alto Networks shares rose about 184% in 2026 after around ten acquisitions, including CyberArk (~$25bn). That's proof the software sell-off wasn't universal: cybersecurity boomed. [Calcalist](https://www.calcalistech.com/ctechnews/article/3wkx66q03)\n- **Finance & markets:** gold ends 2026 down roughly 16–17% and more than a third below its January record of about $5,595 an ounce, a reminder that \"safe havens\" can fall a long way. [Investrade](https://investrade.com/market-review-december-31-2026/)\n- **Politics & world:** a US-brokered New Year ceasefire between Russia and Ukraine runs from 31 December to 2 January. Each side accuses the other of violations (Ukraine reports thousands, Russia hundreds). The two sides swapped 700 prisoners of war, mediated by the US and UAE, with another exchange agreed in principle for 7 January and a further pause planned for Orthodox Christmas (6–8 January). [ABC News (Australia)](https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294)\n- **Good to know:** the best-performing S&P 500 stock of 2026 was Moderna, up about 765%, after positive late-stage results for an experimental cancer vaccine used with an immunotherapy from Merck. [TechFlow](https://techflowpost.com/en-US/newsletter/151971/us-stocks-2026-three-major-indexes-worst-year-since-2022)\n\n## Sources\n- [Yahoo Finance/Washington Post — 15% copper tariff](https://finance.yahoo.com/economy/policy/articles/trump-slaps-15-tariff-copper-145619263.html)\n- [Reuters via BOE Report — what the copper tariffs cover](https://boereport.com/2026/12/31/what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/)\n- [Bloomberg — Trump jolts metal markets](https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1)\n- [Carnegie Endowment — the transformer shortage](https://carnegieendowment.org/research/2026/12/transformer-shortage-demand-electricity-power-renewable)\n- [Investrade — market review 31 Dec 2026](https://investrade.com/market-review-december-31-2026/)\n- [Quartz — 10-year yield ends 2026 above 5%](https://qz.com/treasury-10-year-yield-end-2026-above-5-123126)\n- [Al Jazeera — oil spikes on Iran strike reports](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran)\n- [Motley Fool — markets 31 Dec](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/)\n- [Admiral Markets — GBP/USD and BoE outlook](https://admiralmarkets.com/analytics/traders-blog/gbp-usd-2026-low-pound-worst-year-since-2022)\n- [Nevada Current — demand charge delayed to 2028](https://nevadacurrent.com/2026/12/30/utilities-regulators-delay-nvenergys-peak-demand-charge-until-2028-2/)\n- [MLQ — APS rise starts 1 Jan amid review push](https://mlq.ai/news/arizona-public-service-9-rate-hike-starts-jan-1-amid-review-push/)\n- [AZFamily — commissioner seeks to reopen APS case](https://www.azfamily.com/2026/12/22/commissioner-seeks-reopen-aps-rate-case-after-increase-approved/)\n- [Wisconsin Watch — FERC approves Microsoft data-centre billing](https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades/)\n- [SaaStr on Gartner 2027 software forecast](https://saastr.com/gartner-sees-software-growing-14-6-to-1-68-trillion-in-2027-models-at-117-ai-app-platforms-at-39-and-price-increases-doing-a-lot-of-the-work)\n- [Calcalist — Palo Alto's 2026](https://www.calcalistech.com/ctechnews/article/3wkx66q03)\n- [TechFlow — US stocks close out 2026](https://techflowpost.com/en-US/newsletter/151971/us-stocks-2026-three-major-indexes-worst-year-since-2022)\n- [ABC News — Russia-Ukraine truce and POW swap](https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294)\n\n*Hosts and guests are AI-generated characters.*",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Most people start the year with a resolution. America's electricity grid starts it with a fifteen per cent tax on copper."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Happy New Year to you too, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Sorry. Happy New Year. But it did kick in at five past midnight, London time, so it felt rude not to mention it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's the first of January, this is the AIP Morning Brief, and I'm Maya. Jordan is our strategist, and I suspect he spent last night reading tariff documents."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Only until the fireworks. I do have some standards."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's the shape of the morning. From today, refined copper coming into the United States carries a fifteen per cent tariff, and that doubles to thirty per cent next year. Copper is in almost every cable and transformer a utility buys."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our capital markets specialist Marcus joins us for that, and stays for story two: America's long-term borrowing rate ended the year above five per cent for the first time since two thousand and one, with oil jumping on fresh Iran fears."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Then our regulation specialist Priya, on why Nevada has shelved a new way of charging for electricity."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And SaaS School is cohort analysis. Fitting, on the day a year's customers become a finished class. Let's start with copper."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, what happened. On New Year's Eve the White House announced a fifteen per cent tariff on imports of refined copper, starting this morning. That's the pure metal factories turn into wire, plus alloys like brass and bronze. Copper ore and scrap are exempt."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it rises to thirty per cent on the first of January twenty twenty-eight. Markets weren't ready for it. New York copper futures jumped as much as eighteen per cent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Joining us is Marcus, our capital markets specialist. Marcus, happy New Year. Start with the basics. Why does copper matter so much to the grid?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Happy New Year. Copper is the metal electricity travels through. Cables, wiring, the windings inside every transformer. Build grid, and you're buying copper, directly or inside the equipment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And America can't simply make its own?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It makes about half of what it uses. There are only two primary copper smelters in the whole country. The rest is imported, mostly from Chile and, increasingly, the Democratic Republic of Congo."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on, though. Wasn't there already a copper tariff? I'm sure we've mentioned one before."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "There was, and that's the key detail. Since August twenty twenty-five there's been a fifty per cent tariff on copper inside semi-finished products, things like pipe and wire. But the raw refined metal was spared. That's what changed overnight."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which closes the obvious escape route. If imported cable is taxed, you make cable at home. Now the metal you make it from is taxed too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why now? How did we get here?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Traders saw it coming and shipped huge amounts of copper into American warehouses. The consultancy CRU reckons the US now holds about one point seven million tonnes of refined copper. Roughly a year's consumption."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So there's a cushion. Prices on the ground don't jump overnight?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Not everywhere, no. The stockpile softens the first year. But manufacturers quote from forward prices, and those moved immediately. And the doubling lands in twenty twenty-eight, just when many of today's grid projects order their equipment."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Here's my newcomer question, then. Why does a tariff on a metal matter to a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because of how a utility's budget works. Its regulator approves a spending plan, usually a total over several years. If every transformer and every kilometre of cable costs more, that approved total buys less grid."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So they spend more, or they build less."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Or they choose more carefully. Asking the regulator for more is very hard with bills where they are. So choosing better matters, and that is exactly what asset investment planning software does. It ranks projects by value and risk, so when money buys less, you cut the right things and not the wrong ones."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And I'd add that this lands on a market that was already stretched. A Carnegie Endowment paper last month found the price of American-made transformers rose eighty-seven per cent between early twenty twenty-one and last July."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Eighty-seven per cent."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "And lead times for the big ones, the large power transformers, went from under a year to about three years. America imports around four in five of those. So a tariff on copper adds cost to something that's already scarce, slow and expensive."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, where do you land?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the fact and the direction. Grid equipment gets dearer, and that pressure lands on utility capital plans in twenty twenty-seven and twenty twenty-eight. My base case is that American utilities keep their headline spending plans, because demand from data centres and electrification isn't going anywhere, but they reprioritise inside them. Supportive for planning tools, with some deals taking a quarter longer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Best case, \"same budget, dearer kit\" becomes the reason to buy now rather than later. If each asset costs more, the value of not building the wrong one goes up."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Worst case, utilities freeze discretionary spending while they re-cost everything, and software gets lumped in with the discretionary pile. Deals slip one or two quarters. That's an illustrative range, not a forecast."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Can I push back on the base case a bit? I'm not convinced the headline plans hold everywhere. Regulators are already fighting over affordability. Some will look at higher costs and simply tell utilities to do less."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. Though doing less still means deciding what not to do. It's the same conversation, just a more painful one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What are we watching?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two things. The Commerce Department says it'll propose widening the list of covered products in the coming weeks. If finished cable or transformer parts get pulled in, that's a much bigger shock. And trade deals. Countries that strike agreements before January twenty twenty-eight can get the duty suspended or changed."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And on the utility side, the fourth-quarter earnings calls from late January. That's where we'll see the first capital plans re-costed with the tariff in them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So for a finance team at a software company selling into utilities, what does this mean?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Expect American customers to re-cost their capital plans this quarter. That can slow some deals, but it strengthens the case for software that helps them decide what to build when every asset costs more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, stay with us, because story two is the price of money. On New Year's Eve, the ten-year US Treasury yield, the rate the American government pays to borrow for ten years, finished the year above five per cent."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "About five point two per cent, up roughly a full percentage point over the year. First year-end above five since two thousand and one. And the last day's jump came partly from oil. Brent crude rose about seven per cent to around ninety dollars a barrel, after reports that President Trump is seriously weighing new strikes on Iran."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Remind us of the backdrop."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The US and Israel went to war with Iran in late February. Oil went from about seventy-two dollars to over a hundred and twenty at its April peak. Brent ends the year up nearly half."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the central banks?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The Federal Reserve raised rates in December and markets think another rise is likely at its meeting on the twenty-sixth and twenty-seventh of January. The Bank of England held at four per cent in December, but only by five votes to four. Its next decision is the fourth of February, and the minutes say a rise then is possible."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does a ten-year government bond matter to a utility in, say, Ohio?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities are enormous borrowers. They build things that last forty years and pay for them with long-term debt and shareholders' money. The government's ten-year rate is the floor that every utility's borrowing is priced from. When it goes up, the financing cost of every new substation goes up with it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "But doesn't the regulator just let them pass that on?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Eventually, and that's the tension. Utilities ask for higher allowed returns. Regulators, facing angry bill-payers, push back. So money gets dearer for the utility faster than the regulator makes up for it."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which is a squeeze. Dearer copper and dearer money, on the same day."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for software companies themselves?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Two channels. First, valuations. Software companies are valued on profits far in the future, and higher long-term rates make those future profits worth less today. Second, currencies. The dollar ended at a twenty-two month high, and sterling fell about five and a half per cent over the year."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's finance-team territory. If you report in one currency and sell in another, currency moves can flatter or hide growth. You want constant-currency numbers next to the reported ones, so the board sees the real trend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence and scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence that money stays dear through the first quarter. Base case, the Fed nudges up once more, the Bank of England possibly too, and long rates sit around five. Utilities argue harder for returns, and approvals take longer. Best case, a de-escalation with Iran pulls oil and yields back by spring. Worst case, new strikes send oil back above a hundred, and utilities and regulators delay anything that can be delayed."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd put more weight on that worst case than Jordan does, honestly. Oil trades on headlines, and there's a lot of headline risk this month."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Let's compare notes in February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Any decision on Iran and shipping through the Strait of Hormuz. The American jobs report for December, expected next week. Then the Fed on the twenty-seventh of January and the Bank of England on the fourth of February."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the line for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Dearer money makes utilities more cautious and pickier about every investment, so plan for longer approval cycles, and show the board growth in constant currency as well as reported."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you, and happy New Year."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Thanks both. Happy New Year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Story three is about electricity bills, and how they're actually built. Joining us is Priya, our regulation specialist. Happy New Year, Priya."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Happy New Year, Maya."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, Nevada. On Tuesday the state's utility regulator voted to delay a new daily demand charge for the utility NV Energy until at least twenty twenty-eight. It was supposed to start today."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It was approved in twenty twenty-five and delayed more than once. Nevada's governor-elect, Aaron Ford, urged lawmakers to ban it outright. Now the regulator has pushed it to the company's next full rate review, saying it needs to study the effect on low-income customers."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "I have to stop you there. What actually is a demand charge?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Good moment for some basics. This is all part of what's called rate design. The regulator decides how much a utility can collect in a year. Rate design turns that total into the prices on your bill. There are three building blocks."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Go on."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "First, a fixed charge. A set amount per day or month just for being connected, a bit like line rental. Second, a volumetric charge. A price for each unit of electricity you use, each kilowatt-hour. That's the part everyone knows. And third, a demand charge, which is based on your highest burst of use rather than your total."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why would you charge for the highest burst?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the grid is built for the busiest moment, not the average one. Picture two homes that use exactly the same amount of electricity in a day. One spreads it out. The other runs the oven, the air conditioning and the tumble dryer, and charges the car, all at six in the evening. The second home needs a bigger cable and a bigger transformer behind it. A demand charge makes that home pay for the extra capacity."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And in Nevada's version, it was your single highest fifteen-minute spell each day."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. Economists like demand charges because they match how the grid's costs actually arise. Customers often hate them, because you can't see your peak. Nevada's regulators called the company's customer education \"beyond disappointing\"."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And Arizona's in a similar spot."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Arizona Public Service's increase lands today. Roughly nine per cent more revenue, and just under ten per cent on a typical home bill. One commissioner who voted for it has asked to reconsider, and two newly elected commissioners join this month, replacing two who lost their seats. Whether it's reopened is up to the chair."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So why does the way a bill is built matter to a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because rate design decides which investments pay back. If customers pay for their peaks, they have a reason to shave them, and the utility might need fewer new transformers. Take that signal away, as Nevada just has, and the utility has to plan for whatever peak turns up. That changes which projects rise to the top of the list."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And there's a wider lesson. Affordability is now electoral politics. Newly elected officials are reshaping decisions that were meant to be settled, and that makes a utility's income, and so its spending plans, harder to predict."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'd call this medium confidence as a signal. It's two states. But it fits a pattern we've seen all month."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd go further. I think twenty twenty-seven is the year affordability beats cost-based pricing in most states with elections coming up."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Maybe. But utilities still have to build for the peak, whoever ends up paying for it. The investment need doesn't disappear because the bill looks different."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Scenarios, Jordan?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Base case, rate decisions get messier and slower in election-affected states. Utilities want more scenarios in their plans, which helps planning software but stretches sales cycles. Best case, regulators start demanding evidence of what each investment does for affordability, and planning tools become that evidence. Worst case, political reversals freeze spending decisions until the new commissioners settle in."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What do we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Whether Arizona's chair puts reconsideration on a January agenda. And Nevada's legislative session, which starts in February, to see whether lawmakers ban demand charges altogether."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "When politics can reopen a utility's rates, its spending plans get less predictable, so weight forecast deals with utilities in those states a little more cautiously."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, both. Happy New Year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before the takeaways. Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Gartner expects worldwide software spending to grow about fourteen point six per cent in twenty twenty-seven, with price increases doing a lot of the work. That's a warning for anyone assuming growth comes from volume."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In Wisconsin, the federal regulator approved a minimum charge and an exit fee for Microsoft's data-centre campus, so it pays for the grid it asked for even if it uses less."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right. Takeaways for the business. Jordan, you lead."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For finance and the CFO: American utility budgets are about to be re-costed for copper and equipment. Pull together a short list of forecast deals that depend on those budgets, with a cautious-case close date. And add a currency sensitivity showing constant-currency growth next to reported."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For sales, the talking point is \"same budget, dearer kit\". When every transformer and cable costs more, getting the ranking right is worth more. Ask prospects whether their plan has been re-costed yet."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "For marketing, that's a ready-made campaign. A January webinar on re-planning capital under cost shocks, with one simple worked example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "For the pricing and deal desk: with money dearer, expect more requests for ramped deals and longer payment terms. Agree the guardrails now, rather than arguing them out deal by deal."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for customer success: customers facing bill fights, like in Arizona and Nevada, will need evidence for their regulators. Offer scenario reviews that show what each investment does for reliability and for bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time for SaaS School. Today, cohort analysis. Jordan, start me simple."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A cohort is a group of customers who started in the same period, usually the same quarter or year. Cohort analysis tracks each group separately over time, instead of blending everyone into one average."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why not just look at the whole customer base? It's simpler."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because averages hide things. If newer customers are leaving faster than older ones, the total can still look fine, because the older ones are loyal and growing."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How do you actually calculate it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take the recurring revenue a cohort had when it started. Then, each year, measure what that same group of customers pays now, including upgrades, downgrades and anyone who's left. Divide today's figure by the starting one. That's the cohort's net revenue retention over time. You can do the same thing counting customers rather than revenue."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Give me an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company called Gridwise. Its twenty twenty-four cohort starts with ten million dollars of annual recurring revenue. A year later, that same group pays eleven million. After two years, twelve million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So that group's growing nicely."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Now its twenty twenty-five cohort. Also starts at ten million. But a year later it pays nine million."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the newer group shrank. And if I only looked at the total..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...you'd see one cohort's gains cancel the other's losses, and think everything was fine. Split out, you see a problem with who was sold to in twenty twenty-five, or how they were onboarded."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "In enterprise SaaS, good is cohort lines that rise over time, because upgrades outweigh losses. And newer cohorts should look at least as good as older ones. If each new line starts lower or falls faster, that's a warning sign."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because lifetime value, forecasting and valuation all rest on how customers behave after they sign. And cohort charts are hard to dress up, which is exactly why boards and investors ask for them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Three big ones. Small cohorts, where one large customer swings the whole line. Ramped deals, where the growth was agreed at signing, not earned later, so flag those or strip them out. And mixing currencies, so exchange-rate moves pretend to be expansion or churn."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which brings us back to the dollar. And the twenty twenty-six cohort closed last night."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So today's a good day to draw the chart. In constant currency."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Right, let's lift our heads from the spreadsheets. First day of the year, so here's what else is going on in the world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business, Palo Alto Networks shares rose about a hundred and eighty-four per cent in twenty twenty-six, after around ten acquisitions, including CyberArk for about twenty-five billion dollars."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So the software sell-off wasn't universal. Security had a great year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets, gold had a strange year. It hit a record of about five thousand six hundred dollars an ounce in January, then fell around sixteen per cent over the year. It ends more than a third below that peak."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "So much for safe havens."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news, a US-brokered New Year ceasefire between Russia and Ukraine runs until the second of January. Each side accuses the other of violations, but they did exchange seven hundred prisoners of war, mediated by the United States and the United Arab Emirates. Another swap is agreed in principle for the seventh."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And a further pause is planned for Orthodox Christmas, from the sixth to the eighth of January."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something good to know. The best-performing stock in the S&P 500 last year was Moderna, up about seven hundred and sixty-five per cent, after promising late-stage trial results for an experimental cancer vaccine, used alongside an immunotherapy from Merck."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "From pandemic star, to fallen star, to top of the table."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the first brief of twenty twenty-seven. Thanks to Marcus and Priya for joining us on a bank holiday."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And thanks to you for listening. Whatever your resolution is, I hope it's cheaper than copper."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "See you tomorrow."
+  }
+ ]
+}
