@@ -1,0 +1,575 @@
+{
+ "date": "2027-01-02",
+ "title": "AIP Morning Brief — 2 Jan — The customer who might not turn up",
+ "guests": [
+  "GUEST_REG",
+  "GUEST_MARKETS"
+ ],
+ "show_notes": "# AIP Morning Brief — Saturday 2 January 2027\n\nGuests: Priya (regulation specialist), Marcus (capital markets specialist)\n\n**Top line:** On her first day in office, New Mexico's new governor ordered state agencies to pause new large data centres (over 20 megawatts) until lawmakers set rules on water, power and community protections. Texas, Ohio and Georgia change hands this month too, so the electricity demand forecasts behind many US utility building plans are about to get harder to trust, and harder to defend.\n\n## Jargon buster\n- **Load forecast:** a utility's prediction of how much electricity its customers will use in future years, and how high the peak will be. Most grid building plans start from it.\n- **Large load:** a single very big customer, such as a data centre, that needs tens or hundreds of megawatts. New Mexico's threshold is 20 megawatts; Texas's grid rules start at 75.\n- **Megawatt (MW) / gigawatt (GW):** units of power (how much electricity is drawn at one moment). 1 GW = 1,000 MW, roughly the output of a large power station.\n- **10-year Treasury yield:** the interest rate the US government pays to borrow for ten years. Most long-term borrowing, utilities' included, is priced off it.\n- **Continuation vehicle:** a new fund that a private-equity firm sets up to buy a company from its own older fund, so it can keep owning it (and pay out the older fund's investors) without selling to an outsider.\n\n## Stories\n\n### 1. Data-centre pauses move from campaign promise to executive order\n**Confidence: HIGH** (Reliability 5 · Scope 4 · Time sensitivity 4 · Impact 4 = 4.25) · *Metrics touched: pipeline timing, deal size, win rate*\n\n**What happened.** Hours after she was sworn in on 1 January, New Mexico's governor Deb Haaland signed Executive Order 2027-001. It tells state agencies to pause or defer approvals, financing, siting, construction and expansion of new data centres with more than **20MW** of peak demand, and to hold new state incentive applications. Projects that already have permits, incentives or complete permit applications carry on, so Oracle and OpenAI's 1,400-acre Project Jupiter near Santa Teresa, under construction since 2025, isn't stopped. The order has no end date: it stays until the governor signs a law setting standards. The 60-day legislative session starts on **19 January**. Air permits for these sites will get public hearings, agencies may no longer sign non-disclosure agreements about them, and discretionary incentives will need a community benefits agreement. Haaland said \"people need water before machines do.\"\n\n**Background: why now.** New Mexico is the first of a group. Bloomberg, citing the research firm Cleanview, counted about **40% of pending US data-centre capacity** in states whose newly elected governors promised to pause or stop construction, and estimated up to **10GW** may not come online in 2027 as planned. In **Texas**, Gina Hinojosa takes office on **19 January** (the legislature convenes on 12 January) and has said she will issue a moratorium on data-centre approvals until lawmakers pass protections. Texas's grid operator ERCOT had already paused energisation approvals for new large-load data centres during its reviews; in September it classed about 66GW of large-load projects as \"base\" load and about 128GW more as \"studied\" load. **Ohio**'s Amy Acton takes office on **11 January** and proposed a conditional moratorium until developers pay their own power, gas and water costs. In **Georgia**, Democrats took control of the utility regulator this month and promise an affordability docket and closer review of Georgia Power's demand forecasts. The backdrop is bills: Fortune calculates US residential power prices rose **45.5%** between October 2019 and October 2026, and PJM, the biggest US grid, reported last month that its latest auction fell about 16GW short of its reliability target for 2029/30.\n\n**Why it matters (opinion).** Over the last two years many US utilities raised their capital plans on the back of data-centre demand. Those plans rest on load forecasts, and regulators approve spending partly by checking them. Pauses don't cancel data centres already being built, but they make the *next* wave less certain, in exactly the states with some of the biggest forecasts. Utilities will have to re-run plans with lower or later large-load growth, show regulators what happens if demand doesn't arrive, and protect other customers from paying for half-used assets. That's scenario planning and portfolio re-prioritisation, the core of asset investment planning. The second-order effects: winners are utilities with diverse growth and strong \"replace and reinforce\" programmes; losers are those whose plans lean heavily on a few giant customers. Expect more states to copy Ohio-style minimum bills and collateral rules, and developers to shift to states without pauses.\n\n- **Base case:** pauses slow new projects that aren't already permitted. Utilities in affected states reshape 2027 plans from \"build for growth\" towards \"reinforce and replace\". Demand for planning tools holds, but deals tied to growth capex in those states slip about a quarter *(illustrative)*.\n- **Best case:** forecast uncertainty makes scenario-based capital planning a regulatory must-have, especially in Georgia and Texas. This lifts win rates and deal sizes for tools that show the cost of each demand scenario.\n- **Worst case:** utilities that raised capex on data-centre growth cut plans sharply and freeze discretionary spend while they re-forecast. Growth-led deals slip two quarters or more *(illustrative)*.\n\n**What to watch:** Ohio (11 January); the Texas legislature (12 January) and Hinojosa's first orders (19 January); New Mexico's session (from 19 January); Georgia's affordability docket; capex updates on utilities' Q4 results calls from late January.\n\n**What this means for us:** Where a utility's spending case leans on data-centre growth, expect slower, more scenario-heavy decisions. That's a strong reason to buy planning software, and it's also a timing risk for the forecast.\n\nSources: [KFOX14 – the order](https://kfoxtv.com/news/local/haaland-signs-order-pausing-new-large-scale-data-centers-in-new-mexico-pending-standards) · [Albuquerque Journal](https://www.abqjournal.com/news/in-first-official-action-as-governor-haaland-orders-moratorium-on-new-large-scale-data-centers/3192070) · [Energy Connects / Bloomberg – 40% of capacity](https://www.energyconnects.com/news/renewables/2026/november/some-40-of-us-planned-data-center-capacity-is-in-states-wanting-to-hit-pause/) · [Gibson Dunn – Texas dates](https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/) · [King & Spalding – TX, OH, GA](https://www.kslaw.com/insights/articles/navigating-new-headwinds-what-the-2026-election-results-mean-for-data-center-projects-in-texas) · [Statehouse News – Acton inauguration](https://www.statenews.org/government-politics/2026-12-07/gov-elect-acton-announces-plans-for-public-inauguration-the-day-before-officially-taking-office) · [Fortune – who pays](https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays/)\n\n### 2. Money starts 2027 dearer: the 10-year ends 2026 at 5.2%, oil up almost half, and Iran flares again\n**Confidence: HIGH** (Reliability 4 · Scope 4 · Time sensitivity 4 · Impact 3 = 3.75) · *Metrics touched: cost, pricing power, deal timing, FX-translated ARR*\n\n**What happened.** The US 10-year Treasury yield closed 2026 at **5.21%**, up 0.15 points on New Year's Eve alone and about a full point over the year (from 4.18%), its highest year-end since 1999. The 2-year ended at 4.98% and the 30-year at 5.59%. Brent crude settled at **$90.33** on 31 December, up 7.1% that day and about **48%** over 2026, its biggest annual gain since 2021, after reports that the US was weighing new strikes on Iran. Since then the UK has temporarily withdrawn its staff from Iran as a precaution, a tanker was hit by a projectile off Oman with crew reported missing, and a US official dismissed reports of new US strikes as \"fake news\". Regional foreign ministers are expected in Tehran on Sunday. Sterling sat around **$1.27**, near its 2026 low.\n\n**Background.** The Fed raised rates to 4–4.25% on 9 December; its minutes said almost all officials expected further rises, and futures put about 82% odds on another at the **26–27 January** meeting. The Bank of England held at 4% in December by a narrow vote, with UK inflation at 3.6%; markets see a good chance of a rise on **4 February**. Forecasters expect oil to ease in 2027 if supply recovers (EIA: $85 average; Goldman Sachs about $78 and Morgan Stanley about $75 by year-end; Barclays $88), but the Gulf is the swing factor.\n\n**Why it matters (opinion).** Utilities are among the biggest borrowers in the economy, and their debt costs follow long-term yields. When borrowing costs rise faster than regulators update allowed returns, utilities squeeze other costs or push for higher bills, in the same month governors are campaigning against bills. Higher oil and gas prices also feed bills directly. For software companies, higher long rates lower valuations (future profits are worth less today), and a strong dollar changes the value of dollar revenue for anyone reporting in sterling. Second-order: more pressure on regulators to hold down allowed returns, more procurement pressure on IT prices, and buyers favouring projects with fast, provable payback.\n\n- **Base case:** one more Fed rise in January, long yields stay around 5%. Utilities keep spending but justify harder, and approval cycles lengthen modestly.\n- **Best case:** Gulf diplomacy cools oil and yields by spring. Funding conditions ease and software multiples get some relief.\n- **Worst case:** new strikes push oil above $100 and the 10-year towards 5.5%. Utilities defer anything deferrable and discretionary software spend slips into 2028 *(illustrative)*.\n\n**What to watch:** US markets reopen Monday 4 January; Gulf diplomacy this weekend; US jobs data (early January); the Fed on 26–27 January; the BoE on 4 February.\n\n**What this means for us:** Plan for dearer money for longer. Stress-test renewal pricing and deal timing for customers whose borrowing costs just jumped, and check that plan FX rates still reflect a $1.27 pound.\n\nSources: [24/7 Wall St – yields](https://247wallst.com/investing/2027/01/01/the-10-year-treasury-just-had-its-worst-new-years-eve-since-records-began-in-1962/) · [The National – Brent](https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/) · [Global Oil Shock – UK staff withdrawal](https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/) · [Times of Israel live blog](https://www.timesofisrael.com/liveblog-january-1-2027/) · [FXStreet – sterling](https://fxstreet.com/news/british-pound-tests-2026-lows-as-dollar-hits-fresh-highs-202612301512)\n\n### 3. The 2027 software scorecard: prove your AI revenue, and wait longer for exits\n**Confidence: MEDIUM** (Reliability 3 · Scope 3 · Time sensitivity 2 · Impact 3 = 2.75) · *Metrics touched: pricing power, valuation benchmarks, margin*\n\n**What happened.** AlixPartners' 2027 enterprise software predictions (drawing on its January 2027 survey of more than 3,000 executives) say that by the end of 2027, software companies that can show both AI productivity gains *and* customers paying steadily for AI products will trade at about **twice** the multiples of comparable peers. It expects private-equity owners to sell more software companies at lower returns than planned, with **continuation vehicles** rising from about 14% of sponsor-backed exits in 2025 to 20% or more in 2027. Fewer than one in ten new AI-era products will be sold to new customers on seat-only pricing. Separately, Wells Fargo (18 December) said it is \"selective on software\" for 2027, with vertical software among the \"AI-resilient\" groups, and Forrester predicts consumption-based AI pricing will backfire for three major business-app vendors.\n\n**Why it matters (opinion).** Investors now want AI revenue shown as a separate line, with evidence that it's profitable. For a finance team, that means tagging AI ARR, tracking what it costs to serve (AI computing costs rise with use), and showing the margin on it; see SaaS School. The exit backlog means PE-owned software companies will generally be held longer and judged on efficient growth and cash. This is a mood piece from advisers and analysts, not hard data, so treat the numbers as directional.\n\n- **Base case:** buyers and boards ask for AI value evidence at renewal and in board packs. Pricing shifts to hybrid models gradually.\n- **Best case:** vertical vendors that can show measurable AI outcomes win price increases and better valuations.\n- **Worst case:** AI serving costs grow faster than AI revenue, squeezing margins while multiples stay low *(illustrative)*.\n\n**What to watch:** Q4 software results from late January, for how companies report AI revenue; PE exit announcements in Q1.\n\n**What this means for us:** Be ready to show AI revenue and its margin separately and credibly, because that's where investors and buyers will look first in 2027.\n\nSources: [AlixPartners – 2027 predictions](https://www.alixpartners.com/insights/enterprise-software-technology-predictions-report-2027/) · [AlixPartners – the AI revenue premium](https://www.alixpartners.com/insights/enterprise-software-technology-predictions-report-2027/the-ai-revenue-premium/) · [Stocktwits – Wells Fargo](https://stocktwits.com/news-articles/markets/equity/cybersecurity-ai-natives-and-vertical-software-could-emerge-as-2027-winners-says-wells-fargo-crwd-panw-zs-targets-raised/cNddVOfRa5R) · [Forrester – 2027 predictions](https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/)\n\n## Industry 101: the load forecast\nA utility has to build for demand years before it arrives: a new substation or high-voltage line can take five to ten years. So every plan starts with a load forecast, a prediction of two things: total energy used over a year (how much) and the peak (the single busiest moment, in megawatts). The wires must be sized for the peak. Forecasters start from today's usage, add population and economic growth, electric cars and heat pumps, subtract efficiency, then add \"large loads\": specific big customers who have asked to connect. Example (illustrative): a utility with a 1,000MW peak has three data centres asking for 100MW each. If it counts all three, it plans a new substation and line costing hundreds of millions. If only one shows up, customers could pay for kit that's two-thirds idle. That's why regulators now ask for signed contracts, deposits and minimum bills before they count a data centre, and why a governor's pause can change a utility's whole capital plan overnight.\n\n## Macro & SaaS pulse\n- **Germany's grid bill rises:** average transmission network charges go to 3.54 ct/kWh in 2027 from 2.86 (about +24%) as the federal subsidy drops to €5.525bn from €6.5bn; a typical Berlin household pays about 7% more in network charges from 1 January. [ZfK](https://www.zfk.de/politik/deutschland/uebertragungsnetzentgelte-2027-zuschuss-anhoerung) · [Stromnetz Berlin](https://www.stromnetz.berlin/en/about-us/press/press-releases-2026/due-to-the-reduced-federal-subsidy-coupled-with-increased-costs-there-will-be-a-slight-rise-in-network-charges-for-2027/)\n- **Canada:** the Ontario Energy Board approved an 8% rise in Hydro Ottawa's distribution rates for 2027. [CTV News](https://www.ctvnews.ca/ottawa/article/hydro-ottawa-customers-face-8-hike-in-distribution-rates-in-2027/)\n- **California storm:** a New Year's Day atmospheric river left about 90,000 customers without power at its peak, with flooding, rescues and a brief tornado in Oxnard; LADWP had about 7,800 still out on Friday evening. [Newsy Today](https://www.newsy-today.com/california-storm-90-000-customers-lose-power-floods-tornadoes/) · [LADWP](https://ladwpnews.com/ladwp-storm-update-01-01-2027-700pm/)\n- **Data-centre wave:** about 500 US data centres are scheduled to open in 2027, with half the extra demand in Texas, Virginia, Ohio and Louisiana, per Cleanview. [Yahoo Finance / The Cool Down](https://finance.yahoo.com/energy/articles/500-us-data-centers-set-031800114.html)\n\n## Takeaways for the business\n1. **[CFO/Finance]** Add a \"load-forecast\" sensitivity to the US pipeline. Flag opportunities where the customer's spending case leans on data-centre growth in New Mexico, Texas, Ohio or Georgia, and show the CFO the forecast if those slip a quarter. In the same pack, refresh plan rates: a 5.2% US 10-year and a pound near $1.27.\n2. **[Sales]** Talking point for sellers: \"When the demand forecast moves, the capital plan has to be re-optimised. Scenario planning is how you avoid building for customers who don't arrive, or missing the ones who do.\" Lead with re-prioritisation, not growth.\n3. **[Marketing]** Campaign angle for January: \"Plan for the load you can prove.\" Time content around Ohio (11 Jan), Texas (12 and 19 Jan) and New Mexico's session (from 19 Jan), aimed at US utility planning and regulatory teams.\n4. **[Pricing/Deal desk]** Where AI features are sold or bundled, tag the AI revenue and track its serving cost now, so AI value and margin can be shown separately at renewal and in board reporting.\n\n## SaaS School: contribution margin\n**What it is.** Contribution margin is what's left from a slice of revenue after paying the costs that come *with* that revenue, before the fixed overheads that stay whatever happens. It answers: \"if we win one more customer like this (or lose one), how much better or worse off are we?\"\n\n**How it's calculated (in words).** Take revenue for a segment, product or customer group. Subtract the costs that rise and fall with it: hosting and third-party software (including AI computing), support, customer success and account management for those customers, and commissions and marketing spent directly on them. Divide what's left by revenue to get a percentage. Shared costs like R&D, finance and the office stay out.\n\n**Worked example (illustrative, fictional \"PipeWise Software\").** Two segments:\n- *Large utilities:* revenue $20m. Hosting and support $3m, customer success $2m, direct sales costs $5m. Contribution = $10m, or **50%**.\n- *Small water companies:* revenue $10m. Hosting and support $2m, customer success $1.5m, direct sales costs $2.5m. Contribution = $4m, or **40%**.\nBoth have an 80%+ gross margin, but the small-customer segment brings ten points less per dollar once you count the people needed to serve and win it. Now add an AI feature that adds $1m of revenue to the small segment but $0.8m of computing cost: revenue rises, yet contribution margin falls.\n\n**What good looks like.** No single public benchmark; it depends on how costs are classified. Qualitatively: contribution should be clearly positive and rising as a segment matures, with mature renewal-only customers well above the company average.\n\n**Why the CFO cares, and common traps.** It shows which customers, products and regions actually fund the business, which drives pricing floors, discount approvals and where to invest sales effort. Traps: (1) disagreeing about which costs are \"variable\", so agree definitions first; (2) loading all acquisition cost onto a young segment makes it look worse than it will be, so show \"existing customers\" and \"new business\" separately; (3) ignoring professional services, which often run at low or negative margin; (4) usage-based AI costs quietly turning a fixed cost base into a variable one.\n\n**Link to today's news:** if investors will pay a premium for *profitable* AI revenue (story 3), contribution margin by product is how you prove it.\n\n## The wider world\n- **Business:** from 1 January, UK employees can claim unfair dismissal after six months' service instead of two years, and the cap on compensation has been removed, under the Employment Rights Act 2025. Probation periods and hiring reviews will matter more. [Acas](https://www.acas.org.uk/dismissals/law-changes) · [Irwin Mitchell](https://www.irwinmitchell.com/news-and-insights/expert-comment/post/102mggd/unfair-dismissal-reforms-from-1-january-2027-what-you-need-to-do-now)\n- **Finance & markets:** China's official factory index edged up to 49.5 in December but stayed below 50 (the line between growth and contraction) for a third month, with new export orders weak and factory-gate prices still falling. [Stock Analysis](https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/)\n- **Politics & world:** the 48-hour US-brokered New Year truce between Russia and Ukraine ended on Friday, with missile alerts across Kyiv minutes later. Each side accused the other of thousands of violations, which couldn't be verified. The two sides swapped 1,400 prisoners during the pause, and a third truce is planned for Orthodox Christmas, 6–8 January. [Archyde](https://www.archyde.com/ukraine-russia-accuse-each-other-9-733-ceasefire-violations/)\n- **Good to know:** the Quadrantid meteor shower peaks on Sunday night (3 January) with little moonlight in the way, best seen from the northern hemisphere. Mark 2 August too: a total solar eclipse with more than six minutes of totality, best seen from southern Spain and North Africa. [The Planetary Society](https://www.planetary.org/articles/calendar-of-space-events-2027)\n\n## Sources\n- KFOX14: https://kfoxtv.com/news/local/haaland-signs-order-pausing-new-large-scale-data-centers-in-new-mexico-pending-standards\n- Albuquerque Journal: https://www.abqjournal.com/news/in-first-official-action-as-governor-haaland-orders-moratorium-on-new-large-scale-data-centers/3192070\n- Energy Connects (Bloomberg/Cleanview): https://www.energyconnects.com/news/renewables/2026/november/some-40-of-us-planned-data-center-capacity-is-in-states-wanting-to-hit-pause/\n- Gibson Dunn: https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/\n- King & Spalding: https://www.kslaw.com/insights/articles/navigating-new-headwinds-what-the-2026-election-results-mean-for-data-center-projects-in-texas\n- Statehouse News Bureau: https://www.statenews.org/government-politics/2026-12-07/gov-elect-acton-announces-plans-for-public-inauguration-the-day-before-officially-taking-office\n- Fortune: https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays/\n- 24/7 Wall St: https://247wallst.com/investing/2027/01/01/the-10-year-treasury-just-had-its-worst-new-years-eve-since-records-began-in-1962/\n- The National: https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/\n- Global Oil Shock: https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/\n- Times of Israel: https://www.timesofisrael.com/liveblog-january-1-2027/\n- FXStreet: https://fxstreet.com/news/british-pound-tests-2026-lows-as-dollar-hits-fresh-highs-202612301512\n- AlixPartners: https://www.alixpartners.com/insights/enterprise-software-technology-predictions-report-2027/\n- Stocktwits (Wells Fargo): https://stocktwits.com/news-articles/markets/equity/cybersecurity-ai-natives-and-vertical-software-could-emerge-as-2027-winners-says-wells-fargo-crwd-panw-zs-targets-raised/cNddVOfRa5R\n- Forrester: https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/\n- ZfK: https://www.zfk.de/politik/deutschland/uebertragungsnetzentgelte-2027-zuschuss-anhoerung\n- Stromnetz Berlin: https://www.stromnetz.berlin/en/about-us/press/press-releases-2026/due-to-the-reduced-federal-subsidy-coupled-with-increased-costs-there-will-be-a-slight-rise-in-network-charges-for-2027/\n- CTV News: https://www.ctvnews.ca/ottawa/article/hydro-ottawa-customers-face-8-hike-in-distribution-rates-in-2027/\n- LADWP: https://ladwpnews.com/ladwp-storm-update-01-01-2027-700pm/\n- Newsy Today: https://www.newsy-today.com/california-storm-90-000-customers-lose-power-floods-tornadoes/\n- Yahoo Finance: https://finance.yahoo.com/energy/articles/500-us-data-centers-set-031800114.html\n- Acas: https://www.acas.org.uk/dismissals/law-changes\n- Stock Analysis: https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/\n- Archyde: https://www.archyde.com/ukraine-russia-accuse-each-other-9-733-ceasefire-violations/\n- The Planetary Society: https://www.planetary.org/articles/calendar-of-space-events-2027\n\nHosts and guests are AI-generated characters.\n",
+ "dialogue": [
+  {
+   "speaker": "STRATEGIST",
+   "text": "Here's a question for anyone who builds a budget. What do you do when the biggest customer in your forecast might not turn up?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's a bracing way to start a Saturday, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It's a Saturday question, though. Plenty of American utilities are asking it this morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Because yesterday, a few hours after she was sworn in, New Mexico's new governor ordered a pause on new large data centres. And she's the first of several new governors who promised something similar."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And data centres are the customer a lot of utility building plans were written around."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "This is the AIP Morning Brief, on the second of January. I'm Maya."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And I'm Jordan. Happy New Year, everyone."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, our regulation specialist, is with us for that lead story. Later Marcus, our capital markets specialist, explains why money starts 2027 more expensive than it ended 2026. And in SaaS School, Jordan teaches contribution margin."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which turns out to be the metric investors will care about most when it comes to AI. But we'll get there."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's start in New Mexico. Priya, welcome."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Thanks, Maya. Happy New Year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So what exactly did the governor sign?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Her first executive order. It tells state agencies to pause or defer approvals, financing, siting and construction for new data centres with more than twenty megawatts of peak demand. And it holds any new applications for state incentives."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Hang on. Twenty megawatts. Is that big?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "A megawatt measures how much power something draws at one moment. Twenty megawatts is roughly what a small town uses at its busiest. The big AI campuses are hundreds of megawatts, sometimes more than a thousand."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So the line is quite low."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's lower than New York's moratorium, which starts at thirty-six. But it only applies to new projects. Anything with permits or a complete application already in carries on. So the big Oracle and OpenAI campus near Santa Teresa, called Project Jupiter, which has been under construction since 2025, isn't affected."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And how long does the pause last?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "There's no end date. It stays until the governor signs a law that sets standards on water, energy and community protections. The legislative session starts on the nineteenth of January. In the meantime, air permits for these sites get public hearings, agencies can't sign non-disclosure agreements about them, and state incentives will need a community benefits agreement."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What did she say about why?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Her line was that people need water before machines do. New Mexico is a dry state, so water is a big part of it. But bills are the other part."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And this isn't just one state."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "No. Bloomberg, citing the research firm Cleanview, worked out that about forty per cent of the data-centre capacity being planned in America sits in states whose new governors promised to pause or stop construction. Ohio's new governor takes office on the eleventh of January. Texas's takes office on the nineteenth and has said she'll issue a moratorium on approvals. And in Georgia, the new majority on the utility regulator has promised to look hard at Georgia Power's demand forecasts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Texas feels like the big one."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It is. Texas's grid operator had already paused connections for new large data centres while it reviewed its list. In September it counted around sixty-six gigawatts of large projects as fairly firm, and another hundred and twenty-eight gigawatts under study."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let me stop you there, because I think this is where people like me get lost. You keep saying demand forecast. What is a load forecast, actually?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It's the utility's best guess at how much electricity its customers will use in future years. There are two numbers. The total used over a year, and the peak: the single busiest moment, usually a hot summer afternoon or a freezing morning."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the peak matter so much?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Because the wires have to be sized for it. Think of a motorway. You don't build it for the average Tuesday, you build it for the bank holiday rush. A new substation or high-voltage line can take five to ten years, so the utility has to decide now, on a guess."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how do they make the guess?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Start from today's usage. Add population and economic growth, electric cars and heat pumps. Take off efficiency savings. Then add the large loads: specific big customers who've asked to connect."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And that last bit is where the drama is."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "It is. Here's a made-up example. A utility's peak is a thousand megawatts. Three data centres each ask for a hundred. If it counts all three, it plans a new substation and line costing hundreds of millions. If only one turns up, everyone else could end up paying for equipment that's two-thirds idle."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So that's why regulators have started asking for deposits and minimum bills."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Exactly. They want proof a customer is real before it goes into the forecast. And a governor's pause changes the forecast overnight."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, why does this matter to a software company?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Because the load forecast is the first domino. Over the last two years, lots of US utilities raised their capital plans on data-centre growth. Regulators approve spending partly by checking those forecasts. If the forecast gets shakier, every project that depends on it needs re-checking."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which sounds like more work for the planners, not less."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Much more. They have to re-run the plan with lower or later growth, show the regulator what happens if demand doesn't arrive, and decide which projects to delay and which to keep. That's re-prioritising a portfolio of investments. It's literally what asset investment planning software does."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "I'd push back a little, though. Pauses don't switch off data centres that are already being built. The ones under construction in Texas and Ohio will still need power. What changes is the next wave, from about 2028 onwards."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Fair point. So it's a timing story more than a collapse."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "And it won't land evenly. Utilities with broad growth, from housing and industry and electrification, barely notice. The ones whose plans lean on a handful of giant customers will feel it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What do you expect regulators to do next?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Copy Ohio. It already makes data centres pay for at least eighty-five per cent of the capacity they reserve, whether they use it or not. Expect more minimum bills, more deposits, more exit fees. And expect developers to move to states without pauses."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Jordan, scenarios and confidence."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence. The order is real, the dates are fixed, and several states are heading the same way. My base case: utilities in those states move their 2027 plans from building for growth towards reinforcing and replacing what they have. Demand for planning tools holds up, but growth-linked deals there slip by about a quarter. That's illustrative."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Best case?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Forecast uncertainty makes scenario planning something regulators actually expect, especially in Georgia and Texas. That helps win rates and deal sizes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And worst?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Utilities that bet big on data centres cut their plans sharply and freeze discretionary spending while they re-forecast. Then deals slip two quarters or more."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What should we watch?"
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "Ohio on the eleventh, the Texas legislature on the twelfth, and Texas and New Mexico both on the nineteenth. Then the utility results calls from late January. That's when we'll see whether capital plans change."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, for a finance team at a software company like this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Where a customer's spending case rests on data-centre growth, expect slower decisions with more scenarios in them. That's a good reason to buy planning software, and it's also a timing risk for your forecast."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Priya, thank you."
+  },
+  {
+   "speaker": "GUEST_REG",
+   "text": "My pleasure. Enjoy the weekend."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Now, money. The year ended with a jolt, and Marcus is here to explain it. Morning, Marcus."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Morning, Maya. Morning, Jordan."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What happened on New Year's Eve?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "The ten-year US Treasury yield, the interest rate the American government pays to borrow for ten years, closed 2026 at five point two one per cent. It rose fifteen hundredths of a point on the last day alone, and about a full point over the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Is that high?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "It's the highest year-end since 1999. And it matters because nearly all long-term borrowing is priced off it. Mortgages, corporate bonds, and utility debt."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why did it jump on the last day of the year?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Partly oil. Brent crude closed the year at about ninety dollars a barrel, up seven per cent that day and almost half over 2026, after reports that Washington was weighing new strikes on Iran. Add stubborn inflation and minutes from the Federal Reserve, the Fed, that pointed to more rate rises."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And it hasn't calmed down since."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "No. Yesterday the UK temporarily withdrew its staff from Iran as a precaution, and a tanker was hit by a projectile off Oman. A US official called reports of new American strikes fake news. Foreign ministers from the region are expected in Tehran on Sunday, so there's some diplomacy too."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why should a utility care about a Treasury yield?"
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Utilities are some of the biggest borrowers around, because they build so much. When their borrowing costs go up faster than the regulator updates the profit they're allowed to earn, they have two choices. Squeeze other costs, or ask for higher bills."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And higher bills are exactly what the new governors campaigned against."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Which is the squeeze. Dearer money on one side, angrier politics on the other."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "And for software companies it's a valuation story. Higher long rates mean future profits are worth less today, so multiples get squeezed. Plus there's currency. The pound is around one dollar twenty-seven, close to its low for the year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the exchange rate matter?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "If you earn dollars and report in pounds, a strong dollar flatters your revenue. But if your plan assumed a different rate, your growth numbers will move for reasons that have nothing to do with selling."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "I'd add one caution. Most forecasters expect oil to ease this year as supply recovers. The US Energy Information Administration has an average of about eighty-five dollars. If the Gulf calms down, some of this reverses quickly."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "I'm less relaxed than Marcus. The Fed meets on the twenty-sixth and twenty-seventh of January, and the market thinks another rise is very likely. The Bank of England decides on the fourth of February. I'd plan for dear money for longer."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Confidence and scenarios?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "High confidence on the facts. Base case: one more Fed rise, long rates stay around five per cent, and utilities keep spending but justify it harder, so approvals take longer. Best case: diplomacy cools oil and yields by spring. Worst case: new strikes push oil above a hundred dollars and utilities delay anything that can wait, software included."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Marcus, thank you."
+  },
+  {
+   "speaker": "GUEST_MARKETS",
+   "text": "Anytime. Happy New Year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the takeaway for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Stress-test renewal pricing and deal timing for customers whose borrowing costs just jumped, and check your plan's exchange rates still reflect a one dollar twenty-seven pound."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Our third story is a bit different. The advisory firm AlixPartners has published its software predictions for 2027, and one number stands out."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Twice. They think software companies that can show both AI productivity gains and customers paying steadily for AI will trade at about twice the multiples of similar companies."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does proving it actually involve?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Two things. Customers keep paying for the AI product after the trial, and it's profitable. Investors are tired of AI in the press release. They want AI in the revenue line, with a margin next to it."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What else is in there?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "They expect private-equity owners to sell more software companies at lower returns than planned. And more exits will be continuation vehicles, rising from about fourteen per cent of sponsor-backed exits in 2025 to twenty per cent or more this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Stop there. What's a continuation vehicle?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A private-equity firm sets up a new fund to buy a company from its own older fund. The old investors can cash out, and the firm keeps owning the business. It's a way of saying we'd rather wait than sell cheaply."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So, in practice, companies get held for longer."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Held longer, and judged on efficient growth and cash. They also say fewer than one in ten new AI products will be sold to new customers on pure per-user pricing. Wells Fargo calls vertical software, the industry-specific kind, relatively resilient to AI. Forrester thinks usage-based AI pricing will backfire for three big business-app vendors."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "How sure are you about all this?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Medium confidence. These are predictions from advisers and analysts, not hard data, so take the numbers as a direction, not a forecast. Base case: boards and buyers ask for AI evidence at renewal, and pricing drifts towards hybrid models. Best case: vertical vendors that can show real outcomes win price rises. Worst case: the computing cost of AI grows faster than AI revenue and eats the margin."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for a finance team?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Be ready to show AI revenue and its margin separately and credibly, because that's where investors and buyers will look first this year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "A quick pulse before the takeaways. In Germany, the average charge for using the high-voltage grid rises about a quarter this year, because a federal subsidy was cut. In Canada, Ontario's regulator approved an eight per cent distribution rate rise for Hydro Ottawa. And a New Year's Day storm in California left about ninety thousand customers without power at its peak."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Plus roughly five hundred American data centres are scheduled to open this year. Which brings us back to where we started."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Takeaways for the business, then. Jordan, finance and the CFO first."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Add a load-forecast sensitivity to the US pipeline. Flag the opportunities where the customer's spending case leans on data-centre growth in New Mexico, Texas, Ohio or Georgia, and show what happens if those slip a quarter. And in the same pack, refresh your rates: a ten-year at about five point two per cent, and a pound near one twenty-seven."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So it's one slide covering both risks, not two separate conversations."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. For sales: when the demand forecast moves, the capital plan has to be re-optimised. Scenario planning is how you avoid building for customers who don't arrive, or missing the ones who do. Lead with re-prioritising, not growth."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And for marketing?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A January campaign angle: plan for the load you can prove. Time it around Ohio on the eleventh, Texas on the twelfth and nineteenth, and New Mexico's session."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Practical point there: the audience is the utility planning and regulatory teams, not just IT."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Good catch. And one for pricing and the deal desk: wherever AI features are sold or bundled, tag that revenue and track what it costs to run, starting now. You'll want to show AI value and margin separately at renewal and in board reporting."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Which is a neat bridge to SaaS School. Today, contribution margin."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Contribution margin is what's left from a slice of revenue after paying the costs that come with that revenue, but before the fixed overheads that stay whatever happens."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Slice meaning what?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A segment, a product, a region, even a single customer. The question it answers is simple: if we win one more customer like this, or lose one, how much better or worse off are we?"
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And how do you calculate it?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Take that slice's revenue. Subtract the costs that rise and fall with it. Hosting and third-party software, including AI computing. Support. The customer success people who look after those accounts. Commissions and marketing spent directly on winning them. Leave out shared costs like product development, finance and the office. What's left, divided by revenue, is your contribution margin."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Let's have an example."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A made-up company, PipeWise Software, with two segments. Large utilities bring in twenty million dollars. Hosting and support cost three million, customer success two million, direct sales five million. That leaves ten million, so fifty per cent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the second segment?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Small water companies bring in ten million. Hosting and support two million, customer success one and a half, direct sales two and a half. That leaves four million, or forty per cent."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "So both look healthy on gross margin..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...both above eighty per cent, yes. But the smaller customers bring in ten points less per dollar once you count the people needed to win and serve them."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Where does AI come in?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Say you add an AI feature to the small-customer segment. It brings in a million dollars of revenue but costs eight hundred thousand in computing. Revenue goes up, but contribution margin goes down. That's the trap AlixPartners is pointing at."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "What does good look like?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "There isn't a reliable public benchmark, because companies classify costs differently. What you want is clearly positive, rising as a segment matures, and well above average for long-standing customers who simply renew."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Why does the CFO care?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "It shows which customers and products actually fund the business. That sets pricing floors, discount approvals and where sales effort goes."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And the traps?"
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Four. Arguing about which costs count as variable, so agree the definitions first. Loading all the acquisition cost onto a young segment, which makes it look worse than it will be, so split existing customers from new business. Forgetting professional services, which often run at thin margins. And usage-based AI costs quietly turning fixed costs into variable ones."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And if investors really will pay double for profitable AI revenue..."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "...then contribution margin by product is how you show them it's profitable."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "Time to change gear. A quick look at the wider world."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In business: since yesterday, UK employees can claim unfair dismissal after six months' service rather than two years, and the cap on compensation has gone."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Which means probation periods suddenly matter a lot more. Expect hiring managers to pay attention."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In markets: China's official factory index edged up to forty-nine point five in December, but that's still below fifty, the line between growth and shrinking, for a third month. Export orders are weak and factory prices are still falling."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Falling Chinese factory prices tend to get exported. That could help with equipment costs elsewhere."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "In world news: the forty-eight-hour New Year truce between Russia and Ukraine ended yesterday, and air-raid sirens sounded in Kyiv minutes later. Each side accused the other of thousands of violations, which couldn't be independently checked. They did swap fourteen hundred prisoners during the pause, and another truce is planned for Orthodox Christmas, the sixth to the eighth of January."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "A small step, but a real one."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "And finally, something to look up at. The Quadrantid meteor shower peaks tomorrow night, with very little moonlight in the way if you're in the northern hemisphere. And put the second of August in the diary: a total solar eclipse, best seen from southern Spain and North Africa, lasting more than six minutes."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "That's the best excuse for a summer holiday I've heard all year."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "It's the second of January, Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Exactly. Plenty of time to book."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "That's the brief for today. Thanks to Priya and Marcus, and to Jordan."
+  },
+  {
+   "speaker": "STRATEGIST",
+   "text": "Thanks, Maya. Have a good weekend, everyone, and keep an eye on those forecasts."
+  },
+  {
+   "speaker": "ANCHOR",
+   "text": "We'll be back on Sunday. Take care."
+  }
+ ]
+}
